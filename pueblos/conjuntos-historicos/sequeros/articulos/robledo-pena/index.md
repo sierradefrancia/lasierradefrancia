@@ -25,7 +25,7 @@ La figura de Juana Hernández, conocida como la Moza Santa, pertenece a otro pla
 
 La referencia archivística del Robledo ofrece una posibilidad de contrastar documentos originales. Todavía no se ha leído el legajo identificado. La relación con [La Alberca](/pueblos/conjuntos-historicos/la-alberca/) y con la investigación de Simón Vela exige mantener diferenciadas las evidencias de cada lugar.
 
-[Santuario del Robledo y fuentes](../../patrimonio/robledo/) · [Moza Santa](../../cultura-tradiciones/moza-santa/) · [Simón Vela](/investigacion/simon-vela/).
+[Santuario del Robledo y fuentes](../../patrimonio/robledo/) · [Moza Santa](../../cultura-tradiciones/moza-santa/) · [Simón Vela](/personajes/simon-vela/).
 
 [Registro documental](../../fuentes/).
 
