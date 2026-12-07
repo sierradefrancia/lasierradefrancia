@@ -167,7 +167,7 @@ Registro provisional procedente de los expedientes del atlas, no de una nueva co
 |---|---|---|---|
 | PER-MOG-001 | [Florencio Maíllo](/personajes/florencio-maillo/) | Mogarraz | [Retrata2/388; Camino del Agua](/pueblos/conjuntos-historicos/mogarraz/memoria-visual/) |
 | PER-MOG-002 | [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) | Mogarraz | [Archivo fotográfico de 1967; comprobar nombre completo y procedencia](/pueblos/conjuntos-historicos/mogarraz/memoria-visual/) |
-| PER-MOG-003 | Antonio Cea Gutiérrez | Mogarraz; La Alberca; Sierra de Francia | [Etnografía, patrimonio, pregón de 2011; bibliografía pendiente](/pueblos/conjuntos-historicos/mogarraz/patrimonio/) |
+| PER-MOG-003 | [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) | Mogarraz; La Alberca; Sierra de Francia | [Etnografía, patrimonio, pregón de 2011; bibliografía pendiente](/pueblos/conjuntos-historicos/mogarraz/patrimonio/) |
 | PER-MOG-004 | Miguel del Peral | Mogarraz | [Autoría atribuida de la torre; contratos pendientes](/pueblos/conjuntos-historicos/mogarraz/patrimonio/torre/) |
 | PER-MOG-005 | Ramón Hernández Martín | Mogarraz | [Estudio de la iglesia en revista local de 2011](/pueblos/conjuntos-historicos/mogarraz/patrimonio/iglesia-nieves/) |
 | PER-MOG-006 | Juan Valadés Sierra | Mogarraz; Extremadura; Portugal | [Investigación sobre orfebrería y movilidad artesanal](/pueblos/conjuntos-historicos/mogarraz/artesania/) |
