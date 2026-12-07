@@ -28,7 +28,7 @@ El [Boletín de la RSG de 2022, p. 67](https://www.boletinrsg.com/index.php/bole
 
 ## Personas y territorio
 
-La [autoridad PARES 180651](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/180651) identifica a Maurice Legendre (1878–1955) como geógrafo, historiador e hispanista. La [exposición de la Universidad de Salamanca](https://prisma.usal.es/exhibits/show/salamanca-y-universidad/amigos) acredita la relación de los tres intelectuales con La Alberca, Las Hurdes y Las Batuecas. Ignacio, guía albercano, fue un participante esencial; su nombre completo y biografía siguen pendientes.
+La [autoridad PARES 180651](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/180651) identifica a Maurice Legendre (1878–1955) como geógrafo, historiador e hispanista. La [exposición de la Universidad de Salamanca](https://prisma.usal.es/exhibits/show/salamanca-y-universidad/amigos) acredita la relación de los tres intelectuales con La Alberca, Las Hurdes y Las Batuecas. Ignacio, guía albercano, fue un participante esencial; su nombre completo ha sido localizado provisionalmente; véase [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/).
 
 ## Paisaje e inspiración
 
@@ -50,7 +50,7 @@ La tesis Las Jurdes: étude de géographie humaine (1927) incluye una dedicatori
 
 ## Memoria y devoción
 
-La [Orden de Predicadores](https://www2.dominicos.org/pdefrancia/pagines/legendre.htm) sitúa las peregrinaciones de 1934 y 1945, la publicación Notre Dame de France en Espagne (1945), su fallecimiento el 12 de febrero de 1955 y el traslado de sus restos al santuario el 1 de julio de 1956. La [crónica local de Rosa Gómez de 2015](https://salamancartvaldia.es/noticia/2015-01-12-recuerdo-a-mauricio-legendre-un-hombre-de-razon-y-corazon-239706) ofrece fechas diferentes (12 de enero y 1 de julio de 1955) y recoge recuerdos vecinales sobre sus paseos. Se conserva la contradicción y se prioriza provisionalmente la cronología de los dominicos, pendiente de comprobar documentos funerarios. La crónica es valiosa como memoria local, sin resolver por sí sola la cronología.
+La [Orden de Predicadores](https://www2.dominicos.org/pdefrancia/pagines/legendre.htm) sitúa las peregrinaciones de 1934 y 1945, la publicación Notre Dame de France en Espagne (1945), su fallecimiento el 12 de febrero de 1955 y el traslado de sus restos al santuario el 1 de julio de 1956. La [crónica local de Rosa Gómez de 2015](https://salamancartvaldia.es/noticia/2015-01-12-recuerdo-a-mauricio-legendre-un-hombre-de-razon-y-corazon-239706) ofrece fechas diferentes (12 de enero y 1 de julio de 1955) y recoge recuerdos vecinales sobre sus paseos. Se conserva la contradicción y se mantiene abierta la fecha de traslado; para el fallecimiento se prefiere el 12 de enero según PARES y Ricard, pendiente de comprobar documentos funerarios. La crónica es valiosa como memoria local, sin resolver por sí sola la cronología.
 
 La tesis de 1927, las publicaciones de 1913 y 1945 y los documentos de las peregrinaciones quedan pendientes de lectura directa. No se extrapolan las observaciones hurdanas al valle de Las Batuecas.
 
@@ -71,3 +71,6 @@ La tesis de 1927, las publicaciones de 1913 y 1945 y los documentos de las pereg
 
 
 [Ignacio Hoyos Pérez, el tío Ignacio](/personajes/ignacio-hoyos-perez/): nombre completo localizado en dos publicaciones, pendiente cotejo registral; guía y colaborador local de Legendre.
+
+
+[Biografía territorial de Miguel de Unamuno](/personajes/miguel-de-unamuno/).

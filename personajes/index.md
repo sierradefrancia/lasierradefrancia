@@ -20,6 +20,8 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 
 | Persona | Ámbito de estudio |
 |---|---|
+| [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Literatura y paisaje |
+| [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
 | [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
 | [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
@@ -83,7 +85,7 @@ Este inventario conserva los candidatos identificados hasta ahora. Su inclusión
 |---|---|
 | Mauricio Legendre (Maurice Legendre) | Geografía humana, La Alberca, Las Hurdes, Peña de Francia y relaciones franco-españolas. |
 | Simón Vela | Historia y tradición del hallazgo de la imagen de la Virgen y formación del santuario. |
-| Miguel de Unamuno | Viajes, correspondencia, escritos y percepción histórica del territorio. |
+| [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Viajes, correspondencia, escritos y percepción histórica del territorio. |
 | Manuel Gómez-Moreno | Arquitectura, patrimonio y protección monumental de La Alberca. |
 | Eduardo Hernández-Pacheco | Geología, geografía y documentación fotográfica histórica. |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Investigación prioritaria: literatura, etnografía, memoria visual y patrimonio albercano. |

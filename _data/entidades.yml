@@ -641,3 +641,8 @@
   type: Person
   name: "Ignacio Hoyos Pérez"
   url: "/personajes/ignacio-hoyos-perez/"
+
+- id: miguel-de-unamuno
+  type: Person
+  name: "Miguel de Unamuno"
+  url: "/personajes/miguel-de-unamuno/"

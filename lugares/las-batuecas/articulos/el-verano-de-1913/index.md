@@ -3,7 +3,7 @@ layout: default
 title: "El verano de 1913: cuatro hombres y una sierra"
 parent: "Artículos de Las Batuecas"
 grand_parent: Las Batuecas
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Unamuno, Legendre, Chevalier y el tío Ignacio: una expedición entre Las Hurdes, Las Batuecas y la Peña de Francia."
 permalink: /lugares/las-batuecas/articulos/el-verano-de-1913/
 ---
@@ -30,7 +30,7 @@ Maurice Legendre aportaba otra trayectoria. Su acercamiento a España, iniciado 
 
 Jacques Chevalier, filósofo francés, formaba parte de esa red de relaciones. La correspondencia con Unamuno, editada por la Universidad de Salamanca en 2018, permite estudiar una amistad intelectual que desbordó ampliamente el viaje. La expedición fue un episodio de una relación sostenida durante décadas.
 
-El cuarto hombre aparece en las fuentes con un nombre familiar: el tío Ignacio. Su identidad completa sigue pendiente de investigación. La carta de Legendre lo menciona como persona con la que era necesario contar para organizar el recorrido. No es una figura añadida por la imaginación del narrador, sino un participante cuya presencia está respaldada por la documentación.
+El cuarto hombre aparece en las fuentes con un nombre familiar: el tío Ignacio. Su nombre completo, Ignacio Hoyos Pérez, ha sido localizado provisionalmente en dos publicaciones; queda pendiente el cotejo registral. La carta de Legendre lo menciona como persona con la que era necesario contar para organizar el recorrido. No es una figura añadida por la imaginación del narrador, sino un participante cuya presencia está respaldada por la documentación.
 
 Los cuatro no ocupaban posiciones equivalentes en el mundo editorial. Tres dejaron obras y correspondencia reconocibles en catálogos bibliográficos. Del cuarto conservamos, por ahora, referencias dispersas en los testimonios de otros. Esa desigualdad de las huellas documentales no permite concluir que su contribución fuera menor.
 
@@ -141,3 +141,6 @@ Relato documental elaborado a partir de la investigación previa del atlas. No i
 El manuscrito del diario, la correspondencia íntegra, la dedicatoria original de la tesis, el anexo fotográfico y la identificación completa de Ignacio siguen pendientes de cotejo. Véase el [repertorio documental](/lugares/las-batuecas/historia/documentos/) y la [investigación sobre los viajeros](/lugares/las-batuecas/cultura-literatura/viajeros-geografos/).
 
 [Los hombres que dibujaron Las Batuecas](/lugares/las-batuecas/articulos/los-hombres-que-dibujaron-las-batuecas/): historia de la cartografía, exploración y testimonios gráficos del valle.
+
+
+[Biografía territorial de Miguel de Unamuno](/personajes/miguel-de-unamuno/).
