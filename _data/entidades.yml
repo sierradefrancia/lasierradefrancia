@@ -646,3 +646,8 @@
   type: Person
   name: "Miguel de Unamuno"
   url: "/personajes/miguel-de-unamuno/"
+
+- id: jacques-chevalier
+  type: Person
+  name: "Jacques Chevalier"
+  url: "/personajes/jacques-chevalier/"

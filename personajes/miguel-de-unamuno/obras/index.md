@@ -43,3 +43,8 @@ El artículo de 1922, reproducido en el estudio localizado en Dialnet, refiere p
 No se ha leído íntegramente el volumen ni cotejado el manuscrito o la prensa original. Pendientes: primera publicación de los capítulos, cronología de visitas anteriores, correspondencia, identificación de ermita y estudio completo de El silencio de la cima.
 
 [Biografía territorial](/personajes/miguel-de-unamuno/) · [Expedición de 1913](/lugares/las-batuecas/cultura-literatura/unamuno-legendre-chevalier/).
+
+
+[Jacques Chevalier](/personajes/jacques-chevalier/): correspondencia, fotografías de 1913 y lectura de fragmentos de El Cristo de Velázquez en la Peña, según El viaje (PDF p. 5).
+
+La nota 21 de [González López, 2010, p. 141](https://gredos.usal.es/bitstream/handle/10366/120883/El_pedagogo_Luis_Alvarez_Santullano.pdf?isAllowed=y&sequence=1#page=23) localiza En la Peña de Francia en Los Lunes de El Imparcial, 15/09/1913; la nota 19 localiza Las Hurdes el 18/08/1913. Pendiente cotejar originales y relación con la versión fechada en 1914.

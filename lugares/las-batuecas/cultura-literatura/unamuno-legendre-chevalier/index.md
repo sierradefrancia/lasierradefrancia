@@ -74,3 +74,6 @@ La tesis de 1927, las publicaciones de 1913 y 1945 y los documentos de las pereg
 
 
 [Biografía territorial de Miguel de Unamuno](/personajes/miguel-de-unamuno/).
+
+
+[Jacques Chevalier](/personajes/jacques-chevalier/): correspondencia, fotografías de 1913 y lectura de fragmentos de El Cristo de Velázquez en la Peña, según El viaje (PDF p. 5).

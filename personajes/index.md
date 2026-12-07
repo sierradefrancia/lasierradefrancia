@@ -20,6 +20,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 
 | Persona | Ámbito de estudio |
 |---|---|
+| [Jacques Chevalier](/personajes/jacques-chevalier/) | Filosofía y relaciones franco-españolas |
 | [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Literatura y paisaje |
 | [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
 | [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
