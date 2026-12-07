@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 10
 has_children: true
+description: "Entorno fronterizo de Ciudad Rodrigo: Siega Verde, Real Fuerte de la Concepción y Almeida como destinos diferenciados."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/
 last_modified_at: 2026-12-07
 ---

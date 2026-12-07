@@ -3,6 +3,7 @@ layout: default
 title: "Almeida (Portugal)"
 parent: Entorno fronterizo
 nav_order: 3
+description: "Almeida, Portugal: historia fronteriza, fortificaciones estrelladas y patrimonio militar en relación con Ciudad Rodrigo."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/
 last_modified_at: 2026-12-07
 ---

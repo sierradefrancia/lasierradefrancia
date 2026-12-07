@@ -4,6 +4,7 @@ title: "Carnaval del Toro"
 parent: "Cultura y tradiciones"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
+description: "Carnaval del Toro de Ciudad Rodrigo: antecedentes documentales, tablaos de la Plaza Mayor, celebraciones y patrimonio vivo."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/
 last_modified_at: 2026-12-07
 ---

@@ -4,6 +4,7 @@ title: Investigación paleontológica y etnopaleontología de Monsagro
 parent: Monsagro
 grand_parent: Otros pueblos
 last_modified_at: 2026-11-25
+description: "Investigación paleontológica de Monsagro: huellas fósiles, procedencia geológica de los bloques y patrimonio cultural de su arquitectura."
 permalink: /pueblos/otros-pueblos/monsagro/investigacion-paleontologica/
 ---
 

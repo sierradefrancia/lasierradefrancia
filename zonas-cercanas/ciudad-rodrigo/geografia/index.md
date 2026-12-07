@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 2
 has_children: false
+description: "Geografía de Ciudad Rodrigo: el Águeda, el recinto histórico y su contexto territorial entre los Agadones, El Rebollar y la frontera."
 permalink: /zonas-cercanas/ciudad-rodrigo/geografia/
 last_modified_at: 2026-12-07
 ---

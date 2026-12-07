@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 8
 has_children: false
+description: "Primer inventario arqueológico de Ciudad Rodrigo: verraco, Tres Columnas y cuestiones pendientes de datación e interpretación."
 permalink: /zonas-cercanas/ciudad-rodrigo/arqueologia/
 last_modified_at: 2026-12-07
 ---

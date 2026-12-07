@@ -3,6 +3,7 @@ layout: default
 title: "Real Fuerte de la Concepción"
 parent: Entorno fronterizo
 nav_order: 2
+description: "Real Fuerte de la Concepción en Aldea del Obispo: historia fronteriza, fases constructivas, patrimonio y condiciones de visita."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/real-fuerte-de-la-concepcion/
 last_modified_at: 2026-12-07
 ---

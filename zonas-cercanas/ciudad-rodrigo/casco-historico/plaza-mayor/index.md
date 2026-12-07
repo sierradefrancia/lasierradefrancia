@@ -3,6 +3,7 @@ layout: default
 title: "Plaza Mayor"
 parent: "Casco histórico"
 nav_order: 1
+description: "Plaza Mayor de Ciudad Rodrigo: mercado histórico, gobierno concejil y transformación temporal durante el Carnaval del Toro."
 permalink: /zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/
 last_modified_at: 2026-12-07
 ---

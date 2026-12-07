@@ -3,6 +3,7 @@ layout: default
 title: "Siega Verde"
 parent: Entorno fronterizo
 nav_order: 1
+description: "Grabados paleolíticos de Siega Verde junto al Águeda, patrimonio mundial y comparación territorial con el arte rupestre de Las Batuecas."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/
 last_modified_at: 2026-12-07
 ---

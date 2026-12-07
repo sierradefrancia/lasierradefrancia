@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 9
 has_children: true
+description: "Cultura y tradiciones de Ciudad Rodrigo: Carnaval del Toro, mercados, devoción y relaciones culturales con la Sierra de Francia."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/
 last_modified_at: 2026-12-07
 ---

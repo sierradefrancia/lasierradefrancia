@@ -4,6 +4,7 @@ title: Las Edades del Hombre — Kyrios
 parent: Cultura y tradiciones
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
+description: "Kyrios, exposición de arte sacro de 2006 en Ciudad Rodrigo, y su nexo documental con Porta Coeli de El Zarzoso."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/
 last_modified_at: 2026-12-07
 ---
