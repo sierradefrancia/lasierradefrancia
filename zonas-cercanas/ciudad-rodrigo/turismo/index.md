@@ -19,3 +19,10 @@ Una primera visita puede centrarse en el recinto histórico y sus monumentos pri
 - [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
+
+## Referencias del plano turístico
+
+- 38. Exposición de Pueblo de Belén en movimiento — CR-TUR-001
+- 39. Centro de Recepción Turística — CR-TUR-002
+
+[Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)

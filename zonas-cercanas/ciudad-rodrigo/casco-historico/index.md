@@ -19,3 +19,10 @@ El plano turístico permite reconocer el recinto amurallado, Plaza Mayor, Casa C
 - [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
+
+## Referencias del plano turístico
+
+- 2. Plaza Mayor — CR-PAT-002
+- 34. Puente Mayor — CR-PAT-034
+
+[Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)

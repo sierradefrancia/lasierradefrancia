@@ -49,3 +49,5 @@ Escoger la ciudad o un itinerario fronterizo reducido. La duración depende del 
 - [Entorno fronterizo](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/)
 - [Turismo y recorridos](/zonas-cercanas/ciudad-rodrigo/turismo/)
 - [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+- [Inventario patrimonial y referencias del plano](/zonas-cercanas/ciudad-rodrigo/inventario/)

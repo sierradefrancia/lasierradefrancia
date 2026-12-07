@@ -19,3 +19,10 @@ El recinto defensivo, el castillo y el Cuartel de Artillería son puntos de part
 - [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
+
+## Referencias del plano turístico
+
+- 10. Castillo de Enrique II de Trastámara — CR-PAT-010
+- 27. Cuartel de Artillería — CR-PAT-027
+
+[Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)

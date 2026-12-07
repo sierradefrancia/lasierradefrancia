@@ -19,3 +19,10 @@ El verraco y las Tres Columnas figuran en el plano. Su datación, procedencia e 
 - [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
+
+## Referencias del plano turístico
+
+- 9. Verraco — CR-PAT-009
+- 33. Tres Columnas — CR-PAT-033
+
+[Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
