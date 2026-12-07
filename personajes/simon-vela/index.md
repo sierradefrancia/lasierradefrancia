@@ -26,3 +26,10 @@ Figura vinculada al hallazgo tradicional de la Virgen de la Peña de Francia en 
 - [Contradicciones e investigaciones abiertas](/personajes/simon-vela/investigacion/)
 
 [Peña de Francia](/lugares/pena-de-francia/) · [Sequeros](/pueblos/conjuntos-historicos/sequeros/).
+
+## Referencias de entrada
+
+- [Prieto Sayagués, 2025, p. 111 n. 18](https://web-argitalpena.adm.ehu.es/pdf/UHMPD259882.pdf): referencia al poder de 1434.
+- [Sansterre, 2022, p. 415](https://dipot.ulb.ac.be/dspace/bitstream/2013/368609/3/TAP_CRAI_2022-1_JM-Sansterre.pdf): transmisión impresa.
+
+Referencias seleccionadas del [repertorio monográfico](/personajes/simon-vela/fuentes/), sin nuevo cotejo externo.
