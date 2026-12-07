@@ -120,7 +120,7 @@ Las alineaciones montañosas, las divisorias, los valles y las laderas presentan
 
 El pico Hastiala alcanza aproximadamente 1.735 metros de altitud, según la documentación institucional del Parque Natural Las Batuecas–Sierra de Francia.
 
-Es una de las cotas más elevadas del sector montañoso.
+Es la culminación de la unidad orográfica Sierra de la Peña de Francia según el IGN. Consulta la [ficha de La Hastiala](/lugares/hastiala/) y el estudio comparativo de cumbres.
 
 Su posición y sus características permiten estudiar el relieve de montaña y las relaciones entre las diferentes alineaciones.
 

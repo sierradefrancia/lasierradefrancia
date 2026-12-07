@@ -42,3 +42,6 @@ Extractos recuperados el 25/11/2026; documentos completos y cartografía vectori
 - [Grupo de Montaña Pegaso, mapa 2020](https://www.montanapegaso.es/carteles/2020/batuecas2020_mapa.pdf), pista toponímica; base cartográfica pendiente de identificación.
 
 [Geografía territorial](/lugares/pena-de-francia/geografia-territorio/) · [Paso de los Lobos](/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/) · [Geología regional](/lugares/pena-de-francia/geologia/estructura-regional/) · [Monsagro](/pueblos/otros-pueblos/monsagro/).
+
+
+Para una entrada individual al enclave, véase [La Hastiala](/lugares/hastiala/).

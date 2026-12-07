@@ -42,7 +42,7 @@ Este directorio reúne lugares estudiados en distintas secciones del Atlas. Los 
 | Las Batuecas | Valle, arqueología y monasterio | [Expediente](/lugares/las-batuecas/) |
 | El Casarito | Poblamiento y bosque | [Ficha territorial](/pueblos/otros-pueblos/nava-de-francia/el-casarito/) |
 | Paso de los Lobos | Relieve y caminos | [Expediente](/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/) |
-| El Hastiala | Cumbres y relieve | [Contexto geográfico](/geografia/) |
+| La Hastiala | Cumbres y relieve | [Ficha](/lugares/hastiala/) |
 | Las Cávenes | Minería romana | [Expediente](/lugares/las-cavenes/) |
 | Casa Baja | Arquitectura dominicana | [Expediente](/lugares/pena-de-francia/santuario-patrimonio/casa-baja/) |
 | Robledo | Patrimonio religioso | [Expediente](/pueblos/conjuntos-historicos/sequeros/patrimonio/robledo/) |
