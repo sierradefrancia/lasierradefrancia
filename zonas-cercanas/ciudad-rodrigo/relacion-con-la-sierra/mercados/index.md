@@ -4,6 +4,7 @@ title: "Mercados y relaciones económicas"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 6
+description: "Mercados y ferias de Ciudad Rodrigo y la Peña de Francia: tradición mercantil y líneas de investigación comparativa."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/mercados/
 last_modified_at: 2026-12-07
 ---

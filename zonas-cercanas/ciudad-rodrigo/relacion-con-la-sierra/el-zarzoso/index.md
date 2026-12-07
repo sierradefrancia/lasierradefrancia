@@ -4,6 +4,7 @@ title: "El Zarzoso y Ciudad Rodrigo"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 4
+description: "Monasterio de Porta Coeli de El Zarzoso: fundación, patrimonio monumental y vínculos diocesanos con Ciudad Rodrigo."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/el-zarzoso/
 last_modified_at: 2026-12-07
 ---

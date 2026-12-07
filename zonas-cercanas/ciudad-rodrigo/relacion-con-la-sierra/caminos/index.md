@@ -4,6 +4,7 @@ title: "Caminos, peregrinaciones y territorio"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 5
+description: "Caminos y peregrinaciones entre Ciudad Rodrigo y la Peña de Francia: testimonios históricos y conexiones actuales diferenciadas."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/caminos/
 last_modified_at: 2026-12-07
 ---

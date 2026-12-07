@@ -3,6 +3,7 @@ layout: default
 title: "Granadilla y La Alberca"
 parent: Tierras de Granadilla
 grand_parent: Zonas cercanas
+description: "Granadilla y La Alberca: jurisdicción medieval, dehesa de Jurde, ordenanzas y vínculos señoriales con la Casa de Alba."
 permalink: /zonas-cercanas/granadilla/relacion-con-la-alberca/
 last_modified_at: 2026-12-07
 ---

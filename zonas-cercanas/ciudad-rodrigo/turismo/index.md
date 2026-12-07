@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 11
 has_children: false
+description: "Propuestas de visita a Ciudad Rodrigo desde la Sierra de Francia: recinto monumental, Siega Verde y excursiones fronterizas."
 permalink: /zonas-cercanas/ciudad-rodrigo/turismo/
 last_modified_at: 2026-12-07
 ---

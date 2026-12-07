@@ -3,6 +3,7 @@ layout: default
 title: "San Pedro y San Isidoro"
 parent: "Iglesias históricas"
 nav_order: 2
+description: "San Pedro y San Isidoro de Ciudad Rodrigo: elementos románico-mudéjares, reforma funeraria y tradición de Semana Santa."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-pedro-y-san-isidoro/
 last_modified_at: 2026-12-07
 ---

@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 1
 has_children: true
+description: "Relaciones de Ciudad Rodrigo con la Sierra de Francia: romerías, pleito de Pizarral, diócesis, El Zarzoso y líneas de investigación económica."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/
 last_modified_at: 2026-12-07
 ---

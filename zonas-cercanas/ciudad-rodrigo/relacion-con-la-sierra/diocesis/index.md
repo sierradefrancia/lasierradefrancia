@@ -4,6 +4,7 @@ title: "Diócesis y territorio histórico"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
+description: "Diócesis de Ciudad Rodrigo y Sierra de Francia: territorio histórico, reorganización de 1958 y distinción entre jurisdicción y devoción."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/diocesis/
 last_modified_at: 2026-12-07
 ---

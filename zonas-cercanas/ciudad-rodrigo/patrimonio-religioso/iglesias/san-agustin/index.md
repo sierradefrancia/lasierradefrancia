@@ -3,6 +3,7 @@ layout: default
 title: "San Agustín"
 parent: "Iglesias históricas"
 nav_order: 3
+description: "San Agustín de Ciudad Rodrigo: panteón de los Chaves, arquitectura gótica y renacentista y patrimonio heráldico."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-agustin/
 last_modified_at: 2026-12-07
 ---

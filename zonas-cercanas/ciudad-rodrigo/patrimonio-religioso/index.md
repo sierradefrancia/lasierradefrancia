@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 5
 has_children: true
+description: "Patrimonio religioso de Ciudad Rodrigo: catedral, iglesias, conventos y repertorio inicial de edificios históricos."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/
 last_modified_at: 2026-12-07
 ---

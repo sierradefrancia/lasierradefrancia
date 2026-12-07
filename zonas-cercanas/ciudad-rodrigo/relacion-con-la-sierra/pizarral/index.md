@@ -4,6 +4,7 @@ title: "El pleito de Pizarral (1551–1553)"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
+description: "Pleito de Pizarral de 1551–1553 entre Ciudad Rodrigo y el monasterio de la Peña de Francia, según el catálogo archivístico dominicano."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/pizarral/
 last_modified_at: 2026-12-07
 ---

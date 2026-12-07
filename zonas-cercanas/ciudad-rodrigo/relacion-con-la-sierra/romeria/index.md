@@ -4,6 +4,7 @@ title: "Devoción y romería a la Peña de Francia"
 parent: Ciudad Rodrigo y la Sierra de Francia
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
+description: "Romería mirobrigense a la Peña de Francia: hermandad, peregrinaciones parroquiales y continuidad de la devoción."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/romeria/
 last_modified_at: 2026-12-07
 ---
