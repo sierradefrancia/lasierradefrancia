@@ -43,3 +43,11 @@ Elegir un núcleo; comprobar desplazamiento. La duración depende del punto de p
 **Nexo y línea de investigación:** Comparar economías de montaña y patrimonio rural; investigar caminos históricos.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+## Montaña y patrimonio rural
+
+El Barco de Ávila, su castillo de Valdecorneja y el puente sobre el Tormes permiten una primera aproximación al patrimonio del valle. La comparación con la Sierra de Francia se centra en las economías rurales de montaña, la arquitectura y los caminos históricos. Investigar posibles intercambios sin presumir rutas comerciales compartidas. Una visita puede centrarse en El Barco y su entorno inmediato.
+
+[Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/)
+
+Primera síntesis editorial basada en geografía general; quedan pendientes fuentes específicas y comprobación de tiempos y condiciones de visita.

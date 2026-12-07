@@ -43,3 +43,11 @@ Elegir un sector según la estación. La duración depende del punto de partida,
 **Nexo y línea de investigación:** Comparar fruticultura y paisajes de montaña con la Sierra; elegir temporada y comprobar restricciones.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+## Fruticultura y paisaje estacional
+
+Los cerezales, los pueblos del valle y la Garganta de los Infiernos ofrecen un complemento turístico estacional. Comparar la fruticultura y los bancales con los aprovechamientos agrarios serranos, distinguiendo cultivos, clima y evolución histórica. El Jerte pertenece a la cuenca del Alagón, un nexo hidrográfico regional, no una prueba de intercambios históricos. Elegir una localidad y un paseo autorizado; comprobar restricciones, afluencia y condiciones del agua.
+
+[Valle del Alagón](/zonas-cercanas/valle-del-alagon/) · [Plasencia](/zonas-cercanas/plasencia/)
+
+Primera síntesis editorial basada en geografía general; quedan pendientes fuentes específicas y comprobación de tiempos y condiciones de visita.
