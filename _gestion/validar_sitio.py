@@ -184,7 +184,15 @@ if (root / "llms.txt").is_file():
             issues.append(f"llms.txt missing target: {target}")
         if target in noindex_urls:
             issues.append(f"llms.txt noindex target: {target}")
-    print(f"LLMS unique local targets: {len(set(llms_targets))}")
+    llms_set = set(llms_targets)
+    sitemap_only = sorted(sitemap_urls - llms_set)
+    llms_only = sorted(llms_set - sitemap_urls)
+    print(f"LLMS unique local targets: {len(llms_set)}")
+    for target in sitemap_only:
+        print(f"SITEMAP_ONLY {target}")
+    for target in llms_only:
+        print(f"LLMS_ONLY {target}")
+    print(f"INDEX comparison: sitemap-only {len(sitemap_only)}; llms-only {len(llms_only)}")
     if origin + "/ai-canon/" not in t:
         issues.append("llms.txt missing Canon link")
 for entry in inventory:
