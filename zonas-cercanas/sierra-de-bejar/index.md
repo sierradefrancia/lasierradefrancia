@@ -3,7 +3,7 @@ layout: default
 title: "Sierra de Béjar"
 parent: Zonas cercanas
 nav_order: 3
-has_children: false
+has_children: true
 description: "Sierra de Béjar: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/sierra-de-bejar/
 last_modified_at: 2026-12-07
@@ -35,3 +35,10 @@ Combinar Béjar y Candelario o elegir una salida de montaña. La duración depen
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+
+## Tres destinos complementarios
+
+- [Béjar histórico](/zonas-cercanas/sierra-de-bejar/bejar/)
+- [Candelario](/zonas-cercanas/sierra-de-bejar/candelario/)
+- [La Covatilla](/zonas-cercanas/sierra-de-bejar/la-covatilla/)
