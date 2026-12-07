@@ -2,7 +2,7 @@
 {% comment %}
 ====================================================
 LA SIERRA DE FRANCIA
-HEAD CUSTOM — V3
+HEAD CUSTOM — V4
 ====================================================
 
 Capa semántica complementaria para:
@@ -69,17 +69,54 @@ Se conserva el identificador estable
 {% comment %}
 BREADCRUMBS
 
-Se resuelven los ancestros por prefijos completos de URLs de páginas reales.
+Se prioriza la jerarquía editorial declarada; los prefijos URL son respaldo.
 No se generan breadcrumbs para la portada.
 {% endcomment %}
 
 {% unless page.url == '/' %}
 
 {% comment %}
-Ancestros documentales reales por prefijo de URL, ordenados de menor a mayor profundidad.
+Ancestros documentales reales, ordenados de menor a mayor profundidad.
 No se crean niveles inexistentes.
 {% endcomment %}
-{% assign breadcrumb_candidates = site.pages | sort: "url" %}
+{% comment %}Resolve declared editorial ancestors, with cycle guard and URL fallback.{% endcomment %}
+{% assign atlas_chain = "" | split: "," %}
+{% assign atlas_cursor = page %}
+{% assign atlas_seen = "|" | append: page.url | append: "|" %}
+{% assign atlas_complete = true %}
+{% for atlas_step in (1..16) %}
+  {% unless atlas_cursor.parent %}{% break %}{% endunless %}
+  {% assign atlas_matches = site.pages | where: "title", atlas_cursor.parent %}
+  {% if atlas_cursor.grand_parent %}
+    {% assign atlas_matches = atlas_matches | where: "parent", atlas_cursor.grand_parent %}
+  {% endif %}
+  {% assign atlas_matches = atlas_matches | where_exp: "candidate", "candidate.published != false" %}
+  {% if atlas_matches.size != 1 %}{% assign atlas_complete = false %}{% break %}{% endif %}
+  {% assign atlas_next = atlas_matches | first %}
+  {% assign atlas_token = "|" | append: atlas_next.url | append: "|" %}
+  {% if atlas_seen contains atlas_token %}{% assign atlas_complete = false %}{% break %}{% endif %}
+  {% assign atlas_seen = atlas_seen | append: atlas_next.url | append: "|" %}
+  {% unless atlas_next.url == "/" %}
+    {% assign atlas_chain = atlas_chain | push: atlas_next %}
+  {% endunless %}
+  {% assign atlas_cursor = atlas_next %}
+{% endfor %}
+{% if atlas_cursor.parent %}{% assign atlas_complete = false %}{% endif %}
+{% if atlas_complete and atlas_chain.size > 0 %}
+  {% assign breadcrumb_candidates = atlas_chain | reverse %}
+{% else %}
+  {% assign breadcrumb_candidates = "" | split: "," %}
+  {% assign atlas_sorted = site.pages | sort: "url" %}
+  {% for ancestor in atlas_sorted %}
+    {% assign ancestor_url = ancestor.url | default: "" %}
+    {% assign ancestor_length = ancestor_url | size %}
+    {% assign ancestor_prefix = page.url | slice: 0, ancestor_length %}
+    {% assign ancestor_last = ancestor_url | slice: -1, 1 %}
+    {% if ancestor_url != "/" and ancestor_url != page.url and ancestor_last == "/" and ancestor_prefix == ancestor_url and ancestor.title and ancestor.published != false %}
+      {% assign breadcrumb_candidates = breadcrumb_candidates | push: ancestor %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
 
 {% assign breadcrumb_position = 1 %}
 
@@ -97,11 +134,7 @@ No se crean niveles inexistentes.
     }
 
     {% for ancestor in breadcrumb_candidates %}
-      {% assign ancestor_url = ancestor.url | default: "" %}
-      {% assign ancestor_length = ancestor_url | size %}
-      {% assign ancestor_prefix = page.url | slice: 0, ancestor_length %}
-      {% assign ancestor_last = ancestor_url | slice: -1, 1 %}
-      {% if ancestor_url != "/" and ancestor_url != page.url and ancestor_last == "/" and ancestor_prefix == ancestor_url and ancestor.title and ancestor.published != false %}
+      {% assign ancestor_url = ancestor.url %}
         {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
         ,{
           "@type": "ListItem",
@@ -109,7 +142,6 @@ No se crean niveles inexistentes.
           "name": {{ ancestor.title | jsonify }},
           "item": {{ ancestor_url | absolute_url | jsonify }}
         }
-      {% endif %}
     {% endfor %}
 
     {% assign breadcrumb_position = breadcrumb_position | plus: 1 %}
