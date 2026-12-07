@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Juan de Bonilla"
+description: "Juan de Bonilla y el poder de 1434 para la gestión económica inicial del santuario de la Peña de Francia."
 parent: Personajes históricos
 permalink: /personajes/juan-de-bonilla/
 last_modified_at: 2026-12-07

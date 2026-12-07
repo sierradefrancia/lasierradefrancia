@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Juan Valadés Sierra"
+description: "Juan Valadés Sierra y la investigación documental de la filigrana, los talleres y las conexiones artesanales entre Mogarraz y otros territorios."
 parent: Personajes históricos
 permalink: /personajes/juan-valades-sierra/
 last_modified_at: 2026-12-07

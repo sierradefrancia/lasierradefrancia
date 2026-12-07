@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Gregorio Marañón"
+description: "Gregorio Marañón y los antecedentes sanitarios del viaje de Alfonso XIII a Las Hurdes en 1922: contexto y referencias documentales."
 parent: Personajes históricos
 permalink: /personajes/gregorio-maranon/
 last_modified_at: 2026-12-07

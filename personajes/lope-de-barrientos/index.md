@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Lope de Barrientos"
+description: "Lope de Barrientos y la organización institucional y económica del convento de la Peña de Francia entre 1436 y 1437."
 parent: Personajes históricos
 permalink: /personajes/lope-de-barrientos/
 last_modified_at: 2026-12-07

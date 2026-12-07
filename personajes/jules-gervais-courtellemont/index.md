@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Jules Gervais-Courtellemont"
+description: "Jules Gervais-Courtellemont y las fotografías de Mogarraz atribuidas a 1918, con referencias y cuestiones pendientes de catalogación."
 parent: Personajes históricos
 permalink: /personajes/jules-gervais-courtellemont/
 last_modified_at: 2026-12-07

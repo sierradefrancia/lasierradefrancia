@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "León Felipe"
+description: "León Felipe y su vínculo infantil con Sequeros según fuentes municipales y provinciales, memoria cultural y cronología pendiente de cotejo."
 parent: Personajes históricos
 permalink: /personajes/leon-felipe/
 last_modified_at: 2026-12-07

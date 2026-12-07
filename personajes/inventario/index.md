@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Inventario documental de personajes
+description: "Inventario documental de personajes vinculados a la Sierra de Francia: referencias, candidatos, identificadores y estados de investigación."
 parent: Personajes históricos
 permalink: /personajes/inventario/
 last_modified_at: 2026-12-07

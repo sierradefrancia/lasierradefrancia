@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Joaquín Mota Osuna"
+description: "Joaquín Mota Osuna y las referencias documentales a la movilidad de orives entre Mogarraz, Zarza la Mayor y Portugal."
 parent: Personajes históricos
 permalink: /personajes/joaquin-mota-osuna/
 last_modified_at: 2026-12-07

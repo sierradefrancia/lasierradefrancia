@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Javier Herrera-Vicente"
+description: "Javier Herrera-Vicente y sus estudios sobre el convento de Gracia de San Martín del Castañar y el relicario de la Santa Espina."
 parent: Personajes históricos
 permalink: /personajes/javier-herrera-vicente/
 last_modified_at: 2026-12-07

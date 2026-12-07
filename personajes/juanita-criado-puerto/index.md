@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Juanita Criado Puerto"
+description: "Juanita Criado Puerto y la reproducción de una mantita según testimonios sobre la transmisión de técnicas artesanales serranas."
 parent: Personajes históricos
 permalink: /personajes/juanita-criado-puerto/
 last_modified_at: 2026-12-07

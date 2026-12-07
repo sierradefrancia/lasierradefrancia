@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Henri Breuil"
+description: "Henri Breuil y la historia de la investigación del arte rupestre de Las Batuecas: publicaciones, láminas y cuestiones pendientes."
 parent: Personajes históricos
 permalink: /personajes/henri-breuil/
 last_modified_at: 2026-12-07

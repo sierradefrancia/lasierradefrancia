@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Julián Bécares"
+description: "Julián Bécares y sus investigaciones sobre el arte rupestre de Las Batuecas, especialmente el Pallón y el Corral de Morcilla."
 parent: Personajes históricos
 permalink: /personajes/julian-becares/
 last_modified_at: 2026-12-07

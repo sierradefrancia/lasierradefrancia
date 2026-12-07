@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "George Sand"
+description: "George Sand y la recepción literaria de Las Batuecas a través de la novela de Madame de Genlis, sin constancia de visita al valle."
 parent: Personajes históricos
 permalink: /personajes/george-sand/
 last_modified_at: 2026-12-07

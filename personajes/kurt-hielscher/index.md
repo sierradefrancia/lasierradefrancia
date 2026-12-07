@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Kurt Hielscher"
+description: "Kurt Hielscher y las fotografías históricas atribuidas de calles, fuentes y oficios de Mogarraz: referencias y límites documentales."
 parent: Personajes históricos
 permalink: /personajes/kurt-hielscher/
 last_modified_at: 2026-12-07
