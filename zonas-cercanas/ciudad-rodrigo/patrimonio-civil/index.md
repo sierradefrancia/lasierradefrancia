@@ -48,3 +48,7 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 
 - [Palacios y casas señoriales](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/)
 - [Edificios públicos y asistenciales](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/)
+
+## Heráldica
+
+- [Heráldica mirobrigense](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/)

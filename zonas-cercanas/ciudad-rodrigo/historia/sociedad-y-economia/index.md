@@ -19,3 +19,7 @@ Introducción y líneas de investigación; pendiente de contraste específico de
 - [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
 - [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 - [Patrimonio militar](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/)
+
+## Linajes y filiación
+
+[Heráldica mirobrigense](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/): estudio de armas, genealogías y tradición de bastardía. El vínculo concreto con Rodrigo Díaz de Vivar permanece como pregunta de investigación, no hecho acreditado.
