@@ -43,3 +43,15 @@ Primera visita al casco monumental. La duración depende del punto de partida, c
 **Nexo y línea de investigación:** Investigar archivos, diócesis, administración y personajes vinculados a la Sierra; no confundir límites civiles y eclesiásticos.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+## Salamanca y el patrimonio documental de la Peña
+
+El Archivo Histórico Dominicano de la Provincia de España (AHDOPE), asociado al convento de San Esteban, cataloga el Libro de Privilegios de la Peña de Francia, signatura ES 37274.AHDOPE A-A-PEÑ-1, compilación de 1715. Incluye transcripciones de donaciones, bulas y privilegios, así como la institución de la cofradía en 1504. No equivale a consultar los originales medievales. El expediente documental del santuario desarrolla estas referencias.
+
+La reorganización diocesana de 1958 constituye otro nexo, tratado en el expediente de Ciudad Rodrigo. No confundir adscripción religiosa, patronazgo y jurisdicción civil.
+
+Para una jornada turística, seleccionar Plaza Mayor, Universidad, catedrales y San Esteban; este último permite conectar la visita monumental con la historia dominicana de la Peña.
+
+- [Catálogo AHDOPE](https://archivo.dominicoshispania.org/index.php/informationobject/browse?collection=390&places=36185&sort=relevance&sortDir=desc&topLod=0)
+- [Documentos de la Peña](/lugares/pena-de-francia/historia/documentos/)
+- [Diócesis y territorio histórico](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/diocesis/)
