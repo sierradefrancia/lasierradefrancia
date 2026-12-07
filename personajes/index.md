@@ -46,6 +46,8 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) | Dibujo científico y arqueología |
 | [Julián Bécares](/personajes/julian-becares/) | Arqueología y pintura esquemática |
 | [Juan Valadés Sierra](/personajes/juan-valades-sierra/) | Etnografía y movilidad artesanal |
+| [Marcos Rafael Blanco-Belmonte](/personajes/marcos-rafael-blanco-belmonte/) | Literatura y viajes |
+| [Venancio Gombáu](/personajes/venancio-gombau/) | Fotografía y documentación territorial |
 
 ## Cómo interpretar el inventario
 
