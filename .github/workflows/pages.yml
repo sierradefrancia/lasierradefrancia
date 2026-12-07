@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -65,6 +66,22 @@ jobs:
         with:
           path: ./_site
           name: github-pages-${{ github.run_attempt }}
+
+      - name: Verificar disponibilidad del artefacto
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for attempt in $(seq 1 12); do
+            if count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '[.artifacts[] | select(.name == env.ARTIFACT_NAME and .expired == false)] | length'); then
+              echo "Artefactos disponibles: $count"
+              if [ "$count" = "1" ]; then exit 0; fi
+              if [ "$count" -gt 1 ]; then exit 1; fi
+            fi
+            sleep 10
+          done
+          echo "Artefacto no disponible tras espera acotada"
+          exit 1
 
       - name: Publicar en GitHub Pages
         id: deployment
