@@ -47,3 +47,6 @@ La necrológica de Ricard de 1955 confirma el 12 de enero como fecha de muerte y
 - [Las Hurdes](/zonas-cercanas/las-hurdes/).
 
 Pendientes: correspondencia, diario, tesis íntegra, documentos funerarios, nombramiento municipal, actividad política e institucional, identificación de colaboradores locales.
+
+
+[Universidad, investigación e instituciones](/personajes/mauricio-legendre/trayectoria-intelectual/): defensa doctoral del 26 de noviembre de 1927, tribunal con Marañón, tesis complementaria y dirección de la Casa de Velázquez entre 1940 y 1955 según su cronología oficial.

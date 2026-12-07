@@ -34,3 +34,6 @@ Raoul Blanchard publicó una reseña de la tesis en 1928, pp. 545–551, donde a
 - [Repertorio Huguet](https://rhe.ish-lyon.cnrs.fr/?q=theses-record/1468).
 
 Consulta de fichas y extractos el 7/12/2026. No se certifica lectura integral ni se reproduce material gráfico. [Volver a Legendre](/personajes/mauricio-legendre/).
+
+
+[Universidad, investigación e instituciones](/personajes/mauricio-legendre/trayectoria-intelectual/): defensa doctoral del 26 de noviembre de 1927, tribunal con Marañón, tesis complementaria y dirección de la Casa de Velázquez entre 1940 y 1955 según su cronología oficial.
