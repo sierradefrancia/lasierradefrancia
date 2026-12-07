@@ -74,3 +74,10 @@ Las eras fueron declaradas Bien de Interés Cultural en diciembre de 2025. La hi
 - [Geografía y paisaje de Monsagro](/pueblos/otros-pueblos/monsagro/geografia/)
 - [Patrimonio histórico de Monsagro](/pueblos/otros-pueblos/monsagro/patrimonio/)
 - [Etnografía y tradiciones de Monsagro](/pueblos/otros-pueblos/monsagro/etnografia/)
+
+## Preparar la visita
+
+- [Museo etnográfico de Monsagro](/pueblos/otros-pueblos/monsagro/museo-etnografico/)
+- [Jardín botánico de Monsagro](/pueblos/otros-pueblos/monsagro/jardin-botanico/)
+- [Rutas y naturaleza de Monsagro](/pueblos/otros-pueblos/monsagro/rutas-y-naturaleza/)
+- [Visitar Monsagro](/pueblos/otros-pueblos/monsagro/visitar/)

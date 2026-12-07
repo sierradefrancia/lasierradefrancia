@@ -21,3 +21,7 @@ Cruziana y Rusophycus son rastros de actividad, no cuerpos de trilobites. Skolit
 Consultar el [folleto con mapa](https://www.lacruziana.es/wp-content/uploads/Ruta_de_los_f%C3%B3siles_Monsagro.pdf) y la [ruta municipal](https://monsagro.es/ruta-de-los-fosiles/). Respetar fachadas privadas y no extraer ejemplares. Complementar con el [repertorio científico](/pueblos/otros-pueblos/monsagro/investigacion-paleontologica/) y el [museo](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/).
 
 [Volver a Monsagro](/pueblos/otros-pueblos/monsagro/)
+
+## Inventario documental inicial de paneles
+
+Según el plano del folleto: 1 calle Calvario (introducción); 2 y 3 entorno parroquia San Julián (trilobites y gusanos); 4 calle Francia (modelado); 5 calle del Chorro (mirador). El panel informativo es adicional. El folleto no identifica individualmente todas las piedras. La Diputación menciona calleja del Chorro y calle Carreras como puntos con rastros destacados ([guía histórica, p. 17](https://www.lasalina.es/web001/turismo/wtur/archivo/pdf/008_Turismo_Arqueologico_es.pdf)). La web municipal indica inicio en calle El Portillo. No equiparar automáticamente paneles y ejemplares; georreferenciación y estado actual pendientes.
