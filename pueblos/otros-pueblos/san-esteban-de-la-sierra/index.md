@@ -25,6 +25,10 @@ El recorrido por el núcleo y su entorno debe respetar las propiedades y los uso
 - [Valle del Alagón](/zonas-cercanas/valle-del-alagon/).
 - [Pueblos de la Sierra de Francia](/pueblos/).
 
+## Patrimonio humano
+
+[Alberto Labrador](/personajes/alberto-labrador/): recuperación de la actividad vitivinícola familiar, según la entrevista recogida en su ficha documental.
+
 ## Fuentes y continuidad
 
 Ficha introductoria de orientación territorial, sin consulta nueva de fuentes externas. El [directorio del Atlas](/pueblos/otros-pueblos/) y los expedientes enlazados sirven como punto de partida; quedan pendientes documentación municipal, cartografía y bibliografía específica.
