@@ -656,3 +656,231 @@
   type: Person
   name: "Simón Vela"
   url: "/personajes/simon-vela/"
+
+# Personajes: fichas canónicas comprobadas en PER-076/077.
+# Sin parent_url: relación territorial no equivale a pertenencia geográfica.
+
+- id: adela-nunez-maillo
+  type: Person
+  name: "Adela Núñez Maíllo"
+  url: "/personajes/adela-nunez-maillo/"
+
+- id: alberto-labrador
+  type: Person
+  name: "Alberto Labrador"
+  url: "/personajes/alberto-labrador/"
+
+- id: alfonsa-herrero-maillo
+  type: Person
+  name: "Alfonsa Herrero Maíllo"
+  url: "/personajes/alfonsa-herrero-maillo/"
+
+- id: angeles-de-nacimiento-lorenzo
+  type: Person
+  name: "Ángeles de Nacimiento Lorenzo"
+  url: "/personajes/angeles-de-nacimiento-lorenzo/"
+
+- id: antonio-cea-gutierrez
+  type: Person
+  name: "Antonio Cea Gutiérrez"
+  url: "/personajes/antonio-cea-gutierrez/"
+
+- id: antonio-gonzalez-pavon
+  type: Person
+  name: "Antonio González Pavón"
+  url: "/personajes/antonio-gonzalez-pavon/"
+
+- id: conchita-criado-criado
+  type: Person
+  name: "Conchita Criado Criado"
+  url: "/personajes/conchita-criado-criado/"
+
+- id: constantino-martinez-uriarte
+  type: Person
+  name: "Constantino Martínez Uriarte"
+  url: "/personajes/constantino-martinez-uriarte/"
+
+- id: diego-lopez-de-estuniga
+  type: Person
+  name: "Diego López de Estúñiga"
+  url: "/personajes/diego-lopez-de-estuniga/"
+
+- id: eduardo-hernandez-pacheco
+  type: Person
+  name: "Eduardo Hernández-Pacheco"
+  url: "/personajes/eduardo-hernandez-pacheco/"
+
+- id: francisca-becerro
+  type: Person
+  name: "Francisca Becerro"
+  url: "/personajes/francisca-becerro/"
+
+- id: francisco-benitez-mellado
+  type: Person
+  name: "Francisco Benítez Mellado"
+  url: "/personajes/francisco-benitez-mellado/"
+
+- id: gabriel-calvo
+  type: Person
+  name: "Gabriel Calvo"
+  url: "/personajes/gabriel-calvo/"
+
+- id: gabrielle-berrogain
+  type: Person
+  name: "Gabrielle Berrogain"
+  url: "/personajes/gabrielle-berrogain/"
+
+- id: george-sand
+  type: Person
+  name: "George Sand"
+  url: "/personajes/george-sand/"
+
+- id: gregorio-maranon
+  type: Person
+  name: "Gregorio Marañón"
+  url: "/personajes/gregorio-maranon/"
+
+- id: henri-breuil
+  type: Person
+  name: "Henri Breuil"
+  url: "/personajes/henri-breuil/"
+
+- id: javier-herrera-vicente
+  type: Person
+  name: "Javier Herrera-Vicente"
+  url: "/personajes/javier-herrera-vicente/"
+
+- id: joaquin-mota-osuna
+  type: Person
+  name: "Joaquín Mota Osuna"
+  url: "/personajes/joaquin-mota-osuna/"
+
+- id: juan-de-bonilla
+  type: Person
+  name: "Juan de Bonilla"
+  url: "/personajes/juan-de-bonilla/"
+
+- id: juan-valades-sierra
+  type: Person
+  name: "Juan Valadés Sierra"
+  url: "/personajes/juan-valades-sierra/"
+
+- id: juanita-criado-puerto
+  type: Person
+  name: "Juanita Criado Puerto"
+  url: "/personajes/juanita-criado-puerto/"
+
+- id: jules-gervais-courtellemont
+  type: Person
+  name: "Jules Gervais-Courtellemont"
+  url: "/personajes/jules-gervais-courtellemont/"
+
+- id: julian-becares
+  type: Person
+  name: "Julián Bécares"
+  url: "/personajes/julian-becares/"
+
+- id: kurt-hielscher
+  type: Person
+  name: "Kurt Hielscher"
+  url: "/personajes/kurt-hielscher/"
+
+- id: leon-felipe
+  type: Person
+  name: "León Felipe"
+  url: "/personajes/leon-felipe/"
+
+- id: lope-de-barrientos
+  type: Person
+  name: "Lope de Barrientos"
+  url: "/personajes/lope-de-barrientos/"
+
+- id: lorenzo-gonzalez-iglesias
+  type: Person
+  name: "Lorenzo González Iglesias"
+  url: "/personajes/lorenzo-gonzalez-iglesias/"
+
+- id: luis-bunuel
+  type: Person
+  name: "Luis Buñuel"
+  url: "/personajes/luis-bunuel/"
+
+- id: madame-de-genlis
+  type: Person
+  name: "Madame de Genlis"
+  url: "/personajes/madame-de-genlis/"
+
+- id: manuel-de-larra-churriguera
+  type: Person
+  name: "Manuel de Larra Churriguera"
+  url: "/personajes/manuel-de-larra-churriguera/"
+
+- id: manuel-gomez-moreno
+  type: Person
+  name: "Manuel Gómez-Moreno"
+  url: "/personajes/manuel-gomez-moreno/"
+
+- id: marcos-rafael-blanco-belmonte
+  type: Person
+  name: "Marcos Rafael Blanco-Belmonte"
+  url: "/personajes/marcos-rafael-blanco-belmonte/"
+
+- id: maria-sanz-garcia
+  type: Person
+  name: "María Sanz García"
+  url: "/personajes/maria-sanz-garcia/"
+
+- id: martin-de-santiago
+  type: Person
+  name: "Martín de Santiago"
+  url: "/personajes/martin-de-santiago/"
+
+- id: mercedes-cano-herrera
+  type: Person
+  name: "Mercedes Cano Herrera"
+  url: "/personajes/mercedes-cano-herrera/"
+
+- id: otto-wunderlich
+  type: Person
+  name: "Otto Wunderlich"
+  url: "/personajes/otto-wunderlich/"
+
+- id: rafael-rosellon-palomino
+  type: Person
+  name: "Rafael Rosellón Palomino"
+  url: "/personajes/rafael-rosellon-palomino/"
+
+- id: ricardo-lopez-molero
+  type: Person
+  name: "Ricardo López Molero"
+  url: "/personajes/ricardo-lopez-molero/"
+
+- id: rosa-gomez
+  type: Person
+  name: "Rosa Gómez"
+  url: "/personajes/rosa-gomez/"
+
+- id: ruth-matilda-anderson
+  type: Person
+  name: "Ruth Matilda Anderson"
+  url: "/personajes/ruth-matilda-anderson/"
+
+- id: segismundo-cascon
+  type: Person
+  name: "Segismundo Cascón"
+  url: "/personajes/segismundo-cascon/"
+
+- id: tomas-de-jesus
+  type: Person
+  name: "Tomás de Jesús"
+  url: "/personajes/tomas-de-jesus/"
+
+- id: venancio-gombau
+  type: Person
+  name: "Venancio Gombáu"
+  url: "/personajes/venancio-gombau/"
+
+- id: vicente-de-la-fuente
+  type: Person
+  name: "Vicente de la Fuente"
+  url: "/personajes/vicente-de-la-fuente/"
