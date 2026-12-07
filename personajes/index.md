@@ -72,6 +72,8 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Lorenzo González Iglesias](/personajes/lorenzo-gonzalez-iglesias/) | Arquitectura doméstica |
 | [Mercedes Cano Herrera](/personajes/mercedes-cano-herrera/) | Etnografía del ciclo vital |
 | [María Sanz García](/personajes/maria-sanz-garcia/) | Etnografía del ciclo vital |
+| [Rosa Gómez](/personajes/rosa-gomez/) | Antropología visual |
+| [Otto Wunderlich](/personajes/otto-wunderlich/) | Fotografía histórica |
 
 ## Cómo interpretar el inventario
 
@@ -514,3 +516,18 @@ La contribución al territorio no exige haber fallecido ni haber nacido en la co
 - Rubén Fuentes Hernández: investigación sobre vivienda tradicional serrana, 2024, [USAL](https://gredos.usal.es/handle/10366/159313).
 
 Selección inicial abierta, basada en expedientes existentes. No se afirma actividad profesional actual sin comprobación. Ampliar transversalmente a todos los pueblos, entidades culturales, iniciativas económicas y ambientales, evitando cuotas y duplicidades.
+
+
+### Arte en la naturaleza: autores y obras
+
+Registro inicial de atribuciones del [folleto provincial](https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/senderismo/asentadero-bosque-de-los-espejos), recuperadas del expediente de [San Martín del Castañar](/pueblos/conjuntos-historicos/san-martin-del-castanar/cultura-tradiciones/). Pendiente cotejo directo, emplazamiento individual, fecha y trayectoria.
+
+| Autor según expediente | Obra |
+|---|---|
+| Jesús Palmero | Torre de Intercambio |
+| Luque López | Casa de Árbol y una Aguja |
+| José Antonio Juárez | Efímeras magentas |
+| Pablo Amargo | Mochuelos |
+| Manuel Pérez de Arrilucea | Puertas Abiertas en el campo |
+
+No se atribuyen todas las obras a un único municipio. El inventario debe relacionarse con [Rutas](/rutas/) y ampliarse a los demás caminos artísticos. Las cinco entradas son pistas de trabajo, no fichas individuales verificadas.
