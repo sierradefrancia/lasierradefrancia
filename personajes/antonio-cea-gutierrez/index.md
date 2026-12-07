@@ -35,6 +35,20 @@ CEA-F-010: [DIGITAL.CSIC](https://doi.org/10.20350/digitalCSIC/15723). El catál
 
 El inventario futuro deberá distinguir localidad, fecha, autoría, soporte, descripción original, identificador y derechos. Una imagen de un objeto no demuestra por sí sola su procedencia ni su uso habitual.
 
+## Del lino al bordado: contraste documental
+
+La referencia CEA-F-003 queda confirmada en la Revista de Dialectología y Tradiciones Populares, volumen 37 (1982), pp. 161–198, mediante Dialnet y un [repertorio académico de bibliografía fronteriza](https://comum.rcaap.pt/bitstream/10400.26/8972/1/Lingua_cultura_fronteira_Norte_Sul_bibliografia_.pdf). El original completo sigue pendiente.
+
+CEA-F-011: [Red Arrayán, estudio del bordado popular](https://red-arrayan.com/wp-content/uploads/2020/11/Estudio-BPS.pdf), p. 64 del PDF (numeración del visor). Fuente secundaria consultada mediante extracto. Recupera la secuencia de preparación del terreno, siembra, irrigación y eliminación de malas hierbas descrita por Cea. Permite plantear una investigación sobre la relación entre cultivo, regadío y producción textil, sin atribuir todavía calendarios concretos a cada pueblo.
+
+CEA-F-012: [Acuerdo 147/2022, BOE-A-2022-11584](https://www.boe.es/buscar/doc.php?id=BOE-A-2022-11584). Fuente normativa, apartado de tejidos y materiales consultado. La declaración de interés cultural inmaterial vincula el lino con la economía doméstica y el comercio serrano, describe el telar horizontal y recoge aproximadamente cuarenta telares históricos en La Alberca. La cifra requiere recuperar su fuente histórica y fecha concreta antes de incorporarla a un inventario censal.
+
+CEA-F-013: [Ministerio de Cultura, registro 30301](https://www.portalinmaterial.cultura.gob.es/gl/pci-ccaa/castilla-y-leon/bordado-sierra.html). Ficha institucional consultada. Identifica La Alberca y Mogarraz como centros de escuelas diferenciadas y destaca la transmisión doméstica femenina y el uso ceremonial de los bordados. No deben confundirse cultivo, tejido y bordado: son actividades relacionadas, pero distintas.
+
+## Música y trabajo remunerado
+
+CEA-F-014: [La gaita y el tamboril, Instituto de las Identidades](https://www.institutodelasidentidades.es/publicaciones/cuaderno-de-notas/02-La-Gaita-y-el-tamboril.pdf), p. 32 impresa, extracto consultado. Remite al trabajo de Cea de 1978 para documentar músicos asentados en la Sierra desde el siglo XVI y acuerdos de prestación y remuneración. Los contratos originales y las localidades concretas quedan pendientes de cotejo. Esta pista permite investigar la música como oficio, además de su función ritual y festiva.
+
 ## Relaciones y continuidad
 
 - [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/patrimonio/): recuperar la referencia al pregón de 2011 y contrastar la documentación sobre cultura material.
