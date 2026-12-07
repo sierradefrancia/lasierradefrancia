@@ -3,6 +3,7 @@ layout: default
 title: "Nava de Francia"
 parent: Otros pueblos
 grand_parent: Pueblos
+has_children: true
 description: "Nava de Francia: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
 permalink: /pueblos/otros-pueblos/nava-de-francia/
 last_modified_at: 2026-12-07
@@ -10,7 +11,7 @@ last_modified_at: 2026-12-07
 
 # Nava de Francia
 
-Municipio del entorno de la Peña de Francia al que pertenece El Casarito.
+Municipio del entorno de la Peña de Francia al que pertenece [El Casarito](/pueblos/otros-pueblos/nava-de-francia/el-casarito/).
 
 ## Historia y patrimonio
 

@@ -444,3 +444,139 @@
   name: "Eras de Monsagro"
   url: "/pueblos/otros-pueblos/monsagro/eras/"
   parent_url: "/pueblos/otros-pueblos/monsagro/"
+
+- id: aldeanueva-de-la-sierra
+  type: Place
+  name: "Aldeanueva de la Sierra"
+  url: "/pueblos/otros-pueblos/aldeanueva-de-la-sierra/"
+
+- id: cepeda
+  type: Place
+  name: "Cepeda"
+  url: "/pueblos/otros-pueblos/cepeda/"
+
+- id: cereceda-de-la-sierra
+  type: Place
+  name: "Cereceda de la Sierra"
+  url: "/pueblos/otros-pueblos/cereceda-de-la-sierra/"
+
+- id: cilleros-de-la-bastida
+  type: Place
+  name: "Cilleros de la Bastida"
+  url: "/pueblos/otros-pueblos/cilleros-de-la-bastida/"
+
+- id: el-cabaco
+  type: Place
+  name: "El Cabaco"
+  url: "/pueblos/otros-pueblos/el-cabaco/"
+
+- id: el-maillo
+  type: Place
+  name: "El Maíllo"
+  url: "/pueblos/otros-pueblos/el-maillo/"
+
+- id: el-tornadizo
+  type: Place
+  name: "El Tornadizo"
+  url: "/pueblos/otros-pueblos/el-tornadizo/"
+
+- id: escurial-de-la-sierra
+  type: Place
+  name: "Escurial de la Sierra"
+  url: "/pueblos/otros-pueblos/escurial-de-la-sierra/"
+
+- id: garcibuey
+  type: Place
+  name: "Garcibuey"
+  url: "/pueblos/otros-pueblos/garcibuey/"
+
+- id: herguijuela-de-la-sierra
+  type: Place
+  name: "Herguijuela de la Sierra"
+  url: "/pueblos/otros-pueblos/herguijuela-de-la-sierra/"
+
+- id: la-bastida
+  type: Place
+  name: "La Bastida"
+  url: "/pueblos/otros-pueblos/la-bastida/"
+
+- id: la-rinconada-de-la-sierra
+  type: Place
+  name: "La Rinconada de la Sierra"
+  url: "/pueblos/otros-pueblos/la-rinconada-de-la-sierra/"
+
+- id: las-casas-del-conde
+  type: Place
+  name: "Las Casas del Conde"
+  url: "/pueblos/otros-pueblos/las-casas-del-conde/"
+
+- id: linares-de-riofrio
+  type: Place
+  name: "Linares de Riofrío"
+  url: "/pueblos/otros-pueblos/linares-de-riofrio/"
+
+- id: madronal
+  type: Place
+  name: "Madroñal"
+  url: "/pueblos/otros-pueblos/madronal/"
+
+- id: molinillo
+  type: Place
+  name: "Molinillo"
+  url: "/pueblos/otros-pueblos/molinillo/"
+
+- id: monforte-de-la-sierra
+  type: Place
+  name: "Monforte de la Sierra"
+  url: "/pueblos/otros-pueblos/monforte-de-la-sierra/"
+
+- id: nava-de-francia
+  type: Place
+  name: "Nava de Francia"
+  url: "/pueblos/otros-pueblos/nava-de-francia/"
+
+- id: navarredonda-de-la-rinconada
+  type: Place
+  name: "Navarredonda de la Rinconada"
+  url: "/pueblos/otros-pueblos/navarredonda-de-la-rinconada/"
+
+- id: pinedas
+  type: Place
+  name: "Pinedas"
+  url: "/pueblos/otros-pueblos/pinedas/"
+
+- id: san-esteban-de-la-sierra
+  type: Place
+  name: "San Esteban de la Sierra"
+  url: "/pueblos/otros-pueblos/san-esteban-de-la-sierra/"
+
+- id: san-miguel-de-valero
+  type: Place
+  name: "San Miguel de Valero"
+  url: "/pueblos/otros-pueblos/san-miguel-de-valero/"
+
+- id: san-miguel-del-robledo
+  type: Place
+  name: "San Miguel del Robledo"
+  url: "/pueblos/otros-pueblos/san-miguel-del-robledo/"
+
+- id: santibanez-de-la-sierra
+  type: Place
+  name: "Santibáñez de la Sierra"
+  url: "/pueblos/otros-pueblos/santibanez-de-la-sierra/"
+
+- id: sotoserrano
+  type: Place
+  name: "Sotoserrano"
+  url: "/pueblos/otros-pueblos/sotoserrano/"
+
+- id: valero
+  type: Place
+  name: "Valero"
+  url: "/pueblos/otros-pueblos/valero/"
+
+- id: el-casarito
+  type: Place
+  name: "El Casarito"
+  url: "/pueblos/otros-pueblos/nava-de-francia/el-casarito/"
+  parent_url: "/pueblos/otros-pueblos/nava-de-francia/"

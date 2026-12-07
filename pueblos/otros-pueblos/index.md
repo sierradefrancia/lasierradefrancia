@@ -273,7 +273,7 @@ Porque cada localidad, grande o pequeña, conocida o desconocida, forma parte de
 
 ## Pueblos de la Sierra de Francia
 
-La Sierra de Francia comprende, según una delimitación comarcal amplia, 32 municipios.
+El directorio inicial del Atlas reúne 32 municipios según una delimitación de trabajo amplia. No constituye una delimitación oficial ni exhaustiva; Monsagro se incorpora adicionalmente y se revisarán otros municipios vinculados al territorio.
 
 Seis de ellos cuentan con la declaración de Conjunto Histórico y disponen de una sección específica en nuestro atlas.
 
@@ -327,7 +327,7 @@ Los municipios pueden incluir varios núcleos habitados, aldeas y asentamientos 
 
 También investigaremos estos lugares, diferenciándolos correctamente de los municipios a los que pertenecen.
 
-Entre ellos se encuentra El Casarito, perteneciente a Nava de Francia.
+Entre ellos se encuentra [El Casarito](/pueblos/otros-pueblos/nava-de-francia/el-casarito/), perteneciente a Nava de Francia.
 
 Este inventario municipal será el punto de partida, no el límite de nuestro trabajo.
 
