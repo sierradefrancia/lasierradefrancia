@@ -16,6 +16,7 @@ canonicals = {}
 inventory = []
 incoming = {}
 sitemap_urls = set()
+image_references = {}
 noindex_urls = set()
 class Page(HTMLParser):
     def __init__(self):
@@ -94,6 +95,10 @@ for f in pages:
         if p.h1_count != 1:
             issues.append(f"{rel}: review H1 count {p.h1_count}")
         for image in p.images:
+            if image.get("src"):
+                image_url = urlsplit(urljoin(url, image["src"]))
+                if image_url.netloc == urlsplit(origin).netloc:
+                    image_references.setdefault(unquote(image_url.path).lstrip("/"), set()).add(url)
             if "alt" not in image:
                 issues.append(f"{rel}: image without alt attribute: {image.get('src', '')}")
             if image.get("src") and not exists(urljoin(url, image["src"])):
@@ -191,7 +196,13 @@ for f in sorted(root.rglob("*")):
         size = f.stat().st_size
         resources.append({"path": f.relative_to(root).as_posix(), "bytes": size})
         if f.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif"} and size > 500000:
-            issues.append(f"Review image over 500 KB: {f.relative_to(root)} ({size} bytes)")
+            path = f.relative_to(root).as_posix()
+            refs = sorted(image_references.get(path, set()))
+            resources[-1]["html_image_references"] = refs
+            issues.append(f"Review image over 500 KB: {path} ({size} bytes; img references: {len(refs)})")
+            for ref in refs:
+                print(f"LARGE_IMAGE_REFERENCE {path} {ref}")
+print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
     print(issue)
