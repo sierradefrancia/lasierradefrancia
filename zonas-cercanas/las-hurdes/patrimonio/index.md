@@ -4,7 +4,7 @@ title: "Patrimonio hurdano"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 4
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/las-hurdes/patrimonio/
 description: "Patrimonio hurdano: una aproximación desde la Sierra de Francia."
 last_modified_at: 2026-12-07
@@ -29,3 +29,8 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 ## Información complementaria
 
 [Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
+
+## Fichas temáticas
+
+- [Arquitectura tradicional hurdana](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/)
+- [Grabados rupestres](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/)

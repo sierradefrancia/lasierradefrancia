@@ -52,3 +52,15 @@ Elegir un valle o el entorno del Melero. La duración depende del punto de parti
 
 - [El viaje de Alfonso XIII a Las Hurdes (1922)](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/)
 - [Luis Buñuel y Las Hurdes: Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/)
+
+## Elegir una primera jornada
+
+| Experiencia | Selección orientativa |
+|---|---|
+| Paisaje próximo | [Riomalo de Abajo](/zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/) y [Melero](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/) |
+| Continuidad con Batuecas | [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/) |
+| Arquitectura y montaña | [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/) |
+| Naturaleza | [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/) o [cascadas](/zonas-cercanas/las-hurdes/naturaleza/cascadas/) |
+| Historia | [Alfonso XIII](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/) y [Buñuel](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/) como contexto de la visita, no itinerario señalizado |
+
+Son alternativas, no etapas de un único recorrido. Comprobar desplazamientos y accesos antes de salir.
