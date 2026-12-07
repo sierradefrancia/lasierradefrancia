@@ -20,63 +20,68 @@ Esta sección reúne investigaciones sobre personas cuya trayectoria ayuda a com
 
 ## Directorio de fichas individuales
 
-- [Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/): fotografía etnográfica y patrimonio visual.
-
-Las fichas siguientes constituyen la primera puerta de entrada al patrimonio biográfico. Su existencia no implica que todas sus fuentes originales estén cotejadas.
+58 fichas enlazadas, ordenadas alfabéticamente por nombre de presentación. Incluyen personas históricas y contemporáneas. El grado de desarrollo y comprobación de fuentes varía; una ficha no equivale a una biografía completa.
 
 | Persona | Ámbito de estudio |
 |---|---|
-| [Simón Vela](/personajes/simon-vela/) | Historia y tradición religiosa |
-| [Jacques Chevalier](/personajes/jacques-chevalier/) | Filosofía y relaciones franco-españolas |
-| [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Literatura y paisaje |
-| [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
-| [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
-| [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
-| [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) | Etnografía y cultura material |
-| [Manuel Gómez-Moreno](/personajes/manuel-gomez-moreno/) | Historia del arte y documentación monumental |
-| [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
-| [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |
-| [Tomás Hoyos](/personajes/tomas-hoyos/) | Tradición oral |
-| [Florencio Maíllo](/personajes/florencio-maillo/) | Arte y memoria visual |
-| [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) | Memoria fotográfica |
-| [Juan Antonio Melón](/personajes/juan-antonio-melon/) | Ilustración y educación |
-| [Felisa Martín Bravo](/personajes/felisa-martin-bravo/) | Ciencia y meteorología |
-| [Eduardo Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/) | Geología y documentación visual |
-| [Henri Breuil](/personajes/henri-breuil/) | Historia de la investigación rupestre |
-| [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) | Dibujo científico y arqueología |
-| [Julián Bécares](/personajes/julian-becares/) | Arqueología y pintura esquemática |
-| [Juan Valadés Sierra](/personajes/juan-valades-sierra/) | Etnografía y movilidad artesanal |
-| [Marcos Rafael Blanco-Belmonte](/personajes/marcos-rafael-blanco-belmonte/) | Literatura y viajes |
-| [Venancio Gombáu](/personajes/venancio-gombau/) | Fotografía y documentación territorial |
-| [Madame de Genlis](/personajes/madame-de-genlis/) | Literatura y recepción europea |
-| [George Sand](/personajes/george-sand/) | Recepción literaria y pensamiento social |
-| [Juan de Bonilla](/personajes/juan-de-bonilla/) | Administración fundacional del santuario |
-| [Martín de Santiago](/personajes/martin-de-santiago/) | Arquitectura dominicana |
-| [Lope de Barrientos](/personajes/lope-de-barrientos/) | Patronazgo e institucionalización |
-| [Tomás de Jesús](/personajes/tomas-de-jesus/) | Fundación carmelitana |
-| [Gabriel Calvo](/personajes/gabriel-calvo/) | Folclore, recopilación sonora y etnografía |
-| [Constantino Martínez Uriarte](/personajes/constantino-martinez-uriarte/) | Recuperación patrimonial e infraestructuras |
-| [Ricardo López Molero](/personajes/ricardo-lopez-molero/) | Ingeniería y comunicaciones comarcales |
-| [Segismundo Cascón](/personajes/segismundo-cascon/) | Telecomunicaciones e iniciativa dominicana |
 | [Adela Núñez Maíllo](/personajes/adela-nunez-maillo/) | Narración oral y memoria |
+| [Alberto Labrador](/personajes/alberto-labrador/) | Viticultura y desarrollo rural |
+| [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) | Memoria fotográfica |
 | [Alfonsa Herrero Maíllo](/personajes/alfonsa-herrero-maillo/) | Conservación de indumentaria |
 | [Ángeles de Nacimiento Lorenzo](/personajes/angeles-de-nacimiento-lorenzo/) | Conservación de memoria fotográfica |
-| [Luis Buñuel](/personajes/luis-bunuel/) | Cine y representación territorial |
-| [Kurt Hielscher](/personajes/kurt-hielscher/) | Fotografía histórica |
-| [Jules Gervais-Courtellemont](/personajes/jules-gervais-courtellemont/) | Fotografía y paisaje urbano |
-| [Gregorio Marañón](/personajes/gregorio-maranon/) | Historia sanitaria y social |
-| [Manuel de Larra Churriguera](/personajes/manuel-de-larra-churriguera/) | Arquitectura religiosa |
+| [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) | Etnografía y cultura material |
 | [Antonio González Pavón](/personajes/antonio-gonzalez-pavon/) | Patronazgo y vínculos americanos |
-| [Vicente de la Fuente](/personajes/vicente-de-la-fuente/) | Historiografía y patrimonio |
-| [Gabrielle Berrogain](/personajes/gabrielle-berrogain/) | Historia jurídica y edición documental |
-| [Lorenzo González Iglesias](/personajes/lorenzo-gonzalez-iglesias/) | Arquitectura doméstica |
-| [Mercedes Cano Herrera](/personajes/mercedes-cano-herrera/) | Etnografía del ciclo vital |
-| [María Sanz García](/personajes/maria-sanz-garcia/) | Etnografía del ciclo vital |
-| [Rosa Gómez](/personajes/rosa-gomez/) | Antropología visual |
-| [Otto Wunderlich](/personajes/otto-wunderlich/) | Fotografía histórica |
-| [León Felipe](/personajes/leon-felipe/) | Literatura y memoria de Sequeros |
+| [Conchita Criado Criado](/personajes/conchita-criado-criado/) | Indumentaria |
+| [Constantino Martínez Uriarte](/personajes/constantino-martinez-uriarte/) | Recuperación patrimonial e infraestructuras |
 | [Diego López de Estúñiga](/personajes/diego-lopez-de-estuniga/) | Formación del condado de Miranda |
+| [Eduardo Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/) | Geología y documentación visual |
+| [Felisa Martín Bravo](/personajes/felisa-martin-bravo/) | Ciencia y meteorología |
+| [Florencio Maíllo](/personajes/florencio-maillo/) | Arte y memoria visual |
+| [Francisca Becerro](/personajes/francisca-becerro/) | Transmisión textil |
+| [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) | Dibujo científico y arqueología |
+| [Gabriel Calvo](/personajes/gabriel-calvo/) | Folclore, recopilación sonora y etnografía |
+| [Gabrielle Berrogain](/personajes/gabrielle-berrogain/) | Historia jurídica y edición documental |
+| [George Sand](/personajes/george-sand/) | Recepción literaria y pensamiento social |
+| [Gregorio Marañón](/personajes/gregorio-maranon/) | Historia sanitaria y social |
+| [Henri Breuil](/personajes/henri-breuil/) | Historia de la investigación rupestre |
+| [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
+| [Jacques Chevalier](/personajes/jacques-chevalier/) | Filosofía y relaciones franco-españolas |
 | [Javier Herrera-Vicente](/personajes/javier-herrera-vicente/) | Investigación de patrimonio medieval |
+| [Joaquín Mota Osuna](/personajes/joaquin-mota-osuna/) | Orfebrería |
+| [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
+| [Juan Antonio Melón](/personajes/juan-antonio-melon/) | Ilustración y educación |
+| [Juan de Bonilla](/personajes/juan-de-bonilla/) | Administración fundacional del santuario |
+| [Juan Valadés Sierra](/personajes/juan-valades-sierra/) | Etnografía y movilidad artesanal |
+| [Juanita Criado Puerto](/personajes/juanita-criado-puerto/) | Indumentaria |
+| [Jules Gervais-Courtellemont](/personajes/jules-gervais-courtellemont/) | Fotografía y paisaje urbano |
+| [Julián Bécares](/personajes/julian-becares/) | Arqueología y pintura esquemática |
+| [Kurt Hielscher](/personajes/kurt-hielscher/) | Fotografía histórica |
+| [León Felipe](/personajes/leon-felipe/) | Literatura y memoria de Sequeros |
+| [Lope de Barrientos](/personajes/lope-de-barrientos/) | Patronazgo e institucionalización |
+| [Lorenzo González Iglesias](/personajes/lorenzo-gonzalez-iglesias/) | Arquitectura doméstica |
+| [Luis Buñuel](/personajes/luis-bunuel/) | Cine y representación territorial |
+| [Madame de Genlis](/personajes/madame-de-genlis/) | Literatura y recepción europea |
+| [Manuel de Larra Churriguera](/personajes/manuel-de-larra-churriguera/) | Arquitectura religiosa |
+| [Manuel Gómez-Moreno](/personajes/manuel-gomez-moreno/) | Historia del arte y documentación monumental |
+| [Marcos Rafael Blanco-Belmonte](/personajes/marcos-rafael-blanco-belmonte/) | Literatura y viajes |
+| [María Sanz García](/personajes/maria-sanz-garcia/) | Etnografía del ciclo vital |
+| [Martín de Santiago](/personajes/martin-de-santiago/) | Arquitectura dominicana |
+| [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
+| [Mercedes Cano Herrera](/personajes/mercedes-cano-herrera/) | Etnografía del ciclo vital |
+| [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Literatura y paisaje |
+| [Otto Wunderlich](/personajes/otto-wunderlich/) | Fotografía histórica |
+| [Rafael Rosellón Palomino](/personajes/rafael-rosellon-palomino/) | Orfebrería |
+| [Ricardo López Molero](/personajes/ricardo-lopez-molero/) | Ingeniería y comunicaciones comarcales |
+| [Rosa Gómez](/personajes/rosa-gomez/) | Antropología visual |
+| [Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/) | Fotografía etnográfica y patrimonio visual |
+| [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
+| [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |
+| [Segismundo Cascón](/personajes/segismundo-cascon/) | Telecomunicaciones e iniciativa dominicana |
+| [Simón Vela](/personajes/simon-vela/) | Historia y tradición religiosa |
+| [Tomás de Jesús](/personajes/tomas-de-jesus/) | Fundación carmelitana |
+| [Tomás Hoyos](/personajes/tomas-hoyos/) | Tradición oral |
+| [Venancio Gombáu](/personajes/venancio-gombau/) | Fotografía y documentación territorial |
+| [Vicente de la Fuente](/personajes/vicente-de-la-fuente/) | Historiografía y patrimonio |
 
 ## Cómo interpretar el inventario
 
