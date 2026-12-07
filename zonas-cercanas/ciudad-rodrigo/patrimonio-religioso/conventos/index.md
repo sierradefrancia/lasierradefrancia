@@ -5,6 +5,7 @@ parent: "Patrimonio religioso"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
 has_children: true
+description: "Inventario inicial de conventos de Ciudad Rodrigo: comunidades religiosas, edificios históricos y patrimonio mueble."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/
 last_modified_at: 2026-12-07
 ---

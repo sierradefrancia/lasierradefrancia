@@ -5,6 +5,7 @@ parent: "Patrimonio religioso"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
 has_children: true
+description: "Catedral de Santa María de Ciudad Rodrigo: historia, arquitectura, portadas, claustro y patrimonio artístico."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/
 last_modified_at: 2026-12-07
 ---

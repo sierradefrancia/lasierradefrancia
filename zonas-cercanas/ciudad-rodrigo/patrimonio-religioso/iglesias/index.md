@@ -5,6 +5,7 @@ parent: "Patrimonio religioso"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
 has_children: true
+description: "Inventario inicial de iglesias históricas de Ciudad Rodrigo, advocaciones, arquitectura y líneas de investigación patrimonial."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/
 last_modified_at: 2026-12-07
 ---

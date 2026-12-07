@@ -4,6 +4,7 @@ title: "Claustro"
 parent: "Catedral de Santa María"
 grand_parent: "Patrimonio religioso"
 nav_order: 3
+description: "Claustro de la catedral de Ciudad Rodrigo: galerías medievales y renacentistas, escultura y restauraciones."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/claustro/
 last_modified_at: 2026-12-07
 ---

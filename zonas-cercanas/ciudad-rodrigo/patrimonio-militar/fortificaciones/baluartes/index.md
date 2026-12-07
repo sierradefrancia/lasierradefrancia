@@ -4,6 +4,7 @@ title: "Baluartes y defensas exteriores"
 parent: "Recinto fortificado"
 grand_parent: "Patrimonio militar"
 nav_order: 3
+description: "Baluartes y defensas exteriores de Ciudad Rodrigo: adaptación a la artillería, sistema abaluartado y planos históricos pendientes de cotejo."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/baluartes/
 last_modified_at: 2026-12-07
 ---

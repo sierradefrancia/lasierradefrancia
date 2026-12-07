@@ -4,6 +4,7 @@ title: "Murallas y evolución defensiva"
 parent: "Recinto fortificado"
 grand_parent: "Patrimonio militar"
 nav_order: 1
+description: "Murallas de Ciudad Rodrigo: cerca medieval, reformas modernas y evolución de las defensas abaluartadas."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/murallas/
 last_modified_at: 2026-12-07
 ---

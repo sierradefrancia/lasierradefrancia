@@ -5,6 +5,7 @@ parent: "Patrimonio militar"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
 has_children: true
+description: "Recinto fortificado de Ciudad Rodrigo: murallas, puertas, baluartes y evolución histórica de las defensas."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/
 last_modified_at: 2026-12-07
 ---

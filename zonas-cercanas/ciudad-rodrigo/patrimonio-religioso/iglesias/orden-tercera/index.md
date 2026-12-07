@@ -3,6 +3,7 @@ layout: default
 title: "Venerable Orden Tercera"
 parent: "Iglesias históricas"
 nav_order: 4
+description: "Venerable Orden Tercera de Ciudad Rodrigo: templo neoclásico, diseño de Sagarbinaga y emblemas de la fachada."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/orden-tercera/
 last_modified_at: 2026-12-07
 ---

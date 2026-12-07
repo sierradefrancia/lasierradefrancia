@@ -4,6 +4,7 @@ title: "Puertas y accesos"
 parent: "Recinto fortificado"
 grand_parent: "Patrimonio militar"
 nav_order: 2
+description: "Puertas históricas de Ciudad Rodrigo: accesos conservados, cuerpos de guardia y vínculos con las tradiciones urbanas."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/puertas/
 last_modified_at: 2026-12-07
 ---

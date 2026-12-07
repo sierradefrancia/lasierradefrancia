@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 6
 has_children: true
+description: "Patrimonio militar de Ciudad Rodrigo: recinto fortificado, castillo de Enrique II y referencias del inventario monumental."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/
 last_modified_at: 2026-12-07
 ---

@@ -4,6 +4,7 @@ title: "Historia y memoria del recinto"
 parent: "Recinto fortificado"
 grand_parent: "Patrimonio militar"
 nav_order: 4
+description: "Historia y memoria del recinto fortificado de Ciudad Rodrigo: conflictos fronterizos, asedios y patrimonio militar."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/memoria-historica/
 last_modified_at: 2026-12-07
 ---

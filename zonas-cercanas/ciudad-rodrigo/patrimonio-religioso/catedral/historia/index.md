@@ -4,6 +4,7 @@ title: "Historia y construcción"
 parent: "Catedral de Santa María"
 grand_parent: "Patrimonio religioso"
 nav_order: 1
+description: "Historia de la catedral de Ciudad Rodrigo: sede episcopal, tradición de dedicación y cronología de la construcción."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/historia/
 last_modified_at: 2026-12-07
 ---

@@ -3,6 +3,7 @@ layout: default
 title: "Capilla de Cerralbo"
 parent: "Iglesias históricas"
 nav_order: 1
+description: "Capilla de Cerralbo de Ciudad Rodrigo: arquitectura herreriana, patronazgo cardenalicio y reconstrucción pendiente de cotejo."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/cerralbo/
 last_modified_at: 2026-12-07
 ---

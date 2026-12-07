@@ -4,6 +4,7 @@ title: "Capillas y patrimonio artístico"
 parent: "Catedral de Santa María"
 grand_parent: "Patrimonio religioso"
 nav_order: 4
+description: "Patrimonio artístico de la catedral de Ciudad Rodrigo: sillería de Rodrigo Alemán, capillas y antiguo retablo disperso."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/patrimonio-artistico/
 last_modified_at: 2026-12-07
 ---

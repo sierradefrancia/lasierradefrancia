@@ -3,6 +3,7 @@ layout: default
 title: "Convento de San Francisco"
 parent: "Conventos y vida religiosa"
 nav_order: 5
+description: "Convento de San Francisco de Ciudad Rodrigo: tradición franciscana, capillas conservadas y Calvario de Juan de Juni."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/san-francisco/
 last_modified_at: 2026-12-07
 ---
