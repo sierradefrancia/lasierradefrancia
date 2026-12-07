@@ -51,6 +51,17 @@ Destinos para una primera visita desde la Sierra de Francia. En los más alejado
 - [Valle del Alagón](/zonas-cercanas/valle-del-alagon/)
 - [Plasencia y su entorno](/zonas-cercanas/plasencia/)
 
+
+## Nexos para comprender la Sierra de Francia
+
+- [Granadilla y La Alberca](/zonas-cercanas/granadilla/relacion-con-la-alberca/): jurisdicción y aprovechamientos históricos.
+- [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/): relaciones territoriales.
+- [Ciudad Rodrigo y la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/): devoción, documentos y caminos.
+- [Quilamas y la Sierra](/zonas-cercanas/quilamas/relacion-con-la-sierra/): continuidad natural.
+- [Sierra de Béjar y Sierra de Francia](/zonas-cercanas/sierra-de-bejar/relacion-con-la-sierra/): patrimonio comparado y excursiones.
+
+Estos nexos tienen distinta naturaleza y grado de evidencia; consultar cada expediente.
+
 ## Un territorio conectado con sus vecinos
 
 Las montañas, los ríos, los caminos y las relaciones humanas no terminan necesariamente en los límites provinciales o comarcales.

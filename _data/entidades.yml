@@ -341,3 +341,88 @@
   type: Person
   name: "Felisa Martín Bravo"
   url: "/personajes/felisa-martin-bravo/"
+
+
+- id: zona-las-hurdes
+  type: Place
+  name: "Las Hurdes"
+  url: "/zonas-cercanas/las-hurdes/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-ciudad-rodrigo
+  type: Place
+  name: "Ciudad Rodrigo y su entorno"
+  url: "/zonas-cercanas/ciudad-rodrigo/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-sierra-de-bejar
+  type: Place
+  name: "Sierra de Béjar"
+  url: "/zonas-cercanas/sierra-de-bejar/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-quilamas
+  type: Place
+  name: "Sierra de las Quilamas"
+  url: "/zonas-cercanas/quilamas/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-sierra-de-gata
+  type: Place
+  name: "Sierra de Gata"
+  url: "/zonas-cercanas/sierra-de-gata/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-valle-del-ambroz
+  type: Place
+  name: "Valle del Ambroz"
+  url: "/zonas-cercanas/valle-del-ambroz/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-granadilla
+  type: Place
+  name: "Tierras de Granadilla"
+  url: "/zonas-cercanas/granadilla/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-campo-charro
+  type: Place
+  name: "Campo Charro"
+  url: "/zonas-cercanas/campo-charro/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-arribes-del-duero
+  type: Place
+  name: "Arribes del Duero"
+  url: "/zonas-cercanas/arribes-del-duero/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-salamanca
+  type: Place
+  name: "Salamanca"
+  url: "/zonas-cercanas/salamanca/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-alto-tormes
+  type: Place
+  name: "Alto Tormes"
+  url: "/zonas-cercanas/alto-tormes/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-valle-del-jerte
+  type: Place
+  name: "Valle del Jerte"
+  url: "/zonas-cercanas/valle-del-jerte/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-valle-del-alagon
+  type: Place
+  name: "Valle del Alagón"
+  url: "/zonas-cercanas/valle-del-alagon/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
+
+- id: zona-plasencia
+  type: Place
+  name: "Plasencia y su entorno"
+  url: "/zonas-cercanas/plasencia/"
+  description: "Territorio o ámbito de visita cercano estudiado desde la Sierra de Francia."
