@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Diego López de Estúñiga"
+description: "Diego López de Estúñiga y la formación del condado de Miranda del Castañar: patrimonio nobiliario, cronología y fuentes."
 parent: Personajes históricos
 permalink: /personajes/diego-lopez-de-estuniga/
 last_modified_at: 2026-12-07

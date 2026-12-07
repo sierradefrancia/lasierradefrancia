@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Alberto Labrador
+description: "Alberto Labrador y la recuperación de la viticultura familiar en San Esteban de la Sierra, según referencias periodísticas y contexto territorial."
 parent: Personajes históricos
 permalink: /personajes/alberto-labrador/
 last_modified_at: 2026-12-07

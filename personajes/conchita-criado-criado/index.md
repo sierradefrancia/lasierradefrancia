@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Conchita Criado Criado"
+description: "Conchita Criado Criado y la recuperación de técnicas de la camisa galana según un testimonio sobre la artesanía serrana."
 parent: Personajes históricos
 permalink: /personajes/conchita-criado-criado/
 last_modified_at: 2026-12-07

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Alfonsa Herrero Maíllo"
+description: "Alfonsa Herrero Maíllo y la restauración de indumentaria ceremonial según testimonios sobre la transmisión artesanal serrana."
 parent: Personajes históricos
 permalink: /personajes/alfonsa-herrero-maillo/
 last_modified_at: 2026-12-07

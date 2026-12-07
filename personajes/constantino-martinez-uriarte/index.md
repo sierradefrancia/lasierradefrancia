@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Constantino Martínez Uriarte"
+description: "Constantino Martínez Uriarte y la modernización del santuario de la Peña de Francia según fuentes dominicanas."
 parent: Personajes históricos
 permalink: /personajes/constantino-martinez-uriarte/
 last_modified_at: 2026-12-07

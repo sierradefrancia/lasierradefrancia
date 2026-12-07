@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Gabriel Calvo
+description: "Gabriel Calvo, folclorista y recopilador de la Sierra de Francia: tradición oral, grabaciones, repertorio musical e investigación etnográfica."
 parent: Personajes históricos
 permalink: /personajes/gabriel-calvo/
 last_modified_at: 2026-12-07

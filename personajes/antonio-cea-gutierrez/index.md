@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Antonio Cea Gutiérrez
+description: "Repertorio de investigaciones de Antonio Cea Gutiérrez sobre etnografía, música, indumentaria y cultura material de la Sierra de Francia."
 parent: Personajes históricos
 permalink: /personajes/antonio-cea-gutierrez/
 last_modified_at: 2026-12-07

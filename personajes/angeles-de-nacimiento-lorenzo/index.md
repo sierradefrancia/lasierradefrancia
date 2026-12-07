@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Ángeles de Nacimiento Lorenzo"
+description: "Ángeles de Nacimiento Lorenzo y la conservación del archivo de retratos de Mogarraz, según el testimonio de Florencio Maíllo."
 parent: Personajes históricos
 permalink: /personajes/angeles-de-nacimiento-lorenzo/
 last_modified_at: 2026-12-07

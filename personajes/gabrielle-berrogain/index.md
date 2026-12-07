@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Gabrielle Berrogain"
+description: "Gabrielle Berrogain y su edición de 1930 de las ordenanzas de La Alberca, fuente para estudiar jurisdicción y recursos colectivos."
 parent: Personajes históricos
 permalink: /personajes/gabrielle-berrogain/
 last_modified_at: 2026-12-07

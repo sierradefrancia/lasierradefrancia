@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Antonio González Pavón"
+description: "Antonio González Pavón y la atribución del patronazgo de la capilla de los Dolores de La Alberca, con fuentes y cuestiones pendientes."
 parent: Personajes históricos
 permalink: /personajes/antonio-gonzalez-pavon/
 last_modified_at: 2026-12-07

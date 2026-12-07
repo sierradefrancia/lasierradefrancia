@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Adela Núñez Maíllo"
+description: "Adela Núñez Maíllo y la tradición narrativa de Mogarraz: entrevistas, transmisión oral y comparación literaria de un cuento."
 parent: Personajes históricos
 permalink: /personajes/adela-nunez-maillo/
 last_modified_at: 2026-12-07

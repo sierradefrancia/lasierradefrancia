@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Eduardo Hernández-Pacheco"
+description: "Eduardo Hernández-Pacheco y la documentación científica del paisaje de Las Batuecas, con cuestiones pendientes de autoría fotográfica."
 parent: Personajes históricos
 permalink: /personajes/eduardo-hernandez-pacheco/
 last_modified_at: 2026-12-07

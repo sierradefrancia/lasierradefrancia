@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Francisca Becerro"
+description: "Francisca Becerro, de La Alberca, y su colaboración artesanal con Alfonsa Herrero Maíllo según un testimonio retrospectivo."
 parent: Personajes históricos
 permalink: /personajes/francisca-becerro/
 last_modified_at: 2026-12-07

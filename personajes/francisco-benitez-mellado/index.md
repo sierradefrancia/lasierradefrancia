@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Francisco Benítez Mellado"
+description: "Francisco Benítez Mellado y la documentación gráfica del arte rupestre de Las Batuecas en el expediente de la campaña de 1922."
 parent: Personajes históricos
 permalink: /personajes/francisco-benitez-mellado/
 last_modified_at: 2026-12-07
