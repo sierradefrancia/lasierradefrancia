@@ -55,6 +55,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Lope de Barrientos](/personajes/lope-de-barrientos/) | Patronazgo e institucionalización |
 | [Tomás de Jesús](/personajes/tomas-de-jesus/) | Fundación carmelitana |
 | [Gabriel Calvo](/personajes/gabriel-calvo/) | Folclore, recopilación sonora y etnografía |
+| [Constantino Martínez Uriarte](/personajes/constantino-martinez-uriarte/) | Recuperación patrimonial e infraestructuras |
+| [Ricardo López Molero](/personajes/ricardo-lopez-molero/) | Ingeniería y comunicaciones comarcales |
+| [Segismundo Cascón](/personajes/segismundo-cascon/) | Telecomunicaciones e iniciativa dominicana |
 
 ## Cómo interpretar el inventario
 
