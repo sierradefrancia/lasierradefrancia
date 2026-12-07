@@ -1,7 +1,7 @@
 {% comment %}
 ==================================================
 LA SIERRA DE FRANCIA
-SCHEMA TERRITORIAL — V6
+SCHEMA TERRITORIAL — V7
 ==================================================
 
 Fuente principal:
@@ -78,7 +78,7 @@ alternativos del front matter.
 No se generan entidades sin nombre y tipo.
 {% endcomment %}
 
-{% assign allowed_types = "Place,City,AdministrativeArea,Landform,TouristAttraction,Taxon,Person" | split: "," %}
+{% assign allowed_types = "Place,City,AdministrativeArea,Landform,TouristAttraction,Museum,Taxon,Person" | split: "," %}
 
 {% if entity_type and entity_name %}
 {% if allowed_types contains entity_type %}
