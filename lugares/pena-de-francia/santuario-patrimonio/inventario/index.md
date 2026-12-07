@@ -4,6 +4,7 @@ title: Inventario patrimonial de la Peña de Francia
 nav_exclude: true
 search_exclude: true
 last_modified_at: 2026-11-25
+description: "Inventario patrimonial de la Peña de Francia: 30 registros de elementos y expedientes, referencias iniciales y comprobaciones pendientes."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/inventario/
 ---
 

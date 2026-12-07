@@ -4,6 +4,7 @@ title: "Plaza, soportales y capillas exteriores"
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Plaza, soportales y capillas exteriores de la Peña de Francia: configuración histórica, arquitectura y tradiciones asociadas."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/plaza-capillas/
 ---
 

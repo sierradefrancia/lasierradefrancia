@@ -4,6 +4,7 @@ title: "Iglesia conventual: arquitectura y fases"
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Iglesia conventual de la Peña de Francia: cabecera, naves, sacristía, portada, torre y fases constructivas pendientes de cotejo."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/iglesia-conventual/
 ---
 

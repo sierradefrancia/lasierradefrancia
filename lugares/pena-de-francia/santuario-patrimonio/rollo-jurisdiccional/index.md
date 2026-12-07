@@ -4,6 +4,7 @@ title: El rollo jurisdiccional y los privilegios del santuario
 parent: "Santuario y patrimonio"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Rollo jurisdiccional de la Peña de Francia: privilegios regios, documentación histórica y cuestiones abiertas sobre su ejecución."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/rollo-jurisdiccional/
 ---
 

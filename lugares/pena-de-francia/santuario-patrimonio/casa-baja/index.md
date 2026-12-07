@@ -4,6 +4,7 @@ title: La Casa Baja y la arquitectura dominicana
 parent: "Santuario y patrimonio"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Casa Baja de la Peña de Francia, residencia invernal dominicana: arquitectura, atribuciones estilísticas y estado documental."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/casa-baja/
 ---
 

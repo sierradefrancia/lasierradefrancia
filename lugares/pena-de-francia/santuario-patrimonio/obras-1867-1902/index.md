@@ -4,6 +4,7 @@ title: Las obras del santuario entre 1867 y 1904
 parent: "Santuario y patrimonio"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Obras del santuario de la Peña de Francia entre 1867 y 1904: contratos, presupuestos, cuentas y distinción entre proyecto y ejecución."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/obras-1867-1902/
 ---
 

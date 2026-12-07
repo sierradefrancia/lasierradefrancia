@@ -4,6 +4,7 @@ title: "Hospedería: acogida, abandono y reconstrucción"
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Historia de la hospedería de la Peña de Francia: acogida de visitantes, deterioro decimonónico y documentación de su reconstrucción."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/hospederia/
 ---
 

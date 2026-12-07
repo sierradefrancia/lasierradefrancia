@@ -4,6 +4,7 @@ title: "Convento dominicano y abastecimiento de agua"
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Convento dominicano de la Peña de Francia y Pozo Verde: organización residencial, abastecimiento de agua e incógnitas hidráulicas."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/convento-pozo-verde/
 ---
 

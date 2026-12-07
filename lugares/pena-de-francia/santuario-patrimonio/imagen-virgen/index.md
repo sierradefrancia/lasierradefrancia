@@ -4,6 +4,7 @@ title: La imagen de la Virgen y los inventarios históricos
 parent: "Santuario y patrimonio"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-24
+description: "Historia material de la imagen de la Virgen de la Peña: talla fundacional, restos recuperados, imagen posterior e inventarios históricos."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/imagen-virgen/
 ---
 

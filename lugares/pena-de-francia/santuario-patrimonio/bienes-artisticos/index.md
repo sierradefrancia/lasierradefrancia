@@ -4,6 +4,7 @@ title: Patrimonio artístico y bienes muebles
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Patrimonio mueble del santuario de la Peña de Francia: imágenes, ornamentos, objetos litúrgicos y problemas de custodia y catalogación."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/bienes-artisticos/
 ---
 

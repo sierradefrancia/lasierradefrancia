@@ -4,6 +4,7 @@ title: Escudos, inscripciones y memoria monumental
 parent: Santuario y patrimonio
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Heráldica, inscripciones y monogramas del santuario de la Peña de Francia: vínculos institucionales y lectura monumental."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/heraldica-inscripciones/
 ---
 
