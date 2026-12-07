@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Ricardo López Molero"
+description: "Ricardo López Molero y el proyecto de camino vecinal El Cabaco–Monsagro de 1921, documentado en el archivo dominicano."
 parent: Personajes históricos
 permalink: /personajes/ricardo-lopez-molero/
 last_modified_at: 2026-12-07

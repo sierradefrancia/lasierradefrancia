@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Rosa Gómez"
+description: "Rosa Gómez y la documentación visual de La noche de los Candiles de Miranda del Castañar, patrimonio festivo y memoria colectiva."
 parent: Personajes históricos
 permalink: /personajes/rosa-gomez/
 last_modified_at: 2026-12-07

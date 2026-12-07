@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Rafael Rosellón Palomino"
+description: "Rafael Rosellón Palomino y las referencias a su procedencia de Zarza en la investigación sobre las relaciones artesanales de Mogarraz."
 parent: Personajes históricos
 permalink: /personajes/rafael-rosellon-palomino/
 last_modified_at: 2026-12-07

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Otto Wunderlich"
+description: "Otto Wunderlich y las fotografías históricas atribuidas de Miranda del Castañar anteriores a su protección monumental."
 parent: Personajes históricos
 permalink: /personajes/otto-wunderlich/
 last_modified_at: 2026-12-07

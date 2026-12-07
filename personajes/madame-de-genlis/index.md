@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Madame de Genlis"
+description: "Madame de Genlis y Las Batuecas como escenario literario europeo: ediciones, traducciones y recepción de su novela de 1816."
 parent: Personajes históricos
 permalink: /personajes/madame-de-genlis/
 last_modified_at: 2026-12-07

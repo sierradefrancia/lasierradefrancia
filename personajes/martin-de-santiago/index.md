@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Martín de Santiago"
+description: "Martín de Santiago y la atribución estilística de elementos de la Casa Baja de El Maíllo, pendiente de confirmación contractual."
 parent: Personajes históricos
 permalink: /personajes/martin-de-santiago/
 last_modified_at: 2026-12-07

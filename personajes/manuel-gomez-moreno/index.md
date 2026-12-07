@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Manuel Gómez-Moreno
+description: "Manuel Gómez-Moreno y la documentación monumental salmantina de comienzos del siglo XX, referencia para el patrimonio serrano."
 parent: Personajes históricos
 permalink: /personajes/manuel-gomez-moreno/
 last_modified_at: 2026-12-07

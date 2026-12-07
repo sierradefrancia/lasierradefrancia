@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Mercedes Cano Herrera"
+description: "Mercedes Cano Herrera, coautora con María Sanz García del estudio de 1989 sobre el ciclo vital, los testimonios y las tradiciones de La Alberca."
 parent: Personajes históricos
 permalink: /personajes/mercedes-cano-herrera/
 last_modified_at: 2026-12-07

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Segismundo Cascón"
+description: "Segismundo Cascón y la propuesta de 1962 para instalar un repetidor de televisión en la Peña de Francia, según referencias archivísticas."
 parent: Personajes históricos
 permalink: /personajes/segismundo-cascon/
 last_modified_at: 2026-12-07

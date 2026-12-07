@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Manuel de Larra Churriguera"
+description: "Manuel de Larra Churriguera y la construcción de la iglesia de La Alberca: referencias contractuales, arquitectura y cuestiones pendientes."
 parent: Personajes históricos
 permalink: /personajes/manuel-de-larra-churriguera/
 last_modified_at: 2026-12-07

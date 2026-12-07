@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "María Sanz García"
+description: "María Sanz García, coautora con Mercedes Cano Herrera de Vida y muerte en La Alberca (1989), estudio del ciclo vital y las relaciones familiares."
 parent: Personajes históricos
 permalink: /personajes/maria-sanz-garcia/
 last_modified_at: 2026-12-07

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Lorenzo González Iglesias"
+description: "Lorenzo González Iglesias y su estudio de 1982 sobre la casa albercana, referencia para investigar vivienda y arquitectura tradicional."
 parent: Personajes históricos
 permalink: /personajes/lorenzo-gonzalez-iglesias/
 last_modified_at: 2026-12-07

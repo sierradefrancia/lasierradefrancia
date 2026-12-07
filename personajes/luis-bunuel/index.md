@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Luis Buñuel"
+description: "Luis Buñuel y Tierra sin pan: rodaje, representación cinematográfica de Las Hurdes y La Alberca, y vínculos patrimoniales con Las Batuecas."
 parent: Personajes históricos
 permalink: /personajes/luis-bunuel/
 last_modified_at: 2026-12-07

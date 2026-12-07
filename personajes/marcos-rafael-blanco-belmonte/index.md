@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Marcos Rafael Blanco-Belmonte"
+description: "Marcos Rafael Blanco-Belmonte y Por la España desconocida (1911), itinerario literario por La Alberca, Las Hurdes, Batuecas y Peña de Francia."
 parent: Personajes históricos
 permalink: /personajes/marcos-rafael-blanco-belmonte/
 last_modified_at: 2026-12-07
