@@ -3,6 +3,7 @@ layout: default
 title: "Humedales de Aldehuela de Yeltes"
 parent: Aldehuela de Yeltes
 grand_parent: Campo Charro
+has_children: true
 description: "Humedales de Aldehuela de Yeltes: documentación, patrimonio y líneas de investigación."
 permalink: /zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/
 last_modified_at: 2026-12-07
@@ -19,3 +20,10 @@ Un resumen SECEM de 2001 documenta indicios de nutria en el Cristo y resultados 
 Fuentes: [USAL, resumen original](https://revistas.usal.es/historico/index.php/0211-8327/es/article/view/6969), [IGME p. 81](https://info.igme.es/SidPDF/021000/768/Tomo%202/21768_0002.pdf#page=81), [SECEM 2001 p. 11](https://secem.es/sites/default/files/2023-04/2001.%20Libro%20Res%C3%BAmenes%20Vitoria.pdf#page=11). Pendiente normativa original de catalogación SA-2 y SA-5.
 
 [Volver a Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/).
+
+## Expedientes individuales
+
+- [Laguna del Cristo](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/laguna-del-cristo/).
+- [Charca de la Cervera](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/charca-de-la-cervera/).
+
+Ambos pertenecen a la subcuenca del Yeltes y se asocian en las fichas MITECO a la masa subterránea histórica 020.025 Salamanca. El código 3170 designa un hábitat prioritario; no equivale a declaración individual Natura 2000. La Diputación también identifica San Marcos (La Alberca) y las lagunillas de Hoya Moros (Candelario), útiles para comparación regional sin asumir equivalencia ecológica.

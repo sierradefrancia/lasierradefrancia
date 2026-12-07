@@ -602,3 +602,15 @@
   type: Place
   name: "Aldehuela de Yeltes"
   url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/"
+
+- id: aldehuela-laguna-del-cristo
+  type: Place
+  name: "Laguna del Cristo"
+  url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/laguna-del-cristo/"
+  parent_url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/"
+
+- id: aldehuela-charca-de-la-cervera
+  type: Place
+  name: "Charca de la Cervera"
+  url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/charca-de-la-cervera/"
+  parent_url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/"
