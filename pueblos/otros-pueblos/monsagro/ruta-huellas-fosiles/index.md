@@ -1,0 +1,23 @@
+---
+layout: default
+title: "Ruta de las Huellas Fósiles de Monsagro"
+parent: Monsagro
+grand_parent: Otros pueblos
+description: "Recorrido urbano interpretativo por las piedras fósiles de Monsagro."
+permalink: /pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/
+last_modified_at: 2026-12-07
+---
+
+# Ruta de las Huellas Fósiles de Monsagro
+
+La ruta inaugurada en 2015 permite descubrir rastros de organismos marinos en las cuarcitas reutilizadas en edificios. No todos los relieves son fósiles: las ondulaciones sedimentarias también registran procesos físicos.
+
+## Interpretar las calles
+El folleto de la ruta distingue cinco paneles temáticos y uno informativo: introducción, rastros de trilobites, rastros atribuidos a gusanos, modelado natural y mirador del Agadón. Las señales conducen por el casco urbano y señalan también puntos de interés fuera del recorrido. El folleto sitúa paneles cerca de la parroquia de San Julián, calle Francia y calle del Chorro. No se ha comprobado sobre el terreno la señalización actual.
+
+## Qué observar
+Cruziana y Rusophycus son rastros de actividad, no cuerpos de trilobites. Skolithos y Daedalus son estructuras excavadas en sedimentos. La atribución del organismo productor requiere cautela. Las piedras reutilizadas no conservan necesariamente su contexto estratigráfico.
+
+Consultar el [folleto con mapa](https://www.lacruziana.es/wp-content/uploads/Ruta_de_los_f%C3%B3siles_Monsagro.pdf) y la [ruta municipal](https://monsagro.es/ruta-de-los-fosiles/). Respetar fachadas privadas y no extraer ejemplares. Complementar con el [repertorio científico](/pueblos/otros-pueblos/monsagro/investigacion-paleontologica/) y el [museo](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/).
+
+[Volver a Monsagro](/pueblos/otros-pueblos/monsagro/)

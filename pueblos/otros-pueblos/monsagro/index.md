@@ -4,7 +4,7 @@ title: Monsagro
 has_children: true
 parent: Otros pueblos
 grand_parent: Pueblos
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 permalink: /pueblos/otros-pueblos/monsagro/
 description: "Monsagro, patrimonio paleontológico, arquitectura popular y Museo de los Mares Antiguos."
 ---
@@ -59,3 +59,11 @@ El [expediente sobre canchales, manantiales y suelos](/lugares/pena-de-francia/g
 [El Paso de los Lobos: caminos históricos, altimetría y patrimonio geológico](/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/).
 
 [Agua, fuentes y cabeceras fluviales](/lugares/pena-de-francia/geografia-territorio/agua-y-fuentes/).
+
+## Descubrir Monsagro
+
+- [Ruta de las Huellas Fósiles de Monsagro](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/)
+- [Museo de los Mares Antiguos de Monsagro](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/)
+- [Las Eras de Monsagro](/pueblos/otros-pueblos/monsagro/eras/)
+
+Las eras fueron declaradas Bien de Interés Cultural en diciembre de 2025. La historia local, el museo etnográfico, el jardín botánico, el puente de la Yunta y el Charco de los Mozos quedan como líneas de desarrollo.
