@@ -26,3 +26,6 @@ La proximidad a La Alberca y a la Peña facilita conocer distintos paisajes y lo
 ## Fuentes y continuidad
 
 Introducción basada en el conocimiento territorial del proyecto y su directorio. Pendientes nomenclátor oficial, cartografía histórica, documentación municipal y memoria oral. No se atribuye al núcleo categoría municipal independiente.
+
+
+Consulta el [inventario documental de árboles singulares y veteranos](/flora-fauna/arboles-singulares/), con referencias históricas y comprobaciones pendientes.

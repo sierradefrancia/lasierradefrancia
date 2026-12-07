@@ -28,3 +28,6 @@ El recorrido por el núcleo y su entorno debe respetar las propiedades y los uso
 ## Fuentes y continuidad
 
 Ficha introductoria de orientación territorial, sin consulta nueva de fuentes externas. El [directorio del Atlas](/pueblos/otros-pueblos/) y los expedientes enlazados sirven como punto de partida; quedan pendientes documentación municipal, cartografía y bibliografía específica.
+
+
+Consulta el [inventario documental de árboles singulares y veteranos](/flora-fauna/arboles-singulares/), con referencias históricas y comprobaciones pendientes.

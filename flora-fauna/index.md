@@ -826,3 +826,6 @@ La [monografía comarcal de la cabra montés](/flora-fauna/cabra-montes/) reúne
 ## Avifauna y escalas de conservación
 
 La [síntesis comarcal de avifauna](/flora-fauna/avifauna/) distingue observaciones, reproducción y tendencias poblacionales, relacionando la historia de protección con los expedientes territoriales sin extrapolar cifras autonómicas al valle o a la cumbre.
+
+
+Consulta el [inventario documental de árboles singulares y veteranos](/flora-fauna/arboles-singulares/), con referencias históricas y comprobaciones pendientes.
