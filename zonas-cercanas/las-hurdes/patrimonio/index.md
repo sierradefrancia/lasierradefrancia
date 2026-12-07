@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Patrimonio hurdano"
+parent: Las Hurdes
+grand_parent: Zonas cercanas
+nav_order: 4
+has_children: false
+permalink: /zonas-cercanas/las-hurdes/patrimonio/
+description: "Patrimonio hurdano: una aproximación desde la Sierra de Francia."
+last_modified_at: 2026-12-07
+---
+
+# Patrimonio hurdano
+
+La arquitectura tradicional de piedra y pizarra es uno de los rasgos más reconocibles del paisaje construido hurdano.
+
+Los grabados rupestres, caminos, construcciones rurales y testimonios de aprovechamientos tradicionales amplían la lectura patrimonial. No debe atribuirse una cronología uniforme a todos ellos.
+
+## Perspectiva desde la Sierra de Francia
+
+Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencias de materiales, técnicas y adaptación al entorno.
+
+## Continuar explorando
+
+- [Las Hurdes](/zonas-cercanas/las-hurdes/)
+- [Contexto territorial del atlas](/patrimonio/)
+- [Turismo en la Sierra de Francia](/turismo/)
+
+## Información complementaria
+
+[Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
