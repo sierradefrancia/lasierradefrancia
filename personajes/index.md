@@ -499,3 +499,18 @@ La formación familiar de Eusebio, Pilar, Laura y Arturo constituye una línea d
 ## La Alberca: recuperación transversal abierta
 
 Además de las fichas individuales, se recuperan líneas documentales de Gabrielle Berrogain (edición de ordenanzas, 1930), Manuel María de los Hoyos (historiografía), Paula Liébana Alonso (bóvedas, 2023), José Javier López (proyecto de teatro, 1997), Isidro Barcala (memoria local), Juan Manuel de los Hoyos (patronazgo), Agustín de Puerto (litigio concejil), Lorenzo González Iglesias (arquitectura doméstica), Mercedes Cano Herrera y la línea de investigación de Cano y Sanz. Véanse [Historia](/pueblos/conjuntos-historicos/la-alberca/historia/), [Artículos](/pueblos/conjuntos-historicos/la-alberca/articulos/) y [Casa Ducal](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/casa-ducal/). Identidades y referencias pendientes de reconciliación; no constituyen nuevas fichas ni una lista cerrada.
+
+
+## La Sierra viva: personas y aportaciones contemporáneas
+
+La contribución al territorio no exige haber fallecido ni haber nacido en la comarca. Este directorio incluye aportaciones públicas documentadas a la cultura, la investigación, los oficios, la economía, la conservación y la vida comunitaria. No es un ranking ni un censo de habitantes. Se evita publicar información privada y se distingue la aportación individual de la colectiva.
+
+- [Sátur Juanela](/personajes/satur-juanela/) y Mari: copromotores de la [casa museo familiar](/pueblos/conjuntos-historicos/la-alberca/patrimonio/arquitectura-tradicional/casa-satur-juanela/). La aportación propia de Mari requiere documentación adicional; no se presupone su nombre completo.
+- [Florencio Maíllo](/personajes/florencio-maillo/): arte y memoria visual.
+- [José Luis Puerto](/personajes/jose-luis-puerto/): literatura y patrimonio etnográfico.
+- [Gabriel Calvo](/personajes/gabriel-calvo/): recopilación y divulgación musical.
+- José Javier López: proyecto de rehabilitación del [teatro de La Alberca](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/casa-ducal/), junio de 1997; [ficha profesional](https://arquitectossalamanca.es/portfolios/rehabilitacion-teatro-municipal-de-la-alberca/).
+- Paula Liébana Alonso: investigación de bóvedas parroquiales, 2023, [UPM](https://oa.upm.es/75372/).
+- Rubén Fuentes Hernández: investigación sobre vivienda tradicional serrana, 2024, [USAL](https://gredos.usal.es/handle/10366/159313).
+
+Selección inicial abierta, basada en expedientes existentes. No se afirma actividad profesional actual sin comprobación. Ampliar transversalmente a todos los pueblos, entidades culturales, iniciativas económicas y ambientales, evitando cuotas y duplicidades.
