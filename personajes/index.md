@@ -74,6 +74,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [María Sanz García](/personajes/maria-sanz-garcia/) | Etnografía del ciclo vital |
 | [Rosa Gómez](/personajes/rosa-gomez/) | Antropología visual |
 | [Otto Wunderlich](/personajes/otto-wunderlich/) | Fotografía histórica |
+| [León Felipe](/personajes/leon-felipe/) | Literatura y memoria de Sequeros |
+| [Diego López de Estúñiga](/personajes/diego-lopez-de-estuniga/) | Formación del condado de Miranda |
+| [Javier Herrera-Vicente](/personajes/javier-herrera-vicente/) | Investigación de patrimonio medieval |
 
 ## Cómo interpretar el inventario
 
@@ -531,3 +534,11 @@ Registro inicial de atribuciones del [folleto provincial](https://turismo.lasali
 | Manuel Pérez de Arrilucea | Puertas Abiertas en el campo |
 
 No se atribuyen todas las obras a un único municipio. El inventario debe relacionarse con [Rutas](/rutas/) y ampliarse a los demás caminos artísticos. Las cinco entradas son pistas de trabajo, no fichas individuales verificadas.
+
+
+### Patrimonio humano colectivo: líneas abiertas
+
+- Villanueva del Conde: [cooperativa vitivinícola](/pueblos/conjuntos-historicos/villanueva-del-conde/sociedad-economia/cooperativa/), obras iniciadas según fuente municipal el 18 de junio de 1964. Socios fundadores pendientes de identificación mediante actas y registro; discrepancia San Sebastián/San Esteban.
+- Sequeros: Sociedad Literaria del Liceo, promotores y participantes pendientes de identificación mediante estatutos y programas.
+- San Martín: comunidad franciscana, enseñanza de gramática y noviciado; Sancho, Juan de Castilla y patrocinio regio requieren reconciliación documental.
+- Miranda: Aldonza de Avellaneda y Arellano, Pedro de Zúñiga y María Concepción Quintanilla Raso, líneas vinculadas al expediente condal.
