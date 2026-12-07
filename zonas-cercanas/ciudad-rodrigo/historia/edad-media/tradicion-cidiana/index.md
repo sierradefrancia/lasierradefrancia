@@ -1,7 +1,8 @@
 ---
 layout: default
 title: "El Cid y la tradición mirobrigense"
-parent: "Edad Media"
+parent: "Ciudad medieval"
+grand_parent: "Historia de Ciudad Rodrigo"
 description: "El Cid y la tradición mirobrigense: genealogía, identidad del fundador y relatos de bastardía pendientes de acreditación documental."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/edad-media/tradicion-cidiana/
 last_modified_at: 2026-12-07

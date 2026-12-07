@@ -4,6 +4,7 @@ title: Patrimonio
 parent: La Alberca
 grand_parent: Conjuntos históricos
 nav_order: 3
+has_children: true
 last_modified_at: 2026-11-24
 description: "Patrimonio material de La Alberca, Salamanca: arquitectura tradicional, iglesia, ermitas, Plaza Mayor, fuentes, inscripciones y elementos históricos."
 permalink: /pueblos/conjuntos-historicos/la-alberca/patrimonio/
