@@ -4,6 +4,7 @@ title: "Industria textil y paisaje fabril"
 parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 4
+description: "Industria textil de Béjar: formación del paisaje lanero, manufacturas, auge industrial y memoria del río Cuerpo de Hombre."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/industria-textil/
 last_modified_at: 2026-12-07
 ---

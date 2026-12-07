@@ -5,6 +5,7 @@ parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 2
 has_children: true
+description: "Candelario: arquitectura de montaña, batipuertas, regaderas, tradición chacinera y patrimonio histórico."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/
 last_modified_at: 2026-12-07
 ---

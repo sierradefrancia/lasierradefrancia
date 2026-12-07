@@ -4,6 +4,7 @@ title: "Hombres de Musgo y tradiciones"
 parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 5
+description: "Hombres de Musgo de Béjar: leyenda popular, celebración del Corpus y tradición de la romería del Castañar."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/tradiciones/
 last_modified_at: 2026-12-07
 ---

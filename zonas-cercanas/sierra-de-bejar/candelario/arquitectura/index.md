@@ -4,6 +4,7 @@ title: "Arquitectura popular y batipuertas"
 parent: "Candelario"
 grand_parent: Sierra de Béjar
 nav_order: 1
+description: "Arquitectura popular de Candelario: vivienda chacinera, interpretaciones de las batipuertas y regaderas de sus calles."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/arquitectura/
 last_modified_at: 2026-12-07
 ---

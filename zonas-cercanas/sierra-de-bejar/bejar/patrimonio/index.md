@@ -4,6 +4,7 @@ title: "Patrimonio monumental"
 parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 2
+description: "Patrimonio monumental de Béjar: palacio ducal, murallas, iglesias, memoria judía y plaza de toros del Castañar."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/patrimonio/
 last_modified_at: 2026-12-07
 ---

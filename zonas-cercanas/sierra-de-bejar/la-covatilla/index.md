@@ -5,6 +5,7 @@ parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 3
 has_children: true
+description: "La Covatilla en la Sierra de Béjar: estación de montaña, paisaje, actividades estacionales y condiciones de acceso."
 permalink: /zonas-cercanas/sierra-de-bejar/la-covatilla/
 last_modified_at: 2026-12-07
 ---

@@ -4,6 +4,7 @@ title: "El Bosque de Béjar"
 parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 3
+description: "El Bosque de Béjar: jardín histórico renacentista, patrimonio de los Zúñiga y conjunto de agua, vegetación y arquitectura."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/el-bosque/
 last_modified_at: 2026-12-07
 ---

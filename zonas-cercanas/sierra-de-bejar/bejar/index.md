@@ -5,6 +5,7 @@ parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 1
 has_children: true
+description: "Béjar histórico: patrimonio medieval, ducal e industrial, El Bosque, tradiciones y propuestas de visita desde la Sierra de Francia."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/
 last_modified_at: 2026-12-07
 ---

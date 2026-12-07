@@ -4,6 +4,7 @@ title: "Sierra de Béjar y Sierra de Francia"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 4
+description: "Sierra de Béjar y Sierra de Francia: patrimonio comparado, excursiones complementarias y preguntas históricas y económicas abiertas."
 permalink: /zonas-cercanas/sierra-de-bejar/relacion-con-la-sierra/
 last_modified_at: 2026-12-07
 ---

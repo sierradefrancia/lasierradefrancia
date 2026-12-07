@@ -4,6 +4,7 @@ title: "Patrimonio y tradiciones"
 parent: "Candelario"
 grand_parent: Sierra de Béjar
 nav_order: 3
+description: "Patrimonio de Candelario: conjunto histórico, iglesia de la Asunción, ermita del Cristo del Refugio y boda tradicional."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/
 last_modified_at: 2026-12-07
 ---

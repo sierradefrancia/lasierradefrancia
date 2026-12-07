@@ -4,6 +4,7 @@ title: "Historia medieval y ducal"
 parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 1
+description: "Historia medieval y ducal de Béjar: delimitación territorial, señorío de los Zúñiga y cuestiones jurisdiccionales pendientes."
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/historia/
 last_modified_at: 2026-12-07
 ---

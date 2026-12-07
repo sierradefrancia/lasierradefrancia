@@ -4,6 +4,7 @@ title: "Alta montaña y senderismo"
 parent: "La Covatilla"
 grand_parent: Sierra de Béjar
 nav_order: 2
+description: "Senderismo de alta montaña desde La Covatilla hacia el Calvitero: itinerario de referencia y precauciones según las condiciones."
 permalink: /zonas-cercanas/sierra-de-bejar/la-covatilla/alta-montana/
 last_modified_at: 2026-12-07
 ---

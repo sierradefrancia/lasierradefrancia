@@ -4,6 +4,7 @@ title: "Estación de esquí"
 parent: "La Covatilla"
 grand_parent: Sierra de Béjar
 nav_order: 1
+description: "Estación de esquí de La Covatilla: historia, cotas, diferencias entre cifras publicadas y consulta de condiciones actuales."
 permalink: /zonas-cercanas/sierra-de-bejar/la-covatilla/estacion/
 last_modified_at: 2026-12-07
 ---

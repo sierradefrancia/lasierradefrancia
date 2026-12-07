@@ -4,6 +4,7 @@ title: "Tradición chacinera"
 parent: "Candelario"
 grand_parent: Sierra de Béjar
 nav_order: 2
+description: "Tradición chacinera de Candelario: vivienda productiva, curación de embutidos, museo y relatos populares."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/chacineria/
 last_modified_at: 2026-12-07
 ---
