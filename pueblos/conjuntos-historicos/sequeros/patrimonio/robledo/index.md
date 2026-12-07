@@ -4,7 +4,7 @@ title: "Santuario del Robledo"
 parent: "Patrimonio de Sequeros"
 grand_parent: Sequeros
 nav_order: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 permalink: /pueblos/conjuntos-historicos/sequeros/patrimonio/robledo/
 description: "Historia, arquitectura, protección y documentación del santuario del Robledo de Sequeros."
 ---
@@ -53,3 +53,7 @@ La tradición de la [Moza Santa](../../cultura-tradiciones/moza-santa/) y las re
 - [Información municipal](https://sequeros.es/iglesiadelrobledo.asp)
 
 [Registro de fuentes de Sequeros](../../fuentes/)
+
+## Investigación funeraria relacionada
+
+La [monografía de Simón Vela sobre reliquias y memoria funeraria](/personajes/simon-vela/reliquias/) distingue la custodia de la imagen de la Peña de los posibles traslados de restos humanos. La cronología municipal de 1835–1869 no acredita por sí misma el recorrido de las reliquias. El fondo AHN CLERO-SECULAR_REGULAR,6060 es una vía de investigación común, pendiente de examen de sus unidades.
