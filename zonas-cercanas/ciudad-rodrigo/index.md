@@ -35,3 +35,17 @@ Escoger la ciudad o un itinerario fronterizo reducido. La duración depende del 
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Explorar Ciudad Rodrigo
+
+- [Geografía y territorio](/zonas-cercanas/ciudad-rodrigo/geografia/)
+- [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+- [Casco histórico](/zonas-cercanas/ciudad-rodrigo/casco-historico/)
+- [Patrimonio religioso](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/)
+- [Patrimonio militar](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/)
+- [Patrimonio civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/)
+- [Arqueología](/zonas-cercanas/ciudad-rodrigo/arqueologia/)
+- [Cultura y tradiciones](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/)
+- [Entorno fronterizo](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/)
+- [Turismo y recorridos](/zonas-cercanas/ciudad-rodrigo/turismo/)
+- [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)

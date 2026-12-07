@@ -1,0 +1,21 @@
+---
+layout: default
+title: "Turismo y recorridos"
+parent: Ciudad Rodrigo y su entorno
+grand_parent: Zonas cercanas
+nav_order: 11
+has_children: false
+permalink: /zonas-cercanas/ciudad-rodrigo/turismo/
+last_modified_at: 2026-12-07
+---
+
+# Turismo y recorridos
+
+Una primera visita puede centrarse en el recinto histórico y sus monumentos principales. Los itinerarios detallados se elaborarán tras contrastar el inventario, accesos y horarios. El entorno fronterizo admite excursiones diferenciadas.
+
+## Continuar explorando
+
+- [Ciudad Rodrigo y su entorno](/zonas-cercanas/ciudad-rodrigo/)
+- [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
