@@ -19,11 +19,14 @@ sitemap_urls = set()
 image_references = {}
 noindex_urls = set()
 rendered_entities = {}
+html_anchors = {}
+fragment_links = set()
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.canonicals = []
         self.links = []
+        self.anchors = set()
         self.scripts = []
         self.capture = False
         self.buf = ""
@@ -37,6 +40,10 @@ class Page(HTMLParser):
         self.viewport = False
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if a.get('id'):
+            self.anchors.add(a['id'])
+        if tag == 'a' and a.get('name'):
+            self.anchors.add(a['name'])
         if tag == "img":
             self.images.append(a)
         if tag == "h1":
@@ -86,6 +93,7 @@ for f in pages:
     url = origin + "/" + (rel[:-10] if rel.endswith("index.html") else rel)
     p = Page()
     p.feed(f.read_text(encoding="utf-8"))
+    html_anchors[rel] = p.anchors
     if rel != "404.html" and len(p.canonicals) != 1:
         issues.append(f"{rel}: canonical count {len(p.canonicals)}")
     inventory.append({"url": url, "title": p.title.strip(), "description": p.description, "canonical": p.canonicals, "robots": p.robots, "lang": p.lang})
@@ -147,8 +155,20 @@ for f in pages:
             normalized = origin + path
             if normalized != url:
                 incoming.setdefault(normalized, set()).add(url)
+        if target.netloc == urlsplit(origin).netloc and target.scheme in ("http", "https") and target.fragment and not target.fragment.startswith(":~:"):
+            dest = root / unquote(target.path).lstrip("/")
+            if dest.is_dir():
+                dest = dest / "index.html"
+            if dest.is_file() and dest.suffix.lower() == ".html":
+                fragment_links.add((rel, dest.relative_to(root).as_posix(), unquote(target.fragment.split(":~:", 1)[0])))
         if not exists(urljoin(url, href)):
             issues.append(f"{rel}: missing internal link {href}")
+missing_fragments = []
+for source, dest, fragment in sorted(fragment_links):
+    if fragment and fragment not in html_anchors.get(dest, set()):
+        missing_fragments.append({"source": source, "target": dest, "fragment": fragment})
+        issues.append(f"{source}: missing HTML fragment {dest}#{fragment}")
+print(f"FRAGMENT checks: {len(fragment_links)}; missing: {len(missing_fragments)}")
 for label, registry in (("title", titles), ("description", descriptions), ("canonical", canonicals)):
     for value, paths in registry.items():
         if len(paths) > 1:
@@ -255,5 +275,5 @@ print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
     print(issue)
-Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
+Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "fragment_checks": {"checked": len(fragment_links), "missing": missing_fragments}, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
 sys.exit(bool(issues))
