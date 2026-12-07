@@ -63,3 +63,7 @@ La recuperación documental anterior a la exposición, con colaboradores identif
 ## Inventario Anderson
 
 La [monografía de Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/) individualiza cinco fotografías atribuidas a 1925 a partir de los pies de la revista de 2015. Los originales, fechas exactas y derechos permanecen pendientes.
+
+## Perspectiva comarcal
+
+El [expediente de fotografía histórica](/personajes/fotografia-historica/) reúne referencias individualizadas y recupera las líneas de fotógrafos ambulantes y archivos familiares descritas por Maíllo en 2009.

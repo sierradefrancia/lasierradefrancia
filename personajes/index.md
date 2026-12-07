@@ -14,6 +14,10 @@ La historia de un territorio también puede conocerse a través de las personas 
 
 Esta sección reúne investigaciones sobre personas cuya trayectoria ayuda a comprender la Sierra de Francia y su entorno cercano. No pretende establecer una lista de celebridades ni limitarse a quienes nacieron en la comarca. El criterio de inclusión es la relevancia de su relación con el territorio y del conocimiento que podemos obtener al estudiarla.
 
+## Memoria visual
+
+[Fotografía histórica de la Sierra](/personajes/fotografia-historica/): autores, referencias de imágenes, archivos y fotografía cotidiana.
+
 ## Directorio de fichas individuales
 
 - [Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/): fotografía etnográfica y patrimonio visual.
