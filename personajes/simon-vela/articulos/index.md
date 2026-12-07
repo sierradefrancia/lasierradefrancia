@@ -16,8 +16,8 @@ La historia de Simón puede leerse desde dos perspectivas complementarias: la b�
 
 Del origen francés transmitido por la tradición al poder de julio de 1434, la reorganización del santuario y la memoria escrita y oral. Una lectura que distingue al personaje histórico de las sucesivas formas de recordarlo.
 
-## La montaña que lo esperaba
+## [La montaña que lo esperaba](/personajes/simon-vela/articulos/la-montana-que-lo-esperaba/)
 
-Segundo artículo en revisión editorial. Estudiará el territorio y el significado del santuario sin repetir la biografía.
+Relato histórico-literario centrado en el paisaje, la transformación del santuario, la memoria de los pueblos y la difusión de la advocación.
 
 [Repertorio documental](/personajes/simon-vela/fuentes/) · [Volver a Simón Vela](/personajes/simon-vela/).
