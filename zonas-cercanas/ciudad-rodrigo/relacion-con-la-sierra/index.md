@@ -20,3 +20,6 @@ La Peña de Francia articula vínculos devocionales, patrimoniales e institucion
 [Peña de Francia](/lugares/pena-de-francia/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)
 
 - [El Zarzoso y Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/el-zarzoso/)
+
+- [Caminos, peregrinaciones y territorio](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/caminos/)
+- [Mercados y relaciones económicas](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/mercados/)
