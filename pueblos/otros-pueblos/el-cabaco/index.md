@@ -3,6 +3,7 @@ layout: default
 title: "El Cabaco"
 parent: Otros pueblos
 grand_parent: Pueblos
+has_children: true
 description: "El Cabaco: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
 permalink: /pueblos/otros-pueblos/el-cabaco/
 last_modified_at: 2026-12-07
@@ -28,3 +29,9 @@ El recorrido por el núcleo y su entorno debe respetar las propiedades y los uso
 ## Fuentes y continuidad
 
 Ficha introductoria de orientación territorial, sin consulta nueva de fuentes externas. El [directorio del Atlas](/pueblos/otros-pueblos/) y los expedientes enlazados sirven como punto de partida; quedan pendientes documentación municipal, cartografía y bibliografía específica.
+
+## Núcleos y enclaves
+
+- [El Zarzoso](/pueblos/otros-pueblos/el-cabaco/el-zarzoso/).
+- [Peña de Francia](/lugares/pena-de-francia/), expediente existente.
+- Zarzosillo: mencionado por el Ayuntamiento, no figura separadamente en la ficha provincial consultada; categoría pendiente.

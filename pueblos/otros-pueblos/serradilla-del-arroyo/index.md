@@ -3,6 +3,7 @@ layout: default
 title: Serradilla del Arroyo
 parent: Otros pueblos
 grand_parent: Pueblos
+has_children: true
 description: "Serradilla del Arroyo, municipio del Parque Natural Las Batuecas-Sierra de Francia y del sector occidental serrano."
 permalink: /pueblos/otros-pueblos/serradilla-del-arroyo/
 last_modified_at: 2026-12-07
@@ -27,3 +28,7 @@ La relación con Monsagro y El Maíllo permite estudiar el paisaje forestal y la
 - [Ley 8/2000](https://www.boe.es/eli/es-cl/l/2000/07/11/8), artículo 3.
 - [Ley 16/2008](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-815).
 - [Portal de turismo sostenible](https://turismosierradefrancia.es/).
+
+## Núcleos y enclaves
+
+- [Guadapero](/pueblos/otros-pueblos/serradilla-del-arroyo/guadapero/).
