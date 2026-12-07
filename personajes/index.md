@@ -58,6 +58,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Constantino Martínez Uriarte](/personajes/constantino-martinez-uriarte/) | Recuperación patrimonial e infraestructuras |
 | [Ricardo López Molero](/personajes/ricardo-lopez-molero/) | Ingeniería y comunicaciones comarcales |
 | [Segismundo Cascón](/personajes/segismundo-cascon/) | Telecomunicaciones e iniciativa dominicana |
+| [Adela Núñez Maíllo](/personajes/adela-nunez-maillo/) | Narración oral y memoria |
+| [Alfonsa Herrero Maíllo](/personajes/alfonsa-herrero-maillo/) | Conservación de indumentaria |
+| [Ángeles de Nacimiento Lorenzo](/personajes/angeles-de-nacimiento-lorenzo/) | Conservación de memoria fotográfica |
 
 ## Cómo interpretar el inventario
 
@@ -204,7 +207,7 @@ En cada bloque de investigación se incorporarán los nuevos nombres relevantes,
 | ID | Persona | Relación |
 |---|---|---|
 | PER-MOG-011 | Florindo Sánchez Iglesias | Documentación de fotografías, agradecimiento de Maíllo (2010) |
-| PER-MOG-012 | Ángeles de Nacimiento Lorenzo | Documentación y rescate atribuido de negativos |
+| PER-MOG-012 | [Ángeles de Nacimiento Lorenzo](/personajes/angeles-de-nacimiento-lorenzo/) | Documentación y rescate atribuido de negativos |
 | PER-MOG-013 | Isidoro Herrero | Alcalde que habría encargado las fotos, revista 2018 |
 | PER-MOG-014 | Fernando Castro Ramírez | Autor de estudio sobre retratos en revista 2018 |
 | PER-MOG-015 | Kurt Hielscher | Fotografías atribuidas a 1922, revista 2015 |
@@ -274,7 +277,7 @@ Altas provisionales, pendientes de deduplicación. Fuentes: [orfebrería](/puebl
 
 | ID | Persona | Relación |
 |---|---|---|
-| PER-MOG-036 | Adela Núñez Maíllo | Informante nacida en 1902; entrevista 1989 |
+| PER-MOG-036 | [Adela Núñez Maíllo](/personajes/adela-nunez-maillo/) | Informante nacida en 1902; entrevista 1989 |
 | PER-MOG-037 | Sagrario Sánchez | Informante de recopilación de 1984 |
 | PER-MOG-038 | Gabriel Salvo / Gabriel Calvo | Recopilación oral; variantes e identidad pendientes de cotejo |
 | PER-MOG-039 | José María Ruiz Asencio | Investigación de pizarras |
@@ -286,7 +289,7 @@ Altas provisionales. [Tradición oral](/pueblos/conjuntos-historicos/mogarraz/ar
 
 | ID | Persona | Relación |
 |---|---|---|
-| PER-MOG-040 | Alfonsa Herrero Maíllo | Restauración de indumentaria |
+| PER-MOG-040 | [Alfonsa Herrero Maíllo](/personajes/alfonsa-herrero-maillo/) | Restauración de indumentaria |
 | PER-MOG-041 | Francisca Becerro | Colaboración desde La Alberca |
 | PER-MOG-042 | Conchita Criado Criado | Camisa galana |
 | PER-MOG-043 | Juanita Criado Puerto | Reproducción de mantita |
