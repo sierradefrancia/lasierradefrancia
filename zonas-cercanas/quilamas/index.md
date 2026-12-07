@@ -3,7 +3,7 @@ layout: default
 title: "Sierra de las Quilamas"
 parent: Zonas cercanas
 nav_order: 4
-has_children: false
+has_children: true
 description: "Sierra de las Quilamas: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/quilamas/
 last_modified_at: 2026-12-07
@@ -35,3 +35,12 @@ Elegir un pueblo y un paseo autorizado. La duración depende del punto de partid
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Expedientes
+
+- [Geografía y naturaleza](/zonas-cercanas/quilamas/geografia/)
+- [Pueblos y territorio](/zonas-cercanas/quilamas/pueblos/)
+- [Historia y patrimonio](/zonas-cercanas/quilamas/historia/)
+- [La reina Quilama y don Rodrigo](/zonas-cercanas/quilamas/reina-quilama/)
+- [Apicultura y economía rural](/zonas-cercanas/quilamas/apicultura/)
+- [Relación con la Sierra de Francia](/zonas-cercanas/quilamas/relacion-con-la-sierra/)
