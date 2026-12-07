@@ -4,7 +4,7 @@ title: "Patrimonio religioso"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 5
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/
 last_modified_at: 2026-12-07
 ---
@@ -36,3 +36,7 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 - 37. Convento de las Carmelitas — CR-PAT-037
 
 [Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
+
+## Conjunto monumental
+
+- [Catedral de Santa María](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/)

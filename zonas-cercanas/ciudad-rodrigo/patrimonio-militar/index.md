@@ -4,7 +4,7 @@ title: "Patrimonio militar"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 6
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/
 last_modified_at: 2026-12-07
 ---
@@ -26,3 +26,7 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 - 27. Cuartel de Artillería — CR-PAT-027
 
 [Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
+
+## Conjunto monumental
+
+- [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/)
