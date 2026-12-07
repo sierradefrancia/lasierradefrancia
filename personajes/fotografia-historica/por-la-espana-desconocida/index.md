@@ -41,3 +41,22 @@ Una investigación posterior reproduce un pasaje de la página 27 sobre una vivi
 Recuperar índice y paginación, reconstruir itinerario, inventariar fotografías por página y pie, identificar colaboradores locales, comprobar dedicatoria, conciliar fechas y crédito nominal, estudiar derechos antes de reproducir imágenes. No se ha leído íntegramente el libro ni examinado sus originales fotográficos.
 
 [Fotografía histórica](/personajes/fotografia-historica/) · [La Alberca](/pueblos/conjuntos-historicos/la-alberca/) · [Las Batuecas](/lugares/las-batuecas/) · [Peña de Francia](/lugares/pena-de-francia/) · [Las Hurdes](/zonas-cercanas/las-hurdes/).
+
+
+## PER-033 — Corpus fotográfico y antecedentes editoriales
+
+La investigación de María del Mar Alberruche Rico (FOT-BB-006, PDF p. 48) contabiliza 79 fotografías de Gombáu en la edición de 1911. Identifica también el reportaje «Las Jurdes y el Congreso Jurdanófilo», publicado el 30 de junio de 1908, pp. 9–15. Son dos publicaciones diferenciadas: queda pendiente comparar sus imágenes y determinar las fechas de toma. La cifra de 79 es un recuento bibliográfico secundario, no un inventario propio.
+
+La reproducción de la cubierta en el estudio de Manuel Valenzuela Rubio (FOT-BB-007, p. 60) confirma el crédito Venancio Gombau. La descripción de AHDOPE sigue empleando Vicente; no se modifica el catálogo ajeno. La cubierta contiene una escena rural con personas y animales de carga, cuya localización precisa no se ha comprobado.
+
+Dos descripciones comerciales independientes señalan 118 páginas; se trata de una extensión bibliográfica provisional hasta cotejar el ejemplar digital. Una fuente secundaria (FOT-BB-008, apartado 10.3) describe el primer capítulo como viaje desde Salamanca hasta La Alberca en vísperas del 15 de agosto, y el segundo como exposición de las fiestas locales. No se ha recuperado el índice completo ni la fecha anual del viaje.
+
+### Referencias adicionales y acceso, 7 diciembre 2026
+
+- FOT-BB-006. [Investigación UAM, PDF p. 48](https://repositorio.uam.es/server/api/core/bitstreams/f89d565f-bf5b-430b-b2d6-8ed8aa621b5f/content#page=48). Extracto consultado: recuento y antecedentes. [Reportaje de 1908, BNE](http://hemerotecadigital.bne.es/issue.vm?id=0001215991&search=&lang=es), localizado por referencia, no examinado.
+- FOT-BB-007. [Valenzuela Rubio, Boletín RSG, 2022, p. 60](https://www.boletinrsg.com/index.php/boletinrsg/article/download/166/174/#page=6). Extracto y descripción de cubierta.
+- FOT-BB-008. [Estudio sobre José Polo, apartado 10.3](https://persecucionreligiosa.es/wp-content/uploads/2025/11/tomo_I_josepolo.pdf#page=57). Extracto secundario sobre capítulos iniciales.
+- FOT-BB-009. [Ejemplar descrito en Uniliber](https://www.uniliber.com/ficha/por-la-espana-desconocida-notas-de-una-excursion-a-la-alberca-las-jurdes-batuecas-y-pena-de-francia_111173058/) y [catálogo anticuario 2005](https://www.studiolibrosantiguos.com/catalogos/LLIBRE_ANTICUARI_2005.pdf#page=30). Descripciones comerciales, 118 páginas.
+- FOT-BB-010. [Internet Archive, ejemplar porlaespaadesc00blan](https://archive.org/details/porlaespaadesc00blan). Localizado mediante FOT-BB-006, no examinado. El acceso directo al visor BDCYL falló en esta sesión.
+
+No se asignan 79 identificadores ficticios: cada fotografía deberá individualizarse mediante página, pie, soporte, lugar y atribución. Quedan pendientes lectura completa, comparación 1908/1911 y derechos.
