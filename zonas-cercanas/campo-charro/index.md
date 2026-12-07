@@ -51,3 +51,7 @@ El contraste entre robledales y castañares serranos y las dehesas de encina per
 [Ciudad Rodrigo: mercados](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/mercados/) · [Quilamas](/zonas-cercanas/quilamas/)
 
 Síntesis geográfica y propuesta editorial; pendientes fuentes específicas, tiempos y condiciones de visita.
+
+## Campo de Yeltes
+
+[Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/): patrimonio religioso, laguna del Cristo y charca de la Cervera, con vínculos hacia El Maíllo y la Peña de Francia.

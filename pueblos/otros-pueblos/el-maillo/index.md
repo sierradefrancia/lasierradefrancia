@@ -41,3 +41,7 @@ Combinar un paseo por el pueblo con un recorrido forestal adecuado a las condici
 Historia municipal y jurisdicción, inventario de patrimonio, tradiciones y memoria oral, origen y gestión del pinar. Los expedientes existentes permiten ampliar estos temas sin crear secciones vacías.
 
 [Directorio de pueblos](/pueblos/otros-pueblos/).
+
+## Hacia el Campo de Yeltes
+
+[Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/), municipio limítrofe, permite ampliar la perspectiva desde el paisaje forestal serrano hacia las dehesas y humedales del Campo Charro.

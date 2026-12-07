@@ -597,3 +597,8 @@
   name: "Guadapero"
   url: "/pueblos/otros-pueblos/serradilla-del-arroyo/guadapero/"
   parent_url: "/pueblos/otros-pueblos/serradilla-del-arroyo/"
+
+- id: aldehuela-de-yeltes
+  type: Place
+  name: "Aldehuela de Yeltes"
+  url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/"
