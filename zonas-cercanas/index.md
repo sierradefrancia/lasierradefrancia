@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 layout: default
 title: Zonas cercanas
 nav_order: 11
@@ -31,6 +31,25 @@ No pretendemos extender artificialmente los límites de la Sierra de Francia.
 **Queremos descubrir su entorno sin confundir territorios que poseen identidades propias.**
 
 ---
+
+## Explora los territorios cercanos
+
+Destinos para una primera visita desde la Sierra de Francia. En los más alejados conviene seleccionar un enclave y comprobar los desplazamientos.
+
+- [Las Hurdes](/zonas-cercanas/las-hurdes/)
+- [Ciudad Rodrigo y su entorno](/zonas-cercanas/ciudad-rodrigo/)
+- [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/)
+- [Sierra de las Quilamas](/zonas-cercanas/quilamas/)
+- [Sierra de Gata](/zonas-cercanas/sierra-de-gata/)
+- [Valle del Ambroz](/zonas-cercanas/valle-del-ambroz/)
+- [Tierras de Granadilla](/zonas-cercanas/granadilla/)
+- [Campo Charro](/zonas-cercanas/campo-charro/)
+- [Arribes del Duero](/zonas-cercanas/arribes-del-duero/)
+- [Salamanca](/zonas-cercanas/salamanca/)
+- [Alto Tormes](/zonas-cercanas/alto-tormes/)
+- [Valle del Jerte](/zonas-cercanas/valle-del-jerte/)
+- [Valle del Alagón](/zonas-cercanas/valle-del-alagon/)
+- [Plasencia y su entorno](/zonas-cercanas/plasencia/)
 
 ## Un territorio conectado con sus vecinos
 
