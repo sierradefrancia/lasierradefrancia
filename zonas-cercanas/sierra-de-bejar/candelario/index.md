@@ -4,7 +4,7 @@ title: "Candelario"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 2
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/
 last_modified_at: 2026-12-07
 ---
@@ -23,6 +23,12 @@ Arquitectura y vivienda; tradición chacinera; calles y agua; patrimonio religio
 
 ## Estado documental
 
-Introducción editorial provisional; contrastar cronologías, tradiciones y datos de visita con fuentes institucionales y estudios específicos antes de ampliar.
+Primera ampliación documental en los expedientes enlazados; investigación abierta.
 
 [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Zonas cercanas](/zonas-cercanas/)
+
+## Expedientes
+
+- [Arquitectura popular y batipuertas](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/)
+- [Tradición chacinera](/zonas-cercanas/sierra-de-bejar/candelario/chacineria/)
+- [Patrimonio y tradiciones](/zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/)

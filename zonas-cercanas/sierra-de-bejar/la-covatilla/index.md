@@ -4,7 +4,7 @@ title: "La Covatilla"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 3
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/la-covatilla/
 last_modified_at: 2026-12-07
 ---
@@ -23,6 +23,11 @@ Geografía de alta montaña; estación de esquí; paisaje y ecosistemas; accesos
 
 ## Estado documental
 
-Introducción editorial provisional; contrastar cronologías, tradiciones y datos de visita con fuentes institucionales y estudios específicos antes de ampliar.
+Primera ampliación documental en los expedientes enlazados; investigación abierta.
 
 [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Zonas cercanas](/zonas-cercanas/)
+
+## Expedientes
+
+- [Estación de esquí](/zonas-cercanas/sierra-de-bejar/la-covatilla/estacion/)
+- [Alta montaña y senderismo](/zonas-cercanas/sierra-de-bejar/la-covatilla/alta-montana/)
