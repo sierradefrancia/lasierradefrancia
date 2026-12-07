@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 3
 has_children: true
+description: "Historia de Ciudad Rodrigo: etapas del poblamiento, formación medieval, frontera portuguesa, conflictos y líneas de investigación social."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/
 last_modified_at: 2026-12-07
 ---

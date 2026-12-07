@@ -4,6 +4,7 @@ title: "Antigüedad y poblamiento"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
+description: "Introducción al poblamiento antiguo de Ciudad Rodrigo: verraco, Tres Columnas y preguntas abiertas sobre su procedencia y cronología."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/antiguedad/
 last_modified_at: 2026-12-07
 ---

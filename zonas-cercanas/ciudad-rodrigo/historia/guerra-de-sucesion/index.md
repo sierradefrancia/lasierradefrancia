@@ -4,6 +4,7 @@ title: "Guerra de Sucesión española"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 5
+description: "Ciudad Rodrigo durante la Guerra de Sucesión española: contexto estratégico fronterizo y cuestiones documentales pendientes."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/guerra-de-sucesion/
 last_modified_at: 2026-12-07
 ---

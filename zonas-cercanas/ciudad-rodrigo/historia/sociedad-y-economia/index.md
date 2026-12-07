@@ -4,6 +4,7 @@ title: "Sociedad, linajes y economía"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 8
+description: "Sociedad, linajes y economía de Ciudad Rodrigo: patrimonio nobiliario, mercados y líneas documentales vinculadas a la Sierra de Francia."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/sociedad-y-economia/
 last_modified_at: 2026-12-07
 ---

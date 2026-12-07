@@ -4,6 +4,7 @@ title: "Ciudad contemporánea"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 7
+description: "Líneas de investigación sobre Ciudad Rodrigo contemporánea: funciones militares, comunicaciones, economía y conservación patrimonial."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/edad-contemporanea/
 last_modified_at: 2026-12-07
 ---

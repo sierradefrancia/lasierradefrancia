@@ -4,6 +4,7 @@ title: "Guerra de la Independencia"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 6
+description: "Los asedios de Ciudad Rodrigo de 1810 y 1812: introducción a sus consecuencias urbanas y conexiones territoriales."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/guerra-de-la-independencia/
 last_modified_at: 2026-12-07
 ---

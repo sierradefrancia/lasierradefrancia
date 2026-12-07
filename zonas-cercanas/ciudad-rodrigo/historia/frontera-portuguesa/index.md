@@ -4,6 +4,7 @@ title: "La frontera portuguesa"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 4
+description: "La frontera portuguesa en la historia de Ciudad Rodrigo: defensa, comunicaciones, intercambios y líneas de investigación."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/frontera-portuguesa/
 last_modified_at: 2026-12-07
 ---

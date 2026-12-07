@@ -4,6 +4,7 @@ title: "Conflictos dinásticos y los Trastámara"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
+description: "Ciudad Rodrigo y los conflictos dinásticos del siglo XIV: Pedro I, Enrique II y cuestiones abiertas sobre el castillo."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/trastamara/
 last_modified_at: 2026-12-07
 ---

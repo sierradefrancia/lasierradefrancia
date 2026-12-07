@@ -4,6 +4,7 @@ title: "Ciudad medieval"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
+description: "Ciudad Rodrigo medieval: formación del concejo y la sede episcopal, repoblación, fueros y vínculos serranos por investigar."
 permalink: /zonas-cercanas/ciudad-rodrigo/historia/edad-media/
 last_modified_at: 2026-12-07
 ---
