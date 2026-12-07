@@ -459,3 +459,7 @@ La [ficha biográfica de Felisa Martín Bravo](/personajes/felisa-martin-bravo/)
 
 
 [Ignacio Hoyos Pérez, el tío Ignacio](/personajes/ignacio-hoyos-perez/): nombre completo localizado en dos publicaciones, pendiente cotejo registral; guía y colaborador local de Legendre.
+
+## Redes de investigación científica y artesanal
+
+Los expedientes de [Gómez-Moreno](/personajes/manuel-gomez-moreno/), [Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/), [Breuil](/personajes/henri-breuil/), [Benítez Mellado](/personajes/francisco-benitez-mellado/), [Bécares](/personajes/julian-becares/) y [Valadés Sierra](/personajes/juan-valades-sierra/) permiten recorrer el patrimonio monumental, el paisaje, la arqueología y la movilidad artesanal. No constituyen una escuela común ni implican colaboración entre todos ellos. Los colaboradores Antonio Viso, Francisco Jordá y Juan Cabré quedan registrados como relaciones documentales en el expediente de Bécares, pendientes de conciliación con el inventario general.
