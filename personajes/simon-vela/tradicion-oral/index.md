@@ -29,3 +29,18 @@ En p. 41 ambas recuerdan visitas de recopiladores y grabaciones de canciones rea
 [IMSLP](https://imslp.org/wiki/Cancionero_salmantino_(Ledesma%2C_D%C3%A1maso)) confirma edición Madrid, Imprenta Alemana, 1907, facsímil de 275 páginas procedente de BNE y sección de romances pp. 159–198. No se ha inspeccionado el romance 12 ni su música en este bloque. La [revista de Mogarraz de 2014](https://mogarraz.es/_mgz_pdf/mogarraz_2014.pdf) no fue accesible en la consulta del 7/12/2026; mantener como pista heredada la grabación de Sagrario Sánchez de 1985. No afirmar cotejo entre variantes hasta recuperar los textos y audios.
 
 Flecos: audio COSER, contexto de recitación, facsímil Ledesma, revista y grabación Mogarraz, fondos del religioso y comparación de variantes con fuentes escritas. No publicar letras completas ni grabaciones sin verificar derechos.
+
+## SV-F-0009 — Romance número 12: avance de lectura (7/12/2026)
+
+La transcripción digital accesible de *Folk-lore ó Cancionero salmantino* (Madrid, Imprenta Alemana, 1907), pp. 167–168, identifica el número 12 como Romance de la Virgen de Peña de Francia. El texto comienza atribuyendo procedencia francesa a Simón y sitúa en Salamanca la noticia de la Peña. Continúa con motivos devocionales: tez morena, corona, camino al santuario, frailes, Niño y despedida anual. La indicación final remite a la música del número 13 (A la Cruz bendita). Lectura provisional de texto digital con errores de reconocimiento y columnas entremezcladas; pendiente inspección visual de ambas páginas y partitura. No se conoce aún localidad ni informante de esta pieza. No confundir la ronda publicada por los dominicos, atribuida a adaptación PAX y música de Salvador Ruiz de Luna, con el romance de Ledesma.
+
+### Fuentes y acceso
+
+- [Transcripción digital, pp. 167–168](https://es.scribd.com/document/473356902/Cancionero-salmantino-Ledesma-pdf): extracto consultado, no facsímil cotejado.
+- [Catálogo Colectivo del Patrimonio Bibliográfico Madrileño](https://bibliotecavirtualmadrid.comunidad.madrid/bvmadrid_publicacion/es/consulta/registro.do?control=BDCM20211552334): 261 páginas impresas, recopilador Dámaso Ledesma (1868–1928), preámbulo Tomás Bretón, ejemplares M-1218, M-1945 y A-1439; copias digitales BNE y Biblioteca de Castilla y León.
+- [IMSLP](https://imslp.org/wiki/Cancionero_salmantino_%28Ledesma%2C_D%C3%A1maso%29): facsímil de 275 páginas digitales; sección romances pp. 159–198; instrumentos pp. 199–221, incluye boleras de Sequeros.
+- [Cantos del santuario](https://www2.dominicos.org/pdefrancia/pagines/Cantos.htm): repertorio distinto, fecha de composición pendiente.
+
+### Fleco transversal: patrimonio musical serrano
+
+Inventariar las piezas de Ledesma por localidad, género, informante, página literaria y musical. Priorizar boleras de Sequeros, menciones a Mogarraz, Tamames, gaita y tamboril; no atribuir automáticamente a la Sierra todo el repertorio provincial. Estudiar la segunda parte manuscrita y el Nuevo Cancionero Salmantino de Aníbal Sánchez Fraile (1943). Comparar variantes solo después de cotejar partituras y testimonios. No se ha escuchado audio ni transcrito música en este bloque.
