@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Venancio Gombáu"
+description: "Venancio Gombáu y la documentación fotográfica de la Sierra de Francia y Las Hurdes en Por la España desconocida (1911)."
 parent: Personajes históricos
 permalink: /personajes/venancio-gombau/
 last_modified_at: 2026-12-07

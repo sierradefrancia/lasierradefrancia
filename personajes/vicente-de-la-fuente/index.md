@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Vicente de la Fuente"
+description: "Vicente de la Fuente y su expedición científica y artística publicada en 1883, fuente para estudiar el patrimonio religioso albercano."
 parent: Personajes históricos
 permalink: /personajes/vicente-de-la-fuente/
 last_modified_at: 2026-12-07

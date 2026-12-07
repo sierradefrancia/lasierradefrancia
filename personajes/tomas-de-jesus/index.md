@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Tomás de Jesús"
+description: "Tomás de Jesús y la iniciativa carmelitana del Desierto de San José de Las Batuecas a finales del siglo XVI."
 parent: Personajes históricos
 permalink: /personajes/tomas-de-jesus/
 last_modified_at: 2026-12-07
