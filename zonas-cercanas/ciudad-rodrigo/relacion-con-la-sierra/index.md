@@ -1,0 +1,20 @@
+---
+layout: default
+title: Ciudad Rodrigo y la Sierra de Francia
+parent: Ciudad Rodrigo y su entorno
+grand_parent: Zonas cercanas
+nav_order: 1
+has_children: true
+permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/
+last_modified_at: 2026-12-07
+---
+
+# Ciudad Rodrigo y la Sierra de Francia
+
+La Peña de Francia articula vínculos devocionales, patrimoniales e institucionales entre ambos territorios. Las relaciones económicas y los caminos históricos constituyen líneas adicionales de investigación, no conclusiones generales ya demostradas.
+
+- [Devoción y romería a la Peña de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/romeria/)
+- [El pleito de Pizarral (1551–1553)](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/pizarral/)
+- [Diócesis y territorio histórico](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/diocesis/)
+
+[Peña de Francia](/lugares/pena-de-francia/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)

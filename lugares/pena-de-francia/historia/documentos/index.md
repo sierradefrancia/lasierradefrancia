@@ -3,7 +3,7 @@ layout: default
 title: "Repertorio documental de la Peña de Francia"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 permalink: /lugares/pena-de-francia/historia/documentos/
 ---
 
@@ -35,7 +35,7 @@ Registro abierto de instrumentos, testimonios y series identificados en los estu
 | PEF-DOC-017 | Cesión episcopal, 18 septiembre 1436 | Prieto Sayagués, apéndice entrada Juan II 29; indirecto | Original pendiente. |
 | PEF-DOC-018 | Cesión Barrientos–Villalón, 6 mayo 1437 | Estudio coordinado por Prieto Sayagués, p. 74; indirecto | Facultades y documento pendientes. |
 | PEF-DOC-019 | Exención jurisdiccional de 1445 | Mismo estudio, p. 74; indirecto | Instrumento y alcance pendientes. |
-| PEF-DOC-020 | Ejecutoria pleito con Ciudad Rodrigo, 1551–1553 | AHDOPE A-B-PEÑ-1-1; catálogo consultado | Texto pendiente. |
+| PEF-DOC-020 | Ejecutoria pleito con Ciudad Rodrigo, 1551–1553 | [AHDOPE A-B-PEÑ-1-1](https://archivo.dominicoshispania.org/index.php/real-carta-ejecutoria-a-pedimiento-del-monasterio-de-nuestra-senora-de-la-pena-de-francia-en-el-pleito-que-trato-con-ciudad-rodrigo); descripción consultada | Litigio sobre terrenos del camino de Pizarral; pieza incompleta, fallo y texto original pendientes. [Estudio](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/pizarral/). |
 
 Localizadores: [apéndice académico](https://gredos.usal.es/bitstream/handle/10366/171488/Ape%CC%81ndice.pdf?isAllowed=y&sequence=1), [estudio p. 74](https://gredos.usal.es/bitstream/handle/10366/169742/PRIETO_SAYAGUES_Juan_A_Patronos_protecto.pdf?isAllowed=y&sequence=1), [catálogo](https://archivo.dominicoshispania.org/index.php/informationobject/browse?collection=390&places=36185&sort=referenceCode&sortDir=asc&topLod=0&view=table).
 

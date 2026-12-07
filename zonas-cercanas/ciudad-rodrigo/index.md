@@ -3,7 +3,7 @@ layout: default
 title: "Ciudad Rodrigo y su entorno"
 parent: Zonas cercanas
 nav_order: 2
-has_children: false
+has_children: true
 description: "Ciudad Rodrigo y su entorno: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/ciudad-rodrigo/
 last_modified_at: 2026-12-07
@@ -19,7 +19,7 @@ Ciudad histórica del oeste salmantino, junto al Águeda. Su identidad territori
 
 ## Historia y relación con la Sierra de Francia
 
-Relaciones jurisdiccionales y religiosas con la Peña de Francia, pendientes de profundización. Esta línea de estudio se ampliará con fuentes específicas.
+La devoción mirobrigense, las peregrinaciones y las relaciones patrimoniales históricas cuentan con documentación específica en [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/).
 
 ## Patrimonio y lugares de interés
 
