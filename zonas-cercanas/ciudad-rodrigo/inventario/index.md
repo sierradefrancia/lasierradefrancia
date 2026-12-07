@@ -57,3 +57,21 @@ Inventario inicial basado en la fotografía de un plano turístico aportada por 
 ## Ampliación fuera del plano
 
 Las murallas y defensas exteriores se tratarán como conjunto independiente, sin asignarles un número ficticio del plano. Siega Verde, Real Fuerte de la Concepción y Almeida pertenecen al entorno territorial. El inventario queda abierto a nuevas entidades. Los números 38 y 39 son recursos turísticos, no monumentos por defecto.
+
+
+## Expedientes disponibles
+
+- [CR-PAT-001](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/casa-consistorial/)
+- [CR-PAT-002](/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/)
+- [CR-PAT-003](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-agustin/)
+- [CR-PAT-005](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-pedro-y-san-isidoro/)
+- [CR-PAT-007](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/hospital-de-la-pasion/)
+- [CR-PAT-008](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-los-aguila/)
+- [CR-PAT-010](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/)
+- [CR-PAT-015](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/)
+- [CR-PAT-016](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/cerralbo/)
+- [CR-PAT-018](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-avila-y-tiedra/)
+- [CR-PAT-023](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/orden-tercera/)
+- [CR-PAT-030](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/san-francisco/)
+
+[Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) · [Inventario heráldico](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/inventario/)

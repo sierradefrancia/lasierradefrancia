@@ -26,3 +26,14 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 - 39. Centro de Recepción Turística — CR-TUR-002
 
 [Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
+
+
+## Propuestas de visita desde la Sierra
+
+**Primera visita urbana:** Plaza Mayor, catedral, paseo por las murallas y castillo. Añadir palacios e iglesias según disponibilidad.
+
+**Arte rupestre:** combinar una visita urbana abreviada con Siega Verde, previa comprobación de reservas y horarios.
+
+**Frontera:** dedicar la jornada al Fuerte de la Concepción y Almeida, comprobando accesos y diferencia horaria. No es necesario acumular los tres destinos exteriores en una sola jornada.
+
+[Patrimonio monumental](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Entorno fronterizo](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/) · [Carnaval](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/)
