@@ -56,3 +56,7 @@ Los vínculos documentales atribuidos a Joaquín Mota Osuna y Rafael Rosellón P
 Las [labranderas](../articulos/las-labranderas/) y los [zapateros](../articulos/los-zapateros/) aportan testimonios sobre aprendizaje y transformación de los oficios. La actividad con bordadoras registrada en la [Fundación Melón](../historia/fundacion-melon/) en 2023 permite incorporar una dimensión contemporánea sin confundir recuperación cultural con continuidad productiva.
 
 [Volver a Sociedad y economía de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/sociedad-economia/)
+
+## Investigadores y fuentes de los oficios
+
+Los expedientes de [Juan Valadés Sierra](/personajes/juan-valades-sierra/) y [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) permiten relacionar la investigación de la movilidad orfebre con la cultura material y la producción textil serrana. Son líneas complementarias, no prueba de una investigación conjunta. Sus referencias bibliográficas y límites de acceso se mantienen en las fichas personales.
