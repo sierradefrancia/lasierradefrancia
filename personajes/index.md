@@ -32,6 +32,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
 | [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
+| [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) | Etnografía y cultura material |
 | [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
 | [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |
 | [Tomás Hoyos](/personajes/tomas-hoyos/) | Tradición oral |
