@@ -66,7 +66,7 @@ El [expediente sobre canchales, manantiales y suelos](/lugares/pena-de-francia/g
 - [Museo de los Mares Antiguos de Monsagro](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/)
 - [Las Eras de Monsagro](/pueblos/otros-pueblos/monsagro/eras/)
 
-Las eras fueron declaradas Bien de Interés Cultural en diciembre de 2025. La historia local, el museo etnográfico, el jardín botánico, el puente de la Yunta y el Charco de los Mozos quedan como líneas de desarrollo.
+Las eras fueron declaradas Bien de Interés Cultural en diciembre de 2025. Los expedientes de historia, etnografía y naturaleza ofrecen una primera aproximación; quedan pendientes sus inventarios y fuentes primarias.
 
 ## Historia, territorio y vida local
 

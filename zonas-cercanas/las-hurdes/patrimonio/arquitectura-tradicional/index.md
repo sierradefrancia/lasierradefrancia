@@ -22,3 +22,7 @@ Frente al entramado de madera característico de numerosos pueblos de la Sierra 
 - [Turismo de Extremadura](https://www.turismoextremadura.com/): portal general, no fuente específica contrastada de esta ficha.
 - [Las Hurdes](/zonas-cercanas/las-hurdes/)
 - [Las Batuecas](/lugares/las-batuecas/)
+
+## Patrimonio agrario comparado
+
+Las [eras de Monsagro](/pueblos/otros-pueblos/monsagro/eras/) permiten ampliar la comparación a las construcciones destinadas a la trilla. La semejanza formal no demuestra por sí sola un origen común; comparar cronología, materiales, propiedad y usos.

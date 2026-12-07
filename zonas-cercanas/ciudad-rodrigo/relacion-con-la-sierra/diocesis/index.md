@@ -27,3 +27,7 @@ La pertenencia eclesiástica actual del santuario no elimina la devoción mirobr
 - [Homilía diocesana de 2015](https://www.diocesisciudadrodrigo.org/blog3/virgen-de-la-pena-de-francia/)
 
 [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/) · [Peña de Francia](/lugares/pena-de-francia/)
+
+## Señorío episcopal y jurisdicción civil
+
+La [historia de Monsagro](/pueblos/otros-pueblos/monsagro/historia/) abre otra línea de investigación sobre el señorío episcopal civitatense. Distinguir potestad señorial, jurisdicción parroquial y límites diocesanos; los documentos originales del villazgo siguen pendientes.

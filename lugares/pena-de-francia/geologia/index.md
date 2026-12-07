@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 layout: default
 title: Geología
 parent: Peña de Francia
@@ -610,3 +610,5 @@ El [expediente de Monsagro](/pueblos/otros-pueblos/monsagro/) documenta la ruta 
 ## Pedreras, agua y suelo
 
 El [expediente sobre canchales, manantiales y suelos](/lugares/pena-de-francia/geologia/canchales-agua-suelos/) reúne la interpretación hidrogeológica del Alto Agadón de la Confederación Hidrográfica del Duero y un perfil edafológico local publicado en las bases ecológicas del hábitat 8220. Distingue observaciones documentadas de hipótesis ecológicas pendientes de comprobación.
+
+Para interpretar este patrimonio sobre el terreno: [ruta de las huellas fósiles](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/) y [Museo de los Mares Antiguos](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/).

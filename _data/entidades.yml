@@ -426,3 +426,21 @@
   name: "Plasencia y su entorno"
   url: "/zonas-cercanas/plasencia/"
   description: "Plasencia y su entorno: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+
+- id: monsagro
+  type: Place
+  name: "Monsagro"
+  url: "/pueblos/otros-pueblos/monsagro/"
+  description: "Localidad del valle del Agadón con patrimonio paleontológico urbano y eras tradicionales."
+
+- id: monsagro-museo-mares-antiguos
+  type: Museum
+  name: "Museo de los Mares Antiguos de Monsagro"
+  url: "/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/"
+  parent_url: "/pueblos/otros-pueblos/monsagro/"
+
+- id: monsagro-eras
+  type: Place
+  name: "Eras de Monsagro"
+  url: "/pueblos/otros-pueblos/monsagro/eras/"
+  parent_url: "/pueblos/otros-pueblos/monsagro/"

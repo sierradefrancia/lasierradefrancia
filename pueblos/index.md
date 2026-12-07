@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 layout: default
 title: Pueblos
 nav_order: 1
@@ -38,6 +38,10 @@ Esta sección reúne y organiza ese conocimiento.
 | [Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/) | Huertas interiores, bancales y viticultura | [Guía](/pueblos/conjuntos-historicos/villanueva-del-conde/visitar/) |
 
 Cada enlace conduce a un estudio territorial con historia, patrimonio, cultura, naturaleza, sociedad y visita. Para comparar sus características, consulta los [seis conjuntos históricos](/pueblos/conjuntos-historicos/). Para ampliar el recorrido, accede al [directorio de otros pueblos](/pueblos/otros-pueblos/) o a la [guía regional de turismo](/turismo/).
+
+## Otros pueblos: Monsagro
+
+[Descubrir Monsagro](/pueblos/otros-pueblos/monsagro/): patrimonio fósil, museo de los Mares Antiguos, eras y paisaje del Agadón. [Preparar la visita](/pueblos/otros-pueblos/monsagro/visitar/). Su encaje en las distintas delimitaciones comarcales se estudiará expresamente.
 
 ## Un territorio de pueblos con identidad propia
 
