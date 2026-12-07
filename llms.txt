@@ -136,7 +136,7 @@ Las imágenes, mapas y recursos visuales se incorporan cuando aportan valor docu
 
 ## Índice documental
 
-Índice generado automáticamente a partir de las páginas públicas de conocimiento del atlas. Los documentos excluidos de navegación o búsqueda no se incorporan automáticamente; el Canon IA se enlaza expresamente arriba.
+Índice generado automáticamente a partir de las páginas públicas de conocimiento del atlas. Las preferencias de navegación y búsqueda interna no excluyen por sí solas documentos de conocimiento. Se respetan las exclusiones expresas de publicación, sitemap, llms e indexación. Los documentos institucionales y legales se presentan separadamente. Las investigaciones pendientes no constituyen hechos demostrados.
 {% assign atlas_pages = site.pages | sort: "url" %}
 {%- for doc in atlas_pages %}
 {%- assign doc_url = doc.url | default: "" %}
@@ -144,7 +144,7 @@ Las imágenes, mapas y recursos visuales se incorporan cuando aportan valor docu
 {%- assign first_char = doc_url | slice: 0, 1 %}
 {%- assign last_char = doc_url | slice: -1, 1 %}
 {%- if first_char == "/" and last_char == "/" and doc_title != "" %}
-{%- unless doc.sitemap == false or doc.published == false or doc.llms_exclude == true or doc.nav_exclude == true or doc.search_exclude == true or doc.noindex == true or doc_url == "/" or doc_url == "/sitemap/" or doc_url == "/ai-canon/" %}
+{%- unless doc.sitemap == false or doc.published == false or doc.llms_exclude == true or doc.noindex == true or doc_url == "/" or doc_url == "/sitemap/" or doc_url == "/ai-canon/" or doc_url == "/nosotros/" or doc_url == "/aviso-legal/" or doc_url == "/politica-de-privacidad/" or doc_url == "/politica-de-cookies/" %}
 - [{{ doc_title | strip_newlines | replace: "[", "(" | replace: "]", ")" }}]({{ doc_url | absolute_url }}){% if doc.description and doc.description != "" %}: {{ doc.description | strip_html | strip_newlines | strip }}{% endif %}
 {%- endunless %}
 {%- endif %}
@@ -160,6 +160,11 @@ https://campingsierradefrancia.com/
 El atlas mantiene una identidad editorial propia y diferenciada de la actividad comercial del camping.
 
 No es una publicación institucional ni representa oficialmente a ninguna administración pública.
+
+- [Sobre el proyecto](https://lasierradefrancia.es/nosotros/)
+- [Aviso legal](https://lasierradefrancia.es/aviso-legal/)
+- [Política de privacidad](https://lasierradefrancia.es/politica-de-privacidad/)
+- [Política de cookies](https://lasierradefrancia.es/politica-de-cookies/)
 
 ## Licencia
 
