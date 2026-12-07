@@ -56,6 +56,22 @@ El [registro de la Peña de Francia](/lugares/pena-de-francia/historia/personaje
 
 Síntesis de expedientes internos recuperados, sin nueva consulta de originales. Los nombres son líneas de investigación, no nuevas altas canónicas. Mantener la diferencia entre autor, protagonista, informante y personaje literario. Pendiente recuperar el expediente carmelitano específico: su ruta enlazada desde el monasterio devolvió 404 al consultarla.
 
+## Perspectivas para recorrer el patrimonio biográfico
+
+El directorio individual es solo una forma de acceder a las personas. Las relaciones entre ellas permiten comprender procesos históricos que atraviesan los límites municipales.
+
+| Perspectiva | Patrimonio existente y continuidad |
+|---|---|
+| Religiosidad y poder | [Simón Vela](/personajes/simon-vela/), [Moza Santa](/pueblos/conjuntos-historicos/sequeros/cultura-tradiciones/moza-santa/), Bonilla y autoridades de la Peña; distinguir tradición, patronazgo y administración. |
+| Viajes y conocimiento territorial | Legendre, Ignacio Hoyos, Unamuno y Chevalier: itinerarios, colaboración local y obras. |
+| Fotografía y memoria | Maíllo, Martín Criado, Anderson, Gombáu, Gervais-Courtellemont y Ángeles de Nacimiento Lorenzo; [expediente visual de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/memoria-visual/). |
+| Oficios y transmisión | Orives, zapateros y [labranderas](/pueblos/conjuntos-historicos/mogarraz/articulos/las-labranderas/); recuperar saberes y fuentes sin confundir homónimos. |
+| Música y oralidad | El Guinda, Tomás Hoyos, Adela Núñez Maíllo y Sagrario Sánchez; Gabriel Calvo y Mayalde como líneas pendientes, sin identificar automáticamente Calvo con Salvo. |
+| Ciencia y patrimonio | Felisa Martín Bravo, Hernández-Pacheco, Gómez-Moreno, Breuil y Bécares; obras y aportaciones concretas. |
+| Educación y vida social | Juan Antonio Melón, Nemesio Sánchez Martín y colaboradores de la memoria escolar; estudiar instituciones y legado. |
+
+La cobertura es desigual: el inventario de Mogarraz y el de la Peña son especialmente extensos, pero no representan por sí solos a toda la comarca. Se recuperarán los expedientes de los demás pueblos antes de asignar nuevas identidades. La profundidad de cada monografía dependerá de las fuentes disponibles. La Moza Santa conserva por ahora su expediente territorial canónico; no se crea una segunda biografía sin conciliarlo.
+
 ## Primeras líneas de investigación
 
 ### Mauricio Legendre (1878–1955)
