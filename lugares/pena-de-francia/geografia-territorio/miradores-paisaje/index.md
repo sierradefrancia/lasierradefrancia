@@ -4,6 +4,7 @@ title: Miradores y lectura del paisaje
 parent: Geografía y territorio de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Miradores de la Peña de Francia, lectura territorial del paisaje y límites de la identificación de los horizontes visibles."
 permalink: /lugares/pena-de-francia/geografia-territorio/miradores-paisaje/
 ---
 

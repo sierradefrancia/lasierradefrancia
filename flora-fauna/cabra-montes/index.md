@@ -3,6 +3,7 @@ layout: default
 title: La cabra montés de la Sierra de Francia
 parent: Flora y fauna
 last_modified_at: 2026-11-25
+description: "Historia de la reintroducción de la cabra montés en la Sierra de Francia, evolución de sus poblaciones y conexiones con otros macizos."
 permalink: /flora-fauna/cabra-montes/
 ---
 

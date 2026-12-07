@@ -3,6 +3,7 @@ layout: default
 title: Avifauna y conservación de la Sierra de Francia
 parent: Flora y fauna
 last_modified_at: 2026-11-25
+description: "Avifauna de la Sierra de Francia: hábitats, historia de protección, buitre negro, cigüeña negra y límites de los datos poblacionales."
 permalink: /flora-fauna/avifauna/
 ---
 

@@ -4,6 +4,7 @@ title: Estructura geológica regional de la Peña de Francia
 parent: Geología
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Estructura geológica de la Peña de Francia, granito de La Alberca–Sequeros, sinclinal de Tamames y fases de deformación."
 permalink: /lugares/pena-de-francia/geologia/estructura-regional/
 ---
 

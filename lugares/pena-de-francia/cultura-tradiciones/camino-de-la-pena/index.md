@@ -4,6 +4,7 @@ title: Camino de la Peña de Francia
 parent: Cultura y tradiciones de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Camino de la Peña de Francia desde la Vía de la Plata: itinerario, devoción, recuperación contemporánea y evidencias históricas."
 permalink: /lugares/pena-de-francia/cultura-tradiciones/camino-de-la-pena/
 ---
 
