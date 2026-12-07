@@ -41,6 +41,11 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) | Memoria fotográfica |
 | [Juan Antonio Melón](/personajes/juan-antonio-melon/) | Ilustración y educación |
 | [Felisa Martín Bravo](/personajes/felisa-martin-bravo/) | Ciencia y meteorología |
+| [Eduardo Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/) | Geología y documentación visual |
+| [Henri Breuil](/personajes/henri-breuil/) | Historia de la investigación rupestre |
+| [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) | Dibujo científico y arqueología |
+| [Julián Bécares](/personajes/julian-becares/) | Arqueología y pintura esquemática |
+| [Juan Valadés Sierra](/personajes/juan-valades-sierra/) | Etnografía y movilidad artesanal |
 
 ## Cómo interpretar el inventario
 
