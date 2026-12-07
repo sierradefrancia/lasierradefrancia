@@ -4,7 +4,7 @@ title: "Historia de Las Hurdes"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 2
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/las-hurdes/historia/
 description: "Historia de Las Hurdes: una aproximación desde la Sierra de Francia."
 last_modified_at: 2026-12-07
@@ -33,3 +33,8 @@ El estudio de documentos históricos debe preceder a cualquier afirmación sobre
 ## Lecturas y visitas relacionadas
 
 - [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
+
+## Dos referencias históricas para el visitante
+
+- [El viaje de Alfonso XIII a Las Hurdes (1922)](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/)
+- [Luis Buñuel y Las Hurdes: Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/)

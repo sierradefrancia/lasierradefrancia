@@ -47,3 +47,8 @@ Elegir un valle o el entorno del Melero. La duración depende del punto de parti
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Dos referencias históricas para el visitante
+
+- [El viaje de Alfonso XIII a Las Hurdes (1922)](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/)
+- [Luis Buñuel y Las Hurdes: Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/)
