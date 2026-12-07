@@ -61,6 +61,10 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Adela Núñez Maíllo](/personajes/adela-nunez-maillo/) | Narración oral y memoria |
 | [Alfonsa Herrero Maíllo](/personajes/alfonsa-herrero-maillo/) | Conservación de indumentaria |
 | [Ángeles de Nacimiento Lorenzo](/personajes/angeles-de-nacimiento-lorenzo/) | Conservación de memoria fotográfica |
+| [Luis Buñuel](/personajes/luis-bunuel/) | Cine y representación territorial |
+| [Kurt Hielscher](/personajes/kurt-hielscher/) | Fotografía histórica |
+| [Jules Gervais-Courtellemont](/personajes/jules-gervais-courtellemont/) | Fotografía y paisaje urbano |
+| [Gregorio Marañón](/personajes/gregorio-maranon/) | Historia sanitaria y social |
 
 ## Cómo interpretar el inventario
 
