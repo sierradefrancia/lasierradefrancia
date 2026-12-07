@@ -19,3 +19,5 @@ Introducción y líneas de investigación; pendiente de contraste específico de
 - [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
 - [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 - [Patrimonio militar](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/)
+
+- [El Cid y la tradición mirobrigense](/zonas-cercanas/ciudad-rodrigo/historia/edad-media/tradicion-cidiana/)
