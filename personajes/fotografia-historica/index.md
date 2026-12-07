@@ -2,6 +2,7 @@
 layout: default
 title: "Fotografía histórica de la Sierra"
 parent: Personajes históricos
+has_children: true
 description: "Autores, archivos y fotografías históricas de la Sierra de Francia: del viaje ilustrado al retrato cotidiano."
 permalink: /personajes/fotografia-historica/
 last_modified_at: 2026-12-07
@@ -11,9 +12,11 @@ last_modified_at: 2026-12-07
 
 La historia visual serrana no comienza con los retratos de identidad de 1967. Los viajeros, ilustradores, fotógrafos profesionales y aficionados locales produjeron documentos con finalidades distintas. Su comparación permite estudiar el espacio público, los oficios y las transformaciones sociales, siempre atendiendo a la procedencia de cada imagen.
 
+[Expediente de Por la España desconocida (1911)](/personajes/fotografia-historica/por-la-espana-desconocida/): edición, ejemplar dedicado y discrepancias de fecha y crédito.
+
 ## Del viaje ilustrado a la documentación etnográfica
 
-Florencio Maíllo, en su estudio de 2009 (FOT-F-001), relaciona a Venancio Gombáu con las ilustraciones de 1908 para *Por la España desconocida*, de Marcos Rafael Blanco-Belmonte. El subtítulo del libro vincula La Alberca, Las Hurdes, Batuecas y Peña de Francia. Esta pista permite buscar una serie territorial, no solo fotografías aisladas. Queda pendiente localizar la edición, sus láminas y los créditos individuales.
+Florencio Maíllo, en su estudio de 2009 (FOT-F-001), relaciona a Venancio Gombáu con las ilustraciones atribuidas a 1908 para *Por la España desconocida*, de Marcos Rafael Blanco-Belmonte. El subtítulo del libro vincula La Alberca, Las Hurdes, Batuecas y Peña de Francia. Esta pista permite buscar una serie territorial, no solo fotografías aisladas. Queda pendiente localizar la edición, sus láminas y los créditos individuales.
 
 La misma investigación menciona a Kurt Hielscher y a Ruth Matilda Anderson. Para esta última señala también Sequeros y Villanueva del Conde, además de Mogarraz y La Alberca. Estas menciones amplían el ámbito de búsqueda de su [monografía](/personajes/ruth-matilda-anderson/), pero no constituyen todavía un catálogo de negativos.
 
