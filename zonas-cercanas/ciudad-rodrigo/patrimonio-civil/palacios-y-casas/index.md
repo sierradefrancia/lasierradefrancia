@@ -4,7 +4,7 @@ title: "Palacios y casas señoriales"
 parent: "Patrimonio civil"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/
 last_modified_at: 2026-12-07
 ---
@@ -35,3 +35,7 @@ Inventario de trabajo derivado del plano turístico aportado al Atlas. Las denom
 Distinguir propietarios históricos, linajes, funciones originales y actuales, heráldica y reformas. No deducir parentescos a partir de apellidos compartidos.
 
 [Inventario general](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Historia](/zonas-cercanas/ciudad-rodrigo/historia/) · [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+## Expedientes
+
+- [Palacio de los Águila](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-los-aguila/)

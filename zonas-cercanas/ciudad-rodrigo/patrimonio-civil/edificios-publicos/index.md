@@ -4,7 +4,7 @@ title: "Edificios públicos y asistenciales"
 parent: "Patrimonio civil"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/
 last_modified_at: 2026-12-07
 ---
@@ -26,3 +26,8 @@ Inventario de trabajo derivado del plano turístico aportado al Atlas. Las denom
 Distinguir propietarios históricos, linajes, funciones originales y actuales, heráldica y reformas. No deducir parentescos a partir de apellidos compartidos.
 
 [Inventario general](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Historia](/zonas-cercanas/ciudad-rodrigo/historia/) · [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+## Expedientes
+
+- [Casa Consistorial](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/casa-consistorial/)
+- [Hospital de la Pasión](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/hospital-de-la-pasion/)

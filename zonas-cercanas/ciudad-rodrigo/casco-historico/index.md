@@ -4,7 +4,7 @@ title: "Casco histórico"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 4
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/casco-historico/
 last_modified_at: 2026-12-07
 ---
@@ -26,3 +26,7 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 - 34. Puente Mayor — CR-PAT-034
 
 [Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
+
+## Expedientes
+
+- [Plaza Mayor](/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/)
