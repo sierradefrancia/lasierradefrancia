@@ -43,3 +43,11 @@ Seleccionar una visita concreta y autorizada. La duración depende del punto de 
 **Nexo y línea de investigación:** Contrastar economías ganaderas, trashumancia y mercados con los aprovechamientos serranos.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+## De la montaña a la dehesa
+
+El contraste entre robledales y castañares serranos y las dehesas de encina permite explicar distintas formas de aprovechamiento rural. La ganadería extensiva, las vías pecuarias, los mercados y las ferias son líneas de investigación para comprender posibles intercambios con la Sierra; no se atribuyen recorridos concretos sin documentos. Para el visitante, seleccionar una experiencia de dehesa o ganadería con acceso autorizado, combinable con una visita a Ciudad Rodrigo según el recorrido. No entrar en fincas privadas ni acercarse al ganado.
+
+[Ciudad Rodrigo: mercados](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/mercados/) · [Quilamas](/zonas-cercanas/quilamas/)
+
+Síntesis geográfica y propuesta editorial; pendientes fuentes específicas, tiempos y condiciones de visita.
