@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 layout: default
 title: Patrimonio y cultura
 nav_order: 5
@@ -234,7 +234,7 @@ Su investigación permitirá relacionar:
 - Transformación del relieve.
 - Patrimonio arqueológico y conservación.
 
-La investigación especializada sobre este enclave se conectará con las secciones de Historia, Geografía y Lugares de interés.
+El [expediente de Las Cávenes](/lugares/las-cavenes/) reúne la investigación arqueológica, geológica y territorial, junto con información de visita y fuentes.
 
 ---
 

@@ -32,6 +32,8 @@ Ficha introductoria de orientación territorial, sin consulta nueva de fuentes e
 
 ## Núcleos y enclaves
 
+- [Las Cávenes](/lugares/las-cavenes/): minería aurífera romana y paisaje arqueológico.
+
 - [El Zarzoso](/pueblos/otros-pueblos/el-cabaco/el-zarzoso/).
 - [Peña de Francia](/lugares/pena-de-francia/), expediente existente.
 - Zarzosillo: mencionado por el Ayuntamiento, no figura separadamente en la ficha provincial consultada; categoría pendiente.
