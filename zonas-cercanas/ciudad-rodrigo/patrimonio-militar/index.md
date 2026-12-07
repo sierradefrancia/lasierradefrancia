@@ -30,3 +30,5 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 ## Conjunto monumental
 
 - [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/)
+
+- [Castillo de Enrique II](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/)

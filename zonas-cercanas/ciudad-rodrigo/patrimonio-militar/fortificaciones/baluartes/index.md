@@ -14,6 +14,12 @@ Estudiar la adaptación a la artillería y distinguir baluartes, fosos y otras o
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación institucional; investigación abierta.
 
 [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Primera documentación
+
+Las reformas posteriores a la Guerra de Sucesión incorporaron obras exteriores y adaptaron el recinto a la artillería, siguiendo principios del sistema abaluartado asociado a Vauban. Esto no implica autoría directa de Vauban. Pendiente inventario nominal y planos históricos.
+
+[Fuente municipal](https://turismo.ciudadrodrigo.es/arquitectura-militar/)

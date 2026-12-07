@@ -21,3 +21,5 @@ Carnaval del Toro, mercados y tradiciones religiosas forman líneas de estudio. 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
 
 - [Las Edades del Hombre: Kyrios](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/)
+
+- [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/)

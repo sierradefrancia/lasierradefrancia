@@ -14,6 +14,12 @@ Distinguir recinto medieval, reparaciones y defensas de época moderna. La conti
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación institucional; investigación abierta.
 
 [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Primera documentación
+
+La oficina municipal distingue la cerca de la segunda mitad del XII, asociada a Fernando II, y las reformas modernas. Tras el conflicto portugués de 1641 se añadió un recinto exterior posteriormente sustituido por defensas abaluartadas. La adaptación del XVIII modificó el perfil de la cerca medieval.
+
+[Fuente municipal](https://turismo.ciudadrodrigo.es/arquitectura-militar/)

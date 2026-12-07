@@ -14,6 +14,12 @@ Relacionar las fases defensivas con los conflictos fronterizos y los asedios nap
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación institucional; investigación abierta.
 
 [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Primera documentación
+
+La oficina municipal ofrece una serie interpretativa de siete episodios sobre murallas, cuerpos de guardia, edificios militares, cuartel, catedral y brechas, castillo y arrabal de San Francisco. [Serie municipal](https://turismo.ciudadrodrigo.es/edificios-militares-mirobrigenses/).
+
+[Fuente municipal](https://turismo.ciudadrodrigo.es/arquitectura-militar/)

@@ -14,6 +14,12 @@ Inventariar puertas históricas, accesos transformados y conexiones urbanas; con
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación institucional; investigación abierta.
 
 [Recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Primera documentación
+
+La guía municipal identifica seis accesos conservados de nueve históricos: Colada, Sancti-Spiritus, Amayuelas, Conde, Sol y Santiago. El cuerpo de guardia del Conde alberga un centro interpretativo. La Puerta del Sol está vinculada a las señales tradicionales del Carnaval.
+
+[Fuente municipal](https://turismo.ciudadrodrigo.es/arquitectura-militar/)
