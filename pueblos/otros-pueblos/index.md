@@ -283,19 +283,19 @@ Esta clasificación no establece diferencias de belleza, importancia o interés.
 
 ### Listado alfabético
 
-1. Aldeanueva de la Sierra
-2. Cepeda
-3. Cereceda de la Sierra
-4. Cilleros de la Bastida
-5. El Cabaco
+1. [Aldeanueva de la Sierra](/pueblos/otros-pueblos/aldeanueva-de-la-sierra/)
+2. [Cepeda](/pueblos/otros-pueblos/cepeda/)
+3. [Cereceda de la Sierra](/pueblos/otros-pueblos/cereceda-de-la-sierra/)
+4. [Cilleros de la Bastida](/pueblos/otros-pueblos/cilleros-de-la-bastida/)
+5. [El Cabaco](/pueblos/otros-pueblos/el-cabaco/)
 6. [El Maíllo](/pueblos/otros-pueblos/el-maillo/)
-7. El Tornadizo
-8. Escurial de la Sierra
-9. Garcibuey
-10. Herguijuela de la Sierra
-11. La Bastida
-12. La Rinconada de la Sierra
-13. Las Casas del Conde
+7. [El Tornadizo](/pueblos/otros-pueblos/el-tornadizo/)
+8. [Escurial de la Sierra](/pueblos/otros-pueblos/escurial-de-la-sierra/)
+9. [Garcibuey](/pueblos/otros-pueblos/garcibuey/)
+10. [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
+11. [La Bastida](/pueblos/otros-pueblos/la-bastida/)
+12. [La Rinconada de la Sierra](/pueblos/otros-pueblos/la-rinconada-de-la-sierra/)
+13. [Las Casas del Conde](/pueblos/otros-pueblos/las-casas-del-conde/)
 14. Linares de Riofrío
 15. Madroñal
 16. Molinillo
