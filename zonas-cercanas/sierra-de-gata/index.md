@@ -43,3 +43,12 @@ Seleccionar uno o dos pueblos. La duración depende del punto de partida, carret
 **Nexo y línea de investigación:** Comparar arquitectura de montaña y cultura fronteriza; investigar jurisdicciones y caminos, sin asumir origen común.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+
+## Patrimonio seleccionado y nexos serranos
+
+Robledillo de Gata conserva viviendas de entramado vegetal y madera, barro y pizarra, adaptadas a la pendiente. Comparar sus soluciones constructivas con las de los pueblos de la Sierra de Francia, sin atribuirles un origen común. Trevejo ofrece un conjunto rural junto a su castillo; San Martín de Trevejo añade arquitectura de entramado y la diversidad lingüística de A Fala, compartida con Eljas y Valverde del Fresno. La denominación de origen Gata-Hurdes aporta un nexo económico con Las Hurdes, no una prueba de intercambio con La Alberca. Para una jornada desde la Sierra, priorizar el sector oriental de Robledillo o elegir el occidental de Trevejo y San Martín; tiempos pendientes de medición.
+
+Fuentes: [Turespaña](https://www.spain.info/es/destino/robledillo-gata/), [REDEX](https://extremadurarural.es/comarca/13/), [Junta de Extremadura, guía GR10](https://extremadurasenderismo.juntaex.es/viajar/sites/extremadurasenderismo/mediateca/topoguias/GR/08_Sistema-Central-GR10/Sierra-Gata_Castellano.pdf#page=2).
+
+[Las Hurdes](/zonas-cercanas/las-hurdes/) · [Patrimonio serrano](/patrimonio/)

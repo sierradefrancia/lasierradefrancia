@@ -43,3 +43,14 @@ Centrar la visita en Hervás y su entorno. La duración depende del punto de par
 **Nexo y línea de investigación:** Comparar arquitectura, bosques y comunicaciones por la Vía de la Plata; investigar conexiones comerciales serranas.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+
+## Patrimonio seleccionado y nexos serranos
+
+Hervás reúne memoria judía, arquitectura popular y bosques; su judería fue declarada conjunto histórico-artístico en 1969 según el informe turístico regional de 2021. Baños de Montemayor conserva patrimonio termal romano y vestigios de la Vía de la Plata. La antigua línea ferroviaria conecta Béjar, Puerto de Béjar, Baños y Hervás mediante la vía verde, un nexo documentado con el territorio vecino ya desarrollado. Distinguir calzada romana, ferrocarril y autovía moderna. El informe regional identifica también las cañadas Vizcaína y Soriana Occidental; queda por investigar su relación concreta con ganaderos serranos.
+
+En Abadía, el palacio de Sotofermoso aparece vinculado a la Casa de Alba en el inventario turístico regional: hilo para contrastar con Granadilla y La Alberca, sin deducir jurisdicción común. Para una jornada elegir Hervás y Baños o un paseo por la vía verde, comprobando condiciones y tiempos.
+
+Fuentes: [Observatorio de Turismo, informe 2021, pp. 16–20](https://www.turismoextremadura.com/.content/observatorio/2021/EstudiosYMemoriasAnuales/Informe_turismo_rural_2021.pdf#page=16), [catálogo regional de actividades, p. 33](https://www.turismoextremadura.com/viajar/shared/imagenes/gastroexperiencias/Catalogo-Verano_1.pdf#page=33).
+
+[Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Granadilla y La Alberca](/zonas-cercanas/granadilla/relacion-con-la-alberca/)
