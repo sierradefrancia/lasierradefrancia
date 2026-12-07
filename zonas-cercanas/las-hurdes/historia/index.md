@@ -29,3 +29,7 @@ El estudio de documentos históricos debe preceder a cualquier afirmación sobre
 ## Información complementaria
 
 [Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
+
+## Lecturas y visitas relacionadas
+
+- [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)

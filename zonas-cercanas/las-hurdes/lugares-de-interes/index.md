@@ -4,7 +4,7 @@ title: "Lugares de interés"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 7
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/
 description: "Lugares de interés: una aproximación desde la Sierra de Francia."
 last_modified_at: 2026-12-07
@@ -29,3 +29,8 @@ El Melero es un paisaje del Alagón en el entorno limítrofe de Salamanca y Các
 ## Información complementaria
 
 [Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
+
+## Lecturas y visitas relacionadas
+
+- [Meandro del Melero](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/)
+- [Riomalo de Abajo](/zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/)
