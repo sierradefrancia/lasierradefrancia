@@ -48,6 +48,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Juan Valadés Sierra](/personajes/juan-valades-sierra/) | Etnografía y movilidad artesanal |
 | [Marcos Rafael Blanco-Belmonte](/personajes/marcos-rafael-blanco-belmonte/) | Literatura y viajes |
 | [Venancio Gombáu](/personajes/venancio-gombau/) | Fotografía y documentación territorial |
+| [Madame de Genlis](/personajes/madame-de-genlis/) | Literatura y recepción europea |
+| [George Sand](/personajes/george-sand/) | Recepción literaria y pensamiento social |
+| [Juan de Bonilla](/personajes/juan-de-bonilla/) | Administración fundacional del santuario |
 
 ## Cómo interpretar el inventario
 
