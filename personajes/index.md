@@ -51,6 +51,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Madame de Genlis](/personajes/madame-de-genlis/) | Literatura y recepción europea |
 | [George Sand](/personajes/george-sand/) | Recepción literaria y pensamiento social |
 | [Juan de Bonilla](/personajes/juan-de-bonilla/) | Administración fundacional del santuario |
+| [Martín de Santiago](/personajes/martin-de-santiago/) | Arquitectura dominicana |
+| [Lope de Barrientos](/personajes/lope-de-barrientos/) | Patronazgo e institucionalización |
+| [Tomás de Jesús](/personajes/tomas-de-jesus/) | Fundación carmelitana |
 
 ## Cómo interpretar el inventario
 
