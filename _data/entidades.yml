@@ -580,3 +580,8 @@
   name: "El Casarito"
   url: "/pueblos/otros-pueblos/nava-de-francia/el-casarito/"
   parent_url: "/pueblos/otros-pueblos/nava-de-francia/"
+
+- id: serradilla-del-arroyo
+  type: Place
+  name: "Serradilla del Arroyo"
+  url: "/pueblos/otros-pueblos/serradilla-del-arroyo/"

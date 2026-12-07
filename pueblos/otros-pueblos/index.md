@@ -342,3 +342,9 @@ A medida que avancemos incorporaremos las localidades y núcleos que corresponda
 ## Investigación de Monsagro
 
 [**Monsagro: patrimonio paleontológico y mares antiguos**](/pueblos/otros-pueblos/monsagro/): ruta urbana, museo y estudios de etnopaleontología.
+
+## Delimitaciones contrastadas
+
+El listado inicial de 32 municipios coincide con una delimitación comarcal divulgativa ([referencia](https://es.wikipedia.org/wiki/Sierra_de_Francia_%28comarca%29)), no con una demarcación legal única. La [Ley 8/2000](https://www.boe.es/eli/es-cl/l/2000/07/11/8) y su [ampliación de 2008](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-815) identifican 15 términos afectados total o parcialmente por el Parque Natural. Dos no figuraban en el listado inicial: [Monsagro](/pueblos/otros-pueblos/monsagro/) y [Serradilla del Arroyo](/pueblos/otros-pueblos/serradilla-del-arroyo/). Ambos están incorporados. El Atlas reúne así 34 municipios, sin afirmar que todos pertenezcan a una única demarcación oficial.
+
+El [directorio de núcleos de la Diputación](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?funcion=MunicipiosNucleos&prestacion=Cipublico) será la base de contraste para aldeas y entidades de población. El [Ayuntamiento de El Cabaco](https://el-cabaco.com/el-cabaco/informacion-general) identifica también Peña de Francia, Zarzosillo y Zarzoso en su término. Sus categorías y páginas canónicas se revisarán antes de crear fichas duplicadas.
