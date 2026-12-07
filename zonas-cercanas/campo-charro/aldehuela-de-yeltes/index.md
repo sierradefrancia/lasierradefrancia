@@ -3,6 +3,7 @@ layout: default
 title: Aldehuela de Yeltes
 parent: "Campo Charro"
 grand_parent: Zonas cercanas
+has_children: true
 description: "Aldehuela de Yeltes: ermita del Cristo de la Laguna, humedales del Cristo y la Cervera y vínculos con la Sierra de Francia."
 permalink: /zonas-cercanas/campo-charro/aldehuela-de-yeltes/
 last_modified_at: 2026-12-07
@@ -34,3 +35,11 @@ Observación respetuosa de aves desde lugares autorizados; no presumir acceso a 
 - [MITECO, hábitat 3150, p. 43](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/espacios-protegidos/3150_tcm30-196766.pdf).
 - [Diputación, zonas húmedas](https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/observacion-de-aves-rios-y-embalses/otras-zonas-humedas-de-interes).
 - [IGME, inventario histórico, p. 81](https://info.igme.es/SidPDF/021000/768/Tomo%202/21768_0002.pdf#page=81).
+
+## Investigación especializada
+
+- [Historia de Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/historia/).
+- [Geografía de Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/geografia/).
+- [Ermita del Cristo de la Laguna](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/ermita-cristo-laguna/).
+- [Patrimonio de Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/patrimonio/).
+- [Humedales de Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/).

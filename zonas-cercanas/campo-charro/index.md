@@ -3,7 +3,7 @@ layout: default
 title: "Campo Charro"
 parent: Zonas cercanas
 nav_order: 8
-has_children: false
+has_children: true
 description: "Campo Charro: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/campo-charro/
 last_modified_at: 2026-12-07
