@@ -4,7 +4,7 @@ title: "Memoria visual de Mogarraz"
 parent: Cultura y tradiciones de Mogarraz
 grand_parent: Mogarraz
 nav_order: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 description: "Fotografía histórica y retratos contemporáneos como fuentes de memoria colectiva."
 permalink: /pueblos/conjuntos-historicos/mogarraz/memoria-visual/
 ---
@@ -59,3 +59,7 @@ El archivo de Alejandro Martín Criado de 1967 y las pinturas de Florencio Maíl
 La recuperación documental anterior a la exposición, con colaboradores identificados, permite investigar también la dimensión colectiva del proyecto. Las cifras de 388 pinturas en 2012 y más de 700 en 2018 son referencias fechadas, no un inventario vigente. El [artículo sobre la conservación de los rostros](../articulos/la-mujer-que-guardo-los-rostros/) complementa las biografías centrales sin duplicarlas.
 
 [Volver a Cultura y tradiciones de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/cultura-tradiciones/)
+
+## Inventario Anderson
+
+La [monografía de Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/) individualiza cinco fotografías atribuidas a 1925 a partir de los pies de la revista de 2015. Los originales, fechas exactas y derechos permanecen pendientes.

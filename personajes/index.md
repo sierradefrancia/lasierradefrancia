@@ -16,6 +16,8 @@ Esta sección reúne investigaciones sobre personas cuya trayectoria ayuda a com
 
 ## Directorio de fichas individuales
 
+- [Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/): fotografía etnográfica y patrimonio visual.
+
 Las fichas siguientes constituyen la primera puerta de entrada al patrimonio biográfico. Su existencia no implica que todas sus fuentes originales estén cotejadas.
 
 | Persona | Ámbito de estudio |
