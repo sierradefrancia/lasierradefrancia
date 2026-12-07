@@ -1,5 +1,6 @@
 """Read-only audit of Jekyll output; report findings without changing content."""
 import json
+import re
 import sys
 from pathlib import Path
 from html.parser import HTMLParser
@@ -163,6 +164,13 @@ if (root / "llms.txt").is_file():
     t = (root / "llms.txt").read_text(encoding="utf-8")
     if "{%" in t or "{{" in t or t.startswith("---"):
         issues.append("llms.txt contains unrendered template")
+    llms_targets = re.findall(r"\]\((https://lasierradefrancia\.es/[^)\s]*)\)", t)
+    for target in sorted(set(llms_targets)):
+        if not exists(target):
+            issues.append(f"llms.txt missing target: {target}")
+        if target in noindex_urls:
+            issues.append(f"llms.txt noindex target: {target}")
+    print(f"LLMS unique local targets: {len(set(llms_targets))}")
     if origin + "/ai-canon/" not in t:
         issues.append("llms.txt missing Canon link")
 for entry in inventory:
