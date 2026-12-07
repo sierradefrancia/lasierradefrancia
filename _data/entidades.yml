@@ -614,3 +614,20 @@
   name: "Charca de la Cervera"
   url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/charca-de-la-cervera/"
   parent_url: "/zonas-cercanas/campo-charro/aldehuela-de-yeltes/"
+
+- id: las-cavenes
+  type: Place
+  name: "Las Cávenes"
+  url: "/lugares/las-cavenes/"
+  parent_url: "/pueblos/otros-pueblos/el-cabaco/"
+
+- id: la-hastiala
+  type: Landform
+  name: "La Hastiala"
+  url: "/lugares/hastiala/"
+
+- id: laguna-san-marcos
+  type: Place
+  name: "Laguna de San Marcos"
+  url: "/lugares/laguna-de-san-marcos/"
+  parent_url: "/pueblos/conjuntos-historicos/la-alberca/"
