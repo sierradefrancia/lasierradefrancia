@@ -42,3 +42,9 @@ Combinar Béjar y Candelario o elegir una salida de montaña. La duración depen
 - [Béjar histórico](/zonas-cercanas/sierra-de-bejar/bejar/)
 - [Candelario](/zonas-cercanas/sierra-de-bejar/candelario/)
 - [La Covatilla](/zonas-cercanas/sierra-de-bejar/la-covatilla/)
+
+## Relación con la Sierra de Francia
+
+[Perspectiva territorial y nexos históricos, culturales y turísticos](/zonas-cercanas/sierra-de-bejar/relacion-con-la-sierra/).
+
+Para preparar una visita: [patrimonio de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/), [El Bosque](/zonas-cercanas/sierra-de-bejar/bejar/el-bosque/), [arquitectura de Candelario](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/) y [estación de montaña](/zonas-cercanas/sierra-de-bejar/la-covatilla/estacion/).

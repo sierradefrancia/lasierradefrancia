@@ -493,3 +493,11 @@ Podemos comenzar por la Sierra de Francia, conocerla con calma y regresar para s
 ---
 
 *La Sierra de Francia · Atlas territorial de conocimiento.*
+
+## Primeras áreas desarrolladas
+
+- [Las Hurdes](/zonas-cercanas/las-hurdes/): alquerías, paisaje, historia y relaciones con La Alberca.
+- [Ciudad Rodrigo y su entorno](/zonas-cercanas/ciudad-rodrigo/): ciudad monumental, devoción a la Peña y frontera portuguesa.
+- [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/): Béjar histórico, Candelario y La Covatilla.
+
+Son primeras aproximaciones ampliables, no inventarios cerrados.
