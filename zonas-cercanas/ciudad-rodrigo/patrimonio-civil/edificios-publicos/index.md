@@ -1,0 +1,28 @@
+---
+layout: default
+title: "Edificios públicos y asistenciales"
+parent: "Patrimonio civil"
+grand_parent: Ciudad Rodrigo y su entorno
+nav_order: 3
+has_children: false
+permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/
+last_modified_at: 2026-12-07
+---
+
+# Edificios públicos y asistenciales
+
+Inventario de trabajo derivado del plano turístico aportado al Atlas. Las denominaciones son provisionales y no implican acceso público, cronología ni protección verificada.
+
+| Plano | ID | Denominación |
+|---|---|---|
+| 1 | CR-PAT-001 | Casa Consistorial  |
+| 7 | CR-PAT-007 | Hospital de la Pasión. Antigua Sinagoga  |
+| 17 | CR-PAT-017 | Casa de Cultura  |
+| 28 | CR-PAT-028 | Antigua Audiencia y cárcel  |
+| 31 | CR-PAT-031 | Casa de los Niños Expósitos  |
+
+## Líneas de investigación
+
+Distinguir propietarios históricos, linajes, funciones originales y actuales, heráldica y reformas. No deducir parentescos a partir de apellidos compartidos.
+
+[Inventario general](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Historia](/zonas-cercanas/ciudad-rodrigo/historia/) · [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)

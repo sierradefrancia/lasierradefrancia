@@ -4,7 +4,7 @@ title: "Patrimonio civil"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 7
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/
 last_modified_at: 2026-12-07
 ---
@@ -43,3 +43,8 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 - 31. Casa de los Niños Expósitos — CR-PAT-031
 
 [Inventario completo y cautelas de lectura](/zonas-cercanas/ciudad-rodrigo/inventario/)
+
+## Inventarios especializados
+
+- [Palacios y casas señoriales](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/)
+- [Edificios públicos y asistenciales](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/)

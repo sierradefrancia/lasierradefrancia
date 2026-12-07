@@ -40,3 +40,8 @@ Esta página constituye una primera estructura editorial; el inventario y las fu
 ## Conjunto monumental
 
 - [Catedral de Santa María](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/)
+
+## Inventarios especializados
+
+- [Iglesias históricas](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/)
+- [Conventos y vida religiosa](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/)
