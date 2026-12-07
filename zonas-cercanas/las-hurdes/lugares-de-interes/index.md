@@ -34,3 +34,9 @@ El Melero es un paisaje del Alagón en el entorno limítrofe de Salamanca y Các
 
 - [Meandro del Melero](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/)
 - [Riomalo de Abajo](/zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/)
+
+## Otros enclaves para descubrir
+
+- [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/)
+- [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/)
+- [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/)
