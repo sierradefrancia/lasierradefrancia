@@ -2,7 +2,7 @@
 layout: default
 title: "Arquitectura y portadas"
 parent: "Catedral de Santa María"
-grand_parent: "Patrimonio religioso"
+grand_parent: "Patrimonio religioso de Ciudad Rodrigo"
 nav_order: 2
 description: "Arquitectura de la catedral de Ciudad Rodrigo: planta tardorrománica, portadas, torre y discrepancias cronológicas."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/arquitectura/

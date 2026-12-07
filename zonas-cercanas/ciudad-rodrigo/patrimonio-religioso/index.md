@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Patrimonio religioso"
+title: "Patrimonio religioso de Ciudad Rodrigo"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 5

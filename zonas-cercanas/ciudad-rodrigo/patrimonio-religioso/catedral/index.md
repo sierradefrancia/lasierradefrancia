@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Catedral de Santa María"
-parent: "Patrimonio religioso"
+parent: "Patrimonio religioso de Ciudad Rodrigo"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 1
 has_children: true

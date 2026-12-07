@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Iglesias históricas"
-parent: "Patrimonio religioso"
+parent: "Patrimonio religioso de Ciudad Rodrigo"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
 has_children: true
