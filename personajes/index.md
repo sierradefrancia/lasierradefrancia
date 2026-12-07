@@ -423,3 +423,6 @@ Agustín de Puerto: litigante en el expediente sobre [mayordomía concejil](/pue
 ## Felisa Martín Bravo y la historia de la ciencia
 
 La [ficha biográfica de Felisa Martín Bravo](/personajes/felisa-martin-bravo/) documenta su trayectoria como primera doctora en Física de España y su relación con la Peña mediante el artículo técnico publicado en 1967. El facsímil de AEMET remite al número cero del boletín, pendiente de recuperación. La autoría no demuestra que ejecutara individualmente toda la instalación.
+
+
+[Ignacio Hoyos Pérez, el tío Ignacio](/personajes/ignacio-hoyos-perez/): nombre completo localizado en dos publicaciones, pendiente cotejo registral; guía y colaborador local de Legendre.

@@ -50,3 +50,6 @@ Pendientes: correspondencia, diario, tesis íntegra, documentos funerarios, nomb
 
 
 [Universidad, investigación e instituciones](/personajes/mauricio-legendre/trayectoria-intelectual/): defensa doctoral del 26 de noviembre de 1927, tribunal con Marañón, tesis complementaria y dirección de la Casa de Velázquez entre 1940 y 1955 según su cronología oficial.
+
+
+[Ignacio Hoyos Pérez, el tío Ignacio](/personajes/ignacio-hoyos-perez/): nombre completo localizado en dos publicaciones, pendiente cotejo registral; guía y colaborador local de Legendre.

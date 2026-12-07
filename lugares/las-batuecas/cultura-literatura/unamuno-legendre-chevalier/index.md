@@ -68,3 +68,6 @@ La tesis de 1927, las publicaciones de 1913 y 1945 y los documentos de las pereg
 
 
 [Biografía y repertorio de obras de Mauricio Legendre](/personajes/mauricio-legendre/). PARES y la necrológica contemporánea de Ricard coinciden en el fallecimiento el 12 de enero de 1955; la fecha de traslado de restos sigue pendiente de cotejo.
+
+
+[Ignacio Hoyos Pérez, el tío Ignacio](/personajes/ignacio-hoyos-perez/): nombre completo localizado en dos publicaciones, pendiente cotejo registral; guía y colaborador local de Legendre.

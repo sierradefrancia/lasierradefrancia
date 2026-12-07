@@ -636,3 +636,8 @@
   type: Person
   name: "Maurice Legendre"
   url: "/personajes/mauricio-legendre/"
+
+- id: ignacio-hoyos-perez
+  type: Person
+  name: "Ignacio Hoyos Pérez"
+  url: "/personajes/ignacio-hoyos-perez/"
