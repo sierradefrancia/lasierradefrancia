@@ -20,6 +20,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 
 | Persona | Ámbito de estudio |
 |---|---|
+| [Simón Vela](/personajes/simon-vela/) | Historia y tradición religiosa |
 | [Jacques Chevalier](/personajes/jacques-chevalier/) | Filosofía y relaciones franco-españolas |
 | [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Literatura y paisaje |
 | [Ignacio Hoyos Pérez](/personajes/ignacio-hoyos-perez/) | Conocimiento local |
@@ -66,7 +67,7 @@ La investigación de su trayectoria permitirá estudiar sus viajes, sus colabora
 - [Registro de autoridad en PARES](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/180651).
 - [Mauricio Legendre: la memoria de un hispanista en La Alberca](/pueblos/conjuntos-historicos/la-alberca/patrimonio/elementos-patrimoniales/busto-mauricio-legendre/).
 
-### Simón Vela
+### [Simón Vela](/personajes/simon-vela/)
 
 La figura de Simón Vela está vinculada a la tradición del hallazgo de la imagen de la Virgen de la Peña de Francia. Su estudio exige distinguir los testimonios históricos, las narraciones religiosas y las tradiciones transmitidas posteriormente.
 
@@ -85,7 +86,7 @@ Este inventario conserva los candidatos identificados hasta ahora. Su inclusión
 | Personaje | Línea de investigación |
 |---|---|
 | Mauricio Legendre (Maurice Legendre) | Geografía humana, La Alberca, Las Hurdes, Peña de Francia y relaciones franco-españolas. |
-| Simón Vela | Historia y tradición del hallazgo de la imagen de la Virgen y formación del santuario. |
+| [Simón Vela](/personajes/simon-vela/) | Historia y tradición del hallazgo de la imagen de la Virgen y formación del santuario. |
 | [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Viajes, correspondencia, escritos y percepción histórica del territorio. |
 | Manuel Gómez-Moreno | Arquitectura, patrimonio y protección monumental de La Alberca. |
 | Eduardo Hernández-Pacheco | Geología, geografía y documentación fotográfica histórica. |

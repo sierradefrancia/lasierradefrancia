@@ -3,7 +3,7 @@ layout: default
 title: "Personajes históricos de la Peña de Francia"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Registro de personajes históricos de la Peña de Francia, sus vínculos documentados o transmitidos y los límites de las evidencias."
 permalink: /lugares/pena-de-francia/historia/personajes/
 ---
@@ -14,7 +14,7 @@ Registro inicial de personas vinculadas a la montaña y su santuario, construido
 
 | ID | Persona | Relación documentada o transmitida | Límite |
 |---|---|---|---|
-| PEF-PER-001 | Simón Vela | Tradición del hallazgo; poder de julio de 1434 citado por Prieto Sayagués | Origen, nombre anterior y viajes no demostrados por el poder. |
+| PEF-PER-001 | [Simón Vela](/personajes/simon-vela/) | Tradición del hallazgo; poder de julio de 1434 citado por Prieto Sayagués | Origen, nombre anterior y viajes no demostrados por el poder. |
 | PEF-PER-002 | Juana, Moza Santa de Sequeros | Tradición profética | Distinguir memoria religiosa y evidencia contemporánea. |
 | PEF-PER-003 | Juan de Bonilla | Bachiller, apoderado de Simón según referencia de 1434 | Identidad y actuación posterior pendientes. |
 | PEF-PER-004 | Juan II de Castilla | Intervención regia en la institucionalización | Cotejar disposiciones y fechas. |

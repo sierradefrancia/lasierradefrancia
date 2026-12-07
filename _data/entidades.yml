@@ -651,3 +651,8 @@
   type: Person
   name: "Jacques Chevalier"
   url: "/personajes/jacques-chevalier/"
+
+- id: simon-vela
+  type: Person
+  name: "Simón Vela"
+  url: "/personajes/simon-vela/"
