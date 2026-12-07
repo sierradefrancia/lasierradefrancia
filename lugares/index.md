@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 layout: default
 title: Lugares de interés
 nav_order: 2
@@ -31,6 +31,28 @@ Queremos explicar qué hace singular a cada lugar, cómo se ha formado, qué his
 - [Parque Natural Las Batuecas–Sierra de Francia](/parque-natural/): contexto ambiental de ambos enclaves.
 
 Combina estos lugares con los [pueblos históricos](/pueblos/conjuntos-historicos/) y los [itinerarios por duración](/turismo/segun-tu-tiempo/).
+
+## Directorio temático de enclaves
+
+Este directorio reúne lugares estudiados en distintas secciones del Atlas. Los enlaces conducen a sus expedientes o, cuando todavía no existe una monografía individual identificada, al contexto territorial correspondiente.
+
+| Lugar | Interés principal | Estudio disponible |
+|---|---|---|
+| Peña de Francia | Montaña y santuario | [Expediente](/lugares/pena-de-francia/) |
+| Las Batuecas | Valle, arqueología y monasterio | [Expediente](/lugares/las-batuecas/) |
+| El Casarito | Poblamiento y bosque | [Ficha territorial](/pueblos/otros-pueblos/nava-de-francia/el-casarito/) |
+| Paso de los Lobos | Relieve y caminos | [Expediente](/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/) |
+| El Hastiala | Cumbres y relieve | [Contexto geográfico](/geografia/) |
+| Las Cávenes | Minería romana | [El Cabaco](/pueblos/otros-pueblos/el-cabaco/) y [patrimonio](/patrimonio/) |
+| Casa Baja | Arquitectura dominicana | [Expediente](/lugares/pena-de-francia/santuario-patrimonio/casa-baja/) |
+| Robledo | Patrimonio religioso | [Expediente](/pueblos/conjuntos-historicos/sequeros/patrimonio/robledo/) |
+| Laguna de San Marcos | Humedal y bosque | [Naturaleza de La Alberca](/pueblos/conjuntos-historicos/la-alberca/naturaleza/) |
+| Haya de Herguijuela | Árbol singular | [Biodiversidad](/flora-fauna/) |
+| Castaños centenarios de El Casarito | Patrimonio forestal | [Biodiversidad](/flora-fauna/) |
+| Río Francia y valle del Alagón | Paisaje fluvial | [Geografía](/geografia/) |
+| Meandro del Melero | Enclave vecino, paisaje fluvial | [Expediente en Las Hurdes](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/) |
+
+La selección es inicial, no exhaustiva. La existencia de una ficha no acredita acceso público, horarios ni transitabilidad. Consultar las condiciones de visita y respetar las restricciones de conservación y propiedad.
 
 ## Nuestros primeros lugares
 
