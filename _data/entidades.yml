@@ -631,3 +631,8 @@
   name: "Laguna de San Marcos"
   url: "/lugares/laguna-de-san-marcos/"
   parent_url: "/pueblos/conjuntos-historicos/la-alberca/"
+
+- id: mauricio-legendre
+  type: Person
+  name: "Maurice Legendre"
+  url: "/personajes/mauricio-legendre/"

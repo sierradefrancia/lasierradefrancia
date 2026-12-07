@@ -20,6 +20,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 
 | Persona | Ámbito de estudio |
 |---|---|
+| [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
 | [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
 | [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |

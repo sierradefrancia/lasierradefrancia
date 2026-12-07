@@ -3,7 +3,7 @@ layout: default
 title: "Unamuno, Legendre y Chevalier"
 parent: "Cultura, literatura y leyendas de Las Batuecas"
 grand_parent: Las Batuecas
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Testimonios y perspectivas de Unamuno, Legendre y Chevalier sobre Las Batuecas."
 permalink: /lugares/las-batuecas/cultura-literatura/unamuno-legendre-chevalier/
 ---
@@ -65,3 +65,6 @@ La tesis de 1927, las publicaciones de 1913 y 1945 y los documentos de las pereg
 [Estar en Las Batuecas: el arte de perderse](/lugares/las-batuecas/articulos/el-arte-de-perderse/): paisaje, contemplación e historia de la expresión popular.
 
 [El verano de 1913: cuatro hombres y una sierra](/lugares/las-batuecas/articulos/el-verano-de-1913/): relato documental de la expedición y del conocimiento local del territorio.
+
+
+[Biografía y repertorio de obras de Mauricio Legendre](/personajes/mauricio-legendre/). PARES y la necrológica contemporánea de Ricard coinciden en el fallecimiento el 12 de enero de 1955; la fecha de traslado de restos sigue pendiente de cotejo.
