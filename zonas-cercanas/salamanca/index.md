@@ -35,3 +35,11 @@ Primera visita al casco monumental. La duración depende del punto de partida, c
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Plaza Mayor, Universidad, catedrales y casco histórico.
+
+**Nexo y línea de investigación:** Investigar archivos, diócesis, administración y personajes vinculados a la Sierra; no confundir límites civiles y eclesiásticos.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

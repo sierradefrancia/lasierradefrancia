@@ -35,3 +35,11 @@ Elegir un sector; excursión de mayor recorrido. La duración depende del punto 
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Aldeadávila y Pozo de los Humos.
+
+**Nexo y línea de investigación:** Complementariedad paisajística; comparar cañones y espacios protegidos sin atribuir continuidad ecológica directa.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

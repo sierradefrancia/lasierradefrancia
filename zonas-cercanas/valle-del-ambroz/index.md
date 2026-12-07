@@ -35,3 +35,11 @@ Centrar la visita en Hervás y su entorno. La duración depende del punto de par
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Hervás, Baños de Montemayor y castañares.
+
+**Nexo y línea de investigación:** Comparar arquitectura, bosques y comunicaciones por la Vía de la Plata; investigar conexiones comerciales serranas.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

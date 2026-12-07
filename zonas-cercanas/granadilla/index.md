@@ -35,3 +35,11 @@ Comprobar horarios y accesos de la villa. La duración depende del punto de part
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Villa amurallada de Granadilla y embalse de Gabriel y Galán.
+
+**Nexo y línea de investigación:** Investigar la vinculación jurisdiccional histórica de La Alberca con Granadilla y distinguirla de propiedad y aprovechamientos. Prioridad documental.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

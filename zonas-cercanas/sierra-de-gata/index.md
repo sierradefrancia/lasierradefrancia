@@ -35,3 +35,11 @@ Seleccionar uno o dos pueblos. La duración depende del punto de partida, carret
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Robledillo de Gata, Trevejo y San Martín de Trevejo.
+
+**Nexo y línea de investigación:** Comparar arquitectura de montaña y cultura fronteriza; investigar jurisdicciones y caminos, sin asumir origen común.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

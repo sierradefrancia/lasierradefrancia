@@ -35,3 +35,11 @@ Elegir un núcleo; comprobar desplazamiento. La duración depende del punto de p
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** El Barco de Ávila y valle alto del Tormes.
+
+**Nexo y línea de investigación:** Comparar economías de montaña y patrimonio rural; investigar caminos históricos.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

@@ -35,3 +35,11 @@ Seleccionar una visita concreta y autorizada. La duración depende del punto de 
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Dehesas y visitas ganaderas autorizadas.
+
+**Nexo y línea de investigación:** Contrastar economías ganaderas, trashumancia y mercados con los aprovechamientos serranos.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

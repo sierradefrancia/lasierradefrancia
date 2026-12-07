@@ -35,3 +35,11 @@ Elegir Coria o un enclave fluvial. La duración depende del punto de partida, ca
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Coria y paisajes fluviales.
+
+**Nexo y línea de investigación:** Continuidad de la cuenca del Alagón desde las montañas salmantinas hasta Extremadura; distinguir cuenca y comarca.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

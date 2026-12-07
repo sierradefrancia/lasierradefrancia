@@ -35,3 +35,11 @@ Centrar la jornada en el casco histórico. La duración depende del punto de par
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Catedrales, murallas y casco histórico.
+
+**Nexo y línea de investigación:** Investigar jurisdicciones eclesiásticas y relaciones con Granadilla y Béjar, sin extenderlas automáticamente a la Sierra.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.

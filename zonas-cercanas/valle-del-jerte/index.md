@@ -35,3 +35,11 @@ Elegir un sector según la estación. La duración depende del punto de partida,
 - [Geografía](/geografia/)
 - [Patrimonio](/patrimonio/)
 - [Turismo](/turismo/)
+
+## Selección desde la Sierra de Francia
+
+**Interés turístico:** Cerezales, pueblos y Garganta de los Infiernos.
+
+**Nexo y línea de investigación:** Comparar fruticultura y paisajes de montaña con la Sierra; elegir temporada y comprobar restricciones.
+
+Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
