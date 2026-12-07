@@ -40,3 +40,7 @@ Extractos recuperados el 24-11-2026. Las fechas de restauración proceden del te
 
 
 **Nota documental:** ampliación basada en el corpus previo; las declaraciones anteriores de consulta quedan pendientes de cotejo reproducible.
+
+## Fichas personales relacionadas
+
+[Alfonsa Herrero Maíllo](/personajes/alfonsa-herrero-maillo/) · [Francisca Becerro](/personajes/francisca-becerro/) · [Conchita Criado Criado](/personajes/conchita-criado-criado/) · [Juanita Criado Puerto](/personajes/juanita-criado-puerto/). Comparten el testimonio de 2016, no cuatro corroboraciones independientes.
