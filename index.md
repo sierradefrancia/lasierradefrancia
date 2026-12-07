@@ -4,7 +4,7 @@ title: La Sierra de Francia
 nav_order: 0
 description: "Descubre la Sierra de Francia, sus pueblos, la Peña de Francia, Las Batuecas, rutas, naturaleza, historia y gastronomía. Un atlas abierto y riguroso para conocer Salamanca y su entorno."
 permalink: /
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 ---
 
 # La Sierra de Francia
@@ -47,6 +47,8 @@ Tanto si estás preparando una visita como si quieres profundizar en su historia
 | [Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/) | Huertas interiores, bancales y viticultura | [Guía](/pueblos/conjuntos-historicos/villanueva-del-conde/visitar/) |
 
 [Todos los pueblos](/pueblos/) · [Otros pueblos de la Sierra](/pueblos/otros-pueblos/)
+
+Más allá de los conjuntos históricos, descubre [Monsagro y sus huellas fósiles](/pueblos/otros-pueblos/monsagro/), [El Maíllo y su paisaje forestal](/pueblos/otros-pueblos/el-maillo/) o el [directorio territorial de 34 municipios](/pueblos/otros-pueblos/), según la delimitación de trabajo del Atlas.
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-07
 layout: default
 title: Turismo
 nav_order: 10
@@ -50,6 +50,8 @@ Queremos ayudarte a elegir experiencias que realmente merezcan la pena para ti.
 Las guías locales complementan esta visión comarcal: consulta cada una para organizar el recorrido por el pueblo, y vuelve al itinerario regional para combinar destinos.
 
 ## ¿Qué te gustaría hacer en la Sierra de Francia?
+
+Para descubrir el patrimonio geológico, consulta la [guía de visita de Monsagro](/pueblos/otros-pueblos/monsagro/visitar/) y su [Museo de los Mares Antiguos](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/). Para conocer el paisaje forestal y su relación con la historia dominicana, explora [El Maíllo](/pueblos/otros-pueblos/el-maillo/). Consulta las condiciones de visita en las fichas correspondientes.
 
 No todos los visitantes buscan lo mismo.
 

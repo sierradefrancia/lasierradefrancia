@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 layout: default
 title: Geografía y paisaje
 nav_order: 8
@@ -181,6 +181,8 @@ Su estudio permitirá comprender la organización del drenaje y la relación ent
 ---
 
 ## Geología de la Sierra de Francia
+
+Una aplicación local de la geología es el patrimonio de [Monsagro](/pueblos/otros-pueblos/monsagro/): las [huellas fósiles incorporadas a la arquitectura](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/) y su [investigación paleontológica](/pueblos/otros-pueblos/monsagro/investigacion-paleontologica/) permiten relacionar rocas, vida antigua y cultura local.
 
 La geología proporciona una de las claves fundamentales para comprender la formación del territorio.
 
