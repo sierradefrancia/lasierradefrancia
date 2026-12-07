@@ -55,3 +55,6 @@ Referencias identificadas en el expediente; cotejo directo pendiente de acredita
 El expediente O-0165/2025 de San Marcos relaciona el humedal con un dique y un aliviadero. Su identificación como SA-09 en documentación ambiental histórica pertenece a un registro diferente. La coincidencia de nombre permite relacionar ambos expedientes, no deducir el origen de la laguna. Véanse [espacios protegidos](../../naturaleza/espacios-protegidos/) y [conservación](../../naturaleza/conservacion/). Las [fuentes urbanas](../../patrimonio/elementos-patrimoniales/fuentes/) requieren investigación independiente de captaciones y conducciones.
 
 *Integración de referencias existentes; sin nuevo cotejo externo.*
+
+
+[Expediente de la Laguna de San Marcos](/lugares/laguna-de-san-marcos/): documentación hidráulica, patrimonio y comparación territorial.

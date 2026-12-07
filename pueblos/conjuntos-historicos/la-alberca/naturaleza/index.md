@@ -443,3 +443,6 @@ El objetivo no es completar un catálogo por obligación, sino construir conocim
 La tesis micológica de 2008, la cita zoológica de Arribas de 2006 y los expedientes forestales de 2022–2023 aportan evidencias de naturaleza diferente. Las publicaciones biológicas permiten investigar organismos y hábitats; los expedientes documentan decisiones y actuaciones. Ninguno sustituye al otro. El [inventario naturalista](./inventario/) distingue estas categorías y el [inventario geográfico](../geografia-territorio/inventario/) permite relacionarlas con entidades territoriales.
 
 *Integración de referencias existentes; sin nuevo cotejo externo.*
+
+
+[Expediente de la Laguna de San Marcos](/lugares/laguna-de-san-marcos/): documentación hidráulica, patrimonio y comparación territorial.

@@ -27,3 +27,6 @@ Fuentes: [USAL, resumen original](https://revistas.usal.es/historico/index.php/0
 - [Charca de la Cervera](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/charca-de-la-cervera/).
 
 Ambos pertenecen a la subcuenca del Yeltes y se asocian en las fichas MITECO a la masa subterránea histórica 020.025 Salamanca. El código 3170 designa un hábitat prioritario; no equivale a declaración individual Natura 2000. La Diputación también identifica San Marcos (La Alberca) y las lagunillas de Hoya Moros (Candelario), útiles para comparación regional sin asumir equivalencia ecológica.
+
+
+[Expediente de la Laguna de San Marcos](/lugares/laguna-de-san-marcos/): documentación hidráulica, patrimonio y comparación territorial.

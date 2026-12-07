@@ -46,7 +46,7 @@ Este directorio reúne lugares estudiados en distintas secciones del Atlas. Los 
 | Las Cávenes | Minería romana | [Expediente](/lugares/las-cavenes/) |
 | Casa Baja | Arquitectura dominicana | [Expediente](/lugares/pena-de-francia/santuario-patrimonio/casa-baja/) |
 | Robledo | Patrimonio religioso | [Expediente](/pueblos/conjuntos-historicos/sequeros/patrimonio/robledo/) |
-| Laguna de San Marcos | Humedal y bosque | [Naturaleza de La Alberca](/pueblos/conjuntos-historicos/la-alberca/naturaleza/) |
+| Laguna de San Marcos | Humedal y bosque | [Expediente](/lugares/laguna-de-san-marcos/) |
 | Haya de Herguijuela | Árbol singular | [Inventario arbóreo](/flora-fauna/arboles-singulares/) |
 | Castaños centenarios de El Casarito | Patrimonio forestal | [Inventario arbóreo](/flora-fauna/arboles-singulares/) |
 | Río Francia y valle del Alagón | Paisaje fluvial | [Geografía](/geografia/) |
