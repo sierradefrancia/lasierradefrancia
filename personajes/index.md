@@ -65,6 +65,9 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Kurt Hielscher](/personajes/kurt-hielscher/) | Fotografía histórica |
 | [Jules Gervais-Courtellemont](/personajes/jules-gervais-courtellemont/) | Fotografía y paisaje urbano |
 | [Gregorio Marañón](/personajes/gregorio-maranon/) | Historia sanitaria y social |
+| [Manuel de Larra Churriguera](/personajes/manuel-de-larra-churriguera/) | Arquitectura religiosa |
+| [Antonio González Pavón](/personajes/antonio-gonzalez-pavon/) | Patronazgo y vínculos americanos |
+| [Vicente de la Fuente](/personajes/vicente-de-la-fuente/) | Historiografía y patrimonio |
 
 ## Cómo interpretar el inventario
 
@@ -487,3 +490,8 @@ Los expedientes de [Gómez-Moreno](/personajes/manuel-gomez-moreno/), [Hernánde
 ## Mayalde: transmisión colectiva
 
 La formación familiar de Eusebio, Pilar, Laura y Arturo constituye una línea de investigación colectiva del folclore salmantino. El catálogo de la Fundación Joaquín Díaz registra Picaresca (7151/D, depósito 1981) y La herencia (7152/D, depósito 1986). La Revista de Folklore 485 sitúa la formación del dúo en 1983, mientras que entrevistas de 2012 y 2015 remiten a 1980. Se conserva la discrepancia sin resolver. No se atribuye procedencia serrana a piezas concretas sin cotejo. Fuentes: [catálogo](https://www.funjdiaz.net/discos1.php?pag=8), [Revista de Folklore](https://funjdiaz.net/folklore/07ficha.php?ID=4859&NUM=485), [RTVCYL, 2015](https://www.cyltv.es/Noticia/24B1DCA5-E6C5-715D-B0A2382C2FDA546E/Una-familia-y-una-vida-dedicada-a-salvaguardar-la-tradicion). Extractos consultados el 7 diciembre 2026.
+
+
+## La Alberca: recuperación transversal abierta
+
+Además de las fichas individuales, se recuperan líneas documentales de Gabrielle Berrogain (edición de ordenanzas, 1930), Manuel María de los Hoyos (historiografía), Paula Liébana Alonso (bóvedas, 2023), José Javier López (proyecto de teatro, 1997), Isidro Barcala (memoria local), Juan Manuel de los Hoyos (patronazgo), Agustín de Puerto (litigio concejil), Lorenzo González Iglesias (arquitectura doméstica), Mercedes Cano Herrera y la línea de investigación de Cano y Sanz. Véanse [Historia](/pueblos/conjuntos-historicos/la-alberca/historia/), [Artículos](/pueblos/conjuntos-historicos/la-alberca/articulos/) y [Casa Ducal](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/casa-ducal/). Identidades y referencias pendientes de reconciliación; no constituyen nuevas fichas ni una lista cerrada.
