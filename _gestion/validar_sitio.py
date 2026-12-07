@@ -125,6 +125,12 @@ for f in pages:
                 inventory[-1]["breadcrumb"] = targets
         except ValueError as e:
             issues.append(f"{rel}: invalid JSON-LD: {e}")
+    # Compare rendered breadcrumbs with actual visible HTML anchor destinations.
+    chain = inventory[-1].get("breadcrumb", [])
+    if len(chain) > 2:
+        parent = chain[-2]
+        destinations = {urljoin(url, href).split("#", 1)[0].split("?", 1)[0].rstrip("/") for href in p.links}
+        inventory[-1]["breadcrumb_parent_link"] = parent.rstrip("/") in destinations
     if "noindex" in p.robots.lower():
         noindex_urls.add(url)
     for href in set(p.links):
@@ -202,6 +208,11 @@ for f in sorted(root.rglob("*")):
             issues.append(f"Review image over 500 KB: {path} ({size} bytes; img references: {len(refs)})")
             for ref in refs:
                 print(f"LARGE_IMAGE_REFERENCE {path} {ref}")
+parent_checks = [entry for entry in inventory if "breadcrumb_parent_link" in entry]
+missing_parent_links = [entry["url"] for entry in parent_checks if not entry["breadcrumb_parent_link"]]
+print(f"BREADCRUMB parent anchor checks: {len(parent_checks)}; missing: {len(missing_parent_links)}")
+for target in missing_parent_links:
+    print(f"BREADCRUMB_PARENT_REVIEW {target}")
 print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
