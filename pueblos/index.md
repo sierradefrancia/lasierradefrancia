@@ -39,9 +39,11 @@ Esta sección reúne y organiza ese conocimiento.
 
 Cada enlace conduce a un estudio territorial con historia, patrimonio, cultura, naturaleza, sociedad y visita. Para comparar sus características, consulta los [seis conjuntos históricos](/pueblos/conjuntos-historicos/). Para ampliar el recorrido, accede al [directorio de otros pueblos](/pueblos/otros-pueblos/) o a la [guía regional de turismo](/turismo/).
 
-## Otros pueblos: Monsagro
+## Otros pueblos: Monsagro y El Maíllo
 
 [Descubrir Monsagro](/pueblos/otros-pueblos/monsagro/): patrimonio fósil, museo de los Mares Antiguos, eras y paisaje del Agadón. [Preparar la visita](/pueblos/otros-pueblos/monsagro/visitar/). Su encaje en las distintas delimitaciones comarcales se estudiará expresamente.
+
+[El Maíllo](/pueblos/otros-pueblos/el-maillo/): pinar, caminos y Casa Baja dominicana.
 
 ## Un territorio de pueblos con identidad propia
 
@@ -183,7 +185,7 @@ De este modo, las historias locales contribuirán a construir una interpretació
 
 Esta sección crecerá progresivamente mediante la incorporación de localidades, documentación, investigaciones y artículos especializados.
 
-No pretendemos completar todos los pueblos de manera superficial para alcanzar rápidamente una lista extensa.
+La primera fase dará a cada pueblo una página introductoria útil, con fuentes y líneas de investigación. La profundidad se incorporará progresivamente sin sacrificar el rigor.
 
 Preferimos desarrollar contenidos rigurosos, útiles y conectados entre sí.
 
