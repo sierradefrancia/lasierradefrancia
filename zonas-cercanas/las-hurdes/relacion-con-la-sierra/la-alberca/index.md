@@ -35,3 +35,7 @@ Un estudio del Boletín de la Real Sociedad Geográfica de 2023 describe, a part
 Quedan abiertos el cotejo de la donación, el deslinde histórico y la evolución de los derechos hasta la reorganización contemporánea.
 
 [Volver a Las Hurdes](/zonas-cercanas/las-hurdes/)
+
+## Investigación transversal
+
+[Granadilla y La Alberca: jurisdicción, dehesa y Casa de Alba](/zonas-cercanas/granadilla/relacion-con-la-alberca/).

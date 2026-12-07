@@ -3,7 +3,7 @@ layout: default
 title: "Tierras de Granadilla"
 parent: Zonas cercanas
 nav_order: 7
-has_children: false
+has_children: true
 description: "Tierras de Granadilla: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/granadilla/
 last_modified_at: 2026-12-07
@@ -43,3 +43,7 @@ Comprobar horarios y accesos de la villa. La duración depende del punto de part
 **Nexo y línea de investigación:** Investigar la vinculación jurisdiccional histórica de La Alberca con Granadilla y distinguirla de propiedad y aprovechamientos. Prioridad documental.
 
 Selección editorial inicial; no se han verificado en este bloque tiempos de carretera, horarios ni fuentes históricas nuevas. No constituye un itinerario cerrado.
+
+## Investigación transversal
+
+[Granadilla y La Alberca: jurisdicción, dehesa y Casa de Alba](/zonas-cercanas/granadilla/relacion-con-la-alberca/).
