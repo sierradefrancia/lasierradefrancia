@@ -20,6 +20,6 @@ Las publicaciones de Breuil de 1918–1919 constituyen una etapa de la documenta
 
 La comparación con los registros de [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) y los trabajos posteriores de [Julián Bécares](/personajes/julian-becares/) permite estudiar la evolución de las técnicas documentales sin presumir colaboración personal entre generaciones. Las interpretaciones históricas no equivalen a dataciones actuales.
 
-[Historia de las investigaciones](/lugares/las-batuecas/historia-investigaciones/) y [documentos rupestres](/lugares/las-batuecas/documentos-rupestres/). Pendiente: itinerario, colaboradores, originales y láminas.
+[Historia de las investigaciones](/lugares/las-batuecas/historia-investigaciones/) y [documentación de la campaña de 1922](/lugares/las-batuecas/arte-rupestre/campana-1922/). Pendiente: itinerario, colaboradores, originales y láminas.
 
 [Personajes históricos](/personajes/)
