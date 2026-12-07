@@ -73,3 +73,7 @@ Textos originales: [1974](https://revistas.usal.es/uno/index.php/0514-7336/es/ar
 [Las Batuecas y la memoria del tiempo](/lugares/las-batuecas/articulos/la-memoria-del-tiempo/): ensayo sobre geología, arte rupestre, investigación y conservación.
 
 [Volver a Las Batuecas](/lugares/las-batuecas/).
+
+## Investigadores y documentación científica
+
+La historia de la investigación puede recorrerse a través de los expedientes personales de [Henri Breuil](/personajes/henri-breuil/), [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) y [Julián Bécares](/personajes/julian-becares/). Sus aportaciones corresponden a diferentes etapas y métodos de documentación. El expediente de [Eduardo Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/) incorpora la perspectiva del archivo fotográfico del paisaje, con autorías individuales pendientes de cotejo. Los expedientes personales reúnen referencias y límites documentales; no sustituyen los inventarios arqueológicos.
