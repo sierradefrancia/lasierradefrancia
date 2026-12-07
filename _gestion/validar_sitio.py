@@ -110,7 +110,13 @@ for f in pages:
                 issues.append(f"{rel}: canonical differs from generated URL: {canonical}")
     for s in p.scripts:
         try:
-            json.loads(s)
+            data = json.loads(s)
+            if isinstance(data, dict) and data.get("@type") == "BreadcrumbList":
+                items = data.get("itemListElement", [])
+                targets = [i.get("item") for i in items]
+                if len(items) < 2 or [i.get("position") for i in items] != list(range(1, len(items)+1)) or len(set(targets)) != len(targets) or targets[-1] != url or targets[0] != origin + "/" or any(not t or not exists(t) for t in targets):
+                    issues.append(f"{rel}: invalid breadcrumb chain")
+                inventory[-1]["breadcrumb"] = targets
         except ValueError as e:
             issues.append(f"{rel}: invalid JSON-LD: {e}")
     if "noindex" in p.robots.lower():
