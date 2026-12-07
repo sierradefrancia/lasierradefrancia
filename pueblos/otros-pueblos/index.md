@@ -296,19 +296,19 @@ Esta clasificación no establece diferencias de belleza, importancia o interés.
 11. [La Bastida](/pueblos/otros-pueblos/la-bastida/)
 12. [La Rinconada de la Sierra](/pueblos/otros-pueblos/la-rinconada-de-la-sierra/)
 13. [Las Casas del Conde](/pueblos/otros-pueblos/las-casas-del-conde/)
-14. Linares de Riofrío
-15. Madroñal
-16. Molinillo
-17. Monforte de la Sierra
-18. Nava de Francia
-19. Navarredonda de la Rinconada
-20. Pinedas
-21. San Esteban de la Sierra
-22. San Miguel de Valero
-23. San Miguel del Robledo
-24. Santibáñez de la Sierra
-25. Sotoserrano
-26. Valero
+14. [Linares de Riofrío](/pueblos/otros-pueblos/linares-de-riofrio/)
+15. [Madroñal](/pueblos/otros-pueblos/madronal/)
+16. [Molinillo](/pueblos/otros-pueblos/molinillo/)
+17. [Monforte de la Sierra](/pueblos/otros-pueblos/monforte-de-la-sierra/)
+18. [Nava de Francia](/pueblos/otros-pueblos/nava-de-francia/)
+19. [Navarredonda de la Rinconada](/pueblos/otros-pueblos/navarredonda-de-la-rinconada/)
+20. [Pinedas](/pueblos/otros-pueblos/pinedas/)
+21. [San Esteban de la Sierra](/pueblos/otros-pueblos/san-esteban-de-la-sierra/)
+22. [San Miguel de Valero](/pueblos/otros-pueblos/san-miguel-de-valero/)
+23. [San Miguel del Robledo](/pueblos/otros-pueblos/san-miguel-del-robledo/)
+24. [Santibáñez de la Sierra](/pueblos/otros-pueblos/santibanez-de-la-sierra/)
+25. [Sotoserrano](/pueblos/otros-pueblos/sotoserrano/)
+26. [Valero](/pueblos/otros-pueblos/valero/)
 
 ### Conjuntos históricos
 
