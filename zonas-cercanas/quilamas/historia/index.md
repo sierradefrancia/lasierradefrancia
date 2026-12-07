@@ -4,6 +4,7 @@ title: "Historia y patrimonio"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 3
+description: "Historia y patrimonio de las Quilamas: aprovechamientos del lino y la cal, heráldica y líneas de investigación señorial."
 permalink: /zonas-cercanas/quilamas/historia/
 last_modified_at: 2026-12-07
 ---

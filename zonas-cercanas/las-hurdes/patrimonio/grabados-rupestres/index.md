@@ -4,6 +4,7 @@ title: "Grabados rupestres"
 parent: "Patrimonio hurdano"
 grand_parent: Las Hurdes
 nav_order: 2
+description: "Grabados rupestres de Las Hurdes: líneas de inventario, conservación y comparación prudente con las pinturas de Las Batuecas."
 permalink: /zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/
 last_modified_at: 2026-12-07
 ---

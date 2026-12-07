@@ -4,6 +4,7 @@ title: "Pueblos y territorio"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 2
+description: "Pueblos de las Quilamas: ámbito territorial de referencia y conexiones con las localidades de la Sierra de Francia."
 permalink: /zonas-cercanas/quilamas/pueblos/
 last_modified_at: 2026-12-07
 ---

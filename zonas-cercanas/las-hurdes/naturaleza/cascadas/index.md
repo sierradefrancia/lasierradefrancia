@@ -4,6 +4,7 @@ title: "Cascadas y paisajes fluviales"
 parent: "Naturaleza y paisaje"
 grand_parent: Las Hurdes
 nav_order: 1
+description: "Cascadas de Las Hurdes: Chorro de la Meancera, Chorrituelo de Ovejuela y precauciones para las excursiones fluviales."
 permalink: /zonas-cercanas/las-hurdes/naturaleza/cascadas/
 last_modified_at: 2026-12-07
 ---

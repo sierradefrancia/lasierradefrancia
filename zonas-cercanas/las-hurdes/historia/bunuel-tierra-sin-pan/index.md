@@ -4,6 +4,7 @@ title: "Luis Buñuel y Las Hurdes: Tierra sin pan"
 parent: Historia de Las Hurdes
 grand_parent: Las Hurdes
 nav_order: 2
+description: "Tierra sin pan de Luis Buñuel: rodaje de 1933, puesta en escena y localizaciones documentadas en Las Hurdes y La Alberca."
 permalink: /zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/
 last_modified_at: 2026-12-07
 ---

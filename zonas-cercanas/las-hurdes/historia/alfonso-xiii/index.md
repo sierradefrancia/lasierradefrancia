@@ -4,6 +4,7 @@ title: "El viaje de Alfonso XIII a Las Hurdes (1922)"
 parent: Historia de Las Hurdes
 grand_parent: Las Hurdes
 nav_order: 1
+description: "Viaje de Alfonso XIII a Las Hurdes en 1922: antecedentes médicos, memoria audiovisual y conexiones serranas pendientes de estudio."
 permalink: /zonas-cercanas/las-hurdes/historia/alfonso-xiii/
 last_modified_at: 2026-12-07
 ---

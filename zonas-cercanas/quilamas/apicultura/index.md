@@ -4,6 +4,7 @@ title: "Apicultura y economía rural"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 5
+description: "Apicultura en las Quilamas: cooperativa Reina Kilama, trashumancia y economía rural según las referencias disponibles."
 permalink: /zonas-cercanas/quilamas/apicultura/
 last_modified_at: 2026-12-07
 ---

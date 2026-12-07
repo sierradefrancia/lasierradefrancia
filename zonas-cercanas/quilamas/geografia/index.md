@@ -4,6 +4,7 @@ title: "Geografía y naturaleza"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 1
+description: "Geografía de las Quilamas: divisoria Duero-Tajo, espacio protegido, bosques de umbría y solana y paisaje de La Honfría."
 permalink: /zonas-cercanas/quilamas/geografia/
 last_modified_at: 2026-12-07
 ---

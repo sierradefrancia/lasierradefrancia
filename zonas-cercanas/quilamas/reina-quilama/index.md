@@ -4,6 +4,7 @@ title: "La reina Quilama y don Rodrigo"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 4
+description: "Leyenda de la reina Quilama y don Rodrigo: testimonios de tradición popular vinculados a la Cueva de la Mora y Valero."
 permalink: /zonas-cercanas/quilamas/reina-quilama/
 last_modified_at: 2026-12-07
 ---

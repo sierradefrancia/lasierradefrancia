@@ -4,6 +4,7 @@ title: "Arquitectura tradicional hurdana"
 parent: "Patrimonio hurdano"
 grand_parent: Las Hurdes
 nav_order: 1
+description: "Arquitectura tradicional hurdana: piedra, pizarra y adaptación al relieve, en comparación con las construcciones serranas."
 permalink: /zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/
 last_modified_at: 2026-12-07
 ---

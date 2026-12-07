@@ -4,6 +4,7 @@ title: "Relación con la Sierra de Francia"
 parent: Sierra de las Quilamas
 grand_parent: Zonas cercanas
 nav_order: 6
+description: "Conexiones ecológicas entre las Quilamas y Las Batuecas-Sierra de Francia a través del Alagón y la continuidad forestal."
 permalink: /zonas-cercanas/quilamas/relacion-con-la-sierra/
 last_modified_at: 2026-12-07
 ---
