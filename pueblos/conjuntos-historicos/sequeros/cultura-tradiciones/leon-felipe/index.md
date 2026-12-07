@@ -25,7 +25,7 @@ La [capitalidad judicial](../../historia/partido-judicial/) ofrece un contexto p
 
 ## Una biografía territorial
 
-La futura investigación debe relacionar los lugares de su trayectoria sin duplicar biografías. El registro de [personajes](/personajes/) constituye el punto de coordinación. No se atribuye a Sequeros una influencia literaria concreta sin textos del autor o estudios críticos que la sustenten.
+La futura investigación debe relacionar los lugares de su trayectoria sin duplicar biografías. La [ficha personal de León Felipe](/personajes/leon-felipe/) constituye el punto de coordinación biográfica; este expediente conserva el contexto específico de Sequeros. No se atribuye a Sequeros una influencia literaria concreta sin textos del autor o estudios críticos que la sustenten.
 
 ## Notas documentales previas
 
