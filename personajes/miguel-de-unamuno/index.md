@@ -2,6 +2,7 @@
 layout: default
 title: Miguel de Unamuno
 parent: Personajes históricos
+has_children: true
 description: "Miguel de Unamuno y la Sierra de Francia: viajes, literatura, paisaje y relaciones intelectuales."
 permalink: /personajes/miguel-de-unamuno/
 last_modified_at: 2026-12-07
@@ -25,7 +26,7 @@ La expedición vincula a Unamuno con [Mauricio Legendre](/personajes/mauricio-le
 
 ## Fuentes y alcance
 
-Síntesis de los expedientes internos releídos el 7/12/2026. La reapertura de la edición digital de Andanzas y visiones españolas falló en este turno; no se afirma nuevo cotejo del original.
+Síntesis de los expedientes internos releídos el 7/12/2026. En PER-006 falló la reapertura; PER-007 recuperó extractos del facsímil y el índice digital, sin lectura integral.
 
 - [Andanzas y visiones españolas, edición digital localizada previamente](https://www.gutenberg.org/files/78052/78052-h/78052-h.htm).
 - [Carta preparatoria reproducida en El viaje](https://archivo.dip-caceres.es/wp-content/uploads/2024/01/03-031-032-011-El_viaje.pdf).
@@ -38,3 +39,6 @@ Síntesis de los expedientes internos releídos el 7/12/2026. La reapertura de l
 [El verano de 1913](/lugares/las-batuecas/articulos/el-verano-de-1913/) · [Expediente documental del viaje](/lugares/las-batuecas/cultura-literatura/unamuno-legendre-chevalier/) · [Peña de Francia](/lugares/pena-de-francia/) · [Las Hurdes](/zonas-cercanas/las-hurdes/).
 
 Pendientes: diario, cartas, primeras publicaciones en prensa, textos originales sobre la Peña, fotografías, otros viajes y referencias a pueblos serranos. No atribuir visitas por mera mención literaria.
+
+
+[Obras y testimonios serranos](/personajes/miguel-de-unamuno/obras/): repertorio de cuatro textos, visita anterior a 1913 y nuevas referencias de 1922.
