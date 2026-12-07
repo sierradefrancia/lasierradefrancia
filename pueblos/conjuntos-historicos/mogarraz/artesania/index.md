@@ -51,7 +51,7 @@ Las arcas de castaño y nogal relacionan carpintería y mobiliario doméstico. S
 
 ## Aprendizaje y circulación de conocimientos
 
-Los vínculos documentales atribuidos a Joaquín Mota Osuna y Rafael Rosellón Palomino permiten estudiar la movilidad de los orives entre Mogarraz, Extremadura y Portugal. No demuestran un origen único de toda la orfebrería local. El [artículo sobre los orives](../articulos/los-orives-y-las-fronteras/) desarrolla esta relación.
+Los vínculos documentales atribuidos a [Joaquín Mota Osuna](/personajes/joaquin-mota-osuna/) y [Rafael Rosellón Palomino](/personajes/rafael-rosellon-palomino/) permiten estudiar la movilidad de los orives entre Mogarraz, Extremadura y Portugal. No demuestran un origen único de toda la orfebrería local. El [artículo sobre los orives](../articulos/los-orives-y-las-fronteras/) desarrolla esta relación.
 
 Las [labranderas](../articulos/las-labranderas/) y los [zapateros](../articulos/los-zapateros/) aportan testimonios sobre aprendizaje y transformación de los oficios. La actividad con bordadoras registrada en la [Fundación Melón](../historia/fundacion-melon/) en 2023 permite incorporar una dimensión contemporánea sin confundir recuperación cultural con continuidad productiva.
 
