@@ -23,3 +23,7 @@ Entre el llano y la montaña, El Maíllo ofrece dos perspectivas complementarias
 El portal Sierras de Salamanca describe la iglesia del siglo XVII y las celebraciones de San Blas, Virgen del Rosario y María Magdalena. Cronología arquitectónica, historia local y memoria oral pendientes de investigación.
 
 Fuente: [Sierras de Salamanca, El Maíllo](https://www.sierrasdesalamanca.es/el-maillo/).
+
+## El monte como patrimonio vivo
+
+Los expedientes de restauración tras el incendio de 2022 y los aprovechamientos de los montes catalogados permiten estudiar la evolución reciente del [pinar](/pueblos/otros-pueblos/el-maillo/pinar/), sin confundir proyectos previstos con resultados efectivos.
