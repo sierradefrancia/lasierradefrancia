@@ -5,7 +5,7 @@ nav_order: 12
 has_children: true
 description: "Personas que contribuyeron a conocer, documentar, preservar y comprender la Sierra de Francia y su entorno histórico, natural y cultural."
 permalink: /personajes/
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 ---
 
 # Personajes históricos de la Sierra de Francia
@@ -13,6 +13,27 @@ last_modified_at: 2026-11-25
 La historia de un territorio también puede conocerse a través de las personas que lo recorrieron, estudiaron, habitaron y documentaron. Sus escritos, fotografías, investigaciones y testimonios permiten recuperar aspectos de la Sierra de Francia que no siempre permanecen visibles en sus pueblos y paisajes.
 
 Esta sección reúne investigaciones sobre personas cuya trayectoria ayuda a comprender la Sierra de Francia y su entorno cercano. No pretende establecer una lista de celebridades ni limitarse a quienes nacieron en la comarca. El criterio de inclusión es la relevancia de su relación con el territorio y del conocimiento que podemos obtener al estudiarla.
+
+## Directorio de fichas individuales
+
+Las fichas siguientes constituyen la primera puerta de entrada al patrimonio biográfico. Su existencia no implica que todas sus fuentes originales estén cotejadas.
+
+| Persona | Ámbito de estudio |
+|---|---|
+| [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
+| [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
+| [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |
+| [Tomás Hoyos](/personajes/tomas-hoyos/) | Tradición oral |
+| [Florencio Maíllo](/personajes/florencio-maillo/) | Arte y memoria visual |
+| [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) | Memoria fotográfica |
+| [Juan Antonio Melón](/personajes/juan-antonio-melon/) | Ilustración y educación |
+| [Felisa Martín Bravo](/personajes/felisa-martin-bravo/) | Ciencia y meteorología |
+
+## Cómo interpretar el inventario
+
+El registro histórico que sigue conserva 70 identificadores de origen Mogarraz, además de candidatos y relaciones de otros pueblos. No representa 70 biografías verificadas ni un censo deduplicado de personas. Una persona puede tener varios vínculos territoriales y una sola ficha canónica. Las variantes nominales, homónimos y atribuciones se resolverán con fuentes, no por similitud de nombres.
+
+Las líneas de trabajo abarcan historia y religiosidad, arte y arquitectura, literatura y viajes, ciencia, música y tradición oral, artesanía, educación y vida local. Se dará atención a las personas menos visibles en las fuentes, incluidas las transmisoras de saberes domésticos y artesanales. Para personas vivas se limitará el registro a aportaciones públicas pertinentes.
 
 ## Primeras líneas de investigación
 
