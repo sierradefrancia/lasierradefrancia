@@ -33,6 +33,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Mauricio Legendre](/personajes/mauricio-legendre/) | Geografía humana e hispanismo |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Literatura y etnografía |
 | [Antonio Cea Gutiérrez](/personajes/antonio-cea-gutierrez/) | Etnografía y cultura material |
+| [Manuel Gómez-Moreno](/personajes/manuel-gomez-moreno/) | Historia del arte y documentación monumental |
 | [Saturnino Hoyos](/personajes/satur-juanela/) | Memoria doméstica |
 | [Sebastián Luis Luis, El Guinda](/personajes/el-guinda/) | Música tradicional |
 | [Tomás Hoyos](/personajes/tomas-hoyos/) | Tradición oral |
@@ -111,7 +112,7 @@ Este inventario conserva los candidatos identificados hasta ahora. Su inclusión
 | Mauricio Legendre (Maurice Legendre) | Geografía humana, La Alberca, Las Hurdes, Peña de Francia y relaciones franco-españolas. |
 | [Simón Vela](/personajes/simon-vela/) | Historia y tradición del hallazgo de la imagen de la Virgen y formación del santuario. |
 | [Miguel de Unamuno](/personajes/miguel-de-unamuno/) | Viajes, correspondencia, escritos y percepción histórica del territorio. |
-| Manuel Gómez-Moreno | Arquitectura, patrimonio y protección monumental de La Alberca. |
+| [Manuel Gómez-Moreno](/personajes/manuel-gomez-moreno/) | Arquitectura, patrimonio y protección monumental de La Alberca. |
 | Eduardo Hernández-Pacheco | Geología, geografía y documentación fotográfica histórica. |
 | [José Luis Puerto](/personajes/jose-luis-puerto/) | Investigación prioritaria: literatura, etnografía, memoria visual y patrimonio albercano. |
 | Cándido Ansede | Fotografía histórica y documentación visual del territorio. |
