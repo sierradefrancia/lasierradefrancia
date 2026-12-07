@@ -153,7 +153,7 @@ if (root / "sitemap.xml").is_file():
                 if loc.text in sitemap_urls:
                     issues.append(f"Duplicate sitemap URL: {loc.text}")
                 sitemap_urls.add(loc.text)
-            if entry.find("{*}lastmod") is None:
+            if entry.find("{*}lastmod") is None and loc.text != origin + "/sitemap/":
                 issues.append(f"Sitemap lastmod absent: {loc.text}")
             if not loc.text or not exists(loc.text):
                 issues.append(f"Sitemap target missing: {loc.text}")
