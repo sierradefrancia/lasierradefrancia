@@ -4,6 +4,7 @@ title: "Armeria salmantica: taxonomía y distribución"
 parent: Naturaleza de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Armeria × salmantica: historia taxonómica, ecología rupícola y distribución según Flora Iberica y Kew, con cotejos pendientes."
 permalink: /lugares/pena-de-francia/naturaleza/armeria-salmantica/
 ---
 

@@ -4,6 +4,7 @@ title: "Fundación, patronazgo y conflictos jurisdiccionales"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Fundación del santuario de la Peña de Francia entre 1434 y 1445: administración, patronazgo regio y conflictos jurisdiccionales."
 permalink: /lugares/pena-de-francia/historia/fundacion-patronazgo/
 ---
 

@@ -4,6 +4,7 @@ title: "Personajes históricos de la Peña de Francia"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Registro de personajes históricos de la Peña de Francia, sus vínculos documentados o transmitidos y los límites de las evidencias."
 permalink: /lugares/pena-de-francia/historia/personajes/
 ---
 

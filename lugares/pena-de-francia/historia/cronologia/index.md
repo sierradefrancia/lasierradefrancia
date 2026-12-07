@@ -4,6 +4,7 @@ title: "Cronología histórica de la Peña de Francia"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Cronología histórica de la Peña de Francia que distingue acontecimientos, fechas documentales, tradición y cuestiones pendientes."
 permalink: /lugares/pena-de-francia/historia/cronologia/
 ---
 

@@ -4,6 +4,7 @@ title: "Repertorio documental de la Peña de Francia"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-12-07
+description: "Repertorio de documentos históricos de la Peña de Francia, con identificadores editoriales, localizadores, alcance y cotejos pendientes."
 permalink: /lugares/pena-de-francia/historia/documentos/
 ---
 

@@ -4,6 +4,7 @@ title: Investigación botánica histórica de la Peña de Francia
 parent: Naturaleza de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Historia de la investigación botánica de la Peña de Francia: helechos, líquenes, herbarios y estudios de vegetación."
 permalink: /lugares/pena-de-francia/naturaleza/investigacion-botanica/
 ---
 

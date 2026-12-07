@@ -4,6 +4,7 @@ title: "Comunidad dominicana y cofradía"
 parent: Historia de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Comunidad dominicana y cofradía de la Peña de Francia: estatutos, documentación archivística y funciones conventuales en 1504."
 permalink: /lugares/pena-de-francia/historia/comunidad-cofradia/
 ---
 

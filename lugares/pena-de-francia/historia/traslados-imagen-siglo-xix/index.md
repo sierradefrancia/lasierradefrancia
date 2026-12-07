@@ -4,6 +4,7 @@ title: Los traslados de la imagen y la recuperación de 1857
 parent: "Historia de la Peña de Francia"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-24
+description: "Traslados de la Virgen de la Peña en el siglo XIX, custodia en Sequeros y La Alberca y recuperación del culto en 1857."
 permalink: /lugares/pena-de-francia/historia/traslados-imagen-siglo-xix/
 ---
 

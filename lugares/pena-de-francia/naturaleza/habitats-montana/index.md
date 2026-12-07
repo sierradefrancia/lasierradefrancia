@@ -4,6 +4,7 @@ title: Hábitats de montaña de la Peña de Francia
 parent: Naturaleza de la Peña de Francia
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
+description: "Hábitats de montaña de la Peña de Francia: comunidades vegetales, suelos y escalas de interpretación de la información ecológica."
 permalink: /lugares/pena-de-francia/naturaleza/habitats-montana/
 ---
 
