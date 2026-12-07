@@ -4,7 +4,7 @@ title: "Béjar histórico"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 1
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/
 last_modified_at: 2026-12-07
 ---
@@ -23,6 +23,14 @@ Historia medieval y ducal; palacio y murallas; El Bosque; patrimonio religioso; 
 
 ## Estado documental
 
-Introducción editorial provisional; contrastar cronologías, tradiciones y datos de visita con fuentes institucionales y estudios específicos antes de ampliar.
+Primera ampliación documental en los expedientes enlazados; investigación abierta.
 
 [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Zonas cercanas](/zonas-cercanas/)
+
+## Expedientes
+
+- [Historia medieval y ducal](/zonas-cercanas/sierra-de-bejar/bejar/historia/)
+- [Patrimonio monumental](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/)
+- [El Bosque de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/el-bosque/)
+- [Industria textil y paisaje fabril](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/)
+- [Hombres de Musgo y tradiciones](/zonas-cercanas/sierra-de-bejar/bejar/tradiciones/)

@@ -1,0 +1,20 @@
+---
+layout: default
+title: "Patrimonio monumental"
+parent: Béjar histórico
+grand_parent: Sierra de Béjar
+nav_order: 2
+permalink: /zonas-cercanas/sierra-de-bejar/bejar/patrimonio/
+last_modified_at: 2026-12-07
+---
+
+# Patrimonio monumental
+
+El casco histórico ocupa un espolón sobre el Cuerpo de Hombre. El palacio ducal, las murallas, Santiago, Santa María la Mayor y El Salvador articulan la lectura urbana. El Museo Judío David Melul permite incorporar la memoria de la judería. La plaza de toros del Castañar es presentada como una de las más antiguas de España; la primacía requiere cotejo comparativo.
+
+## Referencias
+
+- <https://turismo.lasalina.es/es/destinos/sierra-de-bejar-y-candelario/nuestros-pueblos/bejar>
+- <https://www.lasalina.es/web001/turismo/wtur/archivo/pdf/002_Sierra_Bejar_Candelario_es.pdf#page=3>
+
+[Béjar histórico](/zonas-cercanas/sierra-de-bejar/bejar/) · [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/)
