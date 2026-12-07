@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-13
+last_modified_at: 2026-12-07
 layout: default
 title: Otros pueblos
 parent: Pueblos
@@ -288,7 +288,7 @@ Esta clasificación no establece diferencias de belleza, importancia o interés.
 3. Cereceda de la Sierra
 4. Cilleros de la Bastida
 5. El Cabaco
-6. El Maíllo
+6. [El Maíllo](/pueblos/otros-pueblos/el-maillo/)
 7. El Tornadizo
 8. Escurial de la Sierra
 9. Garcibuey

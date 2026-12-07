@@ -3,7 +3,7 @@ layout: default
 title: La Casa Baja y la arquitectura dominicana
 parent: "Santuario y patrimonio"
 grand_parent: Peña de Francia
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-07
 description: "Casa Baja de la Peña de Francia, residencia invernal dominicana: arquitectura, atribuciones estilísticas y estado documental."
 permalink: /lugares/pena-de-francia/santuario-patrimonio/casa-baja/
 ---
@@ -49,3 +49,16 @@ Estos testimonios vinculan la Casa Baja con la administración de la comunidad e
 La investigación distingue cuatro cuestiones: cronología constructiva, atribución arquitectónica, uso residencial y gestión patrimonial. Cada una requiere pruebas diferentes. El estado de conservación descrito por TERPAT no autoriza una inspección sin permiso ni permite afirmar que las condiciones actuales sean idénticas a las de la ficha.
 
 Síntesis de referencias ya registradas, sin nueva consulta de originales. Véanse [economía conventual](/lugares/pena-de-francia/historia/economia-conventual/) y [repertorio documental](/lugares/pena-de-francia/historia/documentos/).
+
+
+## Cronología y organización: nuevas referencias
+
+La proposición parlamentaria PNL/001224-01 de 2021 sitúa la fundación en 1480 y describe la autorización para mantener dos residencias de una comunidad. La reseña dominicana distingue un primer establecimiento en un antiguo molino hacia La Puebla y la colocación de la primera piedra del edificio posterior el 18 de agosto de 1516. Son hitos distintos; no se han recuperado los originales. La fecha 1417 del portal turístico resulta incompatible con esta secuencia y requiere contraste.
+
+La reseña dominicana describe traslados estacionales desde Difuntos hasta la preparación de Pentecostés, con religiosos permaneciendo en la cumbre, y dependencias de estudio, abastecimiento, huerta y alojamiento. Describe un claustro de 23 metros por lado y siete arcos por lienzo. No es una medición actual.
+
+La pregunta parlamentaria PE/008231-01 identifica el decreto de declaración monumental de 16 de marzo de 1956. La reseña dominicana menciona además una actuación de utilidad pública en 1978: comprobar ambos textos legales, sin confundirlos. Hispania Nostra registra inclusión en Lista Roja en 2007 y propiedad privada. No se acredita apertura al público.
+
+Fuentes: [Dominicos](https://www2.dominicos.org/pdefrancia/pagines/LaCasaBaja.htm), [Cortes PNL/001224-01](https://www.ccyl.es/Publicaciones/TextoEntradaBOCCL?Fichero=%5C%5CSIRDOCfiles%5Csirdoc%24%5CXML%5CEBOCCL%5C10L%5CBOCCL1000291%5CBOCCL-10-022186.xml), [Cortes PE/008231-01](https://www.ccyl.es/Publicaciones/TextoEntradaBOCCL?Fichero=%5C%5CSIRDOCfiles%5Csirdoc%24%5CXML%5CEBOCCL%5C10L%5CBOCCL1000298%5CBOCCL-10-022923.xml), [Hispania Nostra](https://listaroja.hispanianostra.org/ficha/convento-de-la-casa-baja/), [AHDOPE](https://archivo.dominicoshispania.org/index.php/casa-baja-el-maillo).
+
+[El Maíllo](/pueblos/otros-pueblos/el-maillo/).
