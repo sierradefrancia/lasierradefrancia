@@ -552,3 +552,14 @@ No se atribuyen todas las obras a un único municipio. El inventario debe relaci
 - [Diario de sesiones de las Cortes, 27-09-2023](https://www.ccyl.es/Publicaciones/TextoEntradaDiario?Legislatura=11&NumeroPublicacion=232&SeriePublicacion=DS%28C%29): intervención sobre asociación de viticultores de 2007 y reconocimiento de 2010; contrastar actas y normativa original.
 
 Extractos externos recuperados 07-12-2026. Ampliar actores individuales y colectivos sin convertir el directorio en publicidad.
+
+
+### Redes de transmisión artesanal
+
+- [Joaquín Mota Osuna](/personajes/joaquin-mota-osuna/): Orfebrería.
+- [Rafael Rosellón Palomino](/personajes/rafael-rosellon-palomino/): Orfebrería.
+- [Francisca Becerro](/personajes/francisca-becerro/): Transmisión textil.
+- [Conchita Criado Criado](/personajes/conchita-criado-criado/): Indumentaria.
+- [Juanita Criado Puerto](/personajes/juanita-criado-puerto/): Indumentaria.
+
+Jerónima Matea Criado: magisterio familiar referido en el mismo testimonio de 2016; pendiente desarrollo individual. Las referencias compartidas no son corroboraciones independientes.
