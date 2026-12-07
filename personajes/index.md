@@ -35,6 +35,22 @@ El registro histórico que sigue conserva 70 identificadores de origen Mogarraz,
 
 Las líneas de trabajo abarcan historia y religiosidad, arte y arquitectura, literatura y viajes, ciencia, música y tradición oral, artesanía, educación y vida local. Se dará atención a las personas menos visibles en las fuentes, incluidas las transmisoras de saberes domésticos y artesanales. Para personas vivas se limitará el registro a aportaciones públicas pertinentes.
 
+## Redes de personajes por territorio
+
+El [registro de la Peña de Francia](/lugares/pena-de-francia/historia/personajes/) conserva 51 identificadores locales PEF-PER. Junto con los 70 PER-MOG, constituyen 121 identificadores de origen, no un total deduplicado de personas. Felisa Martín Bravo y Simón Vela ejemplifican la necesidad de conectar registros sin multiplicar identidades.
+
+| Red | Personas y relaciones que investigar | Expediente de origen |
+|---|---|---|
+| Fundación y patronazgo | Simón Vela, Juan de Bonilla, Juan II, Lope de Barrientos, Juan de Villalón, Enrique de Aragón, Sancho de Castilla | [Fundación](/lugares/pena-de-francia/historia/fundacion-patronazgo/) |
+| Tradición religiosa | Juana, Moza Santa de Sequeros; relacionar con el candidato Juana Hernández sin confirmar identidad | [Registro de la Peña](/lugares/pena-de-francia/historia/personajes/) |
+| Arquitectura dominicana | Martín de Santiago (atribución estilística, no contrato), José Fernández Arenas (investigación) | [Casa Baja](/lugares/pena-de-francia/santuario-patrimonio/casa-baja/) |
+| Comunidad carmelitana | Tomás de Jesús, Alonso de la Madre de Dios, Blas de San Alberto | [Monasterio](/lugares/las-batuecas/monasterio/) |
+| Representación literaria | Lope de Vega, Tomás González de Manuel, Feijoo; no presumir visita personal | [Cultura y literatura](/lugares/las-batuecas/cultura-literatura/) |
+| Arqueología y documentación | Henri Breuil, Francisco Benítez Mellado, Julián Bécares | [Arte rupestre](/lugares/las-batuecas/arte-rupestre/) |
+| Historia social y cine | Alfonso XIII, Luis Buñuel; recuperar también las relaciones existentes de Marañón y Legendre | [Las Hurdes](/zonas-cercanas/las-hurdes/) |
+
+Síntesis de expedientes internos recuperados, sin nueva consulta de originales. Los nombres son líneas de investigación, no nuevas altas canónicas. Mantener la diferencia entre autor, protagonista, informante y personaje literario. Pendiente recuperar el expediente carmelitano específico: su ruta enlazada desde el monasterio devolvió 404 al consultarla.
+
 ## Primeras líneas de investigación
 
 ### Mauricio Legendre (1878–1955)
