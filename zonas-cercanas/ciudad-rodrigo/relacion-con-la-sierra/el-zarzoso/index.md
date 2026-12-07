@@ -32,3 +32,7 @@ La comunidad es de clausura: consultar directamente las posibilidades de visita 
 - [Diócesis de Ciudad Rodrigo](https://www.diocesisciudadrodrigo.org/blog4/la-diocesis/).
 
 [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/) · [Patrimonio](/patrimonio/)
+
+## Proyección cultural
+
+El catálogo de Kyrios incluye una referencia bibliográfica a un cáliz y patena de Porta Coeli. [Expediente y fuentes](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/).

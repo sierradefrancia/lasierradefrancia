@@ -14,6 +14,13 @@ Estudiar la formación de la sede episcopal y las sucesivas campañas constructi
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación con fuentes institucionales; monografía abierta.
 
 [Catedral de Santa María](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Cronología y discrepancias
+
+La diócesis recoge la tradición de dedicación del 20 de noviembre de 1160, atribuida a Sánchez Cabañas. La historia publicada por la catedral sitúa el inicio del edificio conservado hacia el final del reinado de Fernando II o el comienzo del de Alfonso IX. No deben equipararse automáticamente dedicación, fundación diocesana e inicio de la fábrica actual. La declaración monumental data de 1889 según la catedral.
+
+- [Historia de la catedral](https://catedralciudadrodrigo.com/historia/)
+- [Diócesis, dedicación](https://www.diocesisciudadrodrigo.org/blog4/863-anos-de-la-dedicacion-de-la-catedral-de-santa-maria/)

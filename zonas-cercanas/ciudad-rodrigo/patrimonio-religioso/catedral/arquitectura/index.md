@@ -14,6 +14,13 @@ Organizar el estudio de planta, naves, cabecera, torre y portadas; distinguir es
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación con fuentes institucionales; monografía abierta.
 
 [Catedral de Santa María](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Lectura del edificio
+
+El proyecto tardorrománico se reconoce en la planta cruciforme y la cabecera de tres ábsides. Las portadas de Amayuelas, Cadenas y Perdón permiten estudiar diferentes campañas escultóricas. La torre dieciochesca de Sagarbinaga conserva huellas de los conflictos napoleónicos. Las fuentes institucionales difieren en el año final de su construcción (1770/1772); queda pendiente cotejar contratos.
+
+- [Historia arquitectónica](https://catedralciudadrodrigo.com/historia/)
+- [Turismo municipal](https://turismo.ciudadrodrigo.es/arquitectura-religiosa/)

@@ -14,6 +14,14 @@ Inventariar capillas, coro, retablos y bienes muebles con procedencia y cronolog
 
 ## Estado documental
 
-Esquema de investigación pendiente de fuentes específicas; no constituye una monografía concluida.
+Primera ampliación con fuentes institucionales; monografía abierta.
 
 [Catedral de Santa María](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/) · [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+## Coro y patrimonio disperso
+
+Rodrigo Alemán contrató la sillería en 1498. La catedral contabiliza 72 asientos y sitúa su terminación entre 1502 y 1507, mientras la diócesis ofrece 1503. El antiguo retablo de Fernando Gallego y colaboradores se conserva en Tucson (Arizona), según la catedral. Quedan pendientes el catálogo del museo y la historia de su traslado.
+
+- [Historia de la catedral](https://catedralciudadrodrigo.com/historia/)
+- [Diócesis](https://www.diocesisciudadrodrigo.org/blog4/catedral/)
+- [Kyrios 2006](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/)

@@ -19,3 +19,5 @@ Referencia de inventario: CR-PAT-015. Conjunto monumental de estudio prioritario
 - [Capillas y patrimonio artístico](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/patrimonio-artistico/)
 
 [Inventario](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Historia](/zonas-cercanas/ciudad-rodrigo/historia/)
+
+- [Kyrios: exposición de 2006](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/)

@@ -4,7 +4,7 @@ title: "Cultura y tradiciones"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 9
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/
 last_modified_at: 2026-12-07
 ---
@@ -19,3 +19,5 @@ Carnaval del Toro, mercados y tradiciones religiosas forman líneas de estudio. 
 - [Relaciones con la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
 
 Esta página constituye una primera estructura editorial; el inventario y las fuentes específicas se ampliarán progresivamente.
+
+- [Las Edades del Hombre: Kyrios](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/)
