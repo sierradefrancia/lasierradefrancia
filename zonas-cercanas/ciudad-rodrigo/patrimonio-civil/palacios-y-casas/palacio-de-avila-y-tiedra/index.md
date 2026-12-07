@@ -2,6 +2,7 @@
 layout: default
 title: "Palacio de Ávila y Tiedra (Montarco)"
 parent: "Palacios y casas señoriales"
+description: "Palacio de Ávila y Tiedra o Montarco en Ciudad Rodrigo: historia de la propiedad, linajes y armas de su fachada."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-avila-y-tiedra/
 last_modified_at: 2026-12-07
 ---

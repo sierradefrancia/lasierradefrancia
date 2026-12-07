@@ -4,6 +4,7 @@ title: "Castillo de Enrique II"
 parent: "Patrimonio militar"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
+description: "Castillo de Enrique II en Ciudad Rodrigo: emplazamiento sobre el Águeda, torre del homenaje y recuperación como Parador."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/
 last_modified_at: 2026-12-07
 ---

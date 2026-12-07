@@ -4,6 +4,7 @@ title: Inventario patrimonial de Ciudad Rodrigo
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 12
+description: "Inventario inicial del patrimonio de Ciudad Rodrigo basado en un plano turístico, con identificadores editoriales y denominaciones pendientes de cotejo."
 permalink: /zonas-cercanas/ciudad-rodrigo/inventario/
 last_modified_at: 2026-12-07
 ---

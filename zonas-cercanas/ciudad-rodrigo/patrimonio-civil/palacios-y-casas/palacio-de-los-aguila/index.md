@@ -3,6 +3,7 @@ layout: default
 title: "Palacio de los Águila"
 parent: "Palacios y casas señoriales"
 nav_order: 1
+description: "Palacio de los Águila de Ciudad Rodrigo: fases renacentistas y barrocas, patio plateresco y reformas posteriores."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-los-aguila/
 last_modified_at: 2026-12-07
 ---

@@ -3,6 +3,7 @@ layout: default
 title: "Hospital de la Pasión"
 parent: "Edificios públicos y asistenciales"
 nav_order: 2
+description: "Hospital de la Pasión de Ciudad Rodrigo: arquitectura y atribución municipal del solar a una antigua sinagoga, pendiente de contraste."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/hospital-de-la-pasion/
 last_modified_at: 2026-12-07
 ---

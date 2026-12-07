@@ -4,6 +4,7 @@ title: "Inventario inicial de localizaciones heráldicas"
 parent: "Heráldica mirobrigense"
 nav_order: 2
 has_children: false
+description: "Selección inicial de doce localizaciones heráldicas de Ciudad Rodrigo según el folleto municipal, pendiente de cotejo individual."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/inventario/
 last_modified_at: 2026-12-07
 ---

@@ -5,6 +5,7 @@ parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 7
 has_children: true
+description: "Patrimonio civil de Ciudad Rodrigo: inventario inicial de palacios, casas señoriales, edificios públicos y asistenciales."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/
 last_modified_at: 2026-12-07
 ---

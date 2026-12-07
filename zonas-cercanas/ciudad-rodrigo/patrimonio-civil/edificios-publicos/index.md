@@ -5,6 +5,7 @@ parent: "Patrimonio civil"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
 has_children: true
+description: "Inventario inicial de edificios públicos y asistenciales de Ciudad Rodrigo: Casa Consistorial, Hospital de la Pasión y otros inmuebles."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/
 last_modified_at: 2026-12-07
 ---

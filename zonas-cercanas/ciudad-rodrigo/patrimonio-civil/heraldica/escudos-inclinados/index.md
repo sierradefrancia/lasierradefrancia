@@ -4,6 +4,7 @@ title: "Escudos inclinados y tradición de bastardía"
 parent: "Heráldica mirobrigense"
 nav_order: 1
 has_children: false
+description: "Escudos inclinados de Ciudad Rodrigo: tradición de bastardía, disposición a la valona y límites de la interpretación genealógica."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/escudos-inclinados/
 last_modified_at: 2026-12-07
 ---
