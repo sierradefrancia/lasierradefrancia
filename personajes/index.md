@@ -54,6 +54,7 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Martín de Santiago](/personajes/martin-de-santiago/) | Arquitectura dominicana |
 | [Lope de Barrientos](/personajes/lope-de-barrientos/) | Patronazgo e institucionalización |
 | [Tomás de Jesús](/personajes/tomas-de-jesus/) | Fundación carmelitana |
+| [Gabriel Calvo](/personajes/gabriel-calvo/) | Folclore, recopilación sonora y etnografía |
 
 ## Cómo interpretar el inventario
 
@@ -471,3 +472,8 @@ La [ficha biográfica de Felisa Martín Bravo](/personajes/felisa-martin-bravo/)
 ## Redes de investigación científica y artesanal
 
 Los expedientes de [Gómez-Moreno](/personajes/manuel-gomez-moreno/), [Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/), [Breuil](/personajes/henri-breuil/), [Benítez Mellado](/personajes/francisco-benitez-mellado/), [Bécares](/personajes/julian-becares/) y [Valadés Sierra](/personajes/juan-valades-sierra/) permiten recorrer el patrimonio monumental, el paisaje, la arqueología y la movilidad artesanal. No constituyen una escuela común ni implican colaboración entre todos ellos. Los colaboradores Antonio Viso, Francisco Jordá y Juan Cabré quedan registrados como relaciones documentales en el expediente de Bécares, pendientes de conciliación con el inventario general.
+
+
+## Mayalde: transmisión colectiva
+
+La formación familiar de Eusebio, Pilar, Laura y Arturo constituye una línea de investigación colectiva del folclore salmantino. El catálogo de la Fundación Joaquín Díaz registra Picaresca (7151/D, depósito 1981) y La herencia (7152/D, depósito 1986). La Revista de Folklore 485 sitúa la formación del dúo en 1983, mientras que entrevistas de 2012 y 2015 remiten a 1980. Se conserva la discrepancia sin resolver. No se atribuye procedencia serrana a piezas concretas sin cotejo. Fuentes: [catálogo](https://www.funjdiaz.net/discos1.php?pag=8), [Revista de Folklore](https://funjdiaz.net/folklore/07ficha.php?ID=4859&NUM=485), [RTVCYL, 2015](https://www.cyltv.es/Noticia/24B1DCA5-E6C5-715D-B0A2382C2FDA546E/Una-familia-y-una-vida-dedicada-a-salvaguardar-la-tradicion). Extractos consultados el 7 diciembre 2026.
