@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Heráldica mirobrigense"
-parent: "Patrimonio civil"
+parent: "Patrimonio civil de Ciudad Rodrigo"
 nav_order: 4
 has_children: true
 description: "Heráldica de Ciudad Rodrigo: piedras armeras, fuentes académicas y municipales, inventario y criterios de atribución."

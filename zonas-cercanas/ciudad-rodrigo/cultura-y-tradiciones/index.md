@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Cultura y tradiciones"
+title: "Cultura y tradiciones de Ciudad Rodrigo"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
 nav_order: 9

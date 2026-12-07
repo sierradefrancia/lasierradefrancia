@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Edificios públicos y asistenciales"
-parent: "Patrimonio civil"
+parent: "Patrimonio civil de Ciudad Rodrigo"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
 has_children: true

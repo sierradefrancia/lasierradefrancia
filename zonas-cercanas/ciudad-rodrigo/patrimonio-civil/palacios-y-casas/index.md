@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Palacios y casas señoriales"
-parent: "Patrimonio civil"
+parent: "Patrimonio civil de Ciudad Rodrigo"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 2
 has_children: true
