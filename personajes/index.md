@@ -542,3 +542,13 @@ No se atribuyen todas las obras a un único municipio. El inventario debe relaci
 - Sequeros: Sociedad Literaria del Liceo, promotores y participantes pendientes de identificación mediante estatutos y programas.
 - San Martín: comunidad franciscana, enseñanza de gramática y noviciado; Sancho, Juan de Castilla y patrocinio regio requieren reconciliación documental.
 - Miranda: Aldonza de Avellaneda y Arellano, Pedro de Zúñiga y María Concepción Quintanilla Raso, líneas vinculadas al expediente condal.
+
+
+### Viticultura y patrimonio humano contemporáneo
+
+- [Alberto Labrador](/personajes/alberto-labrador/): recuperación de actividad vitivinícola familiar en San Esteban de la Sierra.
+- Cámbrico: proyecto de recuperación de parcelas en Villanueva del Conde y Garcibuey; la [historia de la bodega](https://cambrico.com/historia/) declara 130 fincas y 11 hectáreas mantenidas o recuperadas. Cifras propias, sin auditoría independiente; responsables individuales pendientes de identificación.
+- [Estudio geográfico de 2019](https://estudiosgeograficos.revistas.csic.es/index.php/estudiosgeograficos/article/download/739/802?inline=1): contexto de transición cooperativa y empresarial, con ejemplos en Santibáñez, Sotoserrano, San Martín y Miranda. No acredita vigencia actual de cada negocio.
+- [Diario de sesiones de las Cortes, 27-09-2023](https://www.ccyl.es/Publicaciones/TextoEntradaDiario?Legislatura=11&NumeroPublicacion=232&SeriePublicacion=DS%28C%29): intervención sobre asociación de viticultores de 2007 y reconocimiento de 2010; contrastar actas y normativa original.
+
+Extractos externos recuperados 07-12-2026. Ampliar actores individuales y colectivos sin convertir el directorio en publicidad.
