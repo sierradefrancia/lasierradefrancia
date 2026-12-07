@@ -4,7 +4,7 @@ title: "Conventos y vida religiosa"
 parent: "Patrimonio religioso"
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 3
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/
 last_modified_at: 2026-12-07
 ---
@@ -25,3 +25,7 @@ Inventario de trabajo derivado del plano turístico aportado al Atlas. Las denom
 Distinguir fundación, fábrica conservada, advocaciones, comunidades y usos actuales. Relacionar los bienes muebles con su procedencia y las exposiciones de arte sacro.
 
 [Inventario general](/zonas-cercanas/ciudad-rodrigo/inventario/) · [Historia](/zonas-cercanas/ciudad-rodrigo/historia/) · [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+## Expedientes
+
+- [Convento de San Francisco](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/san-francisco/)
