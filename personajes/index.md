@@ -68,6 +68,10 @@ Las fichas siguientes constituyen la primera puerta de entrada al patrimonio bio
 | [Manuel de Larra Churriguera](/personajes/manuel-de-larra-churriguera/) | Arquitectura religiosa |
 | [Antonio González Pavón](/personajes/antonio-gonzalez-pavon/) | Patronazgo y vínculos americanos |
 | [Vicente de la Fuente](/personajes/vicente-de-la-fuente/) | Historiografía y patrimonio |
+| [Gabrielle Berrogain](/personajes/gabrielle-berrogain/) | Historia jurídica y edición documental |
+| [Lorenzo González Iglesias](/personajes/lorenzo-gonzalez-iglesias/) | Arquitectura doméstica |
+| [Mercedes Cano Herrera](/personajes/mercedes-cano-herrera/) | Etnografía del ciclo vital |
+| [María Sanz García](/personajes/maria-sanz-garcia/) | Etnografía del ciclo vital |
 
 ## Cómo interpretar el inventario
 
