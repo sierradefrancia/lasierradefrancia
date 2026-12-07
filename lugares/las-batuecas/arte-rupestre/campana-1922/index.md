@@ -38,5 +38,5 @@ Localizar los diarios de campo, fichas y dibujos originales; establecer la conco
 
 - [Orden ECD/249/2017](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-3015).
 - [Tabla comparativa, CSIC](https://simurg.csic.es/view/990001313310304201).
-- [Documentos rupestres](/lugares/las-batuecas/documentos-rupestres/).
+- [Francisco Benítez Mellado](/personajes/francisco-benitez-mellado/) y [Eduardo Hernández-Pacheco](/personajes/eduardo-hernandez-pacheco/): expedientes personales.
 - [Inventario arqueológico](/lugares/las-batuecas/inventario-arqueologico/).
