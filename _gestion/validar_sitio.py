@@ -18,6 +18,7 @@ incoming = {}
 sitemap_urls = set()
 image_references = {}
 noindex_urls = set()
+rendered_entities = {}
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -117,6 +118,8 @@ for f in pages:
     for s in p.scripts:
         try:
             data = json.loads(s)
+            if isinstance(data, dict) and str(data.get("@id", "")).endswith("#entity"):
+                rendered_entities.setdefault(data["@id"], []).append((url, data))
             if isinstance(data, dict) and data.get("@type") == "BreadcrumbList":
                 items = data.get("itemListElement", [])
                 targets = [i.get("item") for i in items]
@@ -194,6 +197,33 @@ for entry in inventory:
         issues.append(f"Noindex URL in sitemap: {url}")
     if url in sitemap_urls and url != origin + "/" and not incoming.get(url):
         issues.append(f"Sitemap URL without detected incoming links: {url}")
+# Registry-to-rendered coverage, with actual YAML parsing.
+import yaml
+registry = yaml.safe_load(Path("_data/entidades.yml").read_text(encoding="utf-8"))
+registered_ids = set()
+matched = 0
+for entity in registry:
+    identifier = entity["id"]
+    target = origin + entity["url"]
+    key = target + "#entity"
+    if identifier in registered_ids:
+        issues.append(f"Duplicate registry identifier: {identifier}")
+    registered_ids.add(identifier)
+    records = rendered_entities.get(key, [])
+    if len(records) != 1:
+        issues.append(f"Entity coverage {identifier}: {len(records)} rendered records")
+        continue
+    page_url, data = records[0]
+    expected = {"identifier": identifier, "@type": entity["type"], "name": entity["name"], "url": target}
+    if page_url != target or any(data.get(k) != v for k, v in expected.items()):
+        issues.append(f"Entity mismatch: {identifier}")
+        continue
+    parent = entity.get("parent_url")
+    if parent and data.get("containedInPlace", {}).get("@id") != origin + parent + "#entity":
+        issues.append(f"Entity parent mismatch: {identifier}")
+        continue
+    matched += 1
+print(f"ENTITY registry: {len(registry)}; matched: {matched}; rendered IDs: {len(rendered_entities)}")
 if not pages:
     issues.append("No generated HTML pages")
 resources = []
@@ -217,5 +247,5 @@ print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
     print(issue)
-Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
+Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
 sys.exit(bool(issues))

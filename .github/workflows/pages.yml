@@ -51,7 +51,9 @@ jobs:
 
       - name: Auditoría SEO e IA (informativa)
         continue-on-error: true
-        run: python3 _gestion/validar_sitio.py _site
+        run: |
+          python3 -m pip install PyYAML==6.0.2
+          python3 _gestion/validar_sitio.py _site
 
       - name: Conservar informe de auditoría
         uses: actions/upload-artifact@v4
