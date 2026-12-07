@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Las Mestas"
-parent: Lugares de interés
+parent: "Lugares de interés de Las Hurdes"
 grand_parent: Las Hurdes
 nav_order: 3
 description: "Las Mestas, núcleo de Ladrillar próximo al encuentro de los valles del Ladrillar y Batuecas, con interés paisajístico y apícola."

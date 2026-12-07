@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Geografía y territorio"
+title: "Geografía y territorio de Las Hurdes"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 1

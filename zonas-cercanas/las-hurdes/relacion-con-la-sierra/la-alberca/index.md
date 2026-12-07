@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "La Alberca y Las Hurdes"
+title: "Las Hurdes y La Alberca: relaciones históricas"
 parent: "Las Hurdes y la Sierra de Francia"
 grand_parent: Las Hurdes
 nav_order: 1

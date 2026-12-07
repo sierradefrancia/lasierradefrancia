@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "El Gasco"
-parent: Lugares de interés
+parent: "Lugares de interés de Las Hurdes"
 grand_parent: Las Hurdes
 nav_order: 4
 description: "El Gasco, alquería de Nuñomoral: arquitectura tradicional, valle del Malvellido y entorno del Chorro de la Meancera."

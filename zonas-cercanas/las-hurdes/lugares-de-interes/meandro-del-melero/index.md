@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Meandro del Melero"
-parent: "Lugares de interés"
+parent: "Lugares de interés de Las Hurdes"
 grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/

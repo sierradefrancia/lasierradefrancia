@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Ovejuela"
-parent: Lugares de interés
+parent: "Lugares de interés de Las Hurdes"
 grand_parent: Las Hurdes
 nav_order: 5
 description: "Ovejuela, alquería de Pinofranqueado: paisaje fluvial, Chorrituelo y recomendaciones para preparar la visita."

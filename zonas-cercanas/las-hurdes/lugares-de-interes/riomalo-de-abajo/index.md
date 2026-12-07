@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Riomalo de Abajo"
-parent: "Lugares de interés"
+parent: "Lugares de interés de Las Hurdes"
 grand_parent: Las Hurdes
 nav_order: 2
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/

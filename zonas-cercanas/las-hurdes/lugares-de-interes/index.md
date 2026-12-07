@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Lugares de interés"
+title: "Lugares de interés de Las Hurdes"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 7

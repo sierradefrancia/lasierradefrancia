@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Plaza Mayor"
+title: "Plaza Mayor de Ciudad Rodrigo"
 parent: "Casco histórico"
 nav_order: 1
 description: "Plaza Mayor de Ciudad Rodrigo: mercado histórico, gobierno concejil y transformación temporal durante el Carnaval del Toro."
