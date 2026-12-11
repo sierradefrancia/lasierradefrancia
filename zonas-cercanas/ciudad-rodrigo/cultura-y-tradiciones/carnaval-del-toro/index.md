@@ -3,7 +3,7 @@ layout: default
 title: "Carnaval del Toro"
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
-nav_order: 10
+nav_order: 13
 has_children: true
 description: "Carnaval del Toro de Ciudad Rodrigo: antecedentes documentales, tablaos de la Plaza Mayor, celebraciones y patrimonio vivo."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/
@@ -63,6 +63,6 @@ La celebración taurina suscita asimismo posiciones diferentes respecto al biene
 - [Folleto turístico municipal](https://turismo.ciudadrodrigo.es/wp-content/uploads/2023/07/Carnaval_compressed.pdf).
 - [Programa 2026, referencia histórica](https://turismo.ciudadrodrigo.es/evento/carnaval-del-toro-2026/).
 
-Declaración BIC contrastada mediante extractos del BOE el 11-12-2026. Las demás referencias se conservan como bibliografía complementaria.
+El expediente oficial de protección constituye la referencia principal de la cronología y de la construcción artesanal.
 
 [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/) · [Inventario](/zonas-cercanas/ciudad-rodrigo/inventario/)
