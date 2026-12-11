@@ -42,7 +42,7 @@ El Primer Vado, hacia San Juanejo, y El Paraje completan las posibilidades de pa
 
 ## Fuentes
 
-Consultadas mediante extractos el 11-12-2026:
+Referencias municipales:
 
 - [El río Águeda y sus alamedas](https://turismo.ciudadrodrigo.es/el-rio-agueda/).
 - [Sitios de baño, 19-07-2023](https://turismo.ciudadrodrigo.es/sitios-de-bano-en-la-comarca-de-ciudad-rodrigo/).
@@ -50,6 +50,6 @@ Consultadas mediante extractos el 11-12-2026:
 - [Camino Torres](https://turismo.ciudadrodrigo.es/camino-torres-2/).
 - [Turismo activo](https://turismo.ciudadrodrigo.es/turismo-activo/).
 
-Testimonio local del promotor del Atlas, 11-12-2026: sombra, chiringuitos y ocio en La Pesquera. Pendientes: accesibilidad, estado sanitario del baño, historia documental del puente y de la fábrica.
+Testimonio local del promotor del Atlas, 11-12-2026: sombra, chiringuitos y ocio en La Pesquera. Consulta las condiciones de baño y accesibilidad antes de acudir.
 
 [Turismo y recorridos](/zonas-cercanas/ciudad-rodrigo/turismo/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)
