@@ -26,3 +26,5 @@ Frente al entramado de madera característico de numerosos pueblos de la Sierra 
 ## Patrimonio agrario comparado
 
 Las [eras de Monsagro](/pueblos/otros-pueblos/monsagro/eras/) permiten ampliar la comparación a las construcciones destinadas a la trilla. La semejanza formal no demuestra por sí sola un origen común; comparar cronología, materiales, propiedad y usos.
+
+**Comparación con la Sierra de Francia:** [Arquitectura tradicional serrana](/patrimonio/#arquitectura-tradicional-serrana).

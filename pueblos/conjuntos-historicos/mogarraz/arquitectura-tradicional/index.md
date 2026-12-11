@@ -38,3 +38,5 @@ Los grabados del Altozano requieren un registro fotográfico y una transcripció
 Las fotografías históricas reunidas en [memoria visual](../memoria-visual/) permiten plantear comparaciones de fachadas y calles a lo largo del siglo XX. Los retratos contemporáneos constituyen otra capa de significado del espacio habitado, distinta de la antigüedad de los edificios. La [Casa de las Artesanías](../patrimonio/casa-artesanias/) ofrece una relación concreta entre vivienda y patrimonio etnográfico.
 
 [Volver a Patrimonio de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/patrimonio/)
+
+**Perspectiva comarcal:** [Arquitectura tradicional serrana](/patrimonio/#arquitectura-tradicional-serrana).

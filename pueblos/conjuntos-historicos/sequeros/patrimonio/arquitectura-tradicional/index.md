@@ -35,3 +35,5 @@ La [arquitectura de Villanueva del Conde](/pueblos/conjuntos-historicos/villanue
 - [Memoria del plan especial de 2015](https://www.sequeros.es/urbanismo/2-PEPCH-SEQUEROS/TEXTO/PEPCH%20SEQUEROS%20MEMORIA%20Y%20NORMATIVA%20AI.pdf).
 
 Extractos recuperados el 24-11-2026. [Registro de fuentes](../../fuentes/).
+
+**Perspectiva comarcal:** [Arquitectura tradicional serrana](/patrimonio/#arquitectura-tradicional-serrana).

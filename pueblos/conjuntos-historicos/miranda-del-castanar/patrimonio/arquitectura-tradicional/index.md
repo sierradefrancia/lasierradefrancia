@@ -35,3 +35,5 @@ El itinerario municipal identifica viviendas con basamento pétreo, entramados s
 El itinerario señala también modificaciones del Postigo asociadas a la iglesia y sacristía y pérdida de coronación de la muralla, utilizada como apoyo constructivo. Estos datos matizan las afirmaciones turísticas sobre integridad del recinto: conservar el trazado no significa conservar toda su fábrica original.
 
 Fuentes: [itinerario municipal](https://www.xn--mirandadelcastaar-txb.es/itinerarios-de-visita-y-rutas-desde-miranda/itinerario-miranda-medieval/), [diagnóstico provincial](https://turismosierradefrancia.es/wp-content/uploads/2024/09/Ficha-Diagnostico-red-de-senderos-Sierra-Francia.pdf). Extractos recuperados el 24-11-2026. Pendientes levantamientos, inventario de casas y documentación de reformas.
+
+**Perspectiva comarcal:** [Arquitectura tradicional serrana](/patrimonio/#arquitectura-tradicional-serrana).
