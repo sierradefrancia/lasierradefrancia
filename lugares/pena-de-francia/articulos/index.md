@@ -221,3 +221,7 @@ Sin embargo, su historia no está completamente escrita.
 Los archivos conservan documentos por estudiar. La ciencia continúa investigando sus especies. Las fotografías antiguas pueden revelar cambios desconocidos y la memoria de los pueblos todavía guarda experiencias valiosas.
 
 **Nuestro propósito es seguir descubriendo la Peña de Francia, sin dar por terminado su conocimiento.**
+
+## Lectura transversal
+
+- [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
