@@ -7,7 +7,7 @@ nav_order: 9
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/relacion-con-la-sierra/
 description: "Las Hurdes y la Sierra de Francia: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Las Hurdes y la Sierra de Francia
@@ -33,3 +33,5 @@ El visitante puede combinar ambas zonas durante una estancia serrana, selecciona
 ## Lecturas y visitas relacionadas
 
 - [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
+
+- [Las Hurdes y Las Batuecas: un territorio imaginado](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/territorio-imaginado/)
