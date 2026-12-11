@@ -571,3 +571,7 @@ Una colección que pueda ayudar a preparar una visita, comprender un paisaje, de
 ---
 
 *La Sierra de Francia · Atlas territorial de conocimiento.*
+
+## Lectura transversal
+
+- [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
