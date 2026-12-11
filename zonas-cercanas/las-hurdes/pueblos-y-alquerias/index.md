@@ -4,7 +4,7 @@ title: "Pueblos y alquerías"
 parent: Las Hurdes
 grand_parent: Zonas cercanas
 nav_order: 3
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/las-hurdes/pueblos-y-alquerias/
 description: "Pueblos y alquerías: una aproximación desde la Sierra de Francia."
 last_modified_at: 2026-12-11
@@ -36,7 +36,7 @@ Selección orientativa de núcleos, no inventario administrativo exhaustivo. La 
 
 | Municipio | Núcleos seleccionados | Interés para una primera visita |
 |---|---|---|
-| Caminomorisco | Riomalo de Abajo, Cambrón, Cambroncino | Acceso al Melero y paisajes del Ladrillar. |
+| [Caminomorisco](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/caminomorisco/) | Riomalo de Abajo, Cambrón, Cambroncino | Acceso al Melero y paisajes del Ladrillar. |
 | Casares de las Hurdes | Casares de las Hurdes, Carabusino, Huetre | Paisajes de montaña y poblamiento del alto Hurdano. |
 | Casar de Palomero | Casar de Palomero, Azabal, Pedro-Muñoz | Patrimonio urbano y transición hacia tierras bajas. |
 | Ladrillar | Ladrillar, Cabezo, Las Mestas, Riomalo de Arriba | Proximidad a Las Batuecas y paisajes del valle del Ladrillar. |
