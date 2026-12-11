@@ -3,6 +3,7 @@ layout: default
 title: "Patrimonio de Herguijuela"
 parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
+has_children: true
 nav_order: 3
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/
 description: "Inventario del patrimonio religioso, civil, productivo y popular de Herguijuela de la Sierra."
@@ -18,7 +19,7 @@ El caserío serrano, los caminos y los restos de establecimientos religiosos y p
 | HER-PAT-001 | Iglesia de la Asunción | Portal territorial |
 | HER-PAT-002 | Barrio del Castillo | Estudio académico, p. 486 |
 | HER-PAT-003 | Hospital de peregrinos | Portal territorial y subvención de 2019 |
-| HER-PAT-004 | Convento basiliano de Belén | Estudio patrimonial, p. 168 |
+| HER-PAT-004 | [Convento basiliano de Belén](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/convento-belen/) | Estudio patrimonial, p. 168 |
 | HER-PAT-005 | Arquitectura tradicional | Portal territorial |
 | HER-PAT-006 | Molino del camino del Haya | Portal territorial |
 | HER-PAT-007 | Paraje de La Ferrería | Portal territorial; instalaciones históricas por documentar |
@@ -51,6 +52,6 @@ Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el 
 - [Diputación de Salamanca, subvenciones de capital, tercer trimestre de 2019, p. 13 del PDF](https://transparencia.lasalina.es/opencms/opencms/transparencia/informacioneconomica/documentos/2019/subvenciones/SUBVENCIONES_CAPITAL_3_TRIMESTRE_2019.pdf#page=13).
 - [El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168](https://www.cervantesvirtual.com/s3/BVMC_OBRAS/037/4b2/888/2b2/11d/fac/c70/021/85c/e60/64/mimes/0374b288-82b2-11df-acc7-002185ce6064.pdf#page=171).
 
-Extractos recuperados el 11-12-2026. No se acredita inspección de campo, lectura íntegra de los estudios ni comprobación de la protección jurídica individual.
+En HER-006 se recuperaron extractos de Sierras de Salamanca y del estudio patrimonial sobre Belén. Las restantes referencias requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
