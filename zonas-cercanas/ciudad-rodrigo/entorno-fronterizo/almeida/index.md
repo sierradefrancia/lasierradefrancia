@@ -38,3 +38,38 @@ El recinto urbano y el museo histórico-militar permiten comparar la arquitectur
 [Municipio: historia](https://www.cm-almeida.pt/freguesias/almeida/) · [Tratado](https://www.cm-almeida.pt/tratado-de-alcanizes-1297-quando-almeida-passou-para-as-fronteiras-de-portugal/informacoes/12/49/39/35861/09/) · [Museo](https://www.cm-almeida.pt/sabias-que-o-museu-historico-militar-de-almeida-tem-uma-sala-dedicada-as-guerras-peninsulares/informacoes/25/39/55/35451/08/)
 
 [Entorno fronterizo](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)
+
+## Un paseo por Almeida
+
+La mejor manera de conocer Almeida es entrar en su recinto histórico y recorrerlo a pie. Comienza en las Portas de São Francisco, donde se encuentra la oficina de turismo. Desde allí, las calles conducen al Quartel das Esquadras, la iglesia de la Misericordia y las ruinas del antiguo castillo. Continúa hacia la Praça Alta y el Picadeiro D'el Rey. La fortaleza no es únicamente un monumento: contiene una villa con viviendas, plazas y servicios.
+
+### El museo bajo las murallas
+
+El Museu Histórico Militar ocupa las casamatas del baluarte de São João de Deus. Son veinte dependencias subterráneas abovedadas que tuvieron usos de alojamiento, refugio y almacenamiento. El recorrido expositivo explica la historia local desde la Prehistoria hasta la Primera Guerra Mundial. El reglamento municipal de 2024 describe siete ámbitos cronológicos, entre ellos las guerras de Restauración y Peninsular.
+
+### Comprender la fortaleza
+
+En las puertas exteriores de Santo António se encuentra el Centro de Estudos de Arquitetura Militar (CEAMA). Sus recursos audiovisuales y explicativos ayudan a interpretar la arquitectura de la villa. Es un complemento especialmente interesante antes de recorrer los espacios exteriores autorizados.
+
+### Cuánto tiempo dedicar
+
+Reserva media jornada para las calles, las puertas y un museo. Si deseas conocer también el CEAMA y comer en la villa, dedica más tiempo. El municipio anuncia recorridos guiados de una hora por el casco histórico y de dos horas y media con ambos centros, destinados a grupos desde diez personas y previa concertación. Para visitas individuales, consulta directamente las opciones.
+
+## Información práctica
+
+Portugal continental tiene una hora menos que la España peninsular. El museo publica cierre los lunes y determinados festivos. Consulta los horarios antes de salir, especialmente si combinas Almeida con el Fuerte de la Concepción.
+
+- Turismo municipal: +351 271 149 451; turismo.almeida@cm-almeida.pt.
+- Museo: +351 271 571 229; museu.militar@cm-almeida.pt.
+- CEAMA: +351 271 570 025; geral.ceama@cm-almeida.pt.
+
+## Fuentes para preparar la visita
+
+- [Recorrido municipal por el casco histórico](https://www.cm-almeida.pt/conhecer-almeida/historia-de-almeida-2-2/).
+- [Recorrido con museo y CEAMA](https://www.cm-almeida.pt/conhecer-almeida/historia-de-almeida-2-2-2-2/).
+- [Museo y casamatas](https://www.cm-almeida.pt/espacos-municipais/1678-2/casamatas/).
+- [Reglamento del museo, p. 3](https://www.cm-almeida.pt/wp-content/uploads/2024/02/Regulamento-MHMA.pdf#page=3).
+- [Programa educativo 2026](https://www.cm-almeida.pt/caderno-educativo-2026/informacoes/09/10/30/37103/12/).
+- [Contactos municipales](https://www.cm-almeida.pt/o-municipio/contactos/).
+
+Extractos consultados el 11-12-2026. No se reproducen tarifas antiguas ni se garantiza disponibilidad de visitas.
