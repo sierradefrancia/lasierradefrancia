@@ -30,3 +30,9 @@ El atlas ha estudiado la feria de la Peña de Francia. Comparar calendarios, mer
 - [Pleito de Pizarral](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/pizarral/)
 
 [Relaciones con la Sierra](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/)
+
+## Martes Mayor y memoria comercial
+
+[Martes Mayor y mercados históricos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/martes-mayor/): el privilegio de 1475, las ferias, los oficios y la memoria del comercio semanal.
+
+El estudio [La Sociedad Económica de Amigos del País de Ciudad Rodrigo](https://studylib.es/doc/6613830/la-sociedad-econ%C3%B3mica-de-amigos-del-pa%C3%ADs-de-ciudad-rodrigo) menciona vecinos de La Alberca que llevaban pescado a la feria de Botijeros. Extracto de copia secundaria consultado el 11-12-2026; falta cotejar la edición original.
