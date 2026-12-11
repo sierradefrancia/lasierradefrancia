@@ -33,3 +33,26 @@ El conjunto comprende el recinto principal, el cuartel de caballería y el fort�
 [Diputación](https://turismo.lasalina.es/es/destinos/ciudad-rodrigo-y-la-frontera/te-interesa/cultural/el-fuerte-de-la-concepcion) · [Ayuntamiento](https://aytoaldeadelobispo.es/real-fuerte-de-la-concepcion/) · [Catálogo arqueológico](https://www.aytoaldeadelobispo.es/06_AnexoI_InformeArqueologico.pdf#page=71) · [Ministerio de Cultura](https://www.cultura.gob.es/dam/jcr%3A11c80137-3f8a-4bec-87b1-cc1bf29f5b30/patrimonio-congreso-santiagovol2.pdf#page=263)
 
 [Entorno fronterizo](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)
+
+## Qué ver y cómo organizar la visita
+
+A un kilómetro aproximadamente de Aldea del Obispo, en dirección a Portugal, la fortaleza sorprende por su geometría y por el contraste entre el paisaje abierto y sus grandes estructuras de piedra. No es un castillo de altas torres: su interés reside en la planta abaluartada, los desniveles y la relación entre los distintos recintos.
+
+Comienza por el **Aula de Interpretación**, en la Plaza Mayor del pueblo. Su maqueta permite comprender la disposición del conjunto antes de contemplarlo sobre el terreno. Los paneles explican las dos etapas constructivas y la vida cotidiana de la guarnición. El Ayuntamiento facilita los teléfonos 923 488 302 y 628 549 912 para concertar la visita.
+
+En el fuerte, presta atención a la portada monumental atribuida a Larra Churriguera, al espacio central y a las diferencias entre las partes conservadas y las rehabilitadas. La recuperación hotelera ha permitido dar un nuevo uso al monumento, declarado BIC en 1992. Consulta con el establecimiento qué espacios pueden visitarse sin alojamiento.
+
+## Completar la excursión
+
+En Aldea del Obispo puedes conocer la iglesia de San Sebastián, la ermita de Jesús Nazareno y las fuentes del pueblo. El municipio también identifica sepulturas excavadas en roca y el castillo de El Gardón en su término; consulta sus accesos antes de desplazarte.
+
+La visita se complementa especialmente bien con [Almeida](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/), donde la fortificación envuelve una población histórica todavía habitada.
+
+## Información y fuentes de visita
+
+- [Aula de Interpretación: ubicación y contacto](https://aytoaldeadelobispo.es/aula-de-interpretacion-del-fuerte/).
+- [Historia y rehabilitación del fuerte](https://aytoaldeadelobispo.es/real-fuerte-de-la-concepcion/).
+- [Otros lugares del municipio](https://aytoaldeadelobispo.es/informacion-sobre-el-albergue-rural/).
+- [Asociación Española de Amigos de los Castillos: ficha del fuerte](https://www.xn--castillosdeespaa-lub.es/es/content/la-concepcion-fuerte-de).
+
+Extractos consultados el 11-12-2026. La ficha de la Asociación sitúa las obras entre 1735 y 1758, mientras el Ayuntamiento documenta la inauguración en 1776; pueden corresponder a fases distintas, sin que aquí se haya resuelto la discrepancia. Confirmar apertura y tarifas directamente.
