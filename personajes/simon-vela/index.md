@@ -33,3 +33,5 @@ Figura vinculada al hallazgo tradicional de la Virgen de la Peña de Francia en 
 - [Sansterre, 2022, p. 415](https://dipot.ulb.ac.be/dspace/bitstream/2013/368609/3/TAP_CRAI_2022-1_JM-Sansterre.pdf): transmisión impresa.
 
 Referencias seleccionadas del [repertorio monográfico](/personajes/simon-vela/fuentes/), sin nuevo cotejo externo.
+
+**Contexto territorial:** [Historia de la Sierra de Francia](/historia/).

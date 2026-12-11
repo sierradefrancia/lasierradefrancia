@@ -54,3 +54,5 @@ Consultados extractos textuales el 7 de diciembre de 2026; no lectura íntegra d
 Localizar originales y signaturas de las cinco imágenes; cotejar cronología de 1925 y correspondencia de 1930; recuperar catálogo de La Alberca, libros de Anderson y documentación de colaboradores locales. No se reproducen imágenes hasta verificar derechos.
 
 [Memoria visual de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/memoria-visual/) · [La Alberca](/pueblos/conjuntos-historicos/la-alberca/) · [Personajes](/personajes/).
+
+**Contexto territorial:** [Historia de la Sierra de Francia](/historia/).

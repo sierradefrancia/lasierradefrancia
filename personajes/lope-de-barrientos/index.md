@@ -26,3 +26,5 @@ El estudio colectivo coordinado por Prieto Sayagués (p. 74) fecha la cesión de
 - [Gómez-Chacón, 2016, p. 238](https://www.ucm.es/data/cont/docs/584-2016-01-14-212-245%20Diana%20Lucia%20Gomez.pdf).
 
 Extractos heredados; originales y trayectoria biográfica pendientes. [Fundación y patronazgo](/lugares/pena-de-francia/historia/fundacion-patronazgo/).
+
+**Contexto territorial:** [Historia de la Sierra de Francia](/historia/).

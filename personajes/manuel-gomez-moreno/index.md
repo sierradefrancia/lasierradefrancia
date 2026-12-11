@@ -56,3 +56,5 @@ Consultas de catálogo y extractos, 7-12-2026.
 Inventariar todas las entradas serranas del catálogo, cotejar manuscrito y edición, localizar imágenes y sus condiciones de uso, investigar el fondo Gómez-Moreno/Orueta y verificar documentalmente cualquier intervención personal en la protección monumental de La Alberca. No se presupone que todas las localidades mencionadas fueran visitadas personalmente.
 
 [Personajes históricos](/personajes/)
+
+**Contexto territorial:** [Historia de la Sierra de Francia](/historia/).

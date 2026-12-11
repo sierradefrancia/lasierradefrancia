@@ -42,3 +42,5 @@ Pendientes: diario, cartas, primeras publicaciones en prensa, textos originales 
 
 
 [Obras y testimonios serranos](/personajes/miguel-de-unamuno/obras/): repertorio de cuatro textos, visita anterior a 1913 y nuevas referencias de 1922.
+
+**Contexto territorial:** [Historia de la Sierra de Francia](/historia/).

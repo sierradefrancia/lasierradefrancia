@@ -355,6 +355,11 @@ Su arquitectura, documentación y bienes patrimoniales permiten estudiar la evol
 
 ---
 
+**Personajes relacionados:**
+
+- [Simón Vela: tradición e investigación documental](/personajes/simon-vela/).
+- [Lope de Barrientos: organización institucional del convento](/personajes/lope-de-barrientos/).
+
 ## La Edad Moderna
 
 Durante los siglos XVI, XVII y XVIII, la Sierra de Francia experimentó transformaciones económicas, sociales y culturales.
@@ -464,6 +469,12 @@ El turismo fue adquiriendo importancia en diferentes localidades.
 Su evolución ha influido en la economía, la conservación de edificios y los usos del territorio.
 
 ---
+
+**Personajes relacionados:**
+
+- [Miguel de Unamuno: viajes y percepción literaria del territorio](/personajes/miguel-de-unamuno/).
+- [Ruth Matilda Anderson: documentación visual de la sociedad serrana](/personajes/ruth-matilda-anderson/).
+- [Manuel Gómez-Moreno: documentación monumental](/personajes/manuel-gomez-moreno/).
 
 ## La Sierra de Francia en el siglo XXI
 
