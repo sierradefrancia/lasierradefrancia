@@ -44,3 +44,5 @@ Fuentes: extractos municipales consultados el 11-12-2026 y [folleto mayo-junio 2
 - [Las Edades del Hombre: Kyrios](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/las-edades-del-hombre/)
 
 - [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/)
+
+- [Gastronomía, farinato y ferias ganaderas](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/)
