@@ -12,7 +12,7 @@ last_modified_at: 2026-12-11
 
 # Cultura y tradiciones
 
-Carnaval del Toro, mercados y tradiciones religiosas forman líneas de estudio. La romería a la Peña se desarrolla en la sección de relaciones con la Sierra.
+El calendario mirobrigense reúne fiestas populares, mercados históricos, música tradicional y artes escénicas. La romería a la Peña de Francia vincula la ciudad con la Sierra.
 
 ## Una ciudad cultural durante todo el año
 
@@ -34,7 +34,7 @@ El Teatro Nuevo Fernando Arrabal constituye un espacio de actividad escénica. L
 
 Consultar la [agenda municipal](https://turismo.ciudadrodrigo.es/eventos/) y la [información cultural](https://turismo.ciudadrodrigo.es/ciudad-rodrigo-te-espera/). Las exposiciones temporales deben distinguirse de las colecciones permanentes.
 
-Fuentes: extractos municipales consultados el 11-12-2026 y [folleto mayo-junio 2026](https://turismo.ciudadrodrigo.es/wp-content/uploads/2024/04/Mayo-junio-2026-2-1.pdf#page=1). Pendiente profundizar en cada tradición y colección.
+Fuentes: portal municipal y [folleto mayo-junio 2026](https://turismo.ciudadrodrigo.es/wp-content/uploads/2024/04/Mayo-junio-2026-2-1.pdf#page=1).
 
 ## Continuar explorando
 
@@ -48,3 +48,5 @@ Fuentes: extractos municipales consultados el 11-12-2026 y [folleto mayo-junio 2
 - [Gastronomía, farinato y ferias ganaderas](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/)
 
 - [La Charrada, folclore y fiestas](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/folclore-y-fiestas/)
+
+- [Martes Mayor y mercados históricos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/martes-mayor/)
