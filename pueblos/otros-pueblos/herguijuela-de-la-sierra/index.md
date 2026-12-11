@@ -3,6 +3,7 @@ layout: default
 title: "Herguijuela de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
+has_children: true
 description: "Herguijuela de la Sierra y Rebollosa: patrimonio medieval, caminos hurdanos, naturaleza y tradiciones."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/
 last_modified_at: 2026-12-11
@@ -11,6 +12,10 @@ last_modified_at: 2026-12-11
 # Herguijuela de la Sierra
 
 En la vertiente meridional de la Sierra de Francia, Herguijuela reúne dos núcleos de población: la capital municipal y Rebollosa, junto al Ladrillar. La Diputación de Salamanca registra una superficie municipal de 32 km² y una altitud de 648 m para la capital. Su posición permite comprender las comunicaciones históricas entre la Sierra y Las Hurdes.
+
+## Geografía y población
+
+El Registro de Entidades Locales recoge 31,36 km² y 222 habitantes a 1 de enero de 2025 (7,08 habitantes por km²). La Diputación sitúa la capital a 648 m de altitud. Su directorio de 2020 registra 211 habitantes en Herguijuela y 33 en [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/), 244 en total. Las cifras de diferentes fechas no deben confundirse.
 
 ## Historia y patrimonio
 
@@ -53,8 +58,10 @@ El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alag�
 - [Turismo Sierra de Francia, Herguijuela](https://turismosierradefrancia.es/nuestros-pueblos/herguijuela-de-la-sierra/).
 - [Terranostrum, Camino de los Hurdanos](https://www.terranostrum.es/senderismo/salamanca/sierra-de-francia/herguijuela-de-la-sierra/camino-de-los-hurdanos).
 
-- [Norba. Revista de Historia, vol. 25–26, pp. 105–147](https://dehesa.unex.es/bitstream/10662/8806/1/0213-375X_25-26_105.pdf#page=16), extracto de la página 16 del PDF, consultado el 11-12-2026.
-- [Begoña Martín Martín, Herguijuela de la Sierra. La tradición, la historia, el habla y otras claves de su identidad](https://www.institutodelasidentidades.es/herguijuela-de-la-sierra-la-tradicion-la-historia-el-habla-y-otras-claves-de-su-identidad/), Instituto de las Identidades, 2013, 456 pp., ISBN 978-84-87339-93-6. Ficha editorial consultada el 11-12-2026; no lectura del libro.
+- [Norba. Revista de Historia, vol. 25–26, pp. 105–147](https://dehesa.unex.es/bitstream/10662/8806/1/0213-375X_25-26_105.pdf#page=16), referencia pendiente de cotejo independiente.
+- [Begoña Martín Martín, Herguijuela de la Sierra. La tradición, la historia, el habla y otras claves de su identidad](https://www.institutodelasidentidades.es/herguijuela-de-la-sierra-la-tradicion-la-historia-el-habla-y-otras-claves-de-su-identidad/), Instituto de las Identidades, 2013, 456 pp., ISBN 978-84-87339-93-6. Referencia editorial pendiente de cotejo; no lectura del libro.
 - [Directorio provincial de núcleos](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?funcion=MunicipiosNucleos&prestacion=Cipublico): datos de 2020, Herguijuela 211 habitantes y Rebollosa 33. No son cifras actuales.
 
-En este bloque se han contrastado también los extractos de la ficha municipal y del portal Sierras de Salamanca. Las restantes referencias anteriores requieren cotejo independiente; no se acredita lectura íntegra ni inspección de campo.
+- [Registro de Entidades Locales, Ministerio de Política Territorial](https://registroentidadeslocales.mpt.es/REL/frontend/inicio/municipios/all/all/3000), población a 1 de enero de 2025.
+
+En HER-003 se han consultado extractos indexados del Registro, la ficha municipal, el directorio provincial y Sierras de Salamanca. Las afirmaciones de consulta de otras fuentes en bloques anteriores no cuentan con evidencia suficiente y requieren cotejo independiente. No se acredita lectura íntegra ni inspección de campo.
