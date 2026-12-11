@@ -32,6 +32,8 @@ La ruta de naturaleza ofrece variantes de 3,1 y aproximadamente 10 km. Los datos
 
 ### La Pesquera, playa fluvial del Águeda
 
+[El Águeda y La Pesquera: paisaje, paseos y patrimonio](/zonas-cercanas/ciudad-rodrigo/rio-agueda/).
+
 Cuando hace buen tiempo, La Pesquera es una alternativa al recorrido monumental. La sombra junto al río permite descansar y disfrutar de un ambiente diferente al de las calles del casco histórico. Los chiringuitos ofrecen la posibilidad de tomar algo o comer, según la temporada y su apertura.
 
 Puede ser una buena opción para completar una visita a Ciudad Rodrigo, especialmente en familia o durante los días calurosos.
