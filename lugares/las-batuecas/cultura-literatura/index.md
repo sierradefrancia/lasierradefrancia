@@ -61,3 +61,7 @@ Una línea complementaria estudiará la experiencia sensorial del valle, las vis
 [Estar en Las Batuecas: el arte de perderse](/lugares/las-batuecas/articulos/el-arte-de-perderse/): paisaje, contemplación e historia de la expresión popular.
 
 [Volver a Las Batuecas](/lugares/las-batuecas/).
+
+## Lectura transversal
+
+- [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
