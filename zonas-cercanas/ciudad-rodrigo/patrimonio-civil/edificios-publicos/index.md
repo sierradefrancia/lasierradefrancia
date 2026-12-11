@@ -7,12 +7,16 @@ nav_order: 3
 has_children: true
 description: "Inventario inicial de edificios públicos y asistenciales de Ciudad Rodrigo: Casa Consistorial, Hospital de la Pasión y otros inmuebles."
 permalink: /zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Edificios públicos y asistenciales
 
 Inventario de trabajo derivado del plano turístico aportado al Atlas. Las denominaciones son provisionales y no implican acceso público, cronología ni protección verificada.
+
+## Del concejo a la asistencia
+
+El Ayuntamiento permite interpretar el gobierno urbano; el Hospital de la Pasión, la historia asistencial y la memoria religiosa; la Casa de la Tierra, la organización territorial y la reutilización cultural de los edificios. La antigua Audiencia y la Casa de los Niños Expósitos completan el inventario, sin presuponer acceso público.
 
 | Plano | ID | Denominación |
 |---|---|---|
@@ -32,3 +36,5 @@ Distinguir propietarios históricos, linajes, funciones originales y actuales, h
 
 - [Casa Consistorial](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/casa-consistorial/)
 - [Hospital de la Pasión](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/hospital-de-la-pasion/)
+
+- [Casa de la Tierra](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/casa-de-la-tierra/)
