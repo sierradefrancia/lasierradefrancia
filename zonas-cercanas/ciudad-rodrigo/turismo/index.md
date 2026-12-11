@@ -30,9 +30,9 @@ Una jornada monumental puede combinar la plaza, la catedral y las murallas. Si p
 
 La ruta de naturaleza ofrece variantes de 3,1 y aproximadamente 10 km. Los datos proceden del [portal municipal](https://turismo.ciudadrodrigo.es/rutas-tematicas/); no son mediciones propias. Consultar trazado y condiciones antes de salir.
 
-### La playa fluvial del Águeda
+### La Pesquera, playa fluvial del Águeda
 
-Cuando hace buen tiempo, la playa fluvial es una alternativa al recorrido monumental. La sombra junto al río permite descansar y disfrutar de un ambiente diferente al de las calles del casco histórico. Los chiringuitos ofrecen la posibilidad de tomar algo o comer, según la temporada y su apertura.
+Cuando hace buen tiempo, La Pesquera es una alternativa al recorrido monumental. La sombra junto al río permite descansar y disfrutar de un ambiente diferente al de las calles del casco histórico. Los chiringuitos ofrecen la posibilidad de tomar algo o comer, según la temporada y su apertura.
 
 Puede ser una buena opción para completar una visita a Ciudad Rodrigo, especialmente en familia o durante los días calurosos.
 
