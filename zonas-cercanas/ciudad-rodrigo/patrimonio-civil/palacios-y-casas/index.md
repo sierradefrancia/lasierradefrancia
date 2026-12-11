@@ -68,3 +68,7 @@ Distinguir propietarios históricos, linajes, funciones originales y actuales, h
 - [Palacio de los Águila](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-los-aguila/)
 
 - [Palacio de Ávila y Tiedra (Montarco)](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-avila-y-tiedra/)
+
+- [Casa de los Vázquez](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/casa-de-los-vazquez/)
+- [Palacio de la Marquesa de Cartago](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/marquesa-de-cartago/)
+- [Casa de la Cadena](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/casa-de-la-cadena/)
