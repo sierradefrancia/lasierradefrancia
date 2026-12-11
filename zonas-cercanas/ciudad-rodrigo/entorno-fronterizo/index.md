@@ -12,7 +12,7 @@ last_modified_at: 2026-12-11
 
 # Entorno fronterizo
 
-Siega Verde, Real Fuerte de la Concepción y Almeida son destinos prioritarios del entorno, no monumentos del casco urbano. Cada uno tendrá su expediente y conexiones territoriales.
+Siega Verde, Real Fuerte de la Concepción y Almeida son tres destinos para descubrir el patrimonio del entorno de Ciudad Rodrigo, desde el Paleolítico hasta las fortificaciones modernas.
 
 ## Una frontera, distintas formas de patrimonio
 
@@ -20,7 +20,7 @@ Siega Verde documenta la ocupación paleolítica del valle del Águeda y su rela
 
 Para una excursión cultural, reservar Siega Verde por separado si se desea profundizar en el arte rupestre. El Fuerte y Almeida pueden formar otra jornada, condicionada por los accesos y horarios. Portugal continental tiene una hora menos que la España peninsular.
 
-La ruta institucional de fortificaciones incorpora asimismo San Felices de los Gallegos, según el Ayuntamiento de Aldea del Obispo. Queda como línea de ampliación territorial.
+La ruta institucional de fortificaciones incorpora asimismo San Felices de los Gallegos, según el Ayuntamiento de Aldea del Obispo.
 
 ## Continuar explorando
 
