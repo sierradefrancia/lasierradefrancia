@@ -43,3 +43,11 @@ Fuentes consultadas mediante extractos el 11-12-2026: [arquitectura religiosa](h
 ## Expedientes
 
 - [Convento de San Francisco](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/san-francisco/)
+
+## Franciscanas Descalzas, Claras y Carmelitas
+
+El antiguo convento de las Franciscanas Descalzas, hoy residencia de mayores, ofrece un ejemplo de reutilización del patrimonio. La guía local fecha su construcción en 1739 bajo Manuel de Larra Churriguera. En su portada barroca destacan la heráldica regia y la representación del Sagrado Corazón. Contempla el exterior sin interferir en el funcionamiento de la residencia.
+
+El convento de las Claras aparece en el plano municipal al noreste del casco amurallado. La guía local indica que está cerrado a las visitas; no se presupone que conserve una comunidad activa. Las Carmelitas, en cambio, mantienen una vida de clausura y elaboran dulces artesanales. Consulta las condiciones de venta antes de acercarte y respeta los espacios privados.
+
+Fuentes de este apartado, extractos consultados el 11-12-2026: [guía local de visitas](https://visitasguiadasciudadrodrigo.com/que-ver-en-ciudad-rodrigo/), [Turespaña](https://www.spain.info/es/destino/ciudad-rodrigo/) y [plano municipal 2021–2022](https://turismo.ciudadrodrigo.es/wp-content/uploads/2023/07/Ciudad-Rodrigo-City-Map-21_22-IMPRESION_compressed.pdf#page=1).
