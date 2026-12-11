@@ -14,7 +14,7 @@ Al pie de la ciudad amurallada, el Águeda ofrece un paisaje de huertas, arbolad
 
 ## La Pesquera
 
-La presa que alimentaba la fábrica harinera de La Concha dio origen a este espacio recreativo. La experiencia personal del promotor del Atlas destaca la abundancia de sombra y la posibilidad de comer o tomar algo en los chiringuitos cuando hace buen tiempo.
+La presa que alimentaba la fábrica harinera de La Concha dio origen a este espacio recreativo. Las alamedas proporcionan sombra junto al río. Los establecimientos de temporada permiten completar el paseo con una parada para comer o tomar algo, según su apertura.
 
 La oficina municipal de turismo, en su artículo del 19 de julio de 2023, sitúa La Pesquera y El Picón a unos quince minutos a pie y menciona aparcamiento y servicios hosteleros: las casetas de La Pesquera y Las Barcas y la terraza del albergue de La Concha. Es información fechada: comprobar apertura y servicios actuales.
 
@@ -50,6 +50,5 @@ Referencias municipales:
 - [Camino Torres](https://turismo.ciudadrodrigo.es/camino-torres-2/).
 - [Turismo activo](https://turismo.ciudadrodrigo.es/turismo-activo/).
 
-Testimonio local del promotor del Atlas, 11-12-2026: sombra, chiringuitos y ocio en La Pesquera. Consulta las condiciones de baño y accesibilidad antes de acudir.
 
 [Turismo y recorridos](/zonas-cercanas/ciudad-rodrigo/turismo/) · [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/)
