@@ -46,3 +46,5 @@ Fuentes: extractos municipales consultados el 11-12-2026 y [folleto mayo-junio 2
 - [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/)
 
 - [Gastronomía, farinato y ferias ganaderas](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/)
+
+- [La Charrada, folclore y fiestas](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/folclore-y-fiestas/)
