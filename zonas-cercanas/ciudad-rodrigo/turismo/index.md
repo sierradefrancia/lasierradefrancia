@@ -56,7 +56,7 @@ Cuando hace buen tiempo, La Pesquera es una alternativa al recorrido monumental.
 
 Puede ser una buena opción para completar una visita a Ciudad Rodrigo, especialmente en familia o durante los días calurosos.
 
-Esta recomendación procede de la experiencia personal del promotor del Atlas. No acredita la calidad sanitaria del agua, la autorización del baño, la vigilancia ni la apertura actual de los establecimientos.
+Antes de bañarse, consultar las condiciones sanitarias, la autorización del baño y la vigilancia disponible. Comprobar también la apertura de los establecimientos.
 
 ### Más allá del paseo monumental
 
