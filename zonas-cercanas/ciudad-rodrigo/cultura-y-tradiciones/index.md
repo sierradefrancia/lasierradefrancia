@@ -20,6 +20,8 @@ El Carnaval es una de las expresiones más reconocibles de la identidad mirobrig
 
 ### Museos y exposiciones
 
+[Guía de museos y exposiciones](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/museos/).
+
 El museo catedralicio acerca al visitante al arte sacro. El centro San Cayetano ofrece colecciones de cultura material, música tradicional y ciencia histórica: Museo del Orinal, Museo del Tamborilero y antiguo laboratorio de ciencias, documentados en el folleto municipal de mayo-junio de 2026.
 
 El Palacio de los Águila acoge una exposición sobre la Guerra de la Independencia, recogida en la agenda municipal de diciembre de 2026. La Casa Municipal de Cultura ocupa la [Casa de la Tierra](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/edificios-publicos/casa-de-la-tierra/).
