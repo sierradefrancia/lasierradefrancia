@@ -18,6 +18,8 @@ La fiesta transforma Ciudad Rodrigo: las calles, las peñas y la Plaza Mayor adq
 
 - [Historia del Carnaval](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/historia/).
 - [Los tablaos y la plaza efímera](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tablaos/).
+- [Peñas, música y tradiciones](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tradiciones/).
+- [Guía para visitar el Carnaval](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/visitar/).
 
 ## Historia documentada
 
