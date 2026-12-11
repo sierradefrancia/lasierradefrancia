@@ -33,6 +33,10 @@ El [recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/forti
 
 Los [palacios y casas históricas](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/) muestran la importancia de la arquitectura civil. Entre los edificios que merece la pena identificar figuran el Palacio de los Águila, el Palacio de Montarco y la Casa de los Vázquez. La capilla de Cerralbo añade otra etapa a la historia religiosa de la ciudad. El Museo del Orinal constituye una propuesta cultural singular; el museo catedralicio ofrece una aproximación diferente, centrada en el arte sacro. Los accesos a patios, exposiciones e interiores deben comprobarse antes de la visita.
 
+### El Águeda y La Pesquera
+
+Después de recorrer las calles de piedra, baja hacia el río. Las alamedas ofrecen un ambiente completamente distinto al del recinto amurallado. En los días de calor, La Pesquera es una alternativa especialmente agradable por su sombra y sus chiringuitos de temporada. Descubre [los paseos fluviales y el patrimonio de La Concha](/zonas-cercanas/ciudad-rodrigo/rio-agueda/).
+
 ## Ciudad Rodrigo en un día
 
 Una propuesta flexible, no un itinerario cronometrado:
@@ -49,7 +53,7 @@ La posición de Ciudad Rodrigo ayuda a comprender su desarrollo medieval y su pa
 
 ## Cultura, fiestas y gastronomía
 
-El [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/) transforma la vida urbana durante las fiestas. La Feria de Teatro de Castilla y León ofrece otra razón para conocer la ciudad en fechas concretas. La exposición Kyrios de 2006 forma parte de su memoria cultural, no de la programación permanente actual. La gastronomía y los comercios permiten completar la jornada; la tradición chacinera y la relación con la dehesa merecen una lectura propia.
+El [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/) transforma la vida urbana durante las fiestas. La Feria de Teatro de Castilla y León ofrece otra razón para conocer la ciudad en fechas concretas. La exposición Kyrios de 2006 forma parte de su memoria cultural, no de la programación permanente actual. Para comer, prueba el farinato, preparado tradicionalmente con pan, grasa de cerdo y condimentos, que suele servirse con huevos fritos. Descubre también las patatas meneás y el hornazo en nuestra [guía gastronómica](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/). Si te interesa la música tradicional, conoce [La Charrada y las fiestas mirobrigenses](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/folclore-y-fiestas/).
 
 ## Alrededores y frontera portuguesa
 
@@ -71,9 +75,16 @@ La relación no es solamente turística. La devoción a la Virgen de la Peña, l
 - [Museo catedralicio y diocesano](https://turismo.ciudadrodrigo.es/museo-catedralicio-y-diocesano/).
 - [Turespaña: Ciudad Rodrigo](https://www.spain.info/es/destino/ciudad-rodrigo/).
 
-Consulta de extractos: 11-12-2026. Para la investigación histórica especializada, acudir a las fuentes de cada expediente.
+Para la investigación histórica especializada, acudir a las fuentes de cada expediente.
 
 ## Explorar Ciudad Rodrigo
+
+- [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/)
+- [Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/)
+- [El Águeda y La Pesquera](/zonas-cercanas/ciudad-rodrigo/rio-agueda/)
+- [Museos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/museos/)
+- [Gastronomía](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/)
+
 
 - [Geografía y territorio](/zonas-cercanas/ciudad-rodrigo/geografia/)
 - [Historia de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/)
