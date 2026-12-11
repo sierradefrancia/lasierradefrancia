@@ -6,12 +6,18 @@ grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 6
 description: "Mercados y ferias de Ciudad Rodrigo y la Peña de Francia: tradición mercantil y líneas de investigación comparativa."
 permalink: /zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/mercados/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Mercados y relaciones económicas
 
 El Ayuntamiento de Ciudad Rodrigo sitúa en 1475 la concesión del privilegio de mercado franco por los Reyes Católicos. Los mercados de agosto, Martes Chico y Martes Mayor, evocan esa tradición. La feria ganadera de San Andrés y la de Botijeros ofrecen otras perspectivas sobre la economía comarcal.
+
+## Una conexión documentada con Tamames y Béjar
+
+La monografía [Hojalateros, Cencerreros y Romanceros](https://www.institutodelasidentidades.es/publicaciones/paginas-de-tradicion/84-505-7073-5.pdf#page=48), p. 46, recoge la asistencia de hojalateros mirobrigenses a las ferias de septiembre de Tamames y Béjar. Los desplazamientos aprovechaban los carros de hortelanos. Es evidencia de una red comercial regional, aunque no demuestra por sí misma intercambios con la feria de la Peña.
+
+Extracto consultado el 11-12-2026. [Sociedad y economía mirobrigense](/zonas-cercanas/ciudad-rodrigo/historia/sociedad-y-economia/).
 
 ## Una investigación comparativa
 
