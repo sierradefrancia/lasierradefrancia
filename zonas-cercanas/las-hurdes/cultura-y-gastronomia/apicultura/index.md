@@ -54,6 +54,6 @@ Para conocer este patrimonio pueden consultarse los recursos de Ovejuela y Las M
 - [APITHUR, patrimonio y turismo](https://www.feriaapicolahurdes.es/las-hurdes-descubre-el-secreto/).
 - [Reina Sierra de Francia, catálogo del productor](https://reinasierradefrancia.es/).
 
-Extractos recuperados el 11-12-2026; no lectura íntegra de las publicaciones ni consulta del Catastro original. La fuente comercial acredita su propia oferta, no la producción comarcal total.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita consulta directa de los extractos ni del Catastro original. La fuente comercial acredita su propia oferta, no la producción comarcal total.
 
 [Volver a Cultura y gastronomía](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/)
