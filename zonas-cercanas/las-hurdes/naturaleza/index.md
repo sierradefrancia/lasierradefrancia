@@ -7,7 +7,7 @@ nav_order: 5
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/naturaleza/
 description: "Naturaleza y paisaje: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Naturaleza y paisaje
@@ -28,8 +28,10 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 
 ## Información complementaria
 
-[Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
+[Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas.
 
 ## Fichas temáticas
 
 - [Cascadas y paisajes fluviales](/zonas-cercanas/las-hurdes/naturaleza/cascadas/)
+
+- [Historia forestal y transformación del paisaje](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/)
