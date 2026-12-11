@@ -56,3 +56,7 @@ Extractos consultados el 11-12-2026:
 - [Calendario municipal 2026, p. 1](https://www.ciudadrodrigo.es/ayuntamiento/wp-content/uploads/2026/01/CALENDARIO-Ferias-y-Fiestas-locales-2026.pdf#page=1).
 
 Pendientes: repertorios serranos concretos, historia de la feria teatral, documentación del privilegio de 1475 y testimonios de participantes.
+
+## Martes Mayor y memoria comercial
+
+[Martes Mayor y mercados históricos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/martes-mayor/): el privilegio de 1475, las ferias, los oficios y la memoria del comercio semanal.
