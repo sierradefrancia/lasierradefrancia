@@ -22,6 +22,10 @@ La iglesia parroquial de la Asunción conserva un retablo y un Cristo relacionad
 
 Rebollosa se sitúa junto al río Ladrillar, frente al territorio hurdano. El camino tradicional hacia Riomalo de Abajo atraviesa el entorno de Fuente Mundo y el valle del Cabril. El recorrido permite apreciar los cambios de vegetación y materiales constructivos entre ambas vertientes. Desde Riomalo se puede continuar hacia el [Meandro del Melero](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/).
 
+## Poblamiento histórico y relaciones con Las Hurdes
+
+Un estudio publicado en Norba. Revista de Historia, vol. 25–26 (2012–2013), pp. 105–147, remite a un documento de 1455 del Archivo Municipal de La Alberca (legajo 2, n.º 1). El pasaje relaciona Rebollosa, Ladrillar, Nuñomoral, Batuecas, Las Mestas, Horcajada y Endrinales con la ocupación permanente de antiguas majadas estacionales. Menciona acuerdos de vecinos de Herguijuela y La Alberca con el concejo albercano. Esta referencia permite estudiar el poblamiento compartido sin identificar automáticamente las jurisdicciones medievales con los municipios actuales. No se ha cotejado el documento original.
+
 ## Naturaleza y paisaje
 
 Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación de ribera conviven con cultivos de olivo, cerezo y vid. El haya de Herguijuela constituye un elemento botánico destacado; las afirmaciones sobre su edad y posición biogeográfica extrema requieren fuentes especializadas. Junto al Alagón, el paraje de La Ferrería conserva referencias a antiguas instalaciones metalúrgicas y dispone de un área recreativa según el portal territorial.
@@ -49,4 +53,8 @@ El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alag�
 - [Turismo Sierra de Francia, Herguijuela](https://turismosierradefrancia.es/nuestros-pueblos/herguijuela-de-la-sierra/).
 - [Terranostrum, Camino de los Hurdanos](https://www.terranostrum.es/senderismo/salamanca/sierra-de-francia/herguijuela-de-la-sierra/camino-de-los-hurdanos).
 
-Extractos recuperados el 11-12-2026; no lectura íntegra del estudio académico ni inspección de campo.
+- [Norba. Revista de Historia, vol. 25–26, pp. 105–147](https://dehesa.unex.es/bitstream/10662/8806/1/0213-375X_25-26_105.pdf#page=16), extracto de la página 16 del PDF, consultado el 11-12-2026.
+- [Begoña Martín Martín, Herguijuela de la Sierra. La tradición, la historia, el habla y otras claves de su identidad](https://www.institutodelasidentidades.es/herguijuela-de-la-sierra-la-tradicion-la-historia-el-habla-y-otras-claves-de-su-identidad/), Instituto de las Identidades, 2013, 456 pp., ISBN 978-84-87339-93-6. Ficha editorial consultada el 11-12-2026; no lectura del libro.
+- [Directorio provincial de núcleos](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?funcion=MunicipiosNucleos&prestacion=Cipublico): datos de 2020, Herguijuela 211 habitantes y Rebollosa 33. No son cifras actuales.
+
+En este bloque se han contrastado también los extractos de la ficha municipal y del portal Sierras de Salamanca. Las restantes referencias anteriores requieren cotejo independiente; no se acredita lectura íntegra ni inspección de campo.
