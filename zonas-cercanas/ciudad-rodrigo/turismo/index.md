@@ -12,7 +12,25 @@ last_modified_at: 2026-12-11
 
 # Turismo y recorridos
 
-Una primera visita puede centrarse en el recinto histórico y sus monumentos principales. Los itinerarios detallados se elaborarán tras contrastar el inventario, accesos y horarios. El entorno fronterizo admite excursiones diferenciadas.
+Ciudad Rodrigo se disfruta caminando. El casco histórico permite combinar plazas, arquitectura religiosa, palacios y defensas militares sin convertir la jornada en una sucesión de desplazamientos en coche. Fuera de las murallas, el Águeda ofrece paseos y espacios de descanso.
+
+## Cómo organizar un día en Ciudad Rodrigo
+
+**Por la mañana.** Comienza en la [Plaza Mayor](/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/), donde puedes recoger un plano en la oficina de turismo. Observa las galerías del Ayuntamiento y continúa hacia la [catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/). Reserva tiempo para el coro, las portadas y el claustro si están incluidos en la visita disponible.
+
+**A mediodía.** Regresa al centro y aprovecha para probar el farinato con huevos, una de las especialidades locales. Consulta nuestra [guía gastronómica](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/).
+
+**Por la tarde.** Busca la Casa de los Vázquez, el Palacio de los Águila y el Palacio de Montarco. Sus fachadas permiten apreciar el patrimonio civil incluso cuando los interiores están cerrados. Continúa hacia el [castillo](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/) y recorre los sectores abiertos de las [murallas](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/).
+
+**Si hace calor o viajas con niños.** Cambia parte del recorrido monumental por un paseo junto al Águeda y un descanso en La Pesquera. Otra alternativa es elegir uno de los [museos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/museos/).
+
+## Si dispones de dos días
+
+Dedica una jornada a la ciudad y otra a Siega Verde, o a las fortificaciones de Aldea del Obispo y Almeida. La visita arqueológica requiere consultar previamente las reservas. En Portugal continental los relojes marcan una hora menos que en España peninsular.
+
+- [Siega Verde: arte paleolítico y visita](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/)
+- [Real Fuerte de la Concepción](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/real-fuerte-de-la-concepcion/)
+- [Almeida](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/)
 
 ## Elegir la visita según tus intereses
 
@@ -50,7 +68,7 @@ La [oferta de actividades](https://turismo.ciudadrodrigo.es/que-hacer/) incluye 
 
 Oficina de Turismo: Plaza Mayor, 27; teléfono 664 346 580; correo ofiturismo@aytociudadrodrigo.es. Consultar el [portal oficial](https://turismo.ciudadrodrigo.es/) para planos y horarios vigentes, la [agenda](https://turismo.ciudadrodrigo.es/eventos/) y el [directorio de restauración](https://turismo.ciudadrodrigo.es/donde-comer/). No se ha comprobado accesibilidad ni disponibilidad individual.
 
-Fuentes consultadas mediante extractos el 11-12-2026: páginas municipales enlazadas y [folleto de mayo-junio de 2026](https://turismo.ciudadrodrigo.es/wp-content/uploads/2024/04/Mayo-junio-2026-2-1.pdf#page=1), utilizado para identificar colecciones, no para horarios actuales.
+Referencias de información turística: páginas municipales enlazadas y [folleto de mayo-junio de 2026](https://turismo.ciudadrodrigo.es/wp-content/uploads/2024/04/Mayo-junio-2026-2-1.pdf#page=1), utilizado para identificar colecciones, no para horarios actuales.
 
 ## Continuar explorando
 
