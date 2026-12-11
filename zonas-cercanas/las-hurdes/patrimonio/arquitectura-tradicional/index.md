@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 1
 description: "Arquitectura tradicional hurdana: piedra, pizarra y adaptación al relieve, en comparación con las construcciones serranas."
 permalink: /zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Arquitectura tradicional hurdana
@@ -28,3 +28,29 @@ Frente al entramado de madera característico de numerosos pueblos de la Sierra 
 Las [eras de Monsagro](/pueblos/otros-pueblos/monsagro/eras/) permiten ampliar la comparación a las construcciones destinadas a la trilla. La semejanza formal no demuestra por sí sola un origen común; comparar cronología, materiales, propiedad y usos.
 
 **Comparación con la Sierra de Francia:** [Arquitectura tradicional serrana](/patrimonio/#arquitectura-tradicional-serrana).
+
+## Bancales: arquitectura del paisaje agrícola
+
+Un bancal transforma una pendiente en una superficie de cultivo mediante un escalón de terreno, frecuentemente sostenido por un muro de piedra seca. El muro contiene el suelo y sus juntas pueden facilitar el drenaje. La estabilidad depende de la construcción, el mantenimiento y la circulación del agua; el abandono puede favorecer derrumbes y erosión localizada.
+
+En Las Hurdes, el aterrazamiento permite comprender la relación entre las alquerías y sus terrenos agrícolas. No basta con estudiar las viviendas: caminos, muros, acequias y parcelas forman un sistema de trabajo y circulación. Los olivos de montaña constituyen un ejemplo destacado, como recoge *Paisajes culturales de Extremadura II*, p. 54, que compara los paisajes olivareros de Las Hurdes, Sierra de Gata y Montánchez con los de las llanuras extremeñas.
+
+### Una comparación internacional
+
+En noviembre de 2022, la Universidad de Extremadura informó del trabajo de campo de Tianyu Guo, investigador de la Universidad de Göttingen, en colaboración con INDEHESA. El estudio identificó semejanzas constructivas entre las terrazas hurdanas y las de Shexian, en el norte de China. La comparación muestra cómo sociedades distantes pueden desarrollar respuestas similares a las limitaciones del relieve; no implica transmisión histórica de técnicas.
+
+El abandono agrícola y la pérdida de conocimientos constructivos son problemas de conservación. La recuperación de usos agrarios puede contribuir a diversificar la vegetación y reducir la continuidad del combustible forestal, aunque su efecto depende de la gestión y de las condiciones locales. Guo planteó el potencial de un reconocimiento como Sistema Importante del Patrimonio Agrícola Mundial; la noticia de 2022 no acredita que Las Hurdes haya obtenido esa distinción.
+
+### De Las Hurdes a la Sierra de Francia
+
+En [Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/articulos/bancal-bodega/) los bancales permiten relacionar la transformación de las laderas con la viticultura y la comercialización agrícola. En Las Hurdes, el olivar ofrece otra perspectiva sobre el mismo problema físico: cultivar pendientes. La comparación debe distinguir cultivos, materiales, disponibilidad de agua y organización de la propiedad.
+
+Para observar estos paisajes, los valles del Malvellido y del Hurdano ofrecen ejemplos de la relación entre cauces encajados, asentamientos y parcelas. Conviene contemplarlos desde caminos públicos, sin subir a los muros ni entrar en fincas privadas.
+
+### Referencias específicas
+
+- [Universidad de Extremadura, 21 de noviembre de 2022: comparación de bancales hurdanos y chinos](https://comunicacion.unex.es/2022/11/21/detectan-similitudes-entre-los-sistemas-de-cultivo-en-bancales-de-las-hurdes-y-regiones-del-norte-de-china/).
+- [Paisajes culturales de Extremadura II, p. 54](https://dialnet.unirioja.es/descarga/libro/852990.pdf#page=54).
+- [Las Hurdes, Paisaje Cultural: meandros y bancales](https://hurdespaisajecultural.es/identidad/meandros-y-bancales/).
+
+Extractos de estas tres referencias consultados el 11-12-2026. No se ha consultado la tesis completa de Guo ni se ha comprobado el estado actual de posibles candidaturas patrimoniales.
