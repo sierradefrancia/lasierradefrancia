@@ -11,7 +11,7 @@ last_modified_at: 2026-12-11
 
 # Inventario patrimonial de Ciudad Rodrigo
 
-Inventario inicial basado en la fotografía de un plano turístico aportada por el promotor del Atlas. Se conserva la numeración de la leyenda, no se reproduce la imagen. Las denominaciones son transcripciones provisionales, no declaraciones oficiales de protección ni prueba de cronología o acceso. Las lecturas de los números 4, 20, 26 y 38 requieren especial cotejo. La mención de antigua sinagoga (7) se recoge como denominación del plano, no como identificación histórica verificada.
+Inventario inicial basado en la fotografía de un plano turístico. Se conserva la numeración de la leyenda, no se reproduce la imagen. Las denominaciones son transcripciones provisionales, no declaraciones oficiales de protección ni prueba de cronología o acceso. Las lecturas de los números 4, 20, 26 y 38 requieren especial cotejo. La mención de antigua sinagoga (7) se recoge como denominación del plano, no como identificación histórica verificada.
 
 | Plano | ID Atlas | Denominación provisional | Sección |
 |---|---|---|---|
