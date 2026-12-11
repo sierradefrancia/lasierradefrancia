@@ -37,7 +37,7 @@ Selección orientativa de núcleos, no inventario administrativo exhaustivo. La 
 | Municipio | Núcleos seleccionados | Interés para una primera visita |
 |---|---|---|
 | [Caminomorisco](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/caminomorisco/) | Riomalo de Abajo, Cambrón, Cambroncino | Acceso al Melero y paisajes del Ladrillar. |
-| Casares de las Hurdes | Casares de las Hurdes, Carabusino, Huetre | Paisajes de montaña y poblamiento del alto Hurdano. |
+| [Casares de las Hurdes](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casares-de-las-hurdes/) | Casares de las Hurdes, Carabusino, Huetre | Paisajes de montaña y poblamiento del alto Hurdano. |
 | [Casar de Palomero](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casar-de-palomero/) | Casar de Palomero, Azabal, Pedro-Muñoz | Patrimonio urbano y transición hacia tierras bajas. |
 | Ladrillar | Ladrillar, Cabezo, Las Mestas, Riomalo de Arriba | Proximidad a Las Batuecas y paisajes del valle del Ladrillar. |
 | Nuñomoral | Nuñomoral, El Gasco, Martilandrán, Fragosa | Arquitectura tradicional y valle del Malvellido. |
@@ -59,7 +59,7 @@ El ámbito de ADIC-Hurdes publicado en el Diario Oficial de Extremadura de 27 de
 |---|---|
 | Caminomorisco | Arrolobos, Cambrón, Cambroncino, La Aceña, La Dehesilla, La Huerta, [Riomalo de Abajo](/zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/) |
 | [Casar de Palomero](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casar-de-palomero/) | Azabal, Pedro Muñoz, Ribera Oveja |
-| Casares de las Hurdes | Carabusino, Casarrubia, La Huetre, Las Eras, Robledo |
+| [Casares de las Hurdes](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casares-de-las-hurdes/) | Carabusino, Casarrubia, La Huetre, Las Eras, Robledo |
 | Ladrillar | Cabezo, [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/), Riomalo de Arriba |
 | Nuñomoral | Aceitunilla, Asegur, Batuequilla, Cerezal, [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/), Fragosa, Horcajada, Martilandrán, Rubiaco, Vegas de Coria |
 | Pinofranqueado | Aldehuela, Avellanar, Castillo, Erías, Horcajo, La Muela, Mesegal, [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/), Robledo, Sauceda |
