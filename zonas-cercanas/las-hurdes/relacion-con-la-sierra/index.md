@@ -34,4 +34,4 @@ El visitante puede combinar ambas zonas durante una estancia serrana, selecciona
 
 - [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
 
-- [Las Hurdes y Las Batuecas: un territorio imaginado](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/territorio-imaginado/)
+- [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
