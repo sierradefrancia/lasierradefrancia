@@ -1,7 +1,7 @@
 
 # ====================================================
 # LA SIERRA DE FRANCIA
-# REGISTRO CENTRAL DE ENTIDADES — V9
+# REGISTRO CENTRAL DE ENTIDADES — V10
 # ====================================================
 #
 # Fuente de datos para Schema.org.
@@ -884,3 +884,45 @@
   type: Person
   name: "Vicente de la Fuente"
   url: "/personajes/vicente-de-la-fuente/"
+
+# Ciudad Rodrigo y entorno — ZC-043
+
+- id: catedral-ciudad-rodrigo
+  type: Place
+  name: "Catedral de Santa María de Ciudad Rodrigo"
+  url: "/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/"
+
+- id: plaza-mayor-ciudad-rodrigo
+  type: Place
+  name: "Plaza Mayor de Ciudad Rodrigo"
+  url: "/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/"
+
+- id: castillo-ciudad-rodrigo
+  type: Place
+  name: "Castillo de Ciudad Rodrigo"
+  url: "/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/"
+
+- id: murallas-ciudad-rodrigo
+  type: Place
+  name: "Recinto fortificado de Ciudad Rodrigo"
+  url: "/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/"
+
+- id: palacio-aguila-ciudad-rodrigo
+  type: Place
+  name: "Palacio de los Águila"
+  url: "/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/palacio-de-los-aguila/"
+
+- id: siega-verde
+  type: Place
+  name: "Siega Verde"
+  url: "/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/"
+
+- id: real-fuerte-concepcion
+  type: Place
+  name: "Real Fuerte de la Concepción"
+  url: "/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/real-fuerte-de-la-concepcion/"
+
+- id: almeida-portugal
+  type: Place
+  name: "Almeida"
+  url: "/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/"
