@@ -19,6 +19,8 @@ El Registro de Entidades Locales recoge 31,36 km² y 222 habitantes a 1 de enero
 
 ## Historia y patrimonio
 
+[Inventario patrimonial de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/): patrimonio religioso, civil y popular.
+
 [Historia medieval de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/historia/): señorío compostelano, topónimo y posibles estructuras defensivas.
 
 Luis Serrano-Piedecasas Fernández identifica la localidad medieval con Ecclesiola y sitúa su incorporación al señorío compostelano en dos etapas, 1188 y 1192. En su análisis de la morfología urbana (p. 486), interpreta el barrio del Castillo como un recinto defensivo que controlaba las comunicaciones hacia Rebollosa y Caminomorisco. Propone una cronología del siglo XIII para los restos constructivos, hipótesis que debe distinguirse de una datación arqueológica definitiva.
