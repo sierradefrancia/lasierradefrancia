@@ -5,7 +5,7 @@ parent: "Las Hurdes y la Sierra de Francia"
 grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 description: "La Alberca y Las Hurdes: patrimonio y relaciones con la Sierra de Francia."
 ---
 
@@ -15,11 +15,27 @@ La relación histórica entre La Alberca y Las Hurdes permite comprender un terr
 
 ## Las dehesas medievales
 
-Un estudio alojado por el Archivo de la Diputación de Cáceres sitúa en 1289 la donación de las dehesas de Batuecas y Jurde por Granada a La Alberca. La edición de las ordenanzas albercanas publicada en el Anuario de Historia del Derecho Español cita, en cambio, el 8 de enero de la era 1327 (1291). Se conserva la discrepancia sin decidir si deriva de una transmisión documental, una datación o actos diferentes. Es necesario cotejar los testimonios originales.
+Un estudio alojado por el Archivo de la Diputación de Cáceres sitúa en 1289 la donación de las dehesas de Batuecas y Jurde por Granada a La Alberca. La edición de las ordenanzas albercanas publicada en el Anuario de Historia del Derecho Español cita, en cambio, el 8 de enero de la era 1327 (1291). El estudio de Granadilla recoge además la fecha de 1288 propuesta por Bide (1892). Se conserva la discrepancia sin decidir si deriva de una transmisión documental, una datación o actos diferentes. Es necesario cotejar los testimonios originales.
 
 ## Aprovechamientos y derechos
 
 Las ordenanzas muestran la importancia económica de los montes y dehesas para la comunidad albercana, incluidos recursos apícolas, ganaderos y agrícolas. Conviene distinguir derechos de aprovechamiento, titularidad y jurisdicción; no traducirlos automáticamente a categorías municipales actuales.
+
+## Colmenares, montes y conflictos entre concejos
+
+Los recursos del monte tenían importancia económica para las comunidades de ambas vertientes. La investigación de David Martín Marcos (2022, notas 63–66), recogida en el [estudio de los conflictos concejiles de Las Batuecas](/lugares/las-batuecas/historia/conflictos-concejiles/), identifica un pleito de 1539–1544 del concejo de Nuñomoral contra Alonso Piés y Alonso Velasco, vecinos de La Alberca. La interpretación publicada relaciona el litigio con el establecimiento de colmenares y el uso de terrenos.
+
+Una ejecutoria de 3 de agosto de 1587 entre ambos concejos se relaciona con sanciones por incendios, competencias de los oficiales y aprovechamiento del carbón en Batuecas. La bibliografía vincula asimismo estos conflictos con las reservas de aprovechamiento de un contrato enfitéutico de 1531. No debe confundirse la interpretación historiográfica con el contenido literal de los contratos o sentencias.
+
+Las ordenanzas albercanas también regulaban los daños al arbolado. El capítulo XXVI de la edición de Berrogain (1930, p. 393) establecía una pena de quinientos maravedíes por cortar o desmochar un castaño grande de las dehesas concejiles, además de privar al infractor de la madera. Estas disposiciones ayudan a comprender el valor económico de los árboles, sin demostrar por sí mismas la eficacia de las sanciones.
+
+### Documentación judicial
+
+- Archivo de la Real Chancillería de Valladolid, Pleitos Civiles, Fernando Alonso (F), caja 171, 1 (1539–1544).
+- Registro de Ejecutorias, caja 1588, 19 (1587).
+- [David Martín Marcos, estudio de 2022, pp. 195–196, notas 63–66](https://oai.e-spacio.uned.es/server/api/core/bitstreams/4a985912-6712-4915-873c-bc68e3e7ca4a/content).
+
+Referencias y síntesis recuperadas del estudio previo del Atlas; originales judiciales y cotejo independiente pendientes.
 
 ## El siglo XVIII
 
