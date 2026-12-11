@@ -32,6 +32,34 @@ La Agenda Urbana Territorial Noroeste de la Diputación de Cáceres (2025, p. 17
 
 El Alagón recoge las aguas de estos sistemas y pertenece a la cuenca del Tajo. Los valles secundarios son esenciales para comprender la distribución de las alquerías. El Melero, en el Alagón, y los meandros del Malvellido y Ladrillar muestran distintas expresiones del paisaje fluvial.
 
+## El Alagón y la continuidad territorial
+
+El Organismo Autónomo Parques Nacionales, en su descripción hidrográfica de los Montes de Granadilla, identifica los tres sistemas hurdanos como afluentes de la margen derecha del Alagón. Los cursos secundarios incluyen manantiales y arroyos permanentes o estacionales. El relieve favorece respuestas torrenciales a las precipitaciones; la presencia de agua durante una visita no garantiza condiciones constantes ni seguras.
+
+El río Batuecas enlaza el valle salmantino con el sistema del Ladrillar. El Malvellido pertenece al sistema del Hurdano, mientras que el Esperabán y el Ovejuela alimentan el de Los Ángeles. Esta red permite comprender el territorio más allá de los límites municipales y provinciales.
+
+### Leer el paisaje desde los valles
+
+- Ladrillar: [Riomalo de Arriba y Las Mestas](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/).
+- Hurdano y Malvellido: [Nuñomoral y sus alquerías](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/nunomoral/).
+- Esperabán y Los Ángeles: [Pinofranqueado y sus alquerías](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/pinofranqueado/).
+- Alagón: [Meandro del Melero](/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/) y [Tierras de Granadilla](/zonas-cercanas/granadilla/).
+
+Los meandros encajados del Malvellido, Hurdano y Ladrillar se desarrollan en un relieve de materiales antiguos plegados y fracturados. Su estudio requiere atender a la estructura geológica y al encajamiento de los cauces, no únicamente a los procesos de erosión lateral propios de ríos de llanura.
+
+### Conservación fluvial
+
+Una resolución ambiental publicada en el DOE de 15 de julio de 2024 (p. 17 del PDF) identifica la colmilleja del Alagón y los odonatos como elementos clave en el contexto de la zona de interés ZIP-9 de los ríos Hurdano, Ladrillar y Esperabán. Esta referencia no constituye un inventario completo de especies ni demuestra su presencia en todos los tramos.
+
+### Referencias hidrográficas específicas
+
+- [OAPN, Montes de Granadilla: Hidrografía](https://www.miteco.gob.es/en/parques-nacionales-oapn/centros-fincas/granadilla/zgranadilla_hidrografia.html).
+- [Diputación de Cáceres, Agenda Urbana Territorial Noroeste, p. 17](https://agendaprovincial.dip-caceres.es/wp-content/uploads/2025/02/01-AU-DIPUTACION-DE-CACERES-NOROESTE.pdf#page=20).
+- [Las Hurdes, Paisaje Cultural: meandros y bancales](https://hurdespaisajecultural.es/identidad/meandros-y-bancales/).
+- [DOE, 15 de julio de 2024, resolución ambiental, p. 17 del PDF](https://doe.juntaex.es/pdfs/doe/2024/1360o/24062360.pdf#page=17).
+
+Extractos recuperados el 11-12-2026; no lectura íntegra de los documentos extensos.
+
 ## Las Hurdes históricas y actuales
 
 El estudio de Camarero Bullón, García Juan y Luna San Eugenio (2023) emplea una delimitación de cinco municipios para analizar la evolución histórica del territorio. La organización comarcal actual de ADIC incluye también Casar de Palomero. Conviene identificar el ámbito y la fecha de cada estadística antes de comparar superficies, población o asentamientos.
@@ -43,7 +71,7 @@ El estudio de Camarero Bullón, García Juan y Luna San Eugenio (2023) emplea un
 - [Diputación de Cáceres, Plan de Acción Territorial, p. 3 del PDF](https://retodemografico.dip-caceres.es/wp-content/uploads/2022/11/Las-Hurdes-Focalizacion.pdf#page=3).
 - [Camarero Bullón, García Juan y Luna San Eugenio, Las Hurdes en el siglo XVIII, Boletín de la Real Sociedad Geográfica, CLX (2023), pp. 179–218](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/).
 
-Datos contrastados mediante los extractos accesibles de estas referencias el 11-12-2026; no se ha realizado una lectura íntegra de los estudios.
+Cotejados en este bloque los extractos de la Agenda Urbana (p. 17) y del estudio de Camarero Bullón y colaboradores (p. 179). Las restantes referencias y cifras demográficas requieren cotejo independiente.
 
 ## Perspectiva desde la Sierra de Francia
 
@@ -57,4 +85,4 @@ La proximidad a Las Batuecas invita a comparar vertientes, cuencas y pasos de mo
 
 ## Información complementaria
 
-[Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas; los datos históricos y patrimoniales específicos se documentarán en futuras ampliaciones.
+[Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas.
