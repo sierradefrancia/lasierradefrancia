@@ -6,35 +6,72 @@ nav_order: 2
 has_children: true
 description: "Ciudad Rodrigo y su entorno: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/ciudad-rodrigo/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Ciudad Rodrigo y su entorno
 
-Ciudad histórica del oeste salmantino, junto al Águeda. Una primera aproximación a este territorio desde la Sierra de Francia.
+**Una ciudad de frontera para recorrer a pie, descubrir sus monumentos y comprender siglos de historia.**
 
-## Geografía y paisaje
+Sobre el Águeda, al oeste de Salamanca, Ciudad Rodrigo reúne un recinto fortificado, una catedral medieval, plazas, palacios y una intensa vida cultural. La visita permite pasar de la arquitectura religiosa a la historia militar, de los patios nobiliarios a las vistas del río. Es una excursión complementaria a la Sierra de Francia, no una localidad de la propia comarca.
 
-Ciudad histórica del oeste salmantino, junto al Águeda. Su identidad territorial es propia y no debe confundirse con la Sierra de Francia.
+## Qué ver en Ciudad Rodrigo
 
-## Historia y relación con la Sierra de Francia
+### La Plaza Mayor y las calles del casco histórico
 
-La devoción mirobrigense, las peregrinaciones y las relaciones patrimoniales históricas cuentan con documentación específica en [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/).
+La [Plaza Mayor](/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/) es un buen punto de orientación. Aquí se encuentra la Casa Consistorial y la oficina municipal de turismo. Desde ella merece la pena recorrer las calles hacia la catedral y el castillo, observando los escudos, las portadas y las diferencias entre viviendas y palacios. La ciudad histórica no se reduce a una colección de monumentos: sus espacios públicos ayudan a entender cómo se organizaba la vida urbana.
 
-## Patrimonio y lugares de interés
+### La catedral de Santa María
 
-Catedral, murallas, Siega Verde, Real Fuerte de la Concepción y Almeida.
+La [catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/) reúne distintas etapas constructivas. Las portadas escultóricas, las naves, el coro y el claustro permiten apreciar esa evolución. Conviene reservar tiempo para el interior y consultar las modalidades de visita. El museo diocesano complementa el recorrido con objetos litúrgicos y obras de arte; el antiguo retablo mayor puede conocerse mediante la interpretación audiovisual que anuncia el portal municipal.
 
-## Una excursión desde la Sierra de Francia
+### Las murallas y el castillo
 
-Escoger la ciudad o un itinerario fronterizo reducido. La duración depende del punto de partida, carretera, temporada y horarios. Una jornada permite una aproximación, no conocer toda la zona.
+El [recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/) permite distinguir la cerca medieval de las defensas exteriores de época moderna. Los fosos y las puertas explican por qué la ciudad fue una plaza estratégica. El [alcázar](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/castillo/), hoy establecimiento hotelero, ofrece otra perspectiva del conjunto y del valle. No debe suponerse que todas sus dependencias sean de acceso público.
 
-## Información y referencias
+### Palacios, iglesias y museos
 
-- [Zonas cercanas](/zonas-cercanas/)
-- [Geografía](/geografia/)
-- [Patrimonio](/patrimonio/)
-- [Turismo](/turismo/)
+Los [palacios y casas históricas](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/) muestran la importancia de la arquitectura civil. Entre los edificios que merece la pena identificar figuran el Palacio de los Águila, el Palacio de Montarco y la Casa de los Vázquez. La capilla de Cerralbo añade otra etapa a la historia religiosa de la ciudad. El Museo del Orinal constituye una propuesta cultural singular; el museo catedralicio ofrece una aproximación diferente, centrada en el arte sacro. Los accesos a patios, exposiciones e interiores deben comprobarse antes de la visita.
+
+## Ciudad Rodrigo en un día
+
+Una propuesta flexible, no un itinerario cronometrado:
+
+- **Primera parte:** Plaza Mayor, calles históricas y catedral, ajustando la visita interior a sus horarios.
+- **Segunda parte:** palacios, castillo y paseo por los sectores accesibles de la muralla.
+- **Con más tiempo:** un museo, las defensas exteriores o un paseo junto al Águeda.
+
+Si viajas con niños, el municipio propone un recorrido familiar de 1,5 km. También publica itinerarios dedicados a las seis puertas, la historia urbana y el río. Consulta sus [rutas temáticas](https://turismo.ciudadrodrigo.es/rutas-tematicas/) para elegir según tus intereses. Las distancias son las publicadas por el municipio, no mediciones propias; dificultad baja no equivale a accesibilidad universal.
+
+## Historia de una ciudad fronteriza
+
+La posición de Ciudad Rodrigo ayuda a comprender su desarrollo medieval y su papel en las relaciones entre Castilla y Portugal. Las fortificaciones conservadas reflejan transformaciones sucesivas; no pertenecen todas a una misma época. La Guerra de la Independencia dejó huellas materiales y una memoria que puede conocerse mediante los itinerarios históricos municipales. Consulta la [historia de la ciudad](/zonas-cercanas/ciudad-rodrigo/historia/) para profundizar.
+
+## Cultura, fiestas y gastronomía
+
+El [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/) transforma la vida urbana durante las fiestas. La Feria de Teatro de Castilla y León ofrece otra razón para conocer la ciudad en fechas concretas. La exposición Kyrios de 2006 forma parte de su memoria cultural, no de la programación permanente actual. La gastronomía y los comercios permiten completar la jornada; la tradición chacinera y la relación con la dehesa merecen una lectura propia.
+
+## Alrededores y frontera portuguesa
+
+[Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/) permite descubrir arte rupestre al aire libre; el [Real Fuerte de la Concepción](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/real-fuerte-de-la-concepcion/) y [Almeida](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/) amplían la perspectiva fronteriza. Son destinos diferenciados que conviene planificar según desplazamientos y condiciones de acceso, no paradas obligatorias de una única jornada.
+
+## Preparar la visita
+
+La oficina municipal de turismo está en Plaza Mayor, 27. Su portal ofrece plano urbano, horarios de monumentos, agenda y visitas guiadas. Antes de salir, consulta allí los accesos, tarifas y horarios actualizados. Para aparcamiento y movilidad reducida, solicita información específica; no se han verificado plazas ni itinerarios accesibles.
+
+## Ciudad Rodrigo y la Sierra de Francia
+
+La relación no es solamente turística. La devoción a la Virgen de la Peña, los caminos y los documentos históricos permiten estudiar vínculos entre ambos territorios. El expediente [Ciudad Rodrigo y la Sierra de Francia](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/) reúne esas líneas de conocimiento.
+
+## Fuentes para conocer y visitar la ciudad
+
+- [Portal municipal de turismo](https://turismo.ciudadrodrigo.es/).
+- [Qué hacer y recorridos](https://turismo.ciudadrodrigo.es/que-hacer/).
+- [Rutas temáticas municipales](https://turismo.ciudadrodrigo.es/rutas-tematicas/).
+- [Museo catedralicio y diocesano](https://turismo.ciudadrodrigo.es/museo-catedralicio-y-diocesano/).
+- [Turespaña: Ciudad Rodrigo](https://www.spain.info/es/destino/ciudad-rodrigo/).
+
+Consulta de extractos: 11-12-2026. Para la investigación histórica especializada, acudir a las fuentes de cada expediente.
 
 ## Explorar Ciudad Rodrigo
 
