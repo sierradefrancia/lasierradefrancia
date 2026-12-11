@@ -40,7 +40,7 @@ Selección orientativa de núcleos, no inventario administrativo exhaustivo. La 
 | [Casares de las Hurdes](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casares-de-las-hurdes/) | Casares de las Hurdes, Carabusino, Huetre | Paisajes de montaña y poblamiento del alto Hurdano. |
 | [Casar de Palomero](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casar-de-palomero/) | Casar de Palomero, Azabal, Pedro-Muñoz | Patrimonio urbano y transición hacia tierras bajas. |
 | [Ladrillar](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/) | Ladrillar, Cabezo, Las Mestas, Riomalo de Arriba | Proximidad a Las Batuecas y paisajes del valle del Ladrillar. |
-| Nuñomoral | Nuñomoral, El Gasco, Martilandrán, Fragosa | Arquitectura tradicional y valle del Malvellido. |
+| [Nuñomoral](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/nunomoral/) | Nuñomoral, El Gasco, Martilandrán, Fragosa | Arquitectura tradicional y valle del Malvellido. |
 | Pinofranqueado | Pinofranqueado, Ovejuela, Horcajo, Erías | Valle del Esperabán y excursiones hacia Ovejuela. |
 
 ## Prioridades desde la Sierra de Francia
@@ -61,7 +61,7 @@ El ámbito de ADIC-Hurdes publicado en el Diario Oficial de Extremadura de 27 de
 | [Casar de Palomero](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casar-de-palomero/) | Azabal, Pedro Muñoz, Ribera Oveja |
 | [Casares de las Hurdes](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casares-de-las-hurdes/) | Carabusino, Casarrubia, La Huetre, Las Eras, Robledo |
 | [Ladrillar](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/) | Cabezo, [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/), Riomalo de Arriba |
-| Nuñomoral | Aceitunilla, Asegur, Batuequilla, Cerezal, [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/), Fragosa, Horcajada, Martilandrán, Rubiaco, Vegas de Coria |
+| [Nuñomoral](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/nunomoral/) | Aceitunilla, Asegur, Batuequilla, Cerezal, [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/), Fragosa, Horcajada, Martilandrán, Rubiaco, Vegas de Coria |
 | Pinofranqueado | Aldehuela, Avellanar, Castillo, Erías, Horcajo, La Muela, Mesegal, [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/), Robledo, Sauceda |
 
 El directorio suma seis cabeceras y 38 localidades adicionales. ADIC distingue 37 alquerías y Azabal, entidad local menor. Los dos Robledos pertenecen a municipios distintos. Este ámbito administrativo no equivale a un inventario histórico exhaustivo de despoblados ni a un nomenclátor estadístico actualizado.
