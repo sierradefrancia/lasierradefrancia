@@ -52,3 +52,13 @@ Fuentes consultadas mediante extractos el 11-12-2026: [arquitectura religiosa](h
 - [San Pedro y San Isidoro](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-pedro-y-san-isidoro/)
 - [San Agustín](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/san-agustin/)
 - [Venerable Orden Tercera](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/orden-tercera/)
+
+## San Andrés y San Cristóbal: dos parroquias fuera del recorrido habitual
+
+En el arrabal de San Francisco, San Andrés conserva una portada con rosetas de tradición románica. La guía local de visitas sitúa el origen del templo hacia 1200. Su interés reside tanto en esta huella medieval como en la continuidad de la devoción a la Peña de Francia. Puedes combinar su exterior con las ruinas del convento de San Francisco y conocer la [peregrinación mirobrigense](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/romeria/).
+
+San Cristóbal conserva una dimensión especialmente vinculada a las fiestas de San Sebastián. La guía regional Reino de León atribuye su reconstrucción dieciochesca al obispo Gregorio Téllez y describe dos retablos barrocos, con imágenes de San Cristóbal y del patrono de la ciudad. Es un templo de culto, no una exposición permanente.
+
+Consulta los [horarios litúrgicos de la diócesis](https://www.diocesisciudadrodrigo.org/blog4/horarios-de-misa/) si deseas asistir a una celebración. No equivalen a horarios turísticos.
+
+Fuentes de este apartado, extractos consultados el 11-12-2026: [guía local de visitas](https://visitasguiadasciudadrodrigo.com/que-ver-en-ciudad-rodrigo/) y [guía regional Reino de León](https://www.turismoregionleonesa.com/conjuntos-historicos/ciudad-rodrigo/). La cronología de San Cristóbal procede de esta última fuente secundaria.
