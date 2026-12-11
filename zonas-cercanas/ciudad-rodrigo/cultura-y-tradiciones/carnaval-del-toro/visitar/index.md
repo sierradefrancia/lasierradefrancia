@@ -3,7 +3,7 @@ layout: default
 title: "Visitar el Carnaval del Toro"
 parent: Carnaval del Toro
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Visitar el Carnaval del Toro: cultura y orientación para conocer Ciudad Rodrigo."
+description: "Cómo visitar el Carnaval del Toro: calendario, actividades culturales, disfraces, puestos comerciales y recomendaciones de seguridad."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/visitar/
 last_modified_at: 2026-12-11
 ---

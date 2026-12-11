@@ -3,7 +3,7 @@ layout: default
 title: "Historia del Carnaval del Toro"
 parent: Carnaval del Toro
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Historia del Carnaval del Toro de Ciudad Rodrigo: patrimonio, historia y fuentes."
+description: "Historia del Carnaval del Toro: antecedentes medievales, carnestolendas de 1732, cuentas municipales y protección del saber constructivo."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/historia/
 last_modified_at: 2026-12-11
 ---

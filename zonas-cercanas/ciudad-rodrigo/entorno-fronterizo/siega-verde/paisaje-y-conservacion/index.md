@@ -3,7 +3,7 @@ layout: default
 title: "Paisaje, geología y conservación"
 parent: Siega Verde
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Paisaje, geología y conservación: patrimonio y conocimiento de Siega Verde."
+description: "El paisaje de Siega Verde: esquistos, terrazas del Águeda, evolución fluvial y conservación de los grabados al aire libre."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/paisaje-y-conservacion/
 last_modified_at: 2026-12-11
 ---

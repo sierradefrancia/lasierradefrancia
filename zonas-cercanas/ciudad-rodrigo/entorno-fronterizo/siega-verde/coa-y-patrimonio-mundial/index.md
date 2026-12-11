@@ -3,7 +3,7 @@ layout: default
 title: "El Côa y el Patrimonio Mundial"
 parent: Siega Verde
 grand_parent: Ciudad Rodrigo y su entorno
-description: "El Côa y el Patrimonio Mundial: patrimonio arqueológico de Siega Verde."
+description: "Siega Verde y el valle del Côa: inscripción conjunta en el Patrimonio Mundial, cooperación arqueológica y comparación con Las Batuecas."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/coa-y-patrimonio-mundial/
 last_modified_at: 2026-12-11
 ---

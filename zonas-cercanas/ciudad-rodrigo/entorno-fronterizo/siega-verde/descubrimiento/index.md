@@ -3,7 +3,7 @@ layout: default
 title: "Descubrimiento e investigación"
 parent: Siega Verde
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Descubrimiento e investigación: patrimonio arqueológico de Siega Verde."
+description: "El descubrimiento de Siega Verde en 1988: conocimiento local, inventario arqueológico provincial y primeras investigaciones de los grabados."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/descubrimiento/
 last_modified_at: 2026-12-11
 ---

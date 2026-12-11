@@ -3,7 +3,7 @@ layout: default
 title: "Grabados, fauna y cronología"
 parent: Siega Verde
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Grabados, fauna y cronología: patrimonio arqueológico de Siega Verde."
+description: "Grabados paleolíticos de Siega Verde: fauna representada, propuestas cronológicas y diferencias entre los recuentos de figuras y paneles."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/grabados/
 last_modified_at: 2026-12-11
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "Los tablaos y la plaza efímera"
 parent: Carnaval del Toro
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Los tablaos y la plaza efímera de Ciudad Rodrigo: patrimonio, historia y fuentes."
+description: "Los tablaos del Carnaval de Ciudad Rodrigo: construcción colectiva del coso de madera, subasta, montaje y patrimonio inmaterial."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tablaos/
 last_modified_at: 2026-12-11
 ---

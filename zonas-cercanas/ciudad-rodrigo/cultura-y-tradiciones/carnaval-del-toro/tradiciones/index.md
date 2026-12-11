@@ -3,7 +3,7 @@ layout: default
 title: "Peñas, música y tradiciones"
 parent: Carnaval del Toro
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Peñas, música y tradiciones: cultura y orientación para conocer Ciudad Rodrigo."
+description: "Peñas, charangas, coplas, Campanazo y Cenizos: vida festiva y evolución de las tradiciones del Carnaval de Ciudad Rodrigo."
 permalink: /zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tradiciones/
 last_modified_at: 2026-12-11
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "Visitar Siega Verde"
 parent: Siega Verde
 grand_parent: Ciudad Rodrigo y su entorno
-description: "Visitar Siega Verde: patrimonio y conocimiento de Siega Verde."
+description: "Guía de visita a Siega Verde: acceso, reserva previa, modalidades de recorrido, talleres y normas de conservación."
 permalink: /zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/visitar/
 last_modified_at: 2026-12-11
 ---
