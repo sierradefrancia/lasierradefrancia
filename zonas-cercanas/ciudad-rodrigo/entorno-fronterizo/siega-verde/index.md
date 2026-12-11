@@ -14,6 +14,12 @@ last_modified_at: 2026-12-11
 
 En las orillas del Águeda se conserva un conjunto de grabados paleolíticos al aire libre. En 2010 se incorporó al bien mundial del valle del Côa, inscrito en 1998 (UNESCO 866bis). Predominan representaciones animales, junto a motivos geométricos. La ficha UNESCO menciona 645 grabados en español y unas 440 figuras animales en inglés: no son necesariamente unidades equivalentes.
 
+## Explorar Siega Verde
+
+- [Descubrimiento e investigación](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/descubrimiento/)
+- [Grabados, fauna y cronología](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/grabados/)
+- [El Côa y el Patrimonio Mundial](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/coa-y-patrimonio-mundial/)
+
 ## El paisaje y el descubrimiento
 
 En Campo de Argañán, entre Villar de la Yegua, Villar de Argañán y Castillejo de Martín Viejo, los afloramientos de esquisto junto al río sirvieron de soporte a las representaciones. La Diputación sitúa el descubrimiento arqueológico en 1988 y lo vincula a Manuel Santonja. La existencia de un paso fluvial y la disponibilidad de agua ofrecen una hipótesis sobre la elección del lugar, no una explicación demostrada de la función del arte.
@@ -34,7 +40,7 @@ Reservas: 653 781 071, visitas@siegaverde.es. Consultar modalidades, precios y h
 
 ## Fuentes complementarias
 
-Consulta efectiva de extractos el 11-12-2026:
+Referencias complementarias:
 
 - [Fundación: modalidades de visita](https://siegaverde.es/visitas/).
 - [Fundación: historia y conservación](https://siegaverde.es/historia/).
@@ -44,7 +50,7 @@ Consulta efectiva de extractos el 11-12-2026:
 - [Fundación: ubicación](https://fundacionsiegaverde.com/el-yacimiento/).
 - [Turespaña: municipios](https://www.spain.info/es/lugares-interes/estacion-rupestre-siega-verde/).
 
-La ficha UNESCO no pudo abrirse en esta revisión; se conserva la referencia anterior sin certificar nuevamente su contenido.
+La ficha UNESCO en español e inglés y la decisión 34 COM 8B.35 se han contrastado mediante extractos el 11-12-2026.
 
 ## Visita y relación territorial
 
