@@ -3,10 +3,10 @@ layout: default
 title: Inventario patrimonial de Ciudad Rodrigo
 parent: Ciudad Rodrigo y su entorno
 grand_parent: Zonas cercanas
-nav_order: 12
+nav_order: 14
 description: "Inventario inicial del patrimonio de Ciudad Rodrigo basado en un plano turístico, con identificadores editoriales y denominaciones pendientes de cotejo."
 permalink: /zonas-cercanas/ciudad-rodrigo/inventario/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-11
 ---
 
 # Inventario patrimonial de Ciudad Rodrigo
@@ -57,7 +57,7 @@ Inventario inicial basado en la fotografía de un plano turístico aportada por 
 
 ## Ampliación fuera del plano
 
-Las murallas y defensas exteriores se tratarán como conjunto independiente, sin asignarles un número ficticio del plano. Siega Verde, Real Fuerte de la Concepción y Almeida pertenecen al entorno territorial. El inventario queda abierto a nuevas entidades. Los números 38 y 39 son recursos turísticos, no monumentos por defecto.
+Las murallas y defensas exteriores se describen como conjunto independiente, sin asignarles un número ficticio del plano. Siega Verde, Real Fuerte de la Concepción y Almeida pertenecen al entorno territorial. El inventario queda abierto a nuevas entidades. Los números 38 y 39 son recursos turísticos, no monumentos por defecto.
 
 
 ## Expedientes disponibles
