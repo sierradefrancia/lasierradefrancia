@@ -23,6 +23,14 @@ Bermejo Pinar y del Pozo Barrón describen un predominio histórico del matorral
 
 La ganadería caprina y el carboneo complementaban la agricultura. Los [bancales](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/) y los [colmenares](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/apicultura/) permiten reconocer otras dimensiones de esta economía.
 
+## Los pinares históricos de Horcajo y Cambroncino
+
+Las actas del VII Congreso Forestal Español (2017, ruta 2, p. 6 impresa) recogen superficies históricas de 1.107 hectáreas en Horcajo, 59 en Cambroncino y 110 en Descargamaría, ya en el entorno de Sierra de Gata. La existencia de estos pinares sirvió de argumento para elegir el pino en las primeras políticas de repoblación. Bermejo Pinar y del Pozo Barrón (2009, p. 4 del PDF) califican el origen natural de Horcajo como posible; no es una demostración genética de continuidad hasta el presente.
+
+El índice de ilustraciones de la tesis de Juan David Matías Marcos (2016, vol. II, fig. 23) identifica una fotografía de pinos resinados en Horcajo publicada por Santiago Pérez Argemí en 1921. Es una referencia a la explotación resinera anterior a las grandes repoblaciones, no una inspección de la fotografía original.
+
+La comparación con [El Maíllo](/pueblos/otros-pueblos/el-maillo/) permite distinguir historia de las masas forestales, gestión contemporánea y restauración después de incendios. No se presupone que ambos pinares tengan el mismo origen.
+
 ## Las actuaciones del Real Patronato
 
 La documentación del VII Congreso Forestal Español sitúa actuaciones forestales entre 1923 y 1931, después de la visita de Alfonso XIII. La inclusión de cinco montes en el catálogo de utilidad pública se produjo en marzo de 1924. Los trabajos de apertura de caminos contribuyeron a mejorar las comunicaciones entre asentamientos.
@@ -42,10 +50,12 @@ La recuperación de parcelas agrícolas y la gestión del monte pueden contribui
 ## Fuentes
 
 - [Bermejo Pinar y del Pozo Barrón, Influencia de los pinares de Las Hurdes en la situación actual de la comarca](https://secforestales.org/publicaciones/index.php/congresos_forestales/article/download/16579/16422/16571#page=1), extractos de pp. 1 y 4 del PDF.
-- [VII Congreso Forestal Español, Ruta 2, gestión forestal](https://7cfe.congresoforestal.es/sites/default/files/cfe_extenso_ruta2.pdf#page=7), extractos de pp. 7–8 del PDF.
-- [Abel-Schaad, López-Sáez y Pulido, Heathlands, fire and grazing](https://fs.revistas.csic.es/index.php/fs/article/view/3514/0), resumen indexado; acceso directo fallido.
-- [Rico Boquete, La actividad del patrimonio forestal del estado en la provincia de Cáceres: la repoblación de las Hurdes, 1939–1956](https://investigacion.usc.gal/documentos/6a99f9df8348439ee0df3fb9), 2010, pp. 138–156; ficha bibliográfica.
+- [VII Congreso Forestal Español, Ruta 2, gestión forestal](https://7cfe.congresoforestal.es/sites/default/files/cfe_extenso_ruta2.pdf#page=7), extracto de p. 7 del PDF (p. 6 impresa).
+- [Abel-Schaad, López-Sáez y Pulido, Heathlands, fire and grazing](https://fs.revistas.csic.es/index.php/fs/article/view/3514/0), referencia pendiente de cotejo.
+- [Rico Boquete, La actividad del patrimonio forestal del estado en la provincia de Cáceres: la repoblación de las Hurdes, 1939–1956](https://investigacion.usc.gal/documentos/6a99f9df8348439ee0df3fb9), 2010, pp. 138–156; referencia pendiente de cotejo.
 
-Extractos y registros recuperados el 11-12-2026. No se acredita lectura íntegra ni cotejo de los inventarios originales.
+- [Matías Marcos, La producción geosimbólica de Las Hurdes, vol. II](https://www.academia.edu/29974999/), índice de ilustraciones, fig. 23.
+
+Cotejo mediante extractos indexados el 11-12-2026: Bermejo Pinar y del Pozo Barrón, pp. 1 y 4 del PDF; VII Congreso Forestal, p. 6 impresa; índice de ilustraciones de Matías Marcos. Las demás referencias y los inventarios originales requieren comprobación independiente.
 
 [Las Batuecas](/lugares/las-batuecas/) · [Naturaleza de Las Hurdes](/zonas-cercanas/las-hurdes/naturaleza/)
