@@ -146,6 +146,16 @@ Sin embargo, la arquitectura tradicional no responde a un modelo único.
 
 Existen diferencias entre localidades, periodos históricos, tipos de edificios y condiciones económicas.
 
+### Arquitectura tradicional por localidades
+
+- [La Alberca: arquitectura tradicional](/pueblos/conjuntos-historicos/la-alberca/patrimonio/arquitectura-tradicional/).
+- [Miranda del Castañar: vivienda y recinto fortificado](/pueblos/conjuntos-historicos/miranda-del-castanar/patrimonio/arquitectura-tradicional/).
+- [Mogarraz: entramados, dinteles y bodegas](/pueblos/conjuntos-historicos/mogarraz/arquitectura-tradicional/).
+- [San Martín del Castañar: vivienda y topografía](/pueblos/conjuntos-historicos/san-martin-del-castanar/patrimonio/arquitectura-tradicional/).
+- [Sequeros: arquitectura doméstica](/pueblos/conjuntos-historicos/sequeros/patrimonio/arquitectura-tradicional/).
+
+Para una comparación con un territorio vecino: [arquitectura tradicional hurdana](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/).
+
 ### Entramados de madera
 
 Las estructuras de madera constituyen un elemento importante de numerosas construcciones serranas.
