@@ -14,6 +14,11 @@ last_modified_at: 2026-12-11
 
 La fiesta transforma Ciudad Rodrigo: las calles, las peñas y la Plaza Mayor adquieren una configuración distinta de la habitual. Su singularidad no reside únicamente en los festejos taurinos, sino también en el trabajo colectivo que permite celebrarlos.
 
+## Conocer el Carnaval en profundidad
+
+- [Historia del Carnaval](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/historia/).
+- [Los tablaos y la plaza efímera](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tablaos/).
+
 ## Historia documentada
 
 | Fecha | Evidencia |
@@ -56,6 +61,6 @@ La celebración taurina suscita asimismo posiciones diferentes respecto al biene
 - [Folleto turístico municipal](https://turismo.ciudadrodrigo.es/wp-content/uploads/2023/07/Carnaval_compressed.pdf).
 - [Programa 2026, referencia histórica](https://turismo.ciudadrodrigo.es/evento/carnaval-del-toro-2026/).
 
-Consulta de extractos de las tres primeras fuentes: 11-12-2026. Pendientes: documentación archivística original, evolución musical y etnográfica, testimonios de constructores y peñas.
+Declaración BIC contrastada mediante extractos del BOE el 11-12-2026. Las demás referencias se conservan como bibliografía complementaria.
 
 [Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/) · [Inventario](/zonas-cercanas/ciudad-rodrigo/inventario/)
