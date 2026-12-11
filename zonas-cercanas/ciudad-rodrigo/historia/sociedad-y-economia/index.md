@@ -51,3 +51,7 @@ Extractos y ficha consultados el 11-12-2026; no se han cotejado los originales n
 ## Linajes y filiación
 
 [Heráldica mirobrigense](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/): estudio de armas, genealogías y tradición de bastardía. El vínculo concreto con Rodrigo Díaz de Vivar permanece como pregunta de investigación, no hecho acreditado.
+
+## Martes Mayor y memoria comercial
+
+[Martes Mayor y mercados históricos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/martes-mayor/): el privilegio de 1475, las ferias, los oficios y la memoria del comercio semanal.
