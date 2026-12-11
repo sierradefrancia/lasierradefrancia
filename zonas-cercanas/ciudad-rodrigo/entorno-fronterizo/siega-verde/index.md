@@ -20,6 +20,9 @@ En las orillas del Águeda se conserva un conjunto de grabados paleolíticos al 
 - [Grabados, fauna y cronología](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/grabados/)
 - [El Côa y el Patrimonio Mundial](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/coa-y-patrimonio-mundial/)
 
+- [Paisaje, geología y conservación](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/paisaje-y-conservacion/)
+- [Visitar Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/visitar/)
+
 ## El paisaje y el descubrimiento
 
 En Campo de Argañán, entre Villar de la Yegua, Villar de Argañán y Castillejo de Martín Viejo, los afloramientos de esquisto junto al río sirvieron de soporte a las representaciones. La Diputación sitúa el descubrimiento arqueológico en 1988 y lo vincula a Manuel Santonja. La existencia de un paso fluvial y la disponibilidad de agua ofrecen una hipótesis sobre la elección del lugar, no una explicación demostrada de la función del arte.
