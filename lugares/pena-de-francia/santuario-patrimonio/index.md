@@ -950,3 +950,5 @@ Fue construido, ampliado, abandonado parcialmente, reparado y transformado por p
 
 
 [Patrimonio artístico y bienes muebles](/lugares/pena-de-francia/santuario-patrimonio/bienes-artisticos/): imágenes, orfebrería, inventarios y custodia histórica; relaciones con el Zarzoso y difusión de estampas.
+
+**Perspectiva territorial:** [Patrimonio religioso de la Sierra de Francia](/patrimonio/#patrimonio-religioso).

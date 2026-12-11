@@ -280,17 +280,27 @@ Su estudio permitirá investigar la historia de la advocación, las construccion
 
 Las narraciones religiosas y las tradiciones legendarias se documentarán respetando su significado cultural, pero diferenciándolas de los acontecimientos históricamente acreditados.
 
+[Explorar el santuario y su patrimonio](/lugares/pena-de-francia/santuario-patrimonio/).
+
 ### Monasterio de San José de Las Batuecas
 
 El monasterio de San José de Las Batuecas constituye uno de los enclaves religiosos más singulares del entorno.
 
 Su emplazamiento y su historia permiten estudiar las relaciones entre espiritualidad, paisaje, aislamiento y vida monástica.
 
+[Explorar el monasterio y su patrimonio](/lugares/las-batuecas/monasterio/).
+
 ### Iglesias y ermitas de los pueblos
 
 Numerosas localidades conservan templos, ermitas y otros edificios religiosos de interés histórico y artístico.
 
 Sus características se estudiarán principalmente dentro de las fichas patrimoniales de cada pueblo.
+
+- [Patrimonio religioso de La Alberca](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-religioso/).
+- [Ermitas de Miranda del Castañar](/pueblos/conjuntos-historicos/miranda-del-castanar/patrimonio/ermitas/).
+- [Ermitas de San Martín del Castañar](/pueblos/conjuntos-historicos/san-martin-del-castanar/patrimonio/ermitas/).
+
+Como comparación con un territorio próximo: [patrimonio religioso de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/).
 
 ---
 

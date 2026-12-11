@@ -74,3 +74,5 @@ Fuentes de partida: [IPCE, monasterio de Las Batuecas](https://ipce.cultura.gob.
 [La soledad habitada: cuatro siglos de retiro carmelitano](/lugares/las-batuecas/articulos/la-soledad-habitada/): historia de la relación entre arquitectura, trabajo, bosque y contemplación.
 
 [Volver a Las Batuecas](/lugares/las-batuecas/).
+
+**Perspectiva territorial:** [Patrimonio religioso de la Sierra de Francia](/patrimonio/#patrimonio-religioso).

@@ -53,3 +53,5 @@ La iglesia parroquial concentra bienes litúrgicos y testimonios de distintas fa
 Las prácticas religiosas no equivalen a la cronología de sus soportes materiales. La restauración de Majadas Viejas atribuida a 1954, la recuperación de la matraca en 2019 y la restauración del Rosario en 2022 representan procesos distintos de continuidad y recuperación. Los [elementos patrimoniales](../elementos-patrimoniales/) reúnen los cruceros y el ara sin duplicar sus registros.
 
 *Revisión del corpus existente; sin nuevo cotejo externo.*
+
+**Perspectiva territorial:** [Patrimonio religioso de la Sierra de Francia](/patrimonio/#patrimonio-religioso).

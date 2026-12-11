@@ -35,3 +35,5 @@ MIR-PAT-010 a 012. El decreto de 1973 atribuye al XVI la ermita de Nuestra Seño
 El portal nacional de turismo indica que subsisten dos de cinco ermitas. La lista histórica de las otras tres, su ubicación y desaparición quedan pendientes. La Diputación relaciona la Virgen de la Cuesta con la fiesta de septiembre y la procesión de los Candiles. No se incorpora como hecho histórico la leyenda de aparición.
 
 Fuentes: [BOE](https://www.boe.es/boe/dias/1973/03/27/pdfs/A06010-06011.pdf), [portal nacional](https://www.spain.info/es/destino/miranda-del-castanar/), [Diputación](https://turismo.lasalina.es/es/destinos/sierra-de-francia/nuestros-pueblos/miranda-del-casta%C3%B1ar). Extractos recuperados el 24-11-2026.
+
+**Perspectiva territorial:** [Patrimonio religioso de la Sierra de Francia](/patrimonio/#patrimonio-religioso).

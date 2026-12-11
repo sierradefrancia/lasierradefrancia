@@ -68,3 +68,5 @@ Extractos consultados el 11-12-2026.
 La sede episcopal permite reconocer la importancia institucional de Ciudad Rodrigo. Su origen se remonta al siglo XV, aunque el aspecto actual responde a sucesivas reformas. La fachada del XVIII, obra atribuida por el municipio a Juan de Sagarbinaga, destaca por su composición alargada y su eje central heráldico. La guía municipal menciona un retablo del XVI en la capilla y el salón del trono; no anuncia acceso turístico ordinario a estos interiores.
 
 Fuente: [arquitectura religiosa municipal](https://turismo.ciudadrodrigo.es/arquitectura-religiosa/), extracto consultado el 11-12-2026.
+
+**Comparación territorial:** [Patrimonio religioso de la Sierra de Francia](/patrimonio/#patrimonio-religioso).
