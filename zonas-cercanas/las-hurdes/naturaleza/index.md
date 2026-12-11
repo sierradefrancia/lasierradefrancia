@@ -35,3 +35,5 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 - [Cascadas y paisajes fluviales](/zonas-cercanas/las-hurdes/naturaleza/cascadas/)
 
 - [Historia forestal y transformación del paisaje](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/)
+
+- [Espacios naturales protegidos](/zonas-cercanas/las-hurdes/naturaleza/espacios-protegidos/): Red Natura 2000, árboles singulares y conservación.
