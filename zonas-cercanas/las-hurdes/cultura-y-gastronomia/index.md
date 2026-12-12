@@ -98,3 +98,7 @@ La revista Extremadura, número 85 (diciembre de 2010), recoge una distribución
 La distribución muestra la diversidad de materias primas y funciones: utensilios domésticos, instrumentos musicales, cestería y objetos ornamentales. No implica exclusividad de cada localidad ni acredita la continuidad actual de los talleres. Los instrumentos de madera ofrecen un hilo comparativo con las tradiciones musicales serranas, pendiente de estudiar mediante repertorios, constructores y técnicas concretas.
 
 Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://museo.getafe.es/omeka/files/original/Extremadura_85_2010-12.pdf#page=9), extracto consultado el 12-12-2026. Véase también [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/).
+
+## Tradición oral y memoria colectiva
+
+[Tradición oral y memoria colectiva](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/tradicion-oral/): romancero, cuentos, música y testimonios de vida.
