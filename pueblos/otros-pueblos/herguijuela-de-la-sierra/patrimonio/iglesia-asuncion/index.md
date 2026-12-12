@@ -42,6 +42,6 @@ La visita debe respetar el culto. No se dispone de horarios de apertura turísti
 - [Boletín Oficial del Obispado de Salamanca, 31-12-1856, p. 22](https://summa.upsa.es/high.raw?attachment=Bolet%C3%ADn+Oficial+del+Obispado+de+Salamanca.+31%2F12%2F1856%2C+estado.pdf&id=0000008217&name=00000001.original.pdf#page=22).
 - [Verquehacer: Herguijuela](https://www.verquehacer.com/salamanca/que-ver/herguijuela-de-la-sierra/), descripción turística secundaria.
 
-Extractos indexados recuperados el 12-12-2026. No se acredita inspección del templo ni consulta de inventarios artísticos originales.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita consulta directa ni inspección de campo.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
