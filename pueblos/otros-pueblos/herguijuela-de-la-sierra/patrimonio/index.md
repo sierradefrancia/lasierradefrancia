@@ -26,6 +26,8 @@ El caserío serrano, los caminos y los restos de establecimientos religiosos y p
 | HER-PAT-008 | Fuente Mundo | Portal territorial |
 | HER-PAT-009 | Humilladero | Descripción de la fiesta de San Marcos |
 | HER-PAT-010 | Fósiles en fachadas | Portal territorial |
+| HER-PAT-011 | [Risco de los Altares](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arqueologia/#her-pat-011--risco-de-los-altares) | Grande del Brío, Zephyrus 28–29 |
+| HER-PAT-012 | [Ara votiva de Scitus](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arqueologia/#her-pat-012--ara-votiva-de-scitus) | Olivares Pedreño, 2020; HEp 33301 |
 
 ## Iglesia, castillo y hospital
 
@@ -52,6 +54,6 @@ Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el 
 - [Diputación de Salamanca, subvenciones de capital, tercer trimestre de 2019, p. 13 del PDF](https://transparencia.lasalina.es/opencms/opencms/transparencia/informacioneconomica/documentos/2019/subvenciones/SUBVENCIONES_CAPITAL_3_TRIMESTRE_2019.pdf#page=13).
 - [El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168](https://www.cervantesvirtual.com/s3/BVMC_OBRAS/037/4b2/888/2b2/11d/fac/c70/021/85c/e60/64/mimes/0374b288-82b2-11df-acc7-002185ce6064.pdf#page=171).
 
-El extracto de Sierras de Salamanca se ha recuperado en HER-009 el 12-12-2026. Las declaraciones de consulta de los bloques anteriores no están suficientemente acreditadas. Las restantes referencias anteriores requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
+Las referencias de los bloques anteriores requieren cotejo independiente; las declaraciones de consulta no constituyen evidencia suficiente. Las declaraciones de consulta de los bloques anteriores no están suficientemente acreditadas. Las restantes referencias anteriores requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
