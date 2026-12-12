@@ -4,6 +4,7 @@ title: "Patrimonio y tradiciones"
 parent: "Candelario"
 grand_parent: Sierra de Béjar
 nav_order: 3
+has_children: true
 description: "Patrimonio de Candelario: conjunto histórico, iglesia de la Asunción, ermita del Cristo del Refugio y boda tradicional."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/
 last_modified_at: 2026-12-12
@@ -54,3 +55,7 @@ La prensa local de 28 de octubre de 2019 recoge la atribución de una imagen del
 - [Salamanca RTV al Día, 28-10-2019](https://salamancartvaldia.es/noticia/2019-10-28-la-ermita-del-humilladero-en-candelario-45837?rc=9).
 
 Alcance: extractos recuperados de las referencias enumeradas, sin lectura integral de los expedientes ni consulta de los libros parroquiales. Véase [patrimonio religioso de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/castanar-y-conventos/).
+
+## Estudios especializados
+
+- [Boda típica e indumentaria](/zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/boda-tipica/): ritual, memoria comunitaria y cultura material.
