@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 1
 description: "Arquitectura tradicional hurdana: piedra, pizarra y adaptación al relieve, en comparación con las construcciones serranas."
 permalink: /zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Arquitectura tradicional hurdana
@@ -54,3 +54,15 @@ Para observar estos paisajes, los valles del Malvellido y del Hurdano ofrecen ej
 - [Las Hurdes, Paisaje Cultural: meandros y bancales](https://hurdespaisajecultural.es/identidad/meandros-y-bancales/).
 
 Extractos de estas tres referencias consultados el 11-12-2026. No se ha consultado la tesis completa de Guo ni se ha comprobado el estado actual de posibles candidaturas patrimoniales.
+
+## Riomalo de Arriba: lectura de un conjunto etnológico
+
+La resolución de 4 de noviembre de 2025, publicada en el BOE el 12 de diciembre, inicia el expediente de protección de la zona histórica como Lugar de Interés Etnológico. Su anexo describe un caserío compacto, con manzanas irregulares y calles estrechas adaptadas a la pendiente. La protección propuesta comprende gran parte del núcleo urbano, no exclusivamente edificios aislados.
+
+El expediente distingue viviendas bajas de cubierta poco inclinada y construcciones de desarrollo vertical, ambas con soluciones de cubierta de pizarra sobre soportes de madera. La disponibilidad histórica de madera y piedra condicionó la construcción. Las reformas posteriores con materiales industriales muestran la evolución de las necesidades domésticas. El abandono ha limitado algunas transformaciones, pero también ha acelerado el deterioro.
+
+Las escuelas, vinculadas a la acción educativa del Real Patronato de Las Hurdes, permiten estudiar una arquitectura pública distinta de la doméstica. El expediente documenta daños graves en su cubierta. La iglesia constituye otro elemento singular; existe una discrepancia interna entre el encabezamiento del apartado 3.2 (Virgen de los Dolores) y su descripción (Santa Teresa de Jesús), por lo que la advocación queda pendiente de contraste parroquial.
+
+La comparación con los conjuntos serranos debe incorporar la relación entre vivienda, calle, parcela y economía doméstica, sin equiparar automáticamente sus tipologías. El expediente constituye una base para una futura monografía de Riomalo de Arriba.
+
+Fuente: [BOE-A-2025-25509, anexos I–IV](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25509), extractos consultados el 12-12-2026. Se acredita la incoación, no la resolución definitiva ni el estado material actual de los inmuebles.
