@@ -27,7 +27,7 @@ La fuente no debe considerarse un punto de agua potable sin confirmación sanita
 
 HER-PAT-009. El inventario de inmuebles de la Diócesis de Salamanca publicado en mayo de 2026 identifica la Ermita del Humilladero de Herguijuela de la Sierra, con referencia catastral 8417102QE4881N0001RZ. El catálogo Santuarios, ermitas y humilladeros (p. 162, registro 103) recoge igualmente el edificio.
 
-Su interés no es únicamente arquitectónico. La descripción territorial de San Marcos sitúa en la ermita el comienzo del traslado de la imagen a la iglesia el 24 de abril. Al día siguiente la celebración se extiende por las calles y la plaza mediante procesión, ofrendas y expresiones rituales en verso. La ermita, el templo y la plaza forman así un conjunto de espacios relacionados por la tradición. No se dispone de fecha fundacional ni de horarios de visita confirmados.
+El edificio forma parte del patrimonio religioso cotidiano del municipio. No se dispone de fecha fundacional ni de horarios de visita confirmados. Su vinculación con celebraciones concretas requiere documentación local independiente.
 
 ## Las Pozas
 
