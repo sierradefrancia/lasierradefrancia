@@ -43,11 +43,11 @@ La historia municipal de Sequeros reconoce la dificultad de establecer la proced
 
 La tradición francesa debe examinarse separadamente de la política de Alfonso IX. Las menciones medievales de Francia no identifican por sí mismas la nacionalidad de los pobladores. Tampoco una tradición sobre Raimundo de Borgoña prueba que organizara una colonización concreta de la Sierra.
 
-## Qué debemos buscar
+## El paisaje de las nuevas villas
 
-Para reconstruir el poblamiento distinguiremos la primera mención de cada núcleo, las concesiones regias, la delimitación de términos, los testimonios de ocupación material y las noticias sobre procedencia de habitantes. Un privilegio puede documentar una institución sin indicar el número de vecinos; una lista fiscal puede omitir personas exentas; un topónimo puede sobrevivir a cambios de población.
+La organización concejil dejó una huella que todavía puede reconocerse en la relación entre las cabeceras y los pueblos próximos. Miranda reúne un recinto fortificado, puertas y espacios urbanos vinculados a su posición territorial. Las aldeas de su tierra desarrollaron trayectorias propias: siglos después, algunas adquirieron jurisdicción independiente, como Sequeros en 1756. La separación jurídica no borró sus relaciones económicas ni su historia compartida.
 
-La comparación de las distintas localidades permitirá identificar qué procesos compartieron y cuáles respondieron a circunstancias particulares. No asignaremos una fecha de fundación común a todos los pueblos serranos.
+En el otro extremo de la comarca, La Alberca obtuvo competencias judiciales y fiscales mediante privilegios de 1352 y 1353, sin dejar por ello de estar vinculada a Granadilla. La comparación permite comprender que la reorganización medieval no produjo un único modelo de comunidad serrana. [Concejos, alfoces y jurisdicciones](/historia/edad-media/concejos-alfoces-y-jurisdicciones/) explica estas diferencias y sus consecuencias para los vecinos.
 
 ## Fuentes y estado de acceso
 
