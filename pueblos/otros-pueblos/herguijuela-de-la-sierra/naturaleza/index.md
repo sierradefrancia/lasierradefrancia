@@ -38,6 +38,6 @@ La serie municipal de bosques.eu, basada en MODIS, registra un NDVI estival de 0
 - [Viaje con Pablo, ruta del valle de Belén](https://viajeconpablo.com/ruta-del-valle-de-belen/).
 - [Bosques.eu, serie municipal](https://bosques.eu/municipio/salamanca/herguijuela-de-la-sierra/).
 
-Extractos web recuperados el 12-12-2026. No se acredita inspección de campo ni consulta directa del catálogo autonómico original.
+Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
