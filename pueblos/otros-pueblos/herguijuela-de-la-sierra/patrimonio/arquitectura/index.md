@@ -45,6 +45,6 @@ La propuesta de modificación de las normas urbanísticas de junio de 2018, art�
 - [Grupo Tierra, Universidad de Valladolid, fotografía de la plaza, p. 13](https://grupotierra.uva.es/publicaciones/digital/librobipes/06_salamanca.pdf#page=13).
 - [Modificación puntual de normas urbanísticas, junio de 2018, p. 13](https://www.lasalina.es/documentacion/normasurbanisticas/158_1_MODIFICACI%C3%93N%20PUNTUAL%20DE%20LAS%20NUM%20DE%20HERGUIJUELA%20DE%20LA%20SIERRA%20corregido%20por%20informes%20sectoriales%20junio%20de%202018.pdf#page=13).
 
-Extractos indexados consultados el 12-12-2026; no lectura íntegra, inspección de campo ni comprobación de vigencia normativa.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita consulta directa ni inspección de campo.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/) · [Historia](/pueblos/otros-pueblos/herguijuela-de-la-sierra/historia/)
