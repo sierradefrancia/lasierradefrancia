@@ -26,3 +26,5 @@ El casco histórico ocupa un espolón sobre el Cuerpo de Hombre. El palacio duca
 - [Murallas y evolución urbana de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/murallas/): recintos, puertas, arqueología y conservación.
 
 - [Palacio ducal de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/palacio-ducal/): arquitectura renacentista, jardines y usos históricos.
+
+- [Iglesias históricas de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/iglesias/): parroquias, arquitectura y patrimonio religioso.
