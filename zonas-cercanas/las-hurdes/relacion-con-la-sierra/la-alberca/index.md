@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/
 last_modified_at: 2026-12-12
-description: "La Alberca y Las Hurdes: patrimonio y relaciones con la Sierra de Francia."
+description: "Relaciones históricas entre La Alberca y Las Hurdes: dehesas medievales, ordenanzas, aprovechamientos del monte y conflictos concejiles."
 ---
 
 # La Alberca y Las Hurdes

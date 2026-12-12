@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 2
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/riomalo-de-abajo/
 last_modified_at: 2026-12-12
-description: "Riomalo de Abajo: patrimonio y relaciones con la Sierra de Francia."
+description: "Riomalo de Abajo, alquería de Caminomorisco: poblamiento histórico, economía y paisaje junto al Alagón y la Sierra de Francia."
 ---
 
 # Riomalo de Abajo

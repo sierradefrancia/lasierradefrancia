@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 7
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/cerezal/
 last_modified_at: 2026-12-12
+description: "Cerezal, alquería de Nuñomoral: abastecimiento de agua, presa de Arrocerezal y patrimonio natural de los Tejos del Cerezal."
 ---
 
 # Cerezal y los Tejos del Cerezal

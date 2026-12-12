@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/
 last_modified_at: 2026-12-12
-description: "Meandro del Melero: patrimonio y relaciones con la Sierra de Francia."
+description: "Meandro del Melero en el río Alagón: geología, paisaje fluvial, mirador de La Antigua y relaciones territoriales con Salamanca."
 ---
 
 # Meandro del Melero

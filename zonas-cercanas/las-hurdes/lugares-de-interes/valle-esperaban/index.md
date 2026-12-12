@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 8
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/valle-esperaban/
 last_modified_at: 2026-12-12
+description: "Valle del Esperabán: alquerías de Pinofranqueado, arquitectura tradicional, comunicaciones y aprovechamientos agrarios y forestales."
 ---
 
 # Valle del Esperabán

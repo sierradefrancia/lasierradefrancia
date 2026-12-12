@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 6
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/valle-malvellido/
 last_modified_at: 2026-12-12
+description: "Valle del Malvellido: Martilandrán, Fragosa y El Gasco, relieve fluvial, bancales y arquitectura de las alquerías de Nuñomoral."
 ---
 
 # Valle del Malvellido: Martilandrán y Fragosa
