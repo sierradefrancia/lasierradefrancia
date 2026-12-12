@@ -58,3 +58,5 @@ Consulta de fichas y extractos: 12-12-2026. Pendientes: lectura completa, contra
 ## Estudios especializados
 
 - [El Cuerpo de Hombre y el paisaje fabril](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/cuerpo-de-hombre/): agua, batanes, turbinas e inventario histórico.
+
+- [Fábricas históricas y arquitectura industrial](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/fabricas/): inventario inicial, tipologías y protección.
