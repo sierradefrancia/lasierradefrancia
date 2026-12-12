@@ -27,7 +27,7 @@ El registro 33301 de Hispania Epigraphica identifica un altar dedicado a una div
 
 Juan Carlos Olivares Pedreño publicó la pieza en 2020 junto con una revisión de tres inscripciones extremeñas. El estudio sitúa el hallazgo en el ámbito de la epigrafía religiosa del occidente hispano. Una inscripción votiva documenta un acto de dedicación religiosa; no permite por sí sola localizar un santuario, determinar la extensión de un asentamiento ni reconstruir la totalidad de las creencias locales.
 
-El registro permite identificar la pieza en el patrimonio municipal. Su lectura epigráfica detallada, la cronología precisa y la interpretación del nombre divino requieren consultar el artículo completo. La observación exterior debe respetar el inmueble y evitar cualquier manipulación de la piedra.
+El registro permite identificar la pieza en el patrimonio municipal. El autor examinó y fotografió la pieza el 19 de junio de 2018 (p. 141). En la p. 142 considera segura la lectura del nombre Scitus, pero propone alternativas para el apelativo divino, con una posible terminación -brigo o una lectura serigo. La fórmula latina final expresa el cumplimiento voluntario de un voto. La identidad concreta de la divinidad permanece incierta. La observación exterior debe respetar el inmueble y evitar cualquier manipulación de la piedra.
 
 ## Fuentes
 
@@ -35,6 +35,8 @@ El registro permite identificar la pieza en el patrimonio municipal. Su lectura 
 - [Olivares Pedreño, Juan Carlos (2020). Un altar inédito procedente de Herguijuela de la Sierra (Salamanca) y nueva interpretación de tres aras votivas extremeñas. Studia Historica. Historia Antigua, 38, 139–150](https://doi.org/10.14201/shha202038139150). Ficha editorial y resumen.
 - [Hispania Epigraphica Online, registro 33301](https://hepol.uah.es/pub/list.php?page=1258). Extracto del catálogo.
 
-Consultados los resúmenes académicos y el extracto del catálogo el 12-12-2026. No se acredita lectura íntegra de los artículos ni inspección de las piezas.
+- [Olivares Pedreño, texto académico, pp. 141–142](https://gredos.usal.es/bitstream/handle/10366/144367/Un_altar_inedito_procedente_de_Herguijue.pdf?isAllowed=y&sequence=1#page=3).
+
+Cotejados el 12-12-2026 los extractos de las pp. 141–142, la ficha editorial de Olivares y el registro 33301. La referencia de Grande del Brío queda pendiente de cotejo independiente. No se acredita lectura íntegra de ambos artículos ni inspección de las piezas.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
