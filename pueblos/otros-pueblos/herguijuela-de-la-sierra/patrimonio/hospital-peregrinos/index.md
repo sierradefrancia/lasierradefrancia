@@ -23,7 +23,7 @@ La misma fuente relaciona el hospital con peregrinos de Santiago y de la Peña d
 
 La descripción del sendero publicada en la ficha de La Alberca sitúa su inicio junto al hospital, en la calle ascendente frente al ayuntamiento. El recorrido lineal de ocho kilómetros, estimado en cuatro horas y de dificultad media, sigue un camino tradicional asociado a la peregrinación al santuario serrano.
 
-En su ascenso se suceden cultivos, pinares, un antiguo molino con conducción de piedra y bosques de ribera. El desvío hacia el haya singular y los robledales de las laderas muestran la relación entre el patrimonio construido y el natural. La llegada a La Alberca no equivale a alcanzar el santuario de la Peña: son destinos diferentes.
+En su ascenso se suceden cultivos, pinares, un antiguo molino con conducción de piedra y bosques de ribera. El desvío hacia el emplazamiento del haya singular (cuya destrucción por el viento fue comunicada por La Crónica de Salamanca el 20 de noviembre de 2025) y los robledales de las laderas muestran la relación entre el patrimonio construido y el natural. La llegada a La Alberca no equivale a alcanzar el santuario de la Peña: son destinos diferentes.
 
 El itinerario actual permite aproximarse a la movilidad histórica sin asumir que todos sus tramos reproducen exactamente el camino antiguo. Al ser lineal, conviene organizar el regreso y comprobar la señalización, las restricciones ambientales y el estado del sendero.
 
@@ -40,6 +40,8 @@ No se dispone de confirmación de apertura al público ni de funcionamiento actu
 - [Guía de los Archivos de la Iglesia en España](https://www.cultura.gob.es/dam/jcr%3Af28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf#page=706), entrada parroquial de Herguijuela.
 - [Terranostrum: Parque Natural Las Batuecas – Sierra de Francia](https://www.terranostrum.es/turismo/salamanca/sierra-de-francia/madronal/las-batuecas-sierra-de-francia), descripción territorial.
 
-Extractos recuperados el 12-12-2026; no consulta de manuscritos originales ni inspección del inmueble.
+- [La Crónica de Salamanca, 20-11-2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/), noticia consultada el 12-12-2026.
+
+Las referencias anteriores requieren cotejo independiente; no consulta de manuscritos originales ni inspección del inmueble.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/) · [Historia de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/historia/)
