@@ -51,11 +51,11 @@ La bibliografía lingüística recoge otras propuestas: una forma reconstruida F
 
 La tradición de Simón Vela pertenece a otra dimensión de la historia del nombre. Los testimonios medievales anteriores a 1434 hacen insuficiente una explicación que sitúe su creación exclusivamente después del descubrimiento de la imagen.
 
-## Relaciones con el resto de la historia serrana
+## Del río a la montaña
 
 La investigación conecta los diplomas compostelanos de Herguijuela y Sotoserrano, la organización concejil de Miranda y los derechos de La Alberca sobre Las Hurdes y Las Batuecas. Estos vínculos permiten estudiar la circulación de los nombres entre documentos e instituciones sin presumir que todos designaban el mismo espacio.
 
-El siguiente paso documental es cotejar los diplomas de 1188 y 1192, sus copias y ediciones, así como el registro utilizado por Berrogain para el deslinde del XIII. La investigación lingüística debe continuar en paralelo y no quedar subordinada a una explicación histórica elegida de antemano.
+Hoy el río Francia desciende desde el entorno de la Peña hacia el Alagón. La documentación medieval permite reconocer una relación entre el nombre y el paisaje fluvial, pero no establecer en qué dirección se transmitió entre río, montaña y poblaciones. La antigüedad de las menciones tampoco identifica la lengua en que se formó el nombre. Esa diferencia entre historia documental y etimología explica por qué la cuestión permanece abierta.
 
 ## Fuentes de referencia
 
