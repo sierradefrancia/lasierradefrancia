@@ -40,7 +40,7 @@ No se dispone de confirmación de apertura al público ni de funcionamiento actu
 - [Guía de los Archivos de la Iglesia en España](https://www.cultura.gob.es/dam/jcr%3Af28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf#page=706), entrada parroquial de Herguijuela.
 - [Terranostrum: Parque Natural Las Batuecas – Sierra de Francia](https://www.terranostrum.es/turismo/salamanca/sierra-de-francia/madronal/las-batuecas-sierra-de-francia), descripción territorial.
 
-- [La Crónica de Salamanca, 20-11-2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/), noticia consultada el 12-12-2026.
+- [La Crónica de Salamanca, 20-11-2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/) (referencia pendiente de cotejo independiente).
 
 Las referencias anteriores requieren cotejo independiente; no consulta de manuscritos originales ni inspección del inmueble.
 
