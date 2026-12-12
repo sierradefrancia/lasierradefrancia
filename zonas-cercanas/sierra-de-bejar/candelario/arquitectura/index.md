@@ -4,6 +4,7 @@ title: "Arquitectura popular y batipuertas"
 parent: "Candelario"
 grand_parent: Sierra de Béjar
 nav_order: 1
+has_children: true
 description: "Arquitectura popular de Candelario: vivienda chacinera, interpretaciones de las batipuertas y regaderas de sus calles."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/arquitectura/
 last_modified_at: 2026-12-12
@@ -56,3 +57,7 @@ La memoria informativa de las normas urbanísticas (página 13 del PDF) indica q
 Extractos recuperados el 12-12-2026. Pendientes lectura completa, autoría y edición del estudio arquitectónico, plano oficial de delimitación, vigencia del planeamiento y catálogo individual de edificios.
 
 [El Bosque de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/el-bosque/) · [Miranda del Castañar](/pueblos/conjuntos-historicos/miranda-del-castanar/)
+
+## Estudios especializados
+
+- [La casa chacinera](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/casa-chacinera/): distribución productiva, vivienda y memoria material.
