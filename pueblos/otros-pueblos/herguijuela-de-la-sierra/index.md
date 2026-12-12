@@ -6,7 +6,7 @@ grand_parent: Pueblos
 has_children: true
 description: "Herguijuela de la Sierra y Rebollosa: patrimonio medieval, caminos hurdanos, naturaleza y tradiciones."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Herguijuela de la Sierra
@@ -37,7 +37,7 @@ Un estudio publicado en Norba. Revista de Historia, vol. 25–26 (2012–2013), 
 
 ## Naturaleza y paisaje
 
-Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación de ribera conviven con cultivos de olivo, cerezo y vid. El haya de Herguijuela constituye un elemento botánico destacado; las afirmaciones sobre su edad y posición biogeográfica extrema requieren fuentes especializadas. Junto al Alagón, el paraje de La Ferrería conserva referencias a antiguas instalaciones metalúrgicas y dispone de un área recreativa según el portal territorial.
+Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación de ribera conviven con cultivos de olivo, cerezo y vid. El haya de Herguijuela fue un referente botánico local. La Crónica de Salamanca informó el 20 de noviembre de 2025 de su destrucción por el viento. Su estado posterior no se ha comprobado sobre el terreno; las afirmaciones sobre su edad y posición biogeográfica requieren fuentes especializadas. Junto al Alagón, el paraje de La Ferrería conserva referencias a antiguas instalaciones metalúrgicas y dispone de un área recreativa según el portal territorial.
 
 ## Tradiciones
 
@@ -68,4 +68,6 @@ El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alag�
 
 - [Registro de Entidades Locales, Ministerio de Política Territorial](https://registroentidadeslocales.mpt.es/REL/frontend/inicio/municipios/all/all/3000), población a 1 de enero de 2025.
 
-En HER-003 se han consultado extractos indexados del Registro, la ficha municipal, el directorio provincial y Sierras de Salamanca. Las afirmaciones de consulta de otras fuentes en bloques anteriores no cuentan con evidencia suficiente y requieren cotejo independiente. No se acredita lectura íntegra ni inspección de campo.
+- [La Crónica de Salamanca, 20 de noviembre de 2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/), noticia consultada el 12-12-2026.
+
+Las declaraciones de consulta de bloques anteriores requieren cotejo independiente. No se acredita lectura íntegra ni inspección de campo.
