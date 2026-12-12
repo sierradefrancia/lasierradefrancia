@@ -66,4 +66,4 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [Conferencia Episcopal Española: directorio parroquial](https://www.conferenciaepiscopal.es/parroquias-de-la-diocesis-de-salamanca/).
 - [Diócesis de Salamanca: arciprestazgos](https://www.diocesisdesalamanca.com/parroquias/).
 
-Directorios parroquiales cotejados el 12-12-2026. Las restantes referencias históricas y provinciales requieren cotejo independiente; no se acredita inspección de campo.
+Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
