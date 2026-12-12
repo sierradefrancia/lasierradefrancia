@@ -102,3 +102,7 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## Tradición oral y memoria colectiva
 
 [Tradición oral y memoria colectiva](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/tradicion-oral/): romancero, cuentos, música y testimonios de vida.
+
+## Fiestas y tradiciones populares
+
+[Calendario festivo y tradiciones](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/fiestas/): Carnaval Jurdanu, Enramá, Carvochá y encuentros comarcales.
