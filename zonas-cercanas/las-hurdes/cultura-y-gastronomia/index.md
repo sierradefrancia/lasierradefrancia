@@ -139,3 +139,7 @@ Una primera selección de figuras vinculadas a la comarca permite orientar la le
 | María Carmen Sevillano San José y Julián Bécares Pérez | Investigación arqueológica y arte rupestre. |
 
 Las referencias de esta selección proceden del patrimonio documental ya reunido en las monografías de [tradición oral](tradicion-oral/), [grabados rupestres](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/), [viaje de Alfonso XIII](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/) y [Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/). No se ha realizado un nuevo cotejo externo para esta síntesis. La investigación biográfica futura deberá ampliar especialmente la representación de protagonistas locales, mujeres, artesanos y transmisores de cultura, evitando identificar la historia de la comarca exclusivamente con sus visitantes.
+
+## Habla hurdana
+
+[Habla hurdana y patrimonio lingüístico](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/habla-hurdana/): investigación dialectal, variación territorial y relaciones con la Sierra de Francia.
