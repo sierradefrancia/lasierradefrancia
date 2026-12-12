@@ -80,7 +80,7 @@ Los itinerarios hacia Rebollosa, Fuente Mundo, Belén y el Alagón ofrecen persp
 - [Confederación Hidrográfica del Tajo, Reserva Natural Fluvial Río Batuecas](https://www.chtajo.es/documents/d/guest/reservas-hidrologicas-de-la-cuenca-del-tajo_batuecas-pdf#page=1).
 - [Diputación de Salamanca, modificación de las NUM, junio de 2018, p. 6 del PDF](https://www.lasalina.es/documentacion/normasurbanisticas/158_1_MODIFICACI%C3%93N%20PUNTUAL%20DE%20LAS%20NUM%20DE%20HERGUIJUELA%20DE%20LA%20SIERRA%20corregido%20por%20informes%20sectoriales%20junio%20de%202018.pdf#page=6).
 
-Consultados los extractos de las cuatro referencias anteriores. - [Pascual Madoz, Diccionario geográfico-estadístico-histórico, entrada Herguijuela de la Sierra, transcripción digital](https://www.diccionariomadoz.com/tag/herguijuela-de-la-sierra/).
+- [Pascual Madoz, Diccionario geográfico-estadístico-histórico, entrada Herguijuela de la Sierra, transcripción digital](https://www.diccionariomadoz.com/tag/herguijuela-de-la-sierra/).
 - [Decreto 141/1998, BOCYL de 21 de julio, delimitación de la zona I, p. 19 del PDF](https://hispagua.cedex.es/sites/default/files/hispagua_legislacion/BOCYL19980721.pdf#page=19).
 - [Terranostrum, Camino de los Hurdanos](https://www.terranostrum.es/senderismo/camino-de-los-hurdanos).
 
