@@ -17,6 +17,8 @@ Dos testimonios de distinta naturaleza permiten aproximarse al pasado anterior a
 
 Ramón Grande del Brío publicó el estudio de este conjunto en Zephyrus, vol. 28–29 (1977–1978). El soporte es una cresta de cuarcita. El autor propone cinco etapas de ejecución, desde el Bronce hasta la Edad del Hierro, e interpreta una agrupación de motivos como una danza. Se trata de una propuesta interpretativa, no de fechas obtenidas mediante datación absoluta.
 
+El descubrimiento se produjo en el contexto de una investigación ornitológica iniciada en abril de 1976. Grande del Brío describe el paisaje y la vegetación de los valles vecinos en las primeras páginas del artículo (pp. 235–236). Benito del Rey y Grande del Brío establecen además una comparación formal con motivos grabados en Las Hurdes (Estaciones de grabados rupestres, p. 220), sin que ello demuestre identidad cronológica.
+
 El conjunto permite comparar las convenciones figurativas del arte esquemático con las de [Las Batuecas](/lugares/las-batuecas/) y el patrimonio rupestre de [Las Hurdes](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/). Conviene distinguir las pinturas de los grabados: son técnicas diferentes y sus semejanzas formales no demuestran contemporaneidad.
 
 No se facilita un itinerario de acceso al abrigo sin información contrastada sobre conservación, permisos y seguridad. El artículo académico constituye una alternativa para conocer el conjunto sin intervenir sobre el soporte.
@@ -37,6 +39,8 @@ El registro permite identificar la pieza en el patrimonio municipal. El autor ex
 
 - [Olivares Pedreño, texto académico, pp. 141–142](https://gredos.usal.es/bitstream/handle/10366/144367/Un_altar_inedito_procedente_de_Herguijue.pdf?isAllowed=y&sequence=1#page=3).
 
-Cotejados el 12-12-2026 los extractos de las pp. 141–142, la ficha editorial de Olivares y el registro 33301. La referencia de Grande del Brío queda pendiente de cotejo independiente. No se acredita lectura íntegra de ambos artículos ni inspección de las piezas.
+- [Benito del Rey y Grande del Brío, Estaciones de grabados rupestres, p. 220](https://gredos.usal.es/bitstream/10366/71514/1/Estaciones_de_grabados_rupestres_en_la_c.pdf#page=6).
+
+El 12-12-2026 se han cotejado el resumen y las dos primeras páginas del estudio de Grande del Brío y el extracto de la p. 220 del estudio comparativo. Las declaraciones anteriores de consulta epigráfica requieren verificación independiente. No se acredita lectura íntegra de ambos artículos ni inspección de las piezas.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
