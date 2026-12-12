@@ -27,11 +27,31 @@ El plan provincial de depuración de 2020 identifica el arroyo del Cubo como cau
 
 El Cabril aparece en las descripciones del camino de Fuente el Águila, que relacionan el agua con los antiguos molinos y los itinerarios de comunicación. Para establecer la jerarquía exacta de los tributarios y sus confluencias es necesario consultar la cartografía hidrográfica oficial; no todos los arroyos mencionados en los itinerarios desembocan directamente en el mismo río.
 
+### El Cabril: un cauce de montaña bajo seguimiento
+
+La Confederación Hidrográfica del Tajo identifica el arroyo del Cabril como masa de agua ES030MSPF0923310, perteneciente a la tipología R-T11, correspondiente a ríos mediterráneos de montaña sobre terrenos silíceos. Su red CEMAS incluye la estación TA433 (código interno TA55210012), situada en Herguijuela, con coordenadas ETRS89 UTM huso 30, X 238422 e Y 4477269.
+
+La estación está destinada a controles de investigación. Su existencia permite identificar inequívocamente un punto de seguimiento del arroyo, pero no equivale a una certificación de la calidad del agua ni de su aptitud para el baño. Para conocer su estado ecológico deben consultarse los resultados de seguimiento y su fecha.
+
+### Las Batuecas y el Ladrillar
+
+La reserva natural fluvial del río Batuecas abarca 10,48 kilómetros de cauce y una cuenca vertiente de 2.958 hectáreas, según el inventario del plan hidrológico del Tajo 2022-2027. Su ámbito se reparte principalmente por La Alberca y, en menor medida, por Herguijuela y Ladrillar. La superficie de la cuenca no debe confundirse con la extensión de la reserva dentro del término municipal.
+
+El río nace en el entorno del puerto de Monsagro y desemboca en el Ladrillar cerca de Las Mestas. Su valle estrecho y sinuoso se desarrolla sobre pizarras y cuarcitas. El régimen es mediterráneo, alimentado por las precipitaciones, con circulación permanente según la ficha hidrológica. Esto no implica que el caudal permanezca constante durante todo el año.
+
+El recorrido del agua explica una relación territorial que trasciende las divisiones provinciales: la cabecera se encuentra en Salamanca y la desembocadura en Cáceres. La conservación de la vegetación de ribera y los efectos de los incendios en las laderas tienen, por tanto, una dimensión de cuenca. La publicación divulgativa de la Confederación recuerda expresamente el impacto de los incendios de 2022 en el valle.
+
 ## Relieve, rocas y aprovechamientos
 
 Los afloramientos de cuarcita y los canchales son elementos reconocibles del paisaje serrano. Las diferencias entre crestas rocosas, laderas y fondos de valle condicionan los suelos, la circulación del agua y las posibilidades de cultivo. Los olivares, viñas y cerezos descritos en el municipio deben interpretarse en relación con esa diversidad de emplazamientos, sin atribuir a cada cultivo una distribución precisa que todavía no se ha cartografiado.
 
 La incorporación de piedras con huellas fósiles a las fachadas constituye un vínculo entre geología y cultura material. Véase la [arquitectura tradicional](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arquitectura/) y el caso de [Monsagro](/pueblos/otros-pueblos/monsagro/). La presencia de una roca en un edificio no demuestra que proceda del afloramiento más próximo.
+
+## El territorio rural y su protección
+
+La modificación de las normas urbanísticas municipales de junio de 2018 distingue terrenos de protección natural de grado a, de grado b y una categoría específica para los cauces y sus márgenes. La primera responde a la fragilidad y singularidad de los valores biológicos; la segunda comprende, entre otros terrenos, áreas de aprovechamiento ganadero extensivo y montes públicos no incluidos en la primera.
+
+Esta diferenciación ayuda a comprender que el paisaje protegido no es exclusivamente un espacio forestal sin actividad humana. También incorpora terrenos históricamente utilizados para el pastoreo y la gestión del monte. Las categorías urbanísticas no son equivalentes a los hábitats naturales ni permiten determinar por sí solas la distribución de especies.
 
 ## Leer el paisaje a través de los caminos
 
@@ -43,6 +63,11 @@ Los itinerarios hacia Rebollosa, Fuente Mundo, Belén y el Alagón ofrecen persp
 - [Plan provincial de depuración de 2020, anexo III](https://www.lasalina.es/documentacion/fomento/2020/convocatorias/subvenciones/Plan-Depuracion-2020-RELACION-DE-NUCLEOS-MENOS-500-h.e..pdf#page=11).
 - [Sierras de Salamanca: Herguijuela](https://www.sierrasdesalamanca.es/herguijuela-de-la-sierra/).
 
-Síntesis de referencias ya identificadas en el Atlas, pendientes de cotejo independiente. Para ampliar la precisión espacial: cartografía del IGN y de la Confederación Hidrográfica del Tajo.
+- [Confederación Hidrográfica del Tajo, fichas CEMAS, estación TA433, p. 131](https://www.chtajo.es/documents/d/guest/fichas-cemas-cht-pdf?download=true#page=131).
+- [Plan hidrológico del Tajo 2022-2027, reservas hidrológicas, p. 153](https://www.chtajo.es/documents/d/guest/pht2227_an04_zonasprotegidas_ap03_7_fichaszprot_reservashidrol_dic22#page=153).
+- [Confederación Hidrográfica del Tajo, Reserva Natural Fluvial Río Batuecas](https://www.chtajo.es/documents/d/guest/reservas-hidrologicas-de-la-cuenca-del-tajo_batuecas-pdf#page=1).
+- [Diputación de Salamanca, modificación de las NUM, junio de 2018, p. 6 del PDF](https://www.lasalina.es/documentacion/normasurbanisticas/158_1_MODIFICACI%C3%93N%20PUNTUAL%20DE%20LAS%20NUM%20DE%20HERGUIJUELA%20DE%20LA%20SIERRA%20corregido%20por%20informes%20sectoriales%20junio%20de%202018.pdf#page=6).
+
+Consultados los extractos de las cuatro referencias anteriores. Quedan pendientes el análisis cartográfico de las cotas extremas municipales y la delimitación detallada de las subcuencas.
 
 [Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Naturaleza](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/) · [Las Hurdes](/zonas-cercanas/las-hurdes/) · [Las Batuecas](/lugares/las-batuecas/)
