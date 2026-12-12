@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 4
 permalink: /zonas-cercanas/las-hurdes/patrimonio/santa-catalina-cambroncino/
 last_modified_at: 2026-12-12
+description: "Iglesia de Santa Catalina de Cambroncino: promoción episcopal, cronología constructiva, arquitectura, bienes muebles y memoria social."
 ---
 
 # Santa Catalina de Cambroncino

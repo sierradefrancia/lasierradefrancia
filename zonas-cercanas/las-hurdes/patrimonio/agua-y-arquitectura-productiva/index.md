@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 9
 permalink: /zonas-cercanas/las-hurdes/patrimonio/agua-y-arquitectura-productiva/
 last_modified_at: 2026-12-12
+description: "Patrimonio hidráulico de Las Hurdes: molinos vecinales, puentes, pasaderas, pesqueras, bancales y gestión tradicional del agua."
 ---
 
 # Agua y arquitectura productiva

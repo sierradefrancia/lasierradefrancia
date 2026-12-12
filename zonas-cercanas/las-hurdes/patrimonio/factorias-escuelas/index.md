@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 8
 permalink: /zonas-cercanas/las-hurdes/patrimonio/factorias-escuelas/
 last_modified_at: 2026-12-12
+description: "Factorías sanitarias y escuelas del Real Patronato de Las Hurdes: arquitectura institucional, servicios públicos y conservación patrimonial."
 ---
 
 # Factorías y escuelas del Real Patronato

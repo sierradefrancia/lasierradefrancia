@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 6
 permalink: /zonas-cercanas/las-hurdes/patrimonio/san-marcos-altamira/
 last_modified_at: 2026-12-12
+description: "Antiguo convento franciscano de San Marcos de Altamira: retiro religioso, historia institucional, exclaustración y vínculos con Coria y Salamanca."
 ---
 
 # San Marcos de Altamira

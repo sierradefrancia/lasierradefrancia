@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 7
 permalink: /zonas-cercanas/las-hurdes/patrimonio/castillo-palombeiro/
 last_modified_at: 2026-12-12
+description: "Castillo desaparecido de Palombeiro o Altamira, en Casar de Palomero: conflictos señoriales, demolición y relaciones con Salamanca."
 ---
 
 # Castillo de Palombeiro o Altamira

@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 5
 permalink: /zonas-cercanas/las-hurdes/patrimonio/cruz-bendita/
 last_modified_at: 2026-12-12
+description: "La Cruz Bendita de Casar de Palomero: patrimonio religioso, memoria de la comunidad judía, formación de la tradición y culto contemporáneo."
 ---
 
 # La Cruz Bendita de Casar de Palomero

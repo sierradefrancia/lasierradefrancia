@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 3
 permalink: /zonas-cercanas/las-hurdes/patrimonio/convento-los-angeles/
 last_modified_at: 2026-12-12
+description: "Convento franciscano de Los Ángeles, cerca de Ovejuela: tradición fundacional, arquitectura, desamortización y relaciones con Sierra de Gata."
 ---
 
 # El convento franciscano de Los Ángeles
