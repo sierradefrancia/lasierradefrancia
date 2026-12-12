@@ -85,3 +85,7 @@ Referencia: Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 187–1
 ## Las Hurdes en la Edad Moderna
 
 [Ordenanzas, derechos y economía territorial](/zonas-cercanas/las-hurdes/historia/edad-moderna/): instituciones concejiles, aprovechamientos y transformación histórica.
+
+## Las Hurdes en el siglo XIX
+
+[Reorganización territorial y sociedad decimonónica](/zonas-cercanas/las-hurdes/historia/siglo-xix/): municipios, caminos históricos y representaciones de la comarca.
