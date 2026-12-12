@@ -7,7 +7,7 @@ has_children: true
 nav_order: 3
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/
 description: "Inventario del patrimonio religioso, civil, productivo y popular de Herguijuela de la Sierra."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Patrimonio de Herguijuela de la Sierra
@@ -22,7 +22,7 @@ El caserío serrano, los caminos y los restos de establecimientos religiosos y p
 | HER-PAT-004 | [Convento basiliano de Belén](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/convento-belen/) | Estudio patrimonial, p. 168 |
 | HER-PAT-005 | Arquitectura tradicional | Portal territorial |
 | HER-PAT-006 | Molino del camino del Haya | Portal territorial |
-| HER-PAT-007 | Paraje de La Ferrería | Portal territorial; instalaciones históricas por documentar |
+| HER-PAT-007 | [La Ferrería del Alagón](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/ferreria/) | Gil y Maestre, 1880, pp. 254–255; portal territorial |
 | HER-PAT-008 | Fuente Mundo | Portal territorial |
 | HER-PAT-009 | Humilladero | Descripción de la fiesta de San Marcos |
 | HER-PAT-010 | Fósiles en fachadas | Portal territorial |
@@ -43,7 +43,7 @@ El volumen El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168, de
 
 Las viviendas con entramados de madera, piedra y balconadas caracterizan el paisaje urbano. Algunas fachadas incorporan rocas con huellas fósiles, un vínculo con el patrimonio etnopaleontológico de [Monsagro](/pueblos/otros-pueblos/monsagro/). La identificación paleontológica individual exige estudio especializado.
 
-Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el patrimonio hidráulico con el paisaje. La Ferrería es identificada como paraje recreativo junto al Alagón; su nombre no basta para reconstruir las instalaciones metalúrgicas históricas. El Humilladero se vincula a la celebración de San Marcos, según la descripción turística de la procesión.
+Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el patrimonio hidráulico con el paisaje. La Ferrería es un paraje recreativo junto al Alagón. Gil y Maestre documentó en 1880 los restos de una herrería próxima a Herguijuela; su emplazamiento exacto requiere comprobación. El Humilladero se vincula a la celebración de San Marcos, según la descripción turística de la procesión.
 
 ## Fuentes
 
@@ -52,6 +52,6 @@ Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el 
 - [Diputación de Salamanca, subvenciones de capital, tercer trimestre de 2019, p. 13 del PDF](https://transparencia.lasalina.es/opencms/opencms/transparencia/informacioneconomica/documentos/2019/subvenciones/SUBVENCIONES_CAPITAL_3_TRIMESTRE_2019.pdf#page=13).
 - [El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168](https://www.cervantesvirtual.com/s3/BVMC_OBRAS/037/4b2/888/2b2/11d/fac/c70/021/85c/e60/64/mimes/0374b288-82b2-11df-acc7-002185ce6064.pdf#page=171).
 
-En HER-006 se recuperaron extractos de Sierras de Salamanca y del estudio patrimonial sobre Belén. Las restantes referencias requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
+El extracto de Sierras de Salamanca se ha recuperado el 12-12-2026. Las restantes referencias anteriores requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
