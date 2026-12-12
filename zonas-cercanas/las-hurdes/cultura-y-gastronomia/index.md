@@ -7,7 +7,7 @@ nav_order: 6
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/cultura-y-gastronomia/
 description: "Cultura y gastronomía: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Cultura y gastronomía
@@ -31,3 +31,22 @@ La comparación con la Sierra de Francia debe reconocer tanto afinidades como di
 ## Información complementaria
 
 [Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas.
+
+## Agricultura y economía rural en 1753
+
+La investigación de Camarero Bullón, García Juan y Luna San Eugenio (2023, pp. 192–197) permite reconstruir la diversidad agrícola anterior a las transformaciones contemporáneas. El centeno y el lino aparecen en los tres concejos hurdanos estudiados; el trigo se registra en La Alberca. Los huertos abastecían a las familias y los castañares, olivares y viñas complementaban la producción. El lino abre una línea de investigación sobre la economía textil doméstica, cuya organización concreta requiere documentación adicional.
+
+### Superficies históricas y unidades de medida
+
+Las fanegadas declaradas no eran equivalentes: la de Lo Franqueado tenía aproximadamente 1,91 veces la superficie de la albercana. Por ello, comparar directamente las cifras de extensión de los cultivos entre concejos puede producir conclusiones erróneas. La medida vinculaba superficie y capacidad de siembra, en relación con las condiciones agrícolas locales.
+
+### El monte como recurso económico
+
+La mayor parte del territorio no se dedicaba al cultivo regular. Los terrenos comunales proporcionaban recursos a la ganadería y a la apicultura; su escaso valor fiscal no equivale a ausencia de utilidad para los habitantes. Los derechos de aprovechamiento compartidos entre La Alberca y su socampana ayudan a comprender la dimensión territorial de estas actividades.
+
+Las declaraciones sobre daños por heladas en Lo Franqueado muestran además la vulnerabilidad de las producciones arbóreas. Son testimonios históricos, no una serie meteorológica instrumental.
+
+### Fuente
+
+- [Camarero Bullón, García Juan y Luna San Eugenio (2023), Las Hurdes en el siglo XVIII, pp. 192–197](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=14). Páginas consultadas el 12-12-2026; manuscritos originales pendientes de cotejo.
+- [Historia de Las Hurdes](/zonas-cercanas/las-hurdes/historia/) y [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/).
