@@ -62,3 +62,5 @@ Consulta de fichas y extractos: 12-12-2026. Pendientes: lectura completa, contra
 - [Fábricas históricas y arquitectura industrial](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/fabricas/): inventario inicial, tipologías y protección.
 
 - [Sociedad industrial y memoria obrera](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/sociedad-industrial/): asociacionismo, trabajo femenino y formación.
+
+- [Crisis industrial y Museo Textil](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/crisis-y-museo/): contracción económica, musealización y memoria tecnológica.
