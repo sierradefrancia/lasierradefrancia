@@ -36,6 +36,12 @@ En San Martín del Castañar, la donación atribuida a Alfonso IX a la catedral 
 
 Miranda del Castañar ofrece un tercer marco: la construcción de un poder nobiliario. La bibliografía recuperada en su expediente distingue la licencia de mayorazgo de 1440, la cesión de Miranda en 1453 y la concesión del título condal en 1457. El título no equivale a la creación simultánea de todas las jurisdicciones de la casa.
 
+## La Sierra en el siglo XV
+
+La formación del condado de Miranda y el desarrollo del santuario de la Peña pertenecen a un mismo horizonte histórico, aunque responden a procesos distintos. La tradición sitúa el descubrimiento de la imagen en 1434; en 1457 Enrique IV concedió el título condal a Diego López de Estúñiga. El primero explica una dimensión de la memoria religiosa serrana; el segundo, la consolidación de una casa nobiliaria con intereses también en Peñaranda de Duero.
+
+En La Alberca, la tradición del Pendón vincula la memoria local con la guerra de sucesión castellana de 1475–1479. Una provisión de 1547 recoge retrospectivamente la atribución del pendón a la guerra de Zamora. Estos testimonios muestran cómo la política peninsular y las devociones se incorporaron a la identidad de las comunidades. Véanse [Fronteras y relaciones territoriales](/historia/edad-media/fronteras-y-relaciones-territoriales/) y [Señoríos y condado de Miranda](/historia/edad-media/senorios-y-condado-de-miranda/).
+
 ## Cronología de referencia
 
 | Fecha | Testimonio o acontecimiento | Alcance |
@@ -43,6 +49,7 @@ Miranda del Castañar ofrece un tercer marco: la construcción de un poder nobil
 | Siglos VII–X | La Legoriza | Cronología arqueológica probable |
 | 1188 | Saltu de Francia | Referencia bibliográfica a Sotoserrano |
 | 1192 | Francia como río | Transcripción secundaria de diploma |
+| 1213–1215 | Población y términos de Miranda | Referencias historiográficas |
 | Finales del XIII | Cesión de derechos sobre Jurde y Batuecas | Fecha y transmisión pendientes de cotejo |
 | 1352–1355 | Privilegios albercanos y confirmación regia | Descripción documental publicada en 1883 |
 | 1440–1457 | Formación del patrimonio y título condal de Miranda | Secuencia reconstruida mediante bibliografía |
@@ -57,7 +64,7 @@ La arquitectura conservada aporta otra dimensión: castillos, recintos y templos
 
 Esta síntesis recupera patrimonio documental del Atlas; no acredita nuevas consultas de manuscritos. Para los siglos XII y XIII: [Clemente Ramos y Montaña Conchiña, La Extremadura cristiana](https://dialnet.unirioja.es/descarga/articulo/58310.pdf#page=18), y [Fernández Gómez, Las Hurdes: de la prehistoria a la baja Edad Media](https://doi.org/10.3406/casa.1984.2411). Para Miranda: [Quintanilla Raso, Las grandes casas en sus orígenes medievales](https://www.academia.edu/49757256/), pp. 29–30, y los expedientes locales enlazados. Los estados de acceso y las discrepancias se conservan en las monografías respectivas.
 
-Las subsecciones siguientes desarrollarán estos procesos sin reproducir íntegramente los expedientes de cada pueblo.
+Las seis subsecciones permiten recorrer estos procesos desde perspectivas complementarias.
 
 ## Subsecciones
 
@@ -68,10 +75,10 @@ Las subsecciones siguientes desarrollarán estos procesos sin reproducir íntegr
 - [Señoríos y condado de Miranda](/historia/edad-media/senorios-y-condado-de-miranda/)
 - [Fronteras y relaciones territoriales](/historia/edad-media/fronteras-y-relaciones-territoriales/)
 
-## Patrimonio existente para consultar
+## Historias locales
 
-- [edad media](/pueblos/conjuntos-historicos/la-alberca/historia/edad-media/)
-- [condado](/pueblos/conjuntos-historicos/miranda-del-castanar/historia/condado/)
-- [senorio episcopal](/pueblos/conjuntos-historicos/san-martin-del-castanar/historia/senorio-episcopal/)
+- [La Alberca medieval](/pueblos/conjuntos-historicos/la-alberca/historia/edad-media/)
+- [La Casa y el condado de Miranda](/pueblos/conjuntos-historicos/miranda-del-castanar/historia/condado/)
+- [El señorío episcopal de San Martín](/pueblos/conjuntos-historicos/san-martin-del-castanar/historia/senorio-episcopal/)
 
 [Historia de la Sierra de Francia](/historia/)
