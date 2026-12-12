@@ -54,3 +54,29 @@ Extractos efectivamente recuperados el 12-12-2026:
 - [Tesis, La formació d'un enclau, p. 312](https://www.tesisenred.net/bitstream/handle/10803/4085/TRRM3de8.pdf?sequence=3#page=98): referencias archivísticas de arriería y capital papelero; ficha bibliográfica completa pendiente.
 
 No se han consultado directamente los originales de Ensenada, Madoz, protocolos ni anuario de 1910. Pendientes series de producción y empleo, autoría bibliográfica completa, documentación de proveedores y evolución empresarial posterior.
+
+
+## Los Rico y la representación artística del choricero
+
+La reputación comercial de Candelario puede estudiarse mediante la prensa histórica y la representación artística de los vendedores ambulantes. Hortelano Mínguez y colaboradores (2019, p. 209) identifican noticias sobre Juan Rico en el Diario de Madrid, un comercio de Rico, Fraile y Compañía en la Plaza Mayor madrileña en 1875 y publicidad de un sucesor del tío Rico en ABC del 5 de marzo de 1932. Estas referencias permiten plantear una investigación de continuidad comercial, pero no demuestran por sí mismas la genealogía de los comerciantes. Los periódicos originales quedan pendientes de cotejo.
+
+### El choricero de Ramón Bayeu
+
+El cartón para tapiz atribuido a Ramón Bayeu, hacia 1786, representa la venta ambulante de embutidos. La ficha de History Lab identifica el óleo de 222 por 106 cm con el número P002451 del Museo del Prado y lo relaciona con la Sala de Embajadores de El Escorial. El estudio de 2019 lo vincula con un boceto de Francisco Bayeu y considera posible, no segura, la identificación del modelo con el tío Rico. No debe confundirse la autoría del cartón con la de Goya, ni la localización del tapiz con la del óleo.
+
+La tradición del encuentro con Carlos IV y el nombramiento como proveedor real aparece en relatos posteriores. Sánchez Martín (2020, p. 42) cuestiona expresamente su veracidad. La datación aproximada del cartón, anterior al acceso al trono de Carlos IV en 1788, obliga además a no presentarlo como consecuencia probada del supuesto encuentro con el monarca reinante.
+
+### Comparación con la Sierra de Gata
+
+El estudio de 2019 identifica otra representación de este oficio en la estampa número 46 de la colección de trajes provinciales españoles editada en París por Clément Frères hacia 1860, dedicada al choricero de la Sierra de Gata. La comparación permite estudiar la visibilidad cultural de los comerciantes serranos en el siglo XIX, sin presumir que sus redes mercantiles fueran idénticas.
+
+El dicho de atar los perros con longaniza permanece como tradición local: en esta intervención no se ha localizado evidencia suficiente para fijar su origen.
+
+### Referencias adicionales
+
+- [Hortelano Mínguez y colaboradores, Cuadernos de Turismo 44 (2019), p. 209](https://gredos.usal.es/bitstream/handle/10366/155446/5.%20Patrimonio%20cultural.pdf?isAllowed=y&sequence=1#page=17): extracto recuperado, prensa y pintura.
+- [Resumen ampliado del estudio, p. 558](https://revistas.um.es/turismo/article/download/404811/274901/1363991#page=4): estampa de Gata.
+- [Sánchez Martín, Actas de la Revolución de 1868 en Béjar (2020), p. 42](https://www.academia.edu/44319784/Coordinaci%C3%B3n_Actas_de_la_Revoluci%C3%B3n_de_1868_en_B%C3%A9jar_Universidad_de_Salamanca_2020_ISBN_978_84_1311_361_6): extracto, crítica de la anécdota.
+- [History Lab, El choricero](https://historylab.es/es/el-choricero/): ficha consultada y enlace a la [colección del Prado](https://www.museodelprado.es/coleccion/obra-de-arte/el-choricero/47a56742-b51d-43c0-bf7d-7c3064affb1d), esta última localizada pero no abierta directamente.
+
+Consulta de extractos y ficha secundaria el 12-12-2026. Pendientes ficha original del Prado, documentación de Casa Real, prensa original, genealogía y procedencia de la estampa.
