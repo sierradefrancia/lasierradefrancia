@@ -7,7 +7,7 @@ nav_order: 7
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/lugares-de-interes/
 description: "Lugares de interés: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Lugares de interés
@@ -40,3 +40,5 @@ El Melero es un paisaje del Alagón en el entorno limítrofe de Salamanca y Các
 - [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/)
 - [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/)
 - [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/)
+
+- [Valle del Malvellido: Martilandrán y Fragosa](/zonas-cercanas/las-hurdes/lugares-de-interes/valle-malvellido/)
