@@ -59,9 +59,21 @@ Fuente: estudio citado, p. 187. Los vecinos son unidades de recuento histórico,
 
 Las descripciones de límites de 1753 permiten relacionar [Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/), [Monsagro](/pueblos/otros-pueblos/monsagro/) y los concejos hurdanos. Las autoras interpretan La Alberca como polo de relación de las Hurdes septentrionales y Pino de Abajo como centro del ámbito meridional. La jurisdicción de Granadilla y las relaciones económicas con Ciudad Rodrigo son dimensiones distintas de esa organización.
 
+## Poblamiento y organización religiosa
+
+El recuento de 1753 distingue diez alquerías en Caminomorisco, veintiséis en Nuñomoral y doce núcleos en Lo Franqueado. Las Mestas y Ladrillar destacaban con 60 y 50 vecinos respectivamente. Arrozerezo registraba uno. Estas denominaciones y adscripciones históricas requieren contraste antes de identificarlas con entidades actuales.
+
+La organización parroquial tampoco coincidía con la municipal contemporánea. El estudio registra sacerdotes residentes en Cambroncino, Pino de Abajo y cinco núcleos del ámbito de Nuñomoral. Junto al clero secular existían dos comunidades regulares: el desierto carmelitano de San José de Las Batuecas y el convento franciscano de Santa María de los Ángeles, próximo a Pino de Abajo. La Peña de Francia, fuera del ámbito fiscal estudiado, mantenía relaciones con él.
+
+La comparación de estos establecimientos permite investigar la circulación de recursos, las devociones y las diferencias entre órdenes religiosas. No implica dependencia institucional entre conventos.
+
+Según Blanco Carrasco, citado por las autoras, el crecimiento demográfico hurdano del XVIII siguió una evolución comparable a la regional altoextremeña. Esta interpretación, basada en registros parroquiales, ofrece un contrapunto a las imágenes posteriores de excepcionalidad territorial.
+
+Referencia: Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 187–189, texto consultado; estudio de Blanco Carrasco citado indirectamente.
+
 ## Fuente y continuidad
 
-- [Camarero Bullón, García Juan y Luna San Eugenio (2023), Las Hurdes en el siglo XVIII, Boletín de la Real Sociedad Geográfica, CLX, pp. 179–218](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/). Consultadas pp. 179–188 el 12-12-2026; no se acredita lectura íntegra ni cotejo de manuscritos.
+- [Camarero Bullón, García Juan y Luna San Eugenio (2023), Las Hurdes en el siglo XVIII, Boletín de la Real Sociedad Geográfica, CLX, pp. 179–218](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/). Consultadas pp. 179–189 el 12-12-2026; no se acredita lectura íntegra ni cotejo de manuscritos.
 - Archivo General de Simancas, DGR, primera remesa, leg. 135, fol. 469 y ss.; leg. 140, fol. 424 y ss. Signaturas recuperadas de la nota 6 del estudio, originales pendientes.
 - [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/).
 
