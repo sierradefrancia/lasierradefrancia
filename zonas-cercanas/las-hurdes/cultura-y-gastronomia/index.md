@@ -122,3 +122,20 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## Ganadería y cultura pastoril
 
 [Ganadería y cultura pastoril](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/ganaderia/): majadas, poblamiento, cooperación vecinal y transformación forestal.
+
+
+## Personas y transmisión del conocimiento
+
+Una primera selección de figuras vinculadas a la comarca permite orientar la lectura de las investigaciones y testimonios reunidos en el Atlas. No constituye un repertorio biográfico exhaustivo.
+
+| Persona | Vinculación temática |
+|---|---|
+| Baldomero Roncero, Luis Guerrero y Fausto Martín Vicente | Músicos vinculados a Casares, citados en los estudios de tradición oral. |
+| Félix Barroso Gutiérrez | Investigación etnográfica y recopilación de tradiciones. |
+| Maurice Legendre | Investigación histórica y geográfica sobre Las Hurdes. |
+| Gregorio Marañón, José Goyanes y Enrique Bardají | Antecedentes médicos del viaje regio de 1922. |
+| Alfonso XIII | Visita de 1922 y contexto institucional. |
+| Luis Buñuel, Ramón Acín, Eli Lotar y Pierre Unik | Producción cinematográfica de Tierra sin pan. |
+| María Carmen Sevillano San José y Julián Bécares Pérez | Investigación arqueológica y arte rupestre. |
+
+Las referencias de esta selección proceden del patrimonio documental ya reunido en las monografías de [tradición oral](tradicion-oral/), [grabados rupestres](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/), [viaje de Alfonso XIII](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/) y [Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/). No se ha realizado un nuevo cotejo externo para esta síntesis. La investigación biográfica futura deberá ampliar especialmente la representación de protagonistas locales, mujeres, artesanos y transmisores de cultura, evitando identificar la historia de la comarca exclusivamente con sus visitantes.
