@@ -59,6 +59,18 @@ Se recuperó asimismo el pasaje de [Kindelán, Notas y Comunicaciones del IGME 4
 
 [Fernández Gómez (1984), Las Hurdes: de la prehistoria a la baja Edad Media](https://www.persee.fr/doc/casa_0076-230x_1984_num_20_1_2411), nota 51, resume otro sector del deslinde y confirma la fecha de 1289. No permite resolver la totalidad del recorrido. La [ficha oficial de Berrogain (1930), AHDE 7, pp. 381–441](https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-H-1930-10038100441&lang=es) y su PDF de 61 páginas fueron localizados, pero la extracción textual y la captura de p. 382 no estuvieron disponibles. No se acredita lectura de esa página en HIS-017. Falta cotejar Blanco Carrasco, el registro original y las menciones anteriores a 1289.
 
+## Un horizonte documental anterior: 1188
+
+La bibliografía académica permite retroceder más allá del deslinde de 1289. Julián Clemente Ramos y Juan Luis de la Montaña Conchiña, en [La Extremadura cristiana (1142-1230). Ocupación del espacio y transformaciones socioeconómicas](https://dialnet.unirioja.es/descarga/articulo/58310.pdf#page=18), p. 100, nota 39, identifican *Saltu de Francia*, documentado en 1188, con Sotoserrano. Antonio Llorente Maldonado, en [Toponimia salmantina](https://www.lasalina.es/documentacion/ebooks/84-7797-198-6.pdf#page=279), p. 279, nota 723, recoge la forma Souto de Francia en relación con Ecclesiola (Herguijuela de la Sierra) y el Alagón.
+
+Estas referencias adelantan en 101 años el horizonte documental identificado en la investigación. No constituyen necesariamente testimonios medievales independientes: pueden derivar de una misma tradición diplomática. Tampoco permiten decidir si Francia designaba originalmente un río, una montaña o un territorio.
+
+La comprobación pendiente exige recuperar los diplomas de 1188 y 1192, distinguir los actos jurídicos y sus copias, y cotejar las ediciones de Julio González (*Alfonso IX*, 1944) y Manuel Lucas Álvarez (*La documentación del Tumbo A de la Catedral de Santiago de Compostela*, 1997).
+
+### El problema lingüístico
+
+Llorente, p. 114, nota 207, y [Manuel Carriedo Tejedo, Rudesindus 14 (2021)](https://dialnet.unirioja.es/descarga/articulo/8979341.pdf#page=3), permiten precisar las referencias a Tovar (1958), Broëns (1956), Piel (1960) y Corominas (1954). La propuesta de FRONDEA con influencia de BRANCIA debe estudiarse como una explicación combinada, no como dos etimologías necesariamente independientes. La forma reconstruida FRANTIA atribuida a Tovar no es una grafía medieval acreditada por esta investigación. Las obras originales siguen pendientes de cotejo.
+
 ## Un nombre que ya existía antes de Simón Vela
 
 La Peña de Francia y la figura de Simón Vela están profundamente vinculadas a la memoria de estas montañas.
@@ -97,7 +109,7 @@ No es lo mismo encontrar una mención a una montaña concreta que a una comarca.
 
 Tampoco es equivalente una referencia contemporánea de 1289 a una copia posterior que atribuya ese nombre a un documento de aquella fecha.
 
-**La fecha de 1289 es nuestra primera gran pista, no todavía una comprobación directa realizada por este atlas.**
+**La fecha de 1289 fue nuestra primera gran pista; la bibliografía sobre 1188 amplía ahora el horizonte documental, sin sustituir el cotejo de los diplomas.**
 
 Y plantea una pregunta decisiva:
 
@@ -314,13 +326,14 @@ Pero debemos evitar una confusión fundamental.
 
 ## Lo que sabemos hasta ahora
 
-Esta investigación acaba de comenzar.
+Esta investigación permanece abierta.
 
 La siguiente tabla recoge el estado provisional de las principales cuestiones.
 
 | Cuestión | Estado de la investigación |
 |---|---|
 | Existencia del nombre Sierra de Francia | Denominación histórica y actual plenamente establecida |
+| Saltu de Francia, 1188 | Referencia académica; diploma pendiente de cotejo |
 | Referencia fechada el 8 de enero de 1289 | Noticia secundaria identificada; pendiente de localizar y cotejar el documento |
 | Relación con la repoblación francesa | Hipótesis histórica plausible; causalidad toponímica no demostrada aquí |
 | Presencia local de pobladores franceses | Requiere estudio documental específico por localidades |
@@ -341,7 +354,7 @@ Refleja qué información hemos identificado y qué comprobaciones siguen pendie
 
 ### 1. ¿Dónde está el documento de 1289?
 
-Es nuestra prioridad.
+Es una prioridad junto al cotejo de los diplomas de 1188 y 1192.
 
 Necesitamos identificarlo, consultar su texto y comprobar qué denominación utiliza.
 
@@ -443,7 +456,7 @@ No lo sabemos.
 
 Y no queremos fingir que lo sabemos.
 
-Lo que tenemos es una referencia documental que nos lleva hasta 1289, varias explicaciones históricas y lingüísticas que merecen ser examinadas, y un territorio cuyo nombre ha sobrevivido durante siglos.
+Lo que tenemos son referencias académicas que nos llevan hasta 1188 y un deslinde atribuido a 1289, varias explicaciones históricas y lingüísticas que merecen ser examinadas, y un territorio cuyo nombre ha sobrevivido durante siglos.
 
 Cada una de esas pistas abre nuevas preguntas.
 
