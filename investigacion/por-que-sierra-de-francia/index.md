@@ -5,7 +5,7 @@ title: "¿Por qué se llama Sierra de Francia?"
 parent: Investigación
 nav_order: 3
 nav_exclude: false
-description: "Investigación histórica sobre el origen del nombre Sierra de Francia: el testimonio de 1289, la repoblación medieval, las hipótesis lingüísticas y las tradiciones de la Peña de Francia."
+description: "Investigación histórica sobre el origen del nombre Sierra de Francia: los testimonios de 1188, 1192 y 1289, la repoblación medieval, las hipótesis lingüísticas y las tradiciones de la Peña de Francia."
 permalink: /investigacion/por-que-sierra-de-francia/
 ---
 
@@ -66,6 +66,28 @@ La bibliografía académica permite retroceder más allá del deslinde de 1289. 
 Estas referencias adelantan en 101 años el horizonte documental identificado en la investigación. No constituyen necesariamente testimonios medievales independientes: pueden derivar de una misma tradición diplomática. Tampoco permiten decidir si Francia designaba originalmente un río, una montaña o un territorio.
 
 La comprobación pendiente exige recuperar los diplomas de 1188 y 1192, distinguir los actos jurídicos y sus copias, y cotejar las ediciones de Julio González (*Alfonso IX*, 1944) y Manuel Lucas Álvarez (*La documentación del Tumbo A de la Catedral de Santiago de Compostela*, 1997).
+
+## 1192: Francia aparece expresamente como nombre de un río
+
+Una [transcripción secundaria del diploma atribuido a Alfonso IX en 1192](https://dialnet.unirioja.es/descarga/libro/663321.pdf#page=61), p. 61, nota 58, recoge el siguiente pasaje latino:
+
+> quomodo descendit riuus qui dicitur Francia de ipsa serra per Batacas
+
+Traducción propia: «como desciende de la propia sierra, por Batacas, el río que se llama Francia».
+
+La expresión *riuus qui dicitur Francia* identifica explícitamente el referente fluvial, 97 años antes del deslinde de 1289. La transcripción también relaciona el recorrido con Alauon y riuus malus, identificables provisionalmente con el Alagón y Riomalo. No se ha cotejado el manuscrito ni la edición diplomática original; la fecha y las grafías se transmiten aquí según la fuente consultada.
+
+### El problema de Batacas
+
+La hidrografía actual distingue el Francia del sistema Batuecas-Ladrillar. La [Confederación Hidrográfica del Tajo, ficha de la reserva fluvial Francia](https://www.chtajo.es/documents/d/guest/reservas-hidrologicas-de-la-cuenca-del-tajo_francia-pdf#page=1), sitúa su nacimiento en la Peña de Francia y su desembocadura en el Alagón. El [Plan Hidrológico 2022–2027, anexo 1](https://www.chtajo.es/documents/d/guest/pht2227_an01_caracterizacionmasas_dic22#page=43) diferencia las masas de agua de estos cursos.
+
+La expresión *per Batacas* requiere, por tanto, una explicación. Puede reflejar un referente territorial diferente del actual, una dificultad de transmisión textual o una identificación geográfica incompleta. Ninguna de estas posibilidades está demostrada.
+
+Luciano Fernández Gómez, en [Las Hurdes: de la prehistoria a la baja Edad Media (1984)](https://doi.org/10.3406/casa.1984.2411), nota 38, remite al Archivo de la Catedral de Santiago, Tumbo B, folio 134, y recoge la propuesta de Julio González (1943, p. 240) de que Batacas sea una errata de Batocas. La referencia archivística histórica queda pendiente de confirmación y consulta directa.
+
+### Qué permite concluir este avance
+
+La documentación secundaria permite distinguir una mención de Francia asociada a Sotoserrano en 1188, una identificación explícita como río en 1192 y un deslinde de 1289 compatible con ese uso hidrográfico. No demuestra que el hidrónimo sea anterior al nombre de la montaña ni que proceda de una lengua prerromana. Tampoco acredita por sí sola el origen francés medieval. La investigación debe continuar por vías documentales y lingüísticas independientes.
 
 ### El problema lingüístico
 
@@ -334,6 +356,7 @@ La siguiente tabla recoge el estado provisional de las principales cuestiones.
 |---|---|
 | Existencia del nombre Sierra de Francia | Denominación histórica y actual plenamente establecida |
 | Saltu de Francia, 1188 | Referencia académica; diploma pendiente de cotejo |
+| Francia como río, 1192 | Transcripción secundaria explícita; original pendiente |
 | Referencia fechada el 8 de enero de 1289 | Noticia secundaria identificada; pendiente de localizar y cotejar el documento |
 | Relación con la repoblación francesa | Hipótesis histórica plausible; causalidad toponímica no demostrada aquí |
 | Presencia local de pobladores franceses | Requiere estudio documental específico por localidades |
@@ -456,7 +479,7 @@ No lo sabemos.
 
 Y no queremos fingir que lo sabemos.
 
-Lo que tenemos son referencias académicas que nos llevan hasta 1188 y un deslinde atribuido a 1289, varias explicaciones históricas y lingüísticas que merecen ser examinadas, y un territorio cuyo nombre ha sobrevivido durante siglos.
+Lo que tenemos son referencias académicas que nos llevan hasta 1188 una transcripción atribuida a 1192 que identifica Francia como río y un deslinde atribuido a 1289, varias explicaciones históricas y lingüísticas que merecen ser examinadas, y un territorio cuyo nombre ha sobrevivido durante siglos.
 
 Cada una de esas pistas abre nuevas preguntas.
 
