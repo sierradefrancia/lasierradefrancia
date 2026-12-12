@@ -77,3 +77,7 @@ Referencia: Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 187–1
 - Archivo General de Simancas, DGR, primera remesa, leg. 135, fol. 469 y ss.; leg. 140, fol. 424 y ss. Signaturas recuperadas de la nota 6 del estudio, originales pendientes.
 - [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/).
 
+
+## Las Hurdes medievales
+
+[Poblamiento medieval y jurisdicciones](/zonas-cercanas/las-hurdes/historia/edad-media/): primeras referencias, dehesas, arrendamientos y transición a la Edad Moderna.
