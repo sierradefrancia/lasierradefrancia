@@ -6,7 +6,7 @@ grand_parent: Otros pueblos
 nav_order: 1
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/
 description: "Rebollosa, núcleo salmantino junto al río Ladrillar: población, paisaje y caminos hacia Las Hurdes."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Rebollosa
@@ -16,6 +16,18 @@ Rebollosa pertenece al municipio de Herguijuela de la Sierra, en Salamanca. Su e
 ## Población e identidad
 
 El directorio provincial de núcleos de población de 2020 registra 33 habitantes en Rebollosa y 211 en la capital municipal. Rebollosa representaba entonces el 13,5 % de los 244 habitantes del municipio. El anexo provincial de inversiones municipales de 2016 recoge 30 habitantes en Rebollosa y 244 en la capital. Estas referencias corresponden a documentos de épocas distintas; no son cifras actuales ni permiten deducir por sí solas una tendencia sostenida del núcleo.
+
+## De las majadas a la alquería
+
+Un estudio de Norba (vol. 25–26, 2012–2013, nota 53) remite a un documento de 1455 del Archivo Municipal de La Alberca, legajo 2, n.º 1. Describe la ocupación permanente de majadas por vecinos de La Alberca y Herguijuela mediante acuerdos económicos con el concejo albercano. Rebollosa figura entre los asentamientos relacionados con ese proceso. No se trata necesariamente de su fecha fundacional. Otro estudio, Las dos escalas de la señorialización, vincula Herguijuela y Rebollosa al señorío del arzobispo de Santiago.
+
+## La alquería en el siglo XIX
+
+La entrada de Rebollosa del diccionario de Madoz (1849, tomo XIII, p. 384), reproducida en una fuente secundaria, contabiliza 14 casas y 70 habitantes. Una descripción histórica digitalizada por CDIEX (p. 126 del PDF) sitúa el núcleo al pie del Lomo Pinto, junto a una pequeña vega regada. Destaca que buena parte de sus olivos pertenecían a vecinos de La Alberca. La propiedad agraria atravesaba así las fronteras municipales. Las valoraciones sociales de los autores históricos deben leerse en su contexto, no como caracterizaciones de la población actual.
+
+## El embalse y las propiedades
+
+El BOE de 9 de noviembre de 1976, p. 22138, recoge un expediente expropiatorio vinculado al embalse de Gabriel y Galán. Registra solicitudes y reclamaciones sobre extensión y medición de fincas de propietarios de Rebollosa durante 1971 y 1972. El documento acredita la existencia de controversias sobre las propiedades afectadas, no que el núcleo habitado quedara inundado.
 
 ## El río y el paisaje
 
@@ -41,4 +53,10 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [Diputación, plan de depuración 2020, anexo III, p. 11](https://www.lasalina.es/documentacion/fomento/2020/convocatorias/subvenciones/Plan-Depuracion-2020-RELACION-DE-NUCLEOS-MENOS-500-h.e..pdf#page=11).
 - [Sierras de Salamanca, Herguijuela de la Sierra](https://www.sierrasdesalamanca.es/herguijuela-de-la-sierra/).
 
-Extractos indexados consultados el 11-12-2026; no inspección de campo.
+- [Norba, vol. 25–26, nota 53](https://dehesa.unex.es/bitstream/10662/8806/1/0213-375X_25-26_105.pdf#page=16).
+- [Las dos escalas de la señorialización, extracto](https://www.uv.es/dep210/revista_historia_medieval/PDF184.pdf#page=24).
+- [Descripción histórica digitalizada por CDIEX, p. 126 del PDF](https://cdiex.es/storage/files/2023_11/j589YqSYdK47794aLcEDQhDbSGaE4hsNKrPlNrgj.pdf#page=126).
+- [Madoz, entrada Rebollosa, reproducción secundaria](https://es.wikipedia.org/wiki/Rebollosa).
+- [BOE, 9-11-1976, pp. 22138–22139](https://www.boe.es/boe/dias/1976/11/09/pdfs/A22138-22139.pdf#page=1).
+
+Extractos de estas cinco referencias y del portal Sierras de Salamanca recuperados el 12-12-2026. Las referencias provinciales anteriores requieren cotejo independiente. No se acredita consulta del manuscrito de 1455, del original de Madoz ni inspección de campo.
