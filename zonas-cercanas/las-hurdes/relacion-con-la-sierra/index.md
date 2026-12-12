@@ -18,36 +18,36 @@ La proximidad geográfica no elimina la identidad propia de ambos territorios. S
 
 Las relaciones medievales y modernas entre La Alberca, Granadilla y los concejos hurdanos no pueden reducirse a una frontera municipal. La documentación sobre dehesas, censos y litigios permite distinguir propiedad, jurisdicción y aprovechamiento. Los conflictos por colmenares, castaños y carbón muestran que la proximidad también generaba competencia.
 
-- [la alberca](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
-- [apicultura](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/apicultura/)
+- [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
+- [Apicultura](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/apicultura/)
 
 ## Mercados y economía rural
 
 El estudio del Catastro de Ensenada reunido en el Atlas identifica relaciones comerciales con Ciudad Rodrigo y Béjar, además de propiedades albercanas en Sotoserrano. Los mercados y la arriería articulaban espacios económicos que no coincidían necesariamente con los límites concejiles. La documentación fiscal no permite reconstruir por sí sola cada itinerario de transporte.
 
-- [cultura y gastronomia](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/)
-- [agua y arquitectura productiva](/zonas-cercanas/las-hurdes/patrimonio/agua-y-arquitectura-productiva/)
+- [Cultura y gastronomía](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/)
+- [Agua y arquitectura productiva](/zonas-cercanas/las-hurdes/patrimonio/agua-y-arquitectura-productiva/)
 
 ## Monte, carbón y caminos
 
 Los aprovechamientos forestales ofrecen una línea de comparación entre las dos vertientes. Los testimonios de carboneo y transporte en tierras salmantinas permiten formular preguntas sobre las redes de distribución hurdanas, pero no demuestran una ruta concreta. Queda abierta la investigación de los pasos de montaña, lugares de intercambio y circulación de productos.
 
-- [historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/)
-- [geografia](/zonas-cercanas/las-hurdes/geografia/)
+- [Historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/)
+- [Geografía](/zonas-cercanas/las-hurdes/geografia/)
 
 ## Continuidad cultural
 
 La comparación de las hablas, los repertorios musicales y las prácticas agrarias permite investigar contactos sin atribuir automáticamente un origen común a todas las semejanzas. La Rebollosa constituye un caso especialmente útil para estudiar la diferencia entre pertenencia administrativa y relaciones culturales.
 
-- [habla hurdana](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/habla-hurdana/)
-- [tradicion oral](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/tradicion-oral/)
+- [Habla hurdana](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/habla-hurdana/)
+- [Tradición oral](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/tradicion-oral/)
 
 ## Viajeros y representaciones
 
 El viaje regio de 1922 y la película de Buñuel vinculan ambas comarcas en la historia de sus representaciones públicas. La selección de imágenes y relatos exige distinguir las experiencias locales de las interpretaciones de los visitantes.
 
-- [alfonso xiii](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/)
-- [bunuel tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/)
+- [Viaje de Alfonso XIII](/zonas-cercanas/las-hurdes/historia/alfonso-xiii/)
+- [Buñuel y Tierra sin pan](/zonas-cercanas/las-hurdes/historia/bunuel-tierra-sin-pan/)
 
 - [Las Batuecas](/lugares/las-batuecas/)
 
@@ -56,6 +56,8 @@ El viaje regio de 1922 y la película de Buñuel vinculan ambas comarcas en la h
 - [La Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
 
 - [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
+
+- [Contexto del artículo sobre el territorio imaginado](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/territorio-imaginado/)
 
 ## Alcance documental
 
