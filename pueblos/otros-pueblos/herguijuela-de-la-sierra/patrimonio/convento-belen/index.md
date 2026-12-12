@@ -45,6 +45,6 @@ Los portales territoriales mencionan caminos hacia el valle de Belén. No se acr
 - [Sierras de Salamanca, Herguijuela](https://www.sierrasdesalamanca.es/herguijuela-de-la-sierra/).
 - [Casas rurales Caño Chico y La Fuente, descripción excursionista](https://www.casasierrasalamanca.com/herguijuela-convento-belen).
 
-Extractos recuperados el 11-12-2026. No se acredita consulta del Catastro original, inspección de campo ni lectura íntegra del diario parlamentario.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita consulta directa ni inspección de campo.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
