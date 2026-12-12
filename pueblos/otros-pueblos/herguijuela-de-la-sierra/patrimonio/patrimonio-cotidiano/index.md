@@ -29,6 +29,10 @@ HER-PAT-009. El inventario de inmuebles de la Diócesis de Salamanca publicado e
 
 Su interés no es únicamente arquitectónico. La descripción territorial de San Marcos sitúa en la ermita el comienzo del traslado de la imagen a la iglesia el 24 de abril. Al día siguiente la celebración se extiende por las calles y la plaza mediante procesión, ofrendas y expresiones rituales en verso. La ermita, el templo y la plaza forman así un conjunto de espacios relacionados por la tradición. No se dispone de fecha fundacional ni de horarios de visita confirmados.
 
+## Las Pozas
+
+El merendero junto al arroyo del Pontón conserva antiguas pozas y su canal de alimentación. La Diputación comunicó el 4 de diciembre de 2026 la ejecución de obras de recuperación por más de 29.000 euros, incluyendo mejoras de acceso y mobiliario de descanso. El acondicionamiento no acredita autorización de baño.
+
 ## Fuentes
 
 - [Sierras de Salamanca: La Alberca, camino desde Herguijuela](https://www.sierrasdesalamanca.es/la-alberca/).
@@ -38,6 +42,8 @@ Su interés no es únicamente arquitectónico. La descripción territorial de Sa
 - [Diócesis de Salamanca: inventario de iglesias y ermitas, mayo de 2026](https://www.diocesisdesalamanca.com/wp-content/uploads/2026/05/IGLESIAS-ERMITAS-diocesis-de-salamanca.pdf#page=2).
 - [Santuarios, ermitas y humilladeros, p. 162](https://etnoesfera.es/pdf/sagrados/Santuarios-ermitas-y-humilladeros2023.pdf#page=165).
 
-Extractos recuperados el 12-12-2026; no se acredita inspección de campo ni comprobación de accesibilidad actual.
+- [Diputación de Salamanca: recuperación de Las Pozas, 4-12-2026](https://www.lasalina.es/lasalina/presidencia/comunicacion/notasdeprensa/plan_sost_sf_merendero_herguijuela/), cotejada el 12-12-2026.
+
+Las demás referencias requieren cotejo independiente; no se acredita inspección de campo.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/) · [Naturaleza](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/)
