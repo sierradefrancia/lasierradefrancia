@@ -19,9 +19,7 @@ last_modified_at: 2026-12-12
 
 ## El calendario ritual
 
-San Marcos reúne la memoria de una feria agrícola y ganadera con el culto religioso. La víspera del 25 de abril se traslada la imagen desde el Humilladero hasta la iglesia. La celebración del día siguiente articula misa, procesión, ofrendas y baile en la plaza. Las relaciones son composiciones en verso mediante las que los participantes expresan peticiones y gratitud.
-
-En San Bartolomé (24 y 25 de agosto), la música del tamboril acompaña la reunión de los participantes, autoridades y mayordomos. El repertorio incluye picao, paleo, ramo y botella. La ficha territorial distingue danzarines, ramajeras y el personaje del Guion o Gracioso. Estas descripciones no garantizan la programación de cada año.
+El calendario municipal recogido por la Diputación incluye el 3 de febrero y el 16 de julio, festividad de la Virgen del Carmen. Las celebraciones y su programación pueden variar de un año a otro.
 
 ## Memoria oral y habla
 
