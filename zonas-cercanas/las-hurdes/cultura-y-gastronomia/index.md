@@ -69,3 +69,15 @@ La producción apícola y caprina conecta la economía del monte con los mercado
 La fiscalidad eclesiástica revela también propiedades de vecinos albercanos en Sotoserrano, relacionadas con la producción de vino (p. 200). Es un ejemplo de explotación familiar que supera los límites concejiles.
 
 Fuente: [estudio de 2023, pp. 198–205, especialmente cuadro 7](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=25). Texto y cuadro recuperados el 12-12-2026; documentación original no cotejada.
+
+## Molinos, artesanía y comunicaciones comerciales
+
+El Catastro de Ensenada documenta una treintena de molinos harineros en el conjunto de La Alberca y los tres concejos hurdanos, cuatro arruinados. La molienda dependía de la disponibilidad estacional de agua. En La Alberca, algunos propietarios combinaban instalaciones de invierno y verano en distintos cauces. En Ovejuela y en Erías y Aldehuela existían molinos de titularidad vecinal, ejemplo de aprovechamiento colectivo.
+
+El cuadro 8 (pp. 208–209) recoge instalaciones en Las Mestas, Rubiaco, Nuñomoral, Martilandrán, Casarrubia, Ladrillar, Cerezal y otros núcleos. Es un inventario histórico, no una constatación de conservación material actual. Dos molinos aceiteros se documentan en Cambroncino y Las Mestas.
+
+La actividad artesanal estaba distribuida de manera desigual: se registran cinco tejedores en Caminomorisco, cuatro en Nuñomoral y diez en Lo Franqueado. También aparecen sastres, herreros y un zapatero. La Alberca concentraba una oferta más diversificada de servicios y manufacturas, incluida la transformación de cera.
+
+La arriería conecta el territorio con mercados exteriores: trece arrieros de Lo Franqueado transportaban aceite a Béjar como actividad complementaria. Los intercambios no eliminaban las dificultades de comunicación ni la desigual disponibilidad de servicios. El dato documenta una relación económica concreta con un centro textil, sin demostrar el destino industrial de todo el aceite transportado.
+
+Fuente: [Camarero Bullón, García Juan y Luna San Eugenio (2023), pp. 205–211, cuadro 8](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=27). Consultado el texto académico y el cuadro el 12-12-2026; originales catastrales y conservación de instalaciones pendientes de cotejo.
