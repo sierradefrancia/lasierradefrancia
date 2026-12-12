@@ -41,3 +41,5 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 - [Vegetación y hábitats](/zonas-cercanas/las-hurdes/naturaleza/vegetacion/): comunidades de montaña, bosques y hábitats prioritarios.
 
 - [Fauna de Las Hurdes](/zonas-cercanas/las-hurdes/naturaleza/fauna/): aves, reptiles, anfibios, peces, odonatos y mamíferos.
+
+- [Geología y geomorfología](/zonas-cercanas/las-hurdes/naturaleza/geologia/): sustrato, encajamiento fluvial y relación con los bancales.
