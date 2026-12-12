@@ -59,3 +59,5 @@ Pendientes series climáticas, cartografía de vegetación y lectura integral de
 ## Estudios especializados
 
 - [Fauna y biodiversidad de montaña](/zonas-cercanas/sierra-de-bejar/naturaleza/fauna/).
+
+- [Espacios protegidos y Reserva de la Biosfera](/zonas-cercanas/sierra-de-bejar/naturaleza/espacios-protegidos/).
