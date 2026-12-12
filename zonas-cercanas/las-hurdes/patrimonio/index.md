@@ -44,3 +44,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 - [San Marcos de Altamira](/zonas-cercanas/las-hurdes/patrimonio/san-marcos-altamira/): historia franciscana, relaciones territoriales y desamortización.
 
 - [Castillo de Palombeiro o Altamira](/zonas-cercanas/las-hurdes/patrimonio/castillo-palombeiro/): patrimonio defensivo desaparecido y conflictos señoriales.
+
+- [Factorías y escuelas del Real Patronato](/zonas-cercanas/las-hurdes/patrimonio/factorias-escuelas/): patrimonio sanitario y educativo del siglo XX.
