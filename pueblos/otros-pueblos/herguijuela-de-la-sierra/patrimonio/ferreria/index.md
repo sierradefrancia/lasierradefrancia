@@ -48,6 +48,6 @@ Sierras de Salamanca describe un área de ocio junto al Alagón con mesas bajo l
 - [Siderurgia en la Sierra de Francia III: Alto horno de la Herguijuela, 6 de marzo de 2025](https://aquienleinteresaleeresto.blogspot.com/search/label/SSF%20III%3A%20FERRER%C3%8DA%20DE%20LA%20HERGUIJUELA.). Investigación secundaria y pistas archivísticas.
 - [Sierras de Salamanca: Herguijuela](https://www.sierrasdesalamanca.es/herguijuela-de-la-sierra/). Descripción turística del paraje.
 
-Extractos indexados consultados el 12-12-2026; no lectura íntegra, cotejo de boletines originales ni inspección de campo.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita consulta directa ni inspección de campo.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
