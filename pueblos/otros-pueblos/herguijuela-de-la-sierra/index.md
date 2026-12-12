@@ -47,7 +47,7 @@ Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación 
 
 [Cultura y tradiciones](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/) · [Economía y aprovechamientos tradicionales](/pueblos/otros-pueblos/herguijuela-de-la-sierra/economia/)
 
-La feria de San Marcos, celebrada tradicionalmente en abril, estuvo vinculada al intercambio agrícola y ganadero. La información turística describe las relaciones en verso, las danzas y las ramajeras, así como las celebraciones de San Bartolomé en agosto. La Diputación recoge como fiestas locales el 3 de febrero y el 16 de julio; las fechas de actos concretos deben comprobarse cada año.
+La Diputación recoge como fiestas locales el 3 de febrero y el 16 de julio, festividad de la Virgen del Carmen. Las fechas y actividades concretas deben comprobarse cada año.
 
 ## Preparar la visita
 
