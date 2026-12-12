@@ -6,7 +6,7 @@ grand_parent: Zonas cercanas
 nav_order: 3
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/pueblos-y-alquerias/
-description: "Pueblos y alquerías: una aproximación desde la Sierra de Francia."
+description: "Directorio de los seis municipios y las alquerías de Las Hurdes: organización territorial, poblamiento, arquitectura y patrimonio local."
 last_modified_at: 2026-12-12
 ---
 
