@@ -15,6 +15,8 @@ En la vertiente meridional de la Sierra de Francia, Herguijuela reúne dos núcl
 
 ## Geografía y población
 
+[Geografía de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/geografia/): relieve, red hidrográfica y relaciones territoriales con Las Hurdes.
+
 El Registro de Entidades Locales recoge 31,36 km² y 222 habitantes a 1 de enero de 2025 (7,08 habitantes por km²). La Diputación sitúa la capital a 648 m de altitud. Su directorio de 2020 registra 211 habitantes en Herguijuela y 33 en [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/), 244 en total. Las cifras de diferentes fechas no deben confundirse.
 
 ## Historia y patrimonio
