@@ -47,3 +47,5 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 - [Hidrología y ecosistemas fluviales](/zonas-cercanas/las-hurdes/naturaleza/hidrologia/): cuencas, planificación y conservación de los ríos.
 
 - [Clima y microclimas](/zonas-cercanas/las-hurdes/naturaleza/clima/): precipitaciones, contrastes térmicos y paisaje cultural.
+
+- [Incendios forestales y restauración ambiental](/zonas-cercanas/las-hurdes/naturaleza/incendios-restauracion/): superficies afectadas, recuperación de cuencas y diversificación forestal.
