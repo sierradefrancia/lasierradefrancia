@@ -49,6 +49,16 @@ Una [publicación de los Coloquios Históricos de Extremadura](https://chdetruji
 
 Prioridad: reconstruir el deslinde completo, identificar el referente de Francia y localizar el registro citado por Berrogain. Los estados preliminares de las secciones anteriores deben leerse a la luz de este avance.
 
+## HIS-017 — Contraste hidrográfico y transmisión documental
+
+El 12-12-2026 se recuperó directamente el pasaje publicado por los [Coloquios Históricos de Extremadura, nota 4](https://chdetrujillo.com/pan-de-trigo-y-pan-de-ideas-las-limosnas-que-un-poeta-reclamo-y-un-obispo-consiguio/), que remite a Blanco Carrasco (2008), pp. 49–50. El deslinde sigue el camino de La Alberca hacia Cepeda, los límites con Miranda, Francia aguas arriba, el arroyo de La Alberca y la Aldea. La expresión «Francia arriba como va hasta el Arroyo de la Alberca» favorece una lectura hidrográfica. La transcripción contiene omisiones y no permite reconstruir el perímetro íntegro.
+
+El estudio de [Galemys 16(2), 2004, área de estudio](https://secem.es/sites/default/files/galemys/articles/Galemys-16-2-2004-A4-Morales.pdf#page=4) identifica el arroyo de La Alberca como afluente del Francia, con confluencia a unos 840 m. Esta correspondencia geográfica refuerza la interpretación del referente medieval, pero no demuestra prioridad cronológica del hidrónimo respecto al orónimo ni su etimología.
+
+Se recuperó asimismo el pasaje de [Kindelán, Notas y Comunicaciones del IGME 41 (1956)](https://info.igme.es/biblioteca/ficheros/NotasComunicaciones/Comunicaciones_041_1956.pdf#page=80), que menciona la familia toponímica Francia, Mesa del Francés, Nava de Francia, arroyo Francos y Donde murió el Francés. Son pistas para un inventario histórico, no pruebas de un origen común.
+
+[Fernández Gómez (1984), Las Hurdes: de la prehistoria a la baja Edad Media](https://www.persee.fr/doc/casa_0076-230x_1984_num_20_1_2411), nota 51, resume otro sector del deslinde y confirma la fecha de 1289. No permite resolver la totalidad del recorrido. La [ficha oficial de Berrogain (1930), AHDE 7, pp. 381–441](https://www.boe.es/biblioteca_juridica/anuarios_derecho/articulo.php?id=ANU-H-1930-10038100441&lang=es) y su PDF de 61 páginas fueron localizados, pero la extracción textual y la captura de p. 382 no estuvieron disponibles. No se acredita lectura de esa página en HIS-017. Falta cotejar Blanco Carrasco, el registro original y las menciones anteriores a 1289.
+
 ## Un nombre que ya existía antes de Simón Vela
 
 La Peña de Francia y la figura de Simón Vela están profundamente vinculadas a la memoria de estas montañas.
