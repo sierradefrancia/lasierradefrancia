@@ -7,7 +7,7 @@ nav_order: 2
 has_children: true
 description: "Candelario: arquitectura de montaña, batipuertas, regaderas, tradición chacinera y patrimonio histórico."
 permalink: /zonas-cercanas/sierra-de-bejar/candelario/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Candelario
@@ -33,3 +33,5 @@ Primera ampliación documental en los expedientes enlazados; investigación abie
 - [Arquitectura popular y batipuertas](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/)
 - [Tradición chacinera](/zonas-cercanas/sierra-de-bejar/candelario/chacineria/)
 - [Patrimonio y tradiciones](/zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/)
+
+- [Historia y formación territorial](/zonas-cercanas/sierra-de-bejar/candelario/historia/): poblamiento, jurisdicción, comunidad judía y archivos.
