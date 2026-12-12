@@ -89,3 +89,7 @@ Referencia: Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 187–1
 ## Las Hurdes en el siglo XIX
 
 [Reorganización territorial y sociedad decimonónica](/zonas-cercanas/las-hurdes/historia/siglo-xix/): municipios, caminos históricos y representaciones de la comarca.
+
+## El siglo XX
+
+[El Real Patronato y las transformaciones del siglo XX](/zonas-cercanas/las-hurdes/historia/siglo-xx/): asistencia sanitaria, educación y patrimonio institucional.
