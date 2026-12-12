@@ -16,6 +16,8 @@ El paisaje municipal se comprende mejor recorriendo sus contrastes: laderas fore
 
 [Espacios protegidos y conservación](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/espacios-protegidos/): Parque Natural, Red Natura 2000 y usos del territorio.
 
+[Vegetación y hábitats](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/vegetacion/) · [El haya monumental](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/haya-monumental/)
+
 ## El haya monumental
 
 El haya (Fagus sylvatica) figuraba con el código AS-SA-02 y 33 metros de altura en la relación de especímenes singulares reproducida en las normas urbanísticas de La Vellés (p. 99 del PDF). Esta referencia es indirecta respecto al catálogo autonómico. Las edades divulgadas difieren: Rincones Forestales habla de más de 250 años y La Crónica de Salamanca recoge una estimación de 400 años. No se dispone de datación dendrocronológica.
