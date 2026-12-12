@@ -28,6 +28,6 @@ La feria de San Marcos recuerda el papel del intercambio agrícola y ganadero. L
 - [Reseña sobre apicultura tradicional, 6-2-2015](https://mielesdelrudron.wordpress.com/2015/02/06/herguijuela-de-la-sierra-salamanca-siglos-de-tradicion-apicola/).
 - [Martín Martín, 2013, ficha editorial](https://www.institutodelasidentidades.es/herguijuela-de-la-sierra-la-tradicion-la-historia-el-habla-y-otras-claves-de-su-identidad/).
 
-Extractos recuperados el 12-12-2026; no consulta del Catastro original.
+Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
