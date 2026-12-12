@@ -4,7 +4,7 @@ title: "Geografía y geología de la Sierra de Béjar"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 5
-has_children: false
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/geografia/
 description: "Relieve, sustrato granítico, tectónica de bloques y evolución geomorfológica de la Sierra de Béjar."
 last_modified_at: 2026-12-12
@@ -52,3 +52,7 @@ Consultados extractos y fichas devueltos por búsqueda el 12-12-2026:
 Pendientes lectura integral, cartografía geológica MAGNA y comprobación altimétrica IGN.
 
 [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Geografía de la Sierra de Francia](/geografia/) · [Candelario](/zonas-cercanas/sierra-de-bejar/candelario/)
+
+## Estudios especializados
+
+- [Glaciarismo de la Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/geografia/glaciarismo/).
