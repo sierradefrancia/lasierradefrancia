@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 2
 description: "Grabados rupestres de Las Hurdes: líneas de inventario, conservación y comparación prudente con las pinturas de Las Batuecas."
 permalink: /zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Grabados rupestres
@@ -57,3 +57,19 @@ Extractos y registros bibliográficos consultados el 11-12-2026; no lectura ínt
 - [Inventario arqueológico de Las Batuecas](/lugares/las-batuecas/inventario-arqueologico/)
 - [Nuñomoral](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/nunomoral/)
 - [Pinofranqueado](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/pinofranqueado/)
+
+## Inventario abierto y conservación institucional
+
+La Agenda Urbana Territorial Noroeste de la Diputación de Cáceres recoge más de treinta estaciones rupestres. Entre sus ejemplos figuran Tesito de los Cuchillos (Castillo), Las Pimpollosas (Sauceda), Huerto del Cura (Aceitunilla), Vegacha del Rozo (Azabal) y Peña de la Rueca (Casar de Palomero). La cifra es una referencia institucional, no un inventario exhaustivo actualizado.
+
+En abril de 2024 la Junta anunció actuaciones de estudio de nuevos hallazgos, renovación de señalización y protección frente a trabajos forestales. Su interpretación cronológica sitúa los comienzos hacia el final del Bronce y destaca fases de la Edad del Hierro y romanización. Estas atribuciones generales no permiten fechar cada motivo individual.
+
+El conjunto participa en el itinerario cultural europeo Caminos de Arte Prehistórico. La Diputación documentó una reunión técnica en marzo de 2024 con administraciones y ADIC-HURDES. Los anuncios de actuación no acreditan su ejecución completa ni la accesibilidad actual de cada estación.
+
+### Referencias institucionales
+
+- [Agenda Urbana Territorial Noroeste, patrimonio cultural, p. 99 del PDF](https://agendaprovincial.dip-caceres.es/wp-content/uploads/2025/02/01-AU-DIPUTACION-DE-CACERES-NOROESTE.pdf#page=99).
+- [Junta de Extremadura, 4-4-2024, programa de reactivación de la ruta](https://www.juntaex.es/es/w/junta-reactiva-ruta-grabados-hurdanos?inheritRedirect=true).
+- [Diputación de Cáceres, 25-3-2024, cooperación para el estudio y visita](https://www.dip-caceres.es/actualidad/noticias/diputacion-de-caceres-busca-impulsar-el-conocimiento-y-visita-al-conjunto-de-petroglifos-hurdanos/).
+
+Extractos consultados el 12-12-2026. Pendientes catálogo individual, bibliografía arqueológica específica y comprobación de actuaciones.
