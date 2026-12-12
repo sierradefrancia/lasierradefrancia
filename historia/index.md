@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-12
 layout: default
 title: Historia de la Sierra de Francia
 nav_order: 9
@@ -325,7 +325,7 @@ La investigación deberá distinguir entre:
 - Movimientos de población documentados.
 - Tradiciones populares posteriores.
 
-El objetivo será establecer qué puede afirmarse con seguridad y qué explicaciones permanecen abiertas.
+Las referencias bibliográficas a Saltu de Francia en 1188 y la transcripción secundaria de un diploma de 1192 que identifica expresamente el río Francia sitúan el nombre antes de la organización concejil de Miranda (1213–1215). No resuelven su etimología, pero amplían el horizonte documental conocido. Consulta [la historia del nombre Francia](/historia/edad-media/origen-del-nombre-francia/) y [la investigación completa](/investigacion/por-que-sierra-de-francia/).
 
 ---
 
