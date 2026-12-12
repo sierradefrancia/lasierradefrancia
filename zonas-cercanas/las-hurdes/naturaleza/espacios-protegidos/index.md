@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 3
 permalink: /zonas-cercanas/las-hurdes/naturaleza/espacios-protegidos/
 description: "Red Natura 2000, árboles singulares y patrimonio natural protegido de Las Hurdes."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Espacios naturales protegidos de Las Hurdes
@@ -46,6 +46,34 @@ Los ríos Hurdano, Ladrillar y Esperabán integran una zona de interés priorita
 | Volcán del Gasco | Nuñomoral | Lugar de interés científico |
 
 El informe del Consejo Económico y Social de Extremadura recoge estos cuatro elementos en su inventario comarcal (p. 84). El nombre tradicional Volcán del Gasco no demuestra por sí mismo un origen volcánico.
+
+## Los árboles singulares y su entorno protegido
+
+El Decreto 64/2023, de 24 de mayo, mejora la precisión cartográfica de las declaraciones anteriores. Su anexo II permite distinguir tres configuraciones de protección en Las Hurdes.
+
+### Tejos del Cerezal
+
+La declaración comprende una formación arbórea, no solamente un ejemplar de tejo (Taxus baccata). La delimitación de 2023 utiliza el arroyo del Cerezal, su zona de policía en la margen izquierda y cortafuegos próximos al límite municipal de Caminomorisco. La protección territorial permite considerar las condiciones ambientales del conjunto, incluida la humedad y la continuidad de la vegetación. Una publicación divulgativa de la Junta atribuye históricamente unas 13 hectáreas al espacio; no se ha calculado la superficie del polígono actualizado.
+
+### Enebro de Las Mestas
+
+El anexo II identifica el ejemplar dentro de la pedanía de Las Mestas, municipio de Ladrillar. Su protección individual debe distinguirse de la conservación de las comunidades de enebros del entorno. La edad, las dimensiones y el estado sanitario actuales requieren una ficha dendrométrica fechada; no se deducen de la declaración legal.
+
+### Madroña de Guijarroblanco
+
+El ejemplar se encuentra en Pinofranqueado. El decreto de 2023 establece un área de protección de 200 metros de radio alrededor de su ubicación. El madroño (Arbutus unedo) es un componente de la vegetación mediterránea; la singularidad de este ejemplar no implica que la especie sea excepcionalmente rara en toda la comarca.
+
+### Comparación territorial
+
+La figura extremeña de Árbol Singular admite ejemplares individuales y agrupaciones. Los criterios administrativos incluyen rareza, dimensiones, edad y valor histórico o cultural. La comparación con los árboles monumentales de la Sierra de Francia debe distinguir la singularidad biológica de la figura jurídica aplicable en cada comunidad autónoma.
+
+Fuentes de esta ampliación, consultados los extractos indexados el 12-12-2026:
+
+- [Decreto 64/2023, anexo II, DOE de 30 de mayo](https://doe.juntaex.es/otrosFormatos/html.php?anio=2023&doe=1020o&xml=2023040107).
+- [Junta de Extremadura, procedimiento de declaración de árboles singulares](https://www.juntaex.es/es/w/3122?inheritRedirect=true).
+- [Conservación de la naturaleza en Extremadura, apartado Árboles Singulares](https://extremambiente.juntaex.es/files/biblioteca_digital/Conservacion%20de%20la%20Naturaleza%20en%20Extremadura.pdf#page=12).
+
+Pendientes: biometría, estado sanitario, cartografía actualizada y condiciones de acceso. No se han comprobado sobre el terreno.
 
 ## Visitar y conservar
 
