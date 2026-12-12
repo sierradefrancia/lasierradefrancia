@@ -29,6 +29,10 @@ La entrada de Rebollosa del diccionario de Madoz (1849, tomo XIII, p. 384), repr
 
 El BOE de 9 de noviembre de 1976, p. 22138, recoge un expediente expropiatorio vinculado al embalse de Gabriel y Galán. Registra solicitudes y reclamaciones sobre extensión y medición de fincas de propietarios de Rebollosa durante 1971 y 1972. El documento acredita la existencia de controversias sobre las propiedades afectadas, no que el núcleo habitado quedara inundado.
 
+## Patrimonio religioso
+
+La Conferencia Episcopal Española identifica la parroquia de San Lorenzo en Rebollosa. La Diócesis de Salamanca la incluye en el arciprestazgo Virgen de la Peña de Francia. No se dispone de una descripción arquitectónica contrastada ni de horarios de culto o visita.
+
 ## El río y el paisaje
 
 El Ladrillar pertenece a la cuenca del Tajo a través del Alagón. El plan provincial de depuración de 2020 identifica el Ladrillar como cauce receptor asociado a Rebollosa y el arroyo del Cubo como el correspondiente a Herguijuela. El documento describe una situación administrativa de aquel momento, no el estado actual de las instalaciones ni la calidad del agua.
@@ -59,4 +63,7 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [Madoz, entrada Rebollosa, reproducción secundaria](https://es.wikipedia.org/wiki/Rebollosa).
 - [BOE, 9-11-1976, pp. 22138–22139](https://www.boe.es/boe/dias/1976/11/09/pdfs/A22138-22139.pdf#page=1).
 
-Extractos de estas cinco referencias y del portal Sierras de Salamanca recuperados el 12-12-2026. Las referencias provinciales anteriores requieren cotejo independiente. No se acredita consulta del manuscrito de 1455, del original de Madoz ni inspección de campo.
+- [Conferencia Episcopal Española: directorio parroquial](https://www.conferenciaepiscopal.es/parroquias-de-la-diocesis-de-salamanca/).
+- [Diócesis de Salamanca: arciprestazgos](https://www.diocesisdesalamanca.com/parroquias/).
+
+Directorios parroquiales cotejados el 12-12-2026. Las restantes referencias históricas y provinciales requieren cotejo independiente; no se acredita inspección de campo.
