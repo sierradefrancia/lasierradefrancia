@@ -44,6 +44,24 @@ La categoría propuesta es Lugar de Interés Etnológico. El ámbito principal c
 
 El procedimiento prevé control patrimonial de las intervenciones. La resolución consultada acredita la incoación y la inscripción provisional, no la conclusión del procedimiento.
 
+## Patrimonio singular y servicios colectivos
+
+### RIA-PAT-001 — Antiguas escuelas
+
+El edificio escolar, separado del caserío, representa la intervención pública en la educación rural durante el primer tercio del siglo XX. Su emplazamiento favorece iluminación y ventilación. Frente a las cubiertas domésticas de pizarra, presenta una cubierta de teja cerámica. El informe técnico de octubre de 2025 documenta un derrumbe extenso de la techumbre. No se acredita su estado posterior.
+
+El programa escolar del Real Patronato permite relacionar Riomalo con Asegur, El Gasco, Ovejuela, Cabezo y otros asentamientos. El expediente cita el estudio de José Pedro Domínguez Domínguez, *Real Patronato de las Hurdes (1922-1931): Una institución de beneficencia al servicio de las Hurdes* (2007), que queda como referencia indirecta pendiente de lectura. La introducción del expediente fecha la creación del Patronato en 1930, dato que requiere contraste con la documentación fundacional.
+
+### RIA-PAT-002 — Iglesia
+
+El templo, situado en la parte elevada del núcleo, se atribuye provisionalmente al tránsito del XIX al XX. La fábrica combina piedra y ladrillo; los contrafuertes responden al empuje de los arcos interiores. La fachada reúne acceso arqueado, óculo y espadaña. El informe menciona una pila bautismal y un crucificado articulado policromado, de cronología incierta y posible procedencia de Ladrillar.
+
+El encabezamiento del apartado 3.2 del expediente menciona a la Virgen de los Dolores, mientras que la descripción identifica a Santa Teresa de Jesús. No se resuelve esta contradicción sin documentación parroquial.
+
+Los identificadores anteriores son registros editoriales locales, no inscripciones oficiales ni nuevas entidades del registro semántico central.
+
+Fuente directa: BOE-A-2025-25509, anexo I, apartado 3.2; contraste adicional con la nota de la [Junta de Extremadura de 12-11-2025](https://www.juntaex.es/w/la-junta-de-extremadura-inicia-los-tramites-para-declarar-bien-de-interes-cultural-la-alqueria-hurdana-de-riomalo-de-arriba?inheritRedirect=true). Consultados el 12-12-2026.
+
 ## Conocer el conjunto
 
 La visita debe realizarse por espacios públicos, respetando la privacidad y evitando edificios abandonados o inestables. La lectura del conjunto resulta más enriquecedora si se relaciona con los otros núcleos del valle y con [Las Batuecas](/lugares/las-batuecas/).
@@ -53,4 +71,4 @@ La visita debe realizarse por espacios públicos, respetando la privacidad y evi
 - [BOE-A-2025-25509, resolución y anexos](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25509), consultados el 12-12-2026: resolución, introducción y delimitación.
 - [DOE 218, 12 de noviembre de 2025](https://doe.juntaex.es/pdfs/doe/2025/2180o/2180o.pdf#page=225), extracto de la publicación autonómica.
 
-Pendientes: lectura detallada del inventario de edificios, evolución demográfica individual, documentación histórica local y comprobación de resolución definitiva.
+Pendientes: inventario de viviendas, evolución demográfica individual, documentación parroquial y fundacional del Patronato, documentación histórica local y comprobación de resolución definitiva.
