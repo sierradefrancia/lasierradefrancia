@@ -45,3 +45,5 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 - [Geología y geomorfología](/zonas-cercanas/las-hurdes/naturaleza/geologia/): sustrato, encajamiento fluvial y relación con los bancales.
 
 - [Hidrología y ecosistemas fluviales](/zonas-cercanas/las-hurdes/naturaleza/hidrologia/): cuencas, planificación y conservación de los ríos.
+
+- [Clima y microclimas](/zonas-cercanas/las-hurdes/naturaleza/clima/): precipitaciones, contrastes térmicos y paisaje cultural.
