@@ -23,6 +23,18 @@ La piedra local, la tierra y la madera constituyen los recursos fundamentales de
 
 La comparación con los pueblos serranos permite apreciar distintas respuestas constructivas a problemas compartidos: pendientes, economía de recursos y convivencia entre actividades domésticas y productivas. Véase [arquitectura tradicional hurdana](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/).
 
+### Tipologías y evolución de la vivienda
+
+El anexo I, apartados 2 y 3.1, del expediente patrimonial permite distinguir varias soluciones domésticas. Las construcciones más elementales tenían escasa altura, pocas aberturas y cubierta de pizarra sobre madera y ramaje. Rubio Masa (1985, pp. 10–11), citado en el expediente, relaciona las esquinas curvas con la estabilidad y la facilidad constructiva.
+
+La evolución hacia viviendas con dependencias diferenciadas para personas y animales expresa cambios en la habitabilidad. En Riomalo se documentan plantas cuadrangulares, dinteles de madera y mampostería ligada con tierra. Las diferencias de cota permiten organizar edificios en varios niveles sin imponer una trama regular. Las cubiertas pueden tener uno o dos faldones.
+
+Legendre (1927, p. 267), citado indirectamente, propone un origen de la vivienda permanente a partir de refugios pastoriles. Es una hipótesis historiográfica, no una secuencia arqueológica demostrada para cada edificio. Catani (1989, p. 48) destaca la coherencia visual de las cubiertas y registra transformaciones posteriores. La incorporación de cemento, tejas industriales y puertas metálicas responde a necesidades de habitabilidad y mantenimiento, además de modificar el paisaje construido.
+
+La comparación con la Sierra de Francia debe considerar las diferencias de recursos forestales y técnicas, sin reducir ambos territorios a una oposición entre pizarra y entramado de madera. El expediente señala la utilización histórica de roble melojo y castaño para estructuras, anterior a la intensificación de las repoblaciones de pino resinero.
+
+Fuente directa: [BOE-A-2025-25509, anexo I, apartados 2, 3 y 3.1](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25509), consultado el 12-12-2026. Legendre, Rubio Masa y Catani se conocen aquí mediante las citas del informe; sus obras originales quedan pendientes de lectura.
+
 ## Transformación y despoblación
 
 El informe técnico de 2025 relaciona la mejora de las comunicaciones a mediados del siglo XX con una etapa de fuerte pérdida demográfica. El abandono ha tenido consecuencias contrapuestas: ha reducido la sustitución de edificios tradicionales, pero ha favorecido su degradación. Una cubierta dañada compromete progresivamente la conservación de los restantes elementos constructivos.
