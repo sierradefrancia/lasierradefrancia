@@ -118,3 +118,7 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## El castañar y la cultura de la castaña
 
 [El castañar](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/castanar/): historia agraria, conservación del fruto, comercio y transformación del paisaje.
+
+## Ganadería y cultura pastoril
+
+[Ganadería y cultura pastoril](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/ganaderia/): majadas, poblamiento, cooperación vecinal y transformación forestal.
