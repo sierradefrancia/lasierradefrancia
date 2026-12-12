@@ -59,3 +59,31 @@ Alcance: extractos recuperados de las referencias enumeradas, sin lectura integr
 ## Estudios especializados
 
 - [Boda típica e indumentaria](/zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/boda-tipica/): ritual, memoria comunitaria y cultura material.
+
+
+## Calendario festivo y transmisión cultural
+
+La Candelaria (2 de febrero) se relaciona con el final del ciclo chacinero invernal. La ficha de Sierras de Salamanca describe la presentación de los niños nacidos durante el año anterior por sus madres tras la procesión. El programa municipal de fidelización de 2025 recoge la organización por mayordomos y el sorteo del rosco, cuyos boletos distribuyen jóvenes de la localidad. Su interpretación como antigua devoción de familias acomodadas requiere contraste con libros de cofradías. La noticia municipal del 5 de febrero de 2024 acredita la celebración de una degustación de más de 800 raciones de chichas y el reconocimiento como choriceros de honor de Carmen Muñoz y Juan García. Son datos de aquella edición, no cifras habituales.
+
+El Cristo del Refugio articula un ciclo devocional de primavera: traslado a la parroquia el primero de mayo, novenario y regreso a la ermita. Santa Ana, el 26 de julio, constituye la festividad patronal. La indumentaria tradicional participa en su procesión según Sierras de Salamanca. La boda típica de agosto se estudia en su [expediente propio](/zonas-cercanas/sierra-de-bejar/candelario/patrimonio-y-tradiciones/boda-tipica/).
+
+Los calendarios municipales de 2025 y 2026 permiten reconocer actividades contemporáneas vinculadas a la matanza, las Águedas, el viacrucis, la feria del embutido, los calbotes y el belén viviente. La Asociación Cuesta de la Romana figura como organizadora de varias recreaciones. Las fechas concretas varían: los calbotes se programaron para el 29 de noviembre de 2025 y el 1 de noviembre de 2026. Estos calendarios acreditan programación, no necesariamente ejecución de todos los actos ni antigüedad de cada práctica.
+
+## Gastronomía y cultura material
+
+La guía turística autonómica destaca el hornazo, los embutidos y el cocido de matanza. El pregón de José Antonio Sayagués de 2015, reproducido por el Ayuntamiento, ofrece un repertorio de memoria gastronómica que incluye sopas de ajo, migas, cardos, setas, truchas, orejas y patas de cerdo, así como perrunillas, mantecados y bollo maimón. Es un testimonio público de identidad culinaria, no un inventario de recetas exclusivas de Candelario. Las castañas asadas y el membrillo aparecen asimismo en un programa municipal de otoño sin año visible en el extracto consultado.
+
+La música y el vestido acompañan la sociabilidad festiva. Los programas recientes documentan actividades de canto y percusión, pero no permiten reconstruir por sí solos el repertorio histórico de tamborileros. Quedan pendientes grabaciones, identificación de intérpretes y comparación con las tradiciones musicales de la Sierra de Francia.
+
+## Fuentes de SB-027
+
+Extractos recuperados el 12-12-2026:
+- [Sierras de Salamanca, Candelario](https://www.sierrasdesalamanca.es/candelario/): ciclo religioso y festivo.
+- [Programa de fidelización, Candelaria 2025](https://fidelizacion.candelario.es/evento/la-candelaria/): mayordomía y rosco.
+- [Ayuntamiento, balance Candelaria 2024](https://www.candelario.es/noticias-del-ayuntamiento/candelario-celebro-sus-fiestas-en-honor-a-la-candelaria-desde-el-viernes-y-hasta-el-domingo/).
+- [Calendario municipal 2025](https://www.candelario.es/noticias-del-ayuntamiento/calendario-de-actividades-candelario-ano-2025/) y [2026](https://www.candelario.es/noticias-del-ayuntamiento/calendario-de-actividades-candelario-ano-2026/).
+- [Junta, ficha turística de Candelario](https://www.turismocastillayleon.com/cm/turismocyl/connector?alias=turismocyl&formatType=printable-pdf&idContent=23656&locale=es_ES&ownerIso=es_ES#page=1).
+- [Pregón de José Antonio Sayagués, 2015](https://www.candelario.es/seccion/pregon-de-fiestas-jose-antonio-sayagues-santa-ana-2015/).
+- [Programa municipal de otoño](https://www.candelario.es/seccion/programa-de-actividades-de-otono-en-candelario/).
+
+Pendientes fuentes etnográficas históricas, libros de cofradías, recetarios y testimonios musicales. Las fechas de programas no constituyen una agenda futura.
