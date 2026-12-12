@@ -29,6 +29,6 @@ La transmisión oral permite estudiar la variación de las tradiciones sin reduc
 - [Catálogo IDES, p. 52](https://www.institutodelasidentidades.es/book-digital/publicaciones_IDES/52/).
 - [Taller de patrimonio oral, 2018](https://www.i-bejar.com/noticias/comarca/ides-usal-desarrollan-taller-patrimonio-tradicion-mayores-herguijuela-sierra-30759.htm).
 
-Extractos recuperados el 12-12-2026; no lectura de la monografía ni escucha del archivo oral.
+Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
