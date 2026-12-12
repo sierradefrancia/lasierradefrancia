@@ -3,6 +3,7 @@ layout: default
 title: "Habla y memoria oral"
 parent: Cultura y tradiciones de Herguijuela
 grand_parent: Herguijuela de la Sierra
+description: "Toponimia, vocabulario tradicional y memoria oral de Herguijuela de la Sierra como fuentes de conocimiento de la identidad local."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/habla-memoria/
 last_modified_at: 2026-12-12
 ---

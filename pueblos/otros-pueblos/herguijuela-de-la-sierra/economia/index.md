@@ -4,6 +4,7 @@ title: "Economía y aprovechamientos tradicionales de Herguijuela"
 parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
 nav_order: 6
+description: "Historia de la economía de Herguijuela: agricultura, ganadería, aprovechamientos forestales, oficios e intercambios entre la Sierra y Las Hurdes."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/economia/
 last_modified_at: 2026-12-12
 ---

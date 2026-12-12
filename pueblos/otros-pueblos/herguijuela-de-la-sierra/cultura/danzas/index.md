@@ -3,6 +3,7 @@ layout: default
 title: "Danzas, tamborileros y patrimonio sonoro"
 parent: Cultura y tradiciones de Herguijuela
 grand_parent: Herguijuela de la Sierra
+description: "Tamborileros, danzas y memoria discográfica de Herguijuela de la Sierra, con testimonios sobre sus relaciones musicales con Las Hurdes."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/danzas/
 last_modified_at: 2026-12-12
 ---

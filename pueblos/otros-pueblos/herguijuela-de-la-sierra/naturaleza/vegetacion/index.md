@@ -3,6 +3,7 @@ layout: default
 title: "Vegetación y hábitats de Herguijuela"
 parent: Naturaleza de Herguijuela
 grand_parent: Herguijuela de la Sierra
+description: "Bosques, cultivos y hábitats de Herguijuela: robledales, castañares, humedad de los valles y testimonios históricos del paisaje vegetal."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/vegetacion/
 last_modified_at: 2026-12-12
 ---

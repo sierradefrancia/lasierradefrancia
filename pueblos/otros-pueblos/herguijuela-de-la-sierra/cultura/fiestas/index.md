@@ -3,6 +3,7 @@ layout: default
 title: "Fiestas y calendario tradicional"
 parent: Cultura y tradiciones de Herguijuela
 grand_parent: Herguijuela de la Sierra
+description: "San Blas, Virgen del Carmen, Corpus y costumbres de Nochebuena en Herguijuela: calendario festivo, ofrendas y tradiciones documentadas."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/fiestas/
 last_modified_at: 2026-12-12
 ---

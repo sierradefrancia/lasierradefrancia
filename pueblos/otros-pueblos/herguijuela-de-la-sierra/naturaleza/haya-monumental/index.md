@@ -3,6 +3,7 @@ layout: default
 title: "El haya monumental de Herguijuela"
 parent: Naturaleza de Herguijuela
 grand_parent: Herguijuela de la Sierra
+description: "Historia y singularidad biogeográfica del haya monumental de Herguijuela, su entorno de aliseda y las incertidumbres sobre su estado actual."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/haya-monumental/
 last_modified_at: 2026-12-12
 ---

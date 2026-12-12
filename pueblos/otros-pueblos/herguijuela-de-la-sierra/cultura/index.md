@@ -5,6 +5,7 @@ parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
 nav_order: 5
 has_children: true
+description: "Cultura y tradiciones de Herguijuela: calendario ritual, tamborileros, patrimonio sonoro, habla y relaciones con los pueblos serranos y hurdanos."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/
 last_modified_at: 2026-12-12
 ---

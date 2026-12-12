@@ -4,6 +4,7 @@ title: "Rutas y caminos de Herguijuela"
 parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
 nav_order: 7
+description: "Caminos y senderos de Herguijuela de la Sierra: itinerarios hacia La Alberca, Cepeda, Madroñal y Fuente Mundo, con referencias de recorrido."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/rutas/
 last_modified_at: 2026-12-12
 ---
