@@ -13,6 +13,12 @@ last_modified_at: 2026-12-12
 
 Herguijuela ocupa una posición de transición entre la Sierra de Francia y Las Hurdes. Para comprender su territorio conviene distinguir el caserío de la capital municipal, las laderas que lo rodean y los fondos de valle donde se encuentra Rebollosa. La altitud de 648 metros atribuida a la capital por el directorio provincial no representa la totalidad del relieve municipal.
 
+## El emplazamiento del pueblo y la Sierra del Cabril
+
+A mediados del siglo XIX, el diccionario de Pascual Madoz describía Herguijuela como un asentamiento en la base de la sierra del Cabril, situada al nordeste del caserío. Destacaba la relativa horizontalidad del centro de la población frente a las pendientes laterales y su apertura hacia el sur. Esta descripción histórica ayuda a interpretar la posición del núcleo urbano dentro de un relieve accidentado, sin confundir la altitud del pueblo con la de las cumbres.
+
+El directorio provincial atribuye al término una superficie redondeada de 32 kilómetros cuadrados. En este espacio se encuentran dos núcleos habitados, Herguijuela y Rebollosa, separados por un paisaje de laderas y valles.
+
 ## Una frontera administrativa en un paisaje continuo
 
 El límite entre Salamanca y Cáceres no constituye una divisoria ecológica uniforme. Desde Rebollosa, el valle del Ladrillar permite comprender la continuidad del paisaje hacia Riomalo de Abajo. Los caminos tradicionales relacionaban núcleos separados por laderas y barrancos, de modo que la distancia en línea recta explica poco sobre las comunicaciones históricas.
@@ -47,6 +53,12 @@ Los afloramientos de cuarcita y los canchales son elementos reconocibles del pai
 
 La incorporación de piedras con huellas fósiles a las fachadas constituye un vínculo entre geología y cultura material. Véase la [arquitectura tradicional](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arquitectura/) y el caso de [Monsagro](/pueblos/otros-pueblos/monsagro/). La presencia de una roca en un edificio no demuestra que proceda del afloramiento más próximo.
 
+## El Cubo y la Sierra del Castillo
+
+El Decreto 141/1998, que aprueba el Plan de Ordenación de los Recursos Naturales de Las Batuecas-Sierra de Francia, describe el límite de su zona I mediante referencias topográficas concretas: el lindero con La Alberca, las pistas hacia Rebollosa y la Sierra del Castillo y el arroyo del Cubo. El texto sigue este último hasta su desembocadura en el Alagón. Esta referencia normativa permite acreditar la conexión directa entre ambos cauces.
+
+El camino de los Hurdanos proporciona otra lectura del relieve. Desde Fuente Mundo desciende por el entorno del Cabril, con pedrizas de cuarcita y vistas hacia los riscos de La Orconera y la Sierra del Castillo. Cerca de Rebollosa aparecen pinares y construcciones de pizarra; el recorrido alcanza el valle del Ladrillar antes de llegar a Riomalo de Abajo. La descripción del itinerario permite reconocer estos contrastes, aunque no sustituye un mapa geológico de detalle.
+
 ## El territorio rural y su protección
 
 La modificación de las normas urbanísticas municipales de junio de 2018 distingue terrenos de protección natural de grado a, de grado b y una categoría específica para los cauces y sus márgenes. La primera responde a la fragilidad y singularidad de los valores biológicos; la segunda comprende, entre otros terrenos, áreas de aprovechamiento ganadero extensivo y montes públicos no incluidos en la primera.
@@ -68,6 +80,10 @@ Los itinerarios hacia Rebollosa, Fuente Mundo, Belén y el Alagón ofrecen persp
 - [Confederación Hidrográfica del Tajo, Reserva Natural Fluvial Río Batuecas](https://www.chtajo.es/documents/d/guest/reservas-hidrologicas-de-la-cuenca-del-tajo_batuecas-pdf#page=1).
 - [Diputación de Salamanca, modificación de las NUM, junio de 2018, p. 6 del PDF](https://www.lasalina.es/documentacion/normasurbanisticas/158_1_MODIFICACI%C3%93N%20PUNTUAL%20DE%20LAS%20NUM%20DE%20HERGUIJUELA%20DE%20LA%20SIERRA%20corregido%20por%20informes%20sectoriales%20junio%20de%202018.pdf#page=6).
 
-Consultados los extractos de las cuatro referencias anteriores. Quedan pendientes el análisis cartográfico de las cotas extremas municipales y la delimitación detallada de las subcuencas.
+Consultados los extractos de las cuatro referencias anteriores. - [Pascual Madoz, Diccionario geográfico-estadístico-histórico, entrada Herguijuela de la Sierra, transcripción digital](https://www.diccionariomadoz.com/tag/herguijuela-de-la-sierra/).
+- [Decreto 141/1998, BOCYL de 21 de julio, delimitación de la zona I, p. 19 del PDF](https://hispagua.cedex.es/sites/default/files/hispagua_legislacion/BOCYL19980721.pdf#page=19).
+- [Terranostrum, Camino de los Hurdanos](https://www.terranostrum.es/senderismo/camino-de-los-hurdanos).
+
+Quedan pendientes el cálculo cartográfico de las cotas extremas municipales y la delimitación detallada de las subcuencas.
 
 [Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Naturaleza](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/) · [Las Hurdes](/zonas-cercanas/las-hurdes/) · [Las Batuecas](/lugares/las-batuecas/)
