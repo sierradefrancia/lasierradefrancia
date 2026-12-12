@@ -81,3 +81,20 @@ La actividad artesanal estaba distribuida de manera desigual: se registran cinco
 La arriería conecta el territorio con mercados exteriores: trece arrieros de Lo Franqueado transportaban aceite a Béjar como actividad complementaria. Los intercambios no eliminaban las dificultades de comunicación ni la desigual disponibilidad de servicios. El dato documenta una relación económica concreta con un centro textil, sin demostrar el destino industrial de todo el aceite transportado.
 
 Fuente: [Camarero Bullón, García Juan y Luna San Eugenio (2023), pp. 205–211, cuadro 8](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=27). Consultado el texto académico y el cuadro el 12-12-2026; originales catastrales y conservación de instalaciones pendientes de cotejo.
+
+## Distribución territorial de los oficios artesanales
+
+La revista Extremadura, número 85 (diciembre de 2010), recoge una distribución de manufacturas tradicionales en el municipio de Nuñomoral:
+
+| Núcleo | Manufacturas citadas |
+|---|---|
+| El Gasco | Candiles, pipas y miniaturas de casas |
+| Fragosa y Cerezal | Castañuelas y mimbre |
+| Martilandrán | Objetos de corcho |
+| Asegur | Flautas y tamboriles |
+| Nuñomoral | Miniaturas, hojalata y bordados |
+| Vegas de Coria | Cuero |
+
+La distribución muestra la diversidad de materias primas y funciones: utensilios domésticos, instrumentos musicales, cestería y objetos ornamentales. No implica exclusividad de cada localidad ni acredita la continuidad actual de los talleres. Los instrumentos de madera ofrecen un hilo comparativo con las tradiciones musicales serranas, pendiente de estudiar mediante repertorios, constructores y técnicas concretas.
+
+Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://museo.getafe.es/omeka/files/original/Extremadura_85_2010-12.pdf#page=9), extracto consultado el 12-12-2026. Véase también [El Gasco](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/).
