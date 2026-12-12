@@ -9,21 +9,15 @@ last_modified_at: 2026-12-12
 
 # Fiestas y calendario tradicional
 
-Las celebraciones de Herguijuela permiten conocer la relación entre el calendario religioso, la organización vecinal y la economía tradicional. San Marcos y San Bartolomé ocupan un lugar destacado en las descripciones territoriales.
+Las fiestas locales permiten conocer la dimensión comunitaria y religiosa de Herguijuela.
 
-## San Marcos y la feria de primavera
+## El calendario municipal
 
-La celebración del 25 de abril conserva la memoria de una feria agrícola y ganadera. El traslado de la imagen desde el Humilladero hasta la iglesia, descrito para la víspera, relaciona dos espacios del patrimonio religioso local. La procesión, las ofrendas y el baile en la plaza articulan después el espacio colectivo.
+La ficha de la Diputación recoge el 3 de febrero y el 16 de julio como fiestas locales. Esta última fecha corresponde a la festividad de la Virgen del Carmen. El calendario administrativo no describe por sí mismo el desarrollo ritual ni la programación de cada año.
 
-La feria y la fiesta no son conceptos equivalentes: la primera remite al intercambio económico, mientras que la segunda comprende prácticas religiosas y comunitarias. Su coincidencia permite estudiar cómo las reuniones periódicas reunían funciones diferentes.
+## Preparar la visita
 
-## San Bartolomé
-
-Las celebraciones de agosto, descritas para los días 24 y 25, reúnen música, danza y participación de autoridades y mayordomos. La mayordomía constituye una forma de responsabilidad ritual que merece estudiarse mediante testimonios locales, sin presuponer que su organización haya permanecido invariable.
-
-## El calendario y la visita
-
-Las fechas tradicionales no equivalen a un programa municipal vigente. La Diputación recoge también el 3 de febrero y el 16 de julio como fiestas locales en su ficha municipal. Para asistir a celebraciones concretas debe consultarse la programación del año correspondiente.
+Para asistir a celebraciones concretas conviene consultar los anuncios municipales del año correspondiente.
 
 ## Referencias
 
