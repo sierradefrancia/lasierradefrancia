@@ -6,8 +6,8 @@ grand_parent: Zonas cercanas
 nav_order: 1
 has_children: false
 permalink: /zonas-cercanas/las-hurdes/geografia/
-description: "Geografía y territorio: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-11
+description: "Relieve, cuencas, poblamiento y delimitaciones históricas de Las Hurdes."
+last_modified_at: 2026-12-12
 ---
 
 # Geografía y territorio
@@ -86,3 +86,29 @@ La proximidad a Las Batuecas invita a comparar vertientes, cuencas y pasos de mo
 ## Información complementaria
 
 [Portal de Turismo de Extremadura](https://www.turismoextremadura.com/). Referencia general para preparar visitas.
+
+
+## Poblamiento y organización espacial
+
+El directorio comarcal reúne seis cabeceras municipales y 38 localidades adicionales, entre ellas Azabal, entidad local menor. La superficie de 499,37 km² y la población de 5.606 habitantes recogida por ADIC para enero de 2025 arrojan una densidad media aproximada de 11,2 habitantes por km². Es un cálculo sobre las cifras ya recogidas en el Atlas, no una nueva estimación censal. La media no describe la concentración de población en los fondos de valle ni las diferencias entre municipios.
+
+La distribución de los núcleos se relaciona con la disponibilidad de suelo cultivable, el acceso al agua y las comunicaciones. Los bancales amplían la superficie aprovechable en pendientes, pero su presencia no implica que todos estén irrigados ni que tengan la misma antigüedad. La red de caminos conecta los caseríos con parcelas, montes y otros asentamientos.
+
+## Tres escalas territoriales
+
+La cuenca hidrográfica explica la circulación del agua; el municipio delimita competencias administrativas; las jurisdicciones y derechos históricos permiten estudiar la organización de los recursos en épocas anteriores. Ninguna de estas escalas sustituye a las otras. El caso de La Rebollosa permite además examinar las relaciones culturales que atraviesan la frontera provincial sin modificar la adscripción administrativa.
+
+## Monografías para una lectura integrada
+
+- [Valle del Esperabán](/zonas-cercanas/las-hurdes/lugares-de-interes/valle-esperaban/)
+- [Valle del Malvellido](/zonas-cercanas/las-hurdes/lugares-de-interes/valle-malvellido/)
+- [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/)
+- [Las Mestas](/zonas-cercanas/las-hurdes/lugares-de-interes/las-mestas/)
+- [Casares de las Hurdes](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/casares-de-las-hurdes/)
+- [Hidrología](/zonas-cercanas/las-hurdes/naturaleza/hidrologia/)
+- [Geología](/zonas-cercanas/las-hurdes/naturaleza/geologia/)
+- [Directorio de pueblos y alquerías](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/)
+- [Relaciones con la Sierra](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/)
+- [La Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
+
+Esta ampliación sintetiza documentación existente y comprueba la presencia de los destinos enlazados en el repositorio. No supone nuevo cotejo externo. Quedan pendientes cartografía de cuencas y asentamientos, altimetría y series demográficas homogéneas.
