@@ -38,3 +38,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 - [Convento franciscano de Los Ángeles](/zonas-cercanas/las-hurdes/patrimonio/convento-los-angeles/): tradición fundacional, arquitectura y relaciones territoriales.
 
 - [Santa Catalina de Cambroncino](/zonas-cercanas/las-hurdes/patrimonio/santa-catalina-cambroncino/): arquitectura, cronología y memoria social.
+
+- [La Cruz Bendita de Casar de Palomero](/zonas-cercanas/las-hurdes/patrimonio/cruz-bendita/): devoción, memoria y crítica histórica.
