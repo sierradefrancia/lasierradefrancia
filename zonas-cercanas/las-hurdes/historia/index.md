@@ -93,3 +93,7 @@ Referencia: Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 187–1
 ## El siglo XX
 
 [El Real Patronato y las transformaciones del siglo XX](/zonas-cercanas/las-hurdes/historia/siglo-xx/): asistencia sanitaria, educación y patrimonio institucional.
+
+## Prehistoria y Antigüedad
+
+[Presencia humana antigua y evidencias arqueológicas](/zonas-cercanas/las-hurdes/historia/prehistoria-antiguedad/): cronología rupestre, estelas y cuestiones abiertas sobre romanización y poblamiento.
