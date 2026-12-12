@@ -20,7 +20,7 @@ Una reseña publicada en 2015 de la monografía de Begoña Martín Martín atrib
 
 ## Intercambio y recursos
 
-La feria de San Marcos recuerda el papel del intercambio agrícola y ganadero. Los antiguos caminos de arriería conectaban mercados y poblaciones a través de un relieve difícil. El [molino](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/) y la [ferrería](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/ferreria/) ilustran otros aprovechamientos históricos del agua y de los recursos minerales. No se presupone que estas instalaciones funcionaran simultáneamente.
+Los antiguos caminos de arriería conectaban mercados y poblaciones a través de un relieve difícil. El [molino](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/) y la [ferrería](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/ferreria/) ilustran otros aprovechamientos históricos del agua y de los recursos minerales. No se presupone que estas instalaciones funcionaran simultáneamente.
 
 ## Fuentes
 
