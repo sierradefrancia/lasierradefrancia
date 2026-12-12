@@ -4,11 +4,18 @@ title: "Cultura y tradiciones de Herguijuela"
 parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
 nav_order: 5
+has_children: true
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/
 last_modified_at: 2026-12-12
 ---
 
 # Cultura y tradiciones
+
+## Conocer las tradiciones
+
+- [Fiestas y calendario tradicional](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/fiestas/)
+- [Danzas, música y relaciones](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/danzas/)
+- [Habla y memoria oral](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/habla-memoria/)
 
 ## El calendario ritual
 
