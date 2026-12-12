@@ -54,3 +54,27 @@ La comparación con la Sierra de Francia y Las Hurdes debe investigar mercados d
 - [Centro de Estudios Bejaranos, Historia de Béjar](https://www.cebejaranos.com/publicaciones/historia-de-bejar-volumen-i). Índice bibliográfico consultado, capítulos pendientes.
 
 Consultas de extractos y fichas: 12-12-2026. Pendientes: fuero y delimitaciones originales, documentación medieval completa, evolución de las jurisdicciones y transición al régimen municipal contemporáneo.
+
+
+## La comunidad de Villa y Tierra y su fuero
+
+La edición crítica de Ruiz Asencio, Ruiz Albi y Herrero Jiménez (2019) distingue la formación del concejo independiente, la delimitación de su territorio y la recepción del derecho conquense. En su estudio (p. 55) sitúa la separación de Ávila en torno a 1208 y el deslinde el 5 de enero de 1209. Propone el 11 de junio de 1211 como fecha de concesión del fuero latino de Cuenca. El manuscrito romance conservado, datado aproximadamente hacia 1250 por los editores, no debe confundirse con el instrumento original de concesión. La datación y naturaleza del primer fuero han sido objeto de debate historiográfico.
+
+La comunidad comprendía la villa y las aldeas sometidas a su jurisdicción. El Censo-Guía de Archivos menciona 48 núcleos, cifra cuyo alcance cronológico y composición deben comprobarse antes de trasladarla a un mapa. Su descripción ofrece una cronología territorial que no coincide enteramente con la edición crítica: atribuye la segregación a 1211 y menciona una concesión territorial bajo Sancho IV. Conviene distinguir las sucesivas delimitaciones y confirmaciones de la constitución inicial del concejo.
+
+### Poblamiento, obligaciones y espacios comunes
+
+La descripción del fondo archivístico recoge disposiciones forales sobre la asignación concejil de solares a nuevos pobladores, el mantenimiento de las defensas y la prohibición de cultivar calles y ejidos. También menciona exenciones de los caballeros respecto a ciertas cargas. Estas normas permiten estudiar la organización del espacio y las diferencias jurídicas entre grupos sociales, pero no demuestran por sí mismas su cumplimiento cotidiano.
+
+El estudio comparativo publicado en Anuario de Estudios Medievales, volumen 20 (1990), examina los aprovechamientos de términos en Béjar, Plasencia y otras comunidades serranas. Su introducción distingue los bienes concejiles de las propiedades particulares y explica la coexistencia de derechos de uso colectivo con la propiedad privada. Los acuerdos pastoriles y las restricciones a usuarios externos ofrecen una vía de investigación comparada con los conflictos de aprovechamiento de La Alberca y Las Hurdes. No se presupone que las mismas ordenanzas rigieran en ambos territorios.
+
+### Fuentes específicas y alcance
+
+- [Ruiz Asencio, Ruiz Albi y Herrero Jiménez, Fuero de Béjar (c. 1250): estudios, edición y facsímil (2019), p. 55](https://www.ilcyl.com/publicaciones/Fuero_de_Bejar.pdf#page=56) y [extracto sobre la formación territorial](https://www.ilcyl.com/publicaciones/Fuero_de_Bejar.pdf#page=72).
+- [Ficha bibliográfica e índice de la edición crítica](https://dialnet.unirioja.es/servlet/libro?codigo=863632): incluye estudios históricos, lingüísticos y archivísticos.
+- [Censo-Guía de Archivos, descripción del fondo](https://censoarchivos.cultura.gob.es/CensoGuia/fondoDetailSession.htm?id=1388823).
+- [El aprovechamiento de términos a fines de la Edad Media castellana en las Comunidades de Villa y Tierra serranas, Anuario de Estudios Medievales 20 (1990)](https://estudiosmedievales.revistas.csic.es/index.php/estudiosmedievales/article/download/1155/1150/0#page=1).
+
+Extractos y registros recuperados el 12-12-2026. Pendientes lectura completa del fuero, identificación de aldeas y delimitaciones sucesivas, autoría y páginas específicas del artículo comparativo, y cotejo de diplomas originales.
+
+[Relaciones históricas de La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
