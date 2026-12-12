@@ -23,6 +23,22 @@ María José Vega Ramos, en su trabajo sobre la apropiación de los cuentos popu
 
 Félix Barroso Gutiérrez describe al tamborilero como participante destacado en celebraciones familiares, religiosas y comunitarias. Su actividad puede coexistir con otros oficios y con la transmisión de narraciones y repertorios tradicionales. La movilidad de los músicos permite estudiar relaciones culturales entre localidades sin presumir que todos los repertorios tienen un origen común.
 
+## Repertorios musicales y celebraciones documentadas
+
+Los estudios de Félix Barroso Gutiérrez publicados en 1991 y 1992 permiten localizar manifestaciones concretas, evitando reducir el folclore hurdano a una descripción genérica. En Casares de Las Hurdes documenta la salida procesional del Cristo el 14 de septiembre, acompañada por gaita, tamboril y castañuelas de olivo. Identifica a Baldomero Roncero, Luis Guerrero y Fausto Martín Vicente como músicos vinculados a la localidad. Son referencias históricas, no un programa festivo vigente.
+
+En su estudio de 1990 reproduce una descripción fechada en Caminomorisco el 9 de octubre de 1904, firmada por Tomás González, sobre el Ramo de San Blas de Nuñomoral: una ofrenda vegetal adornada, acompañada de cantos, baile y recitaciones dirigidas por el mayoral. La fuente de 1904 se conoce aquí indirectamente a través de Barroso. La comparación con los ramos serranos requiere estudiar cada repertorio y contexto ritual por separado.
+
+El trabajo de 1991 también recupera una referencia de la crónica regia de 1922 a cantos colectivos femeninos en Fragosa. Su interés historiográfico reside en el contraste con las descripciones contemporáneas que negaban la riqueza musical hurdana.
+
+### Referencias específicas
+
+- [Barroso Gutiérrez, Por las montañas de Las Hurdes: cantares y decires, Revista de Folklore 124 (1991)](https://funjdiaz.net/folklore/07ficha.php?ID=1243&NUM=124).
+- [Continuación, Revista de Folklore 135 (1992)](https://funjdiaz.net/folklore/07ficha.php?ID=1357&NUM=135).
+- [Barroso Gutiérrez, Revista de Estudios Extremeños, XLVI, 1 (1990), p. 232](https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_XLVI/1990/T.%20XLVI%20n.%201%201990%20en.-abr/RV10947.pdf#page=2).
+
+Extractos indexados comprobados el 12-12-2026; pendientes lectura íntegra, grabaciones y comprobación de continuidad actual.
+
 ## Memoria de las mujeres rurales
 
 El artículo de Karmele Mendoza Pérez y M.ª Adoración Martínez Aranda, publicado en 2025 en Athenea Digital, presenta una investigación realizada en 2022. Recoge doce historias de vida de mujeres de 63 a 89 años mediante entrevistas, observación y encuentros informales. El estudio incorpora las preocupaciones por el envejecimiento y la continuidad de la vida rural, así como la función de las asociaciones de mujeres. Constituye una aproximación cualitativa, no una encuesta representativa de toda la población.
