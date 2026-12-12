@@ -4,6 +4,7 @@ title: "Naturaleza de la Sierra de Béjar"
 parent: Sierra de Béjar
 grand_parent: Zonas cercanas
 nav_order: 6
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/naturaleza/
 description: "Gradiente climático, bosques, piornales, pastos y humedales de montaña."
 last_modified_at: 2026-12-12
@@ -54,3 +55,7 @@ Extractos recuperados efectivamente el 12-12-2026:
 Pendientes series climáticas, cartografía de vegetación y lectura integral de planes de gestión.
 
 [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/) · [Hidrología](/zonas-cercanas/sierra-de-bejar/geografia/hidrologia/)
+
+## Estudios especializados
+
+- [Fauna y biodiversidad de montaña](/zonas-cercanas/sierra-de-bejar/naturaleza/fauna/).
