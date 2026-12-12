@@ -32,7 +32,37 @@ La misión del Patronato, dirigida desde 1925 por Fausto Maldonado según Álvar
 
 La [factoría de El Jordán](https://listaroja.hispanianostra.org/ficha/factoria-de-el-jordan/) figura en la Lista Roja de Hispania Nostra. La ficha permite identificar un elemento patrimonial concreto, sin acreditar mediante esta consulta su estado actual. Las antiguas escuelas de [Riomalo de Arriba](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/riomalo-de-arriba/) aparecen también en la documentación de incoación de 2025. Estos edificios permiten relacionar historia institucional y arquitectura.
 
-La transformación forestal posterior se desarrolla en [Historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/). Quedan por estudiar de manera específica la Guerra Civil, la posguerra, las comunicaciones, la emigración y los cambios sociales de la segunda mitad del siglo.
+La transformación forestal posterior se desarrolla en [Historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/). La evolución posterior se aborda a continuación.
+
+## Guerra Civil y posguerra
+
+El dossier de geografía de la Universidad de Sevilla (2019, p. 98) identifica una interrupción del crecimiento demográfico durante la Guerra Civil en parte de Las Hurdes Altas, con una trayectoria diferente en Nuñomoral, cuya población aumentó hasta 1960. Esta síntesis no permite reconstruir la violencia política, las víctimas ni las experiencias particulares de cada localidad. Queda pendiente una investigación archivística específica.
+
+El Censo-Guía de Archivos del Ministerio de Cultura identifica expedientes de repoblación desde 1955 en el fondo municipal de Casares de Las Hurdes. Su descripción contextualiza las intervenciones iniciadas en la posguerra y las protestas asociadas a la restricción de usos comunales y a la gestión estatal de los rendimientos forestales. La mejora de infraestructuras y los conflictos por los recursos deben estudiarse conjuntamente, sin confundir los beneficios municipales con los ingresos de cada familia.
+
+## Emigración, herencia y retorno
+
+Enrique Luque Baena (1982) interpreta la movilidad hurdana mediante las restricciones económicas de las explotaciones familiares. El resumen de su investigación antropológica destaca el retorno de emigrantes para asumir tierras heredadas y reincorporarse a la comunidad. La distribución de los recursos familiares ayuda a explicar también determinadas prácticas matrimoniales. Es una interpretación antropológica situada en su contexto histórico, no una caracterización de todas las familias actuales.
+
+Matías Marcos (2016, p. 182) sitúa la intensificación del éxodo en los años setenta y remite a los estudios demográficos de Gurría Gascón y Mora Aliseda (1994). Para cuantificar la pérdida de población se necesitan series homogéneas, distinguiendo emigración acumulada, saldo migratorio y crecimiento natural.
+
+El dossier universitario de 2019 identifica un descenso especialmente acusado en las Hurdes Altas y una concentración relativa de población en cabeceras municipales. La desigual evolución de los núcleos requiere análisis por municipio y alquería.
+
+## Intervenciones y desarrollo territorial
+
+La descripción archivística de Casares sitúa tras la visita de Franco en 1954 un plan de regeneración comarcal y en 1976 el comienzo del Plan Hurdes, dirigido a mejorar infraestructuras. Estas referencias identifican programas históricos, pero no acreditan el grado de ejecución de cada actuación. Quedan pendientes sus expedientes, presupuestos y resultados.
+
+El abandono de terrenos agrícolas y la continuidad de los usos tradicionales constituyen dimensiones de la transformación del paisaje estudiadas también por la investigación contemporánea Narratives of land abandonment in a biocultural landscape of Spain (2023). La comparación con la Sierra de Francia debe considerar las diferencias locales en propiedad, movilidad y aprovechamientos.
+
+## Fuentes adicionales
+
+- [Censo-Guía de Archivos, fondo municipal de Casares de Las Hurdes](https://censoarchivos.cultura.gob.es/CensoGuia/archivodetail.htm?id=1629500), extracto de descripción archivística; expedientes originales pendientes.
+- [Luque Baena, Las Hurdes: apuntes para un análisis antropológico, REIS 17 (1982), pp. 7–37](https://doi.org/10.5477/cis/reis.17.7), resumen; la ficha digital lleva fecha de 2024.
+- [Universidad de Sevilla, dossier de salida de campo, 2019, p. 98](https://asignatura.us.es/joadtm27/dossier/Salida%20de%20campo%20itinerante%20senderista%20de%20geografia%202019.pdf#page=98), extracto.
+- [Matías Marcos, tesis doctoral, 2016, vol. I, p. 182](https://dehesa.unex.es/bitstream/10662/5147/1/TDUEX_2016_Matias_Marco-I.pdf#page=182), extracto.
+- [Narratives of land abandonment in a biocultural landscape of Spain (2023)](https://doi.org/10.1007/s10113-023-02125-z), extracto del apartado de metodología.
+
+Fuentes adicionales recuperadas mediante extractos indexados y resúmenes el 12-12-2026; no se acredita lectura íntegra.
 
 ## Fuentes
 
