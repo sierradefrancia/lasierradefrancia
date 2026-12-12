@@ -5,7 +5,7 @@ parent: "Las Hurdes y la Sierra de Francia"
 grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 description: "La Alberca y Las Hurdes: patrimonio y relaciones con la Sierra de Francia."
 ---
 
@@ -40,6 +40,24 @@ Referencias y síntesis recuperadas del estudio previo del Atlas; originales jud
 ## El siglo XVIII
 
 Un estudio del Boletín de la Real Sociedad Geográfica de 2023 describe, a partir del Catastro de Ensenada, dos ámbitos fiscales: La Alberca (con Caminomorisco y Nuñomoral) y Lo Franqueado. Esta organización no equivale por sí sola a propiedad de todo el territorio.
+
+## Fiscalidad y autonomía concejil en 1753
+
+Las Respuestas generales, analizadas por Camarero Bullón y colaboradoras (2023, pp. 211–216), muestran que la Casa de Alba ejercía jurisdicción civil y criminal, pero los concejos conservaban la elección de sus autoridades de justicia. Los pastos de realengo constituían una excepción al régimen señorial declarado por La Alberca y su socampana.
+
+| Concepto | Reales de vellón y maravedíes |
+|---|---|
+| Alcabalas de La Alberca y su socampana | 9189 reales |
+| Alcabalas de Lo Franqueado | 2944 reales y 20 maravedíes |
+| Censo enfitéutico satisfecho por Nuñomoral a La Alberca | 1360 reales y 20 maravedíes |
+
+Son obligaciones de naturaleza diferente, no una comparación directa de presión fiscal individual. La Casa de Alba percibía asimismo tercias reales del ámbito albercano mediante una prestación de 300 libras de cera. La apicultura estaba así vinculada también a la fiscalidad señorial.
+
+Las autoras distinguen la trayectoria de Lo Franqueado de la de los otros dos concejos. Contrastan asimismo el relato de las multas de Eugenio Larruga (1795) con las cuentas declaradas en 1753, que no respaldan plenamente sus cuantías ni sus destinatarios. Esta diferencia de fuentes merece conservarse sin negar la existencia de conflictos.
+
+La investigación concluye que los vínculos económicos con tierras salmantinas coexistían con la adscripción administrativa extremeña y eclesiástica a Coria. Es una interpretación historiográfica, no una delimitación territorial actual.
+
+Fuente: [Camarero Bullón, García Juan y Luna San Eugenio, 2023, pp. 211–216](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=33). Texto académico consultado el 12-12-2026; originales pendientes.
 
 ## Fuentes y cuestiones abiertas
 
