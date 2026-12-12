@@ -40,3 +40,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 - [Santa Catalina de Cambroncino](/zonas-cercanas/las-hurdes/patrimonio/santa-catalina-cambroncino/): arquitectura, cronología y memoria social.
 
 - [La Cruz Bendita de Casar de Palomero](/zonas-cercanas/las-hurdes/patrimonio/cruz-bendita/): devoción, memoria y crítica histórica.
+
+- [San Marcos de Altamira](/zonas-cercanas/las-hurdes/patrimonio/san-marcos-altamira/): historia franciscana, relaciones territoriales y desamortización.
