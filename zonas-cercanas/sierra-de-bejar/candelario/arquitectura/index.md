@@ -61,3 +61,5 @@ Extractos recuperados el 12-12-2026. Pendientes lectura completa, autoría y edi
 ## Estudios especializados
 
 - [La casa chacinera](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/casa-chacinera/): distribución productiva, vivienda y memoria material.
+
+- [Regaderas y patrimonio hidráulico](/zonas-cercanas/sierra-de-bejar/candelario/arquitectura/regaderas/): fuentes, regadío, molinos y conducción ducal.
