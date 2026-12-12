@@ -56,3 +56,5 @@ Pendientes lectura integral, cartografía geológica MAGNA y comprobación altim
 ## Estudios especializados
 
 - [Glaciarismo de la Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/geografia/glaciarismo/).
+
+- [Circos y lagunas glaciares](/zonas-cercanas/sierra-de-bejar/geografia/circos-y-lagunas/): Hoya Moros, Navamuño, Duque y Trampal.
