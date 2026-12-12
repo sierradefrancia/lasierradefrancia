@@ -38,7 +38,7 @@ La presencia de signos numéricos indica prácticas de registro, pero no identif
 
 La investigación sobre el [origen del nombre Sierra de Francia](/investigacion/por-que-sierra-de-francia/) incluye una hipótesis atribuida indirectamente a Maurits Broëns sobre una posible relación con los francos del siglo VI. Los estudios arqueológicos examinados en esta intervención no proporcionan una prueba de esa atribución. La cronología altomedieval de un asentamiento no identifica por sí sola el origen geográfico o lingüístico de sus habitantes.
 
-La prioridad sigue siendo recuperar las formas documentales antiguas del topónimo, incluido el testimonio de 1289 conocido por referencia secundaria. No se ha localizado aquí nueva evidencia etimológica.
+Las referencias bibliográficas de 1188 y la transcripción secundaria del diploma de 1192 amplían el horizonte documental del nombre Francia, anteriormente centrado en el deslinde de 1289. Ninguna de ellas demuestra una etimología franca ni una continuidad entre las comunidades tardoantiguas y los pobladores medievales. Véase [la investigación sobre Francia](/investigacion/por-que-sierra-de-francia/).
 
 ## Subsecciones
 
