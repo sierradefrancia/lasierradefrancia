@@ -58,6 +58,6 @@ La evolución de Rebollosa merece una lectura diferenciada, especialmente en rel
 - [Emilio Nieto Ballester, De toponimia latino-románica salmantina: otra vez sobre Herguijuela, p. 443](https://www.academia.edu/49057743/De_toponimia_latino_rom%C3%A1nica_salmantina_otra_vez_sobre_Herguijuela).
 - [Clemente Ramos y de la Montaña, Repoblación y ocupación del espacio en Extremadura (1142-c. 1350), pp. 11–38](https://www.academia.edu/11086955/_Repoblaci%C3%B3n_y_ocupaci%C3%B3n_del_espacio_en_Extremadura_1142_c_1350_Actas_de_las_I_Jornadas_de_Historia_Medieval_de_Extremadura_C%C3%A1ceres_200_p%C3%A1gs_11_38_trabajo_realizado_por_Juli%C3%A1n_Clemente_Ramos_y_Juan_Luis_de_la_Monta%C3%B1a_).
 
-- [Madoz, 1847, tomo IX, p. 173, transcripción secundaria de la entrada municipal](https://es.wikipedia.org/wiki/Herguijuela_de_la_Sierra).
+- [Madoz, 1847, tomo IX, p. 173, transcripción secundaria de la entrada municipal](https://www.diccionariomadoz.com/tag/herguijuela-de-la-sierra/).
 
 Consulta de extractos indexados el 11-12-2026 y de la transcripción de Madoz el 12-12-2026. Pendientes las respuestas generales del Catastro de Ensenada y una cronología documentada de los siglos XVI–XVIII y XX. No se acredita lectura íntegra, consulta de diplomas originales ni inspección arqueológica.
