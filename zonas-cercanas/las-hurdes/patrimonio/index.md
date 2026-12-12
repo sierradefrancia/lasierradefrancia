@@ -36,3 +36,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 - [Grabados rupestres](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/)
 
 - [Convento franciscano de Los Ángeles](/zonas-cercanas/las-hurdes/patrimonio/convento-los-angeles/): tradición fundacional, arquitectura y relaciones territoriales.
+
+- [Santa Catalina de Cambroncino](/zonas-cercanas/las-hurdes/patrimonio/santa-catalina-cambroncino/): arquitectura, cronología y memoria social.
