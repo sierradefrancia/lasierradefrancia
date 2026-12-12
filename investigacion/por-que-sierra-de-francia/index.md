@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-12
 layout: default
 title: "¿Por qué se llama Sierra de Francia?"
 parent: Investigación
@@ -38,6 +38,16 @@ No sabemos todavía cuál es la respuesta definitiva.
 Lo que sí hemos descubierto es que la historia del nombre resulta mucho más compleja de lo que parece.
 
 ---
+
+## Avance documental — 12 de diciembre de 2026
+
+Una nota geológica del IGME de 1956, página impresa 102, identifica la donación entre Granadilla y La Alberca de 1289 y reproduce la expresión «e va dar a Francia, e en Francia arriba». [Fuente](https://info.igme.es/biblioteca/ficheros/NotasComunicaciones/Comunicaciones_041_1956.pdf#page=80). El fragmento no antepone Peña ni Sierra al nombre. La posibilidad de un referente hidrográfico es una hipótesis de trabajo, no una identificación demostrada.
+
+Gabrielle Berrogain, Ordenanzas de La Alberca y sus términos Las Hurdes y Las Batuecas, AHDE 7 (1930), p. 382, nota 1, remite a los folios 34 y 36 del registro y fecha la donación el 8 de enero de la era de 1327. Su equivalencia impresa (1291) discrepa de la conversión habitual de la era hispánica (1289). [Edición](https://revistas.mjusticia.gob.es/index.php/AHDE/article/download/5060/5060/4833#page=2).
+
+Una [publicación de los Coloquios Históricos de Extremadura](https://chdetrujillo.com/pan-de-trigo-y-pan-de-ideas-las-limosnas-que-un-poeta-reclamo-y-un-obispo-consiguio/) reproduce un deslinde más amplio remitiendo a José Pablo Blanco Carrasco, Las Hurdes. Aislamiento, pobreza y redención social (2008), pp. 49–50. Pendiente cotejar ese libro y el registro original. La coincidencia de fecha y naturaleza jurídica permite vincular provisionalmente la noticia dominicana con la donación. No se ha comprobado la independencia de las transmisiones ni localizado el manuscrito.
+
+Prioridad: reconstruir el deslinde completo, identificar el referente de Francia y localizar el registro citado por Berrogain. Los estados preliminares de las secciones anteriores deben leerse a la luz de este avance.
 
 ## Un nombre que ya existía antes de Simón Vela
 
