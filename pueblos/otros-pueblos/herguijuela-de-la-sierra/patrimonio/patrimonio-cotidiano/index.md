@@ -42,7 +42,7 @@ El merendero junto al arroyo del Pontón conserva antiguas pozas y su canal de a
 - [Diócesis de Salamanca: inventario de iglesias y ermitas, mayo de 2026](https://www.diocesisdesalamanca.com/wp-content/uploads/2026/05/IGLESIAS-ERMITAS-diocesis-de-salamanca.pdf#page=2).
 - [Santuarios, ermitas y humilladeros, p. 162](https://etnoesfera.es/pdf/sagrados/Santuarios-ermitas-y-humilladeros2023.pdf#page=165).
 
-- [Diputación de Salamanca: recuperación de Las Pozas, 4-12-2026](https://www.lasalina.es/lasalina/presidencia/comunicacion/notasdeprensa/plan_sost_sf_merendero_herguijuela/), cotejada el 12-12-2026.
+- [Diputación de Salamanca: recuperación de Las Pozas, 4-12-2026](https://www.lasalina.es/lasalina/presidencia/comunicacion/notasdeprensa/plan_sost_sf_merendero_herguijuela/) (referencia pendiente de cotejo independiente).
 
 Las demás referencias requieren cotejo independiente; no se acredita inspección de campo.
 
