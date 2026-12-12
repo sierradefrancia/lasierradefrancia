@@ -6,7 +6,7 @@ nav_order: 3
 has_children: true
 description: "Sierra de Béjar: patrimonio, paisaje y excursiones desde la Sierra de Francia."
 permalink: /zonas-cercanas/sierra-de-bejar/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Sierra de Béjar
@@ -15,7 +15,9 @@ Montañas del Sistema Central. Una primera aproximación a este territorio desde
 
 ## Geografía y paisaje
 
-Montañas del Sistema Central. Su identidad territorial es propia y no debe confundirse con la Sierra de Francia.
+Macizo del Sistema Central con una extensa superficie cimera granítica y formas heredadas del glaciarismo cuaternario. Su identidad territorial es propia y no debe confundirse con la Sierra de Francia.
+
+[Geografía y geología de la Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/geografia/).
 
 ## Historia y relación con la Sierra de Francia
 
