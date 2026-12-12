@@ -43,9 +43,13 @@ Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación 
 
 ## Tradiciones
 
+[Cultura y tradiciones](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/) · [Economía y aprovechamientos tradicionales](/pueblos/otros-pueblos/herguijuela-de-la-sierra/economia/)
+
 La feria de San Marcos, celebrada tradicionalmente en abril, estuvo vinculada al intercambio agrícola y ganadero. La información turística describe las relaciones en verso, las danzas y las ramajeras, así como las celebraciones de San Bartolomé en agosto. La Diputación recoge como fiestas locales el 3 de febrero y el 16 de julio; las fechas de actos concretos deben comprobarse cada año.
 
 ## Preparar la visita
+
+[Rutas y caminos](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rutas/)
 
 El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alagón ofrecen experiencias complementarias. El relieve presenta desniveles importantes. Consultar señalización, restricciones del Parque Natural y condiciones de acceso antes de recorrer los caminos, especialmente en grupos organizados.
 
