@@ -50,3 +50,22 @@ Las declaraciones sobre daños por heladas en Lo Franqueado muestran además la 
 
 - [Camarero Bullón, García Juan y Luna San Eugenio (2023), Las Hurdes en el siglo XVIII, pp. 192–197](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=14). Páginas consultadas el 12-12-2026; manuscritos originales pendientes de cotejo.
 - [Historia de Las Hurdes](/zonas-cercanas/las-hurdes/historia/) y [La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/).
+
+## Ganadería, apicultura y mercados en 1753
+
+El cuadro 7 de Camarero Bullón, García Juan y Luna San Eugenio (2023, p. 203) permite comparar las explotaciones de seglares en los cuatro ámbitos históricos:
+
+| Ámbito | Caprino | Porcino | Colmenas |
+|---|---:|---:|---:|
+| La Alberca | 967 | 600 | 7044 |
+| Caminomorisco | 1075 | 912 | 483 |
+| Nuñomoral | 5063 | 621 | 1905 |
+| Lo Franqueado | 4350 | 326 | 3124 |
+
+Sumando las propiedades eclesiásticas, el cuadro registra 11530 caprinos, 2466 porcinos y 12721 colmenas. El texto de la p. 201 menciona 12556 colmenas como total, cifra que el cuadro atribuye a seglares; se adopta el desglose explícito del cuadro. El ámbito incluye La Alberca y no equivale a la comarca actual. La adscripción fiscal de las colmenas no identifica necesariamente su ubicación física. El recuento excluye determinadas categorías de animales, entre ellas los cerdos de autoconsumo familiar.
+
+La producción apícola y caprina conecta la economía del monte con los mercados regionales. Las autoras relacionan la comercialización con Ciudad Rodrigo y consideran posibles intercambios con otros mercados y establecimientos religiosos. Estas interpretaciones no constituyen un registro cuantitativo de ventas.
+
+La fiscalidad eclesiástica revela también propiedades de vecinos albercanos en Sotoserrano, relacionadas con la producción de vino (p. 200). Es un ejemplo de explotación familiar que supera los límites concejiles.
+
+Fuente: [estudio de 2023, pp. 198–205, especialmente cuadro 7](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=25). Texto y cuadro recuperados el 12-12-2026; documentación original no cotejada.
