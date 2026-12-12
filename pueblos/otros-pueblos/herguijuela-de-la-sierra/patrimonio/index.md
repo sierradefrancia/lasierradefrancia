@@ -18,7 +18,7 @@ El caserío serrano, los caminos y los restos de establecimientos religiosos y p
 |---|---|---|
 | HER-PAT-001 | Iglesia de la Asunción | Portal territorial |
 | HER-PAT-002 | Barrio del Castillo | Estudio académico, p. 486 |
-| HER-PAT-003 | Hospital de peregrinos | Portal territorial y subvención de 2019 |
+| HER-PAT-003 | [Hospital de peregrinos](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/hospital-peregrinos/) | Portal territorial y subvención de 2019 |
 | HER-PAT-004 | [Convento basiliano de Belén](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/convento-belen/) | Estudio patrimonial, p. 168 |
 | HER-PAT-005 | Arquitectura tradicional | Portal territorial |
 | HER-PAT-006 | Molino del camino del Haya | Portal territorial |
@@ -52,6 +52,6 @@ Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el 
 - [Diputación de Salamanca, subvenciones de capital, tercer trimestre de 2019, p. 13 del PDF](https://transparencia.lasalina.es/opencms/opencms/transparencia/informacioneconomica/documentos/2019/subvenciones/SUBVENCIONES_CAPITAL_3_TRIMESTRE_2019.pdf#page=13).
 - [El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168](https://www.cervantesvirtual.com/s3/BVMC_OBRAS/037/4b2/888/2b2/11d/fac/c70/021/85c/e60/64/mimes/0374b288-82b2-11df-acc7-002185ce6064.pdf#page=171).
 
-El extracto de Sierras de Salamanca se ha recuperado el 12-12-2026. Las restantes referencias anteriores requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
+El extracto de Sierras de Salamanca se ha recuperado y contrastado en HER-008 el 12-12-2026. Las restantes referencias anteriores requieren cotejo independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
