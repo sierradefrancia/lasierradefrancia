@@ -11,19 +11,9 @@ last_modified_at: 2026-12-12
 
 El repertorio festivo de Herguijuela constituye una expresión de patrimonio inmaterial en la que confluyen movimiento, música, palabra y organización colectiva.
 
-## El repertorio
+## El repertorio local
 
-La descripción territorial de San Bartolomé menciona picao, paleo, ramo y botella. Estos nombres identifican piezas o modalidades del repertorio local, pero no permiten reconstruir por sí solos sus pasos, melodías ni evolución histórica. Una documentación completa requiere grabaciones, testimonios y transcripciones musicales.
-
-El tamboril acompaña la celebración. Su función no se reduce al acompañamiento sonoro: contribuye a organizar el movimiento y las transiciones rituales.
-
-## Los participantes
-
-Las descripciones distinguen danzarines, ramajeras y un personaje denominado Guion o Gracioso. La diferenciación de papeles permite estudiar la organización de la representación. No debe atribuirse a estos personajes una función histórica precisa sin documentación específica.
-
-## Las relaciones
-
-En San Marcos se describen composiciones en verso que expresan peticiones y agradecimientos. La palabra pública forma así parte de la celebración junto con el baile y la procesión. El estudio de sus textos permitiría conocer preocupaciones colectivas, fórmulas rituales y variaciones entre generaciones.
+La música y las danzas forman parte del patrimonio festivo serrano. La identificación de las piezas propias de Herguijuela exige testimonios o registros específicamente vinculados al municipio. No se debe trasladar automáticamente el repertorio de otros pueblos.
 
 ## Documentación y transmisión
 
