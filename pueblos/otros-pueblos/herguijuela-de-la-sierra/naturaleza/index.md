@@ -4,6 +4,7 @@ title: "Naturaleza de Herguijuela"
 parent: Herguijuela de la Sierra
 grand_parent: Otros pueblos
 nav_order: 4
+has_children: true
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/
 description: "Paisaje forestal, valles y patrimonio botánico de Herguijuela, incluida la historia de su haya monumental."
 last_modified_at: 2026-12-12
@@ -12,6 +13,8 @@ last_modified_at: 2026-12-12
 # Naturaleza y paisaje de Herguijuela
 
 El paisaje municipal se comprende mejor recorriendo sus contrastes: laderas forestales, cursos de agua, cultivos y afloramientos rocosos. Los caminos hacia La Alberca, Belén y Rebollosa permiten observar ambientes diferentes sin reducir el patrimonio natural a un único árbol.
+
+[Espacios protegidos y conservación](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/espacios-protegidos/): Parque Natural, Red Natura 2000 y usos del territorio.
 
 ## El haya monumental
 
