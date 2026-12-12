@@ -42,3 +42,5 @@ El Melero es un paisaje del Alagón en el entorno limítrofe de Salamanca y Các
 - [Ovejuela](/zonas-cercanas/las-hurdes/lugares-de-interes/ovejuela/)
 
 - [Valle del Malvellido: Martilandrán y Fragosa](/zonas-cercanas/las-hurdes/lugares-de-interes/valle-malvellido/)
+
+- [Cerezal y los Tejos del Cerezal](/zonas-cercanas/las-hurdes/lugares-de-interes/cerezal/)
