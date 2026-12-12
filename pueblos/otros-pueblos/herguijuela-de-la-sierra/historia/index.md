@@ -6,7 +6,7 @@ grand_parent: Otros pueblos
 nav_order: 2
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/historia/
 description: "Ecclesiola, señorío compostelano, poblamiento medieval y estructura urbana de Herguijuela de la Sierra."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Historia de Herguijuela de la Sierra
@@ -29,6 +29,20 @@ El análisis comparativo de Serrano-Piedecasas incluye Molinillo, Villanueva del
 
 La explicación tradicional deriva Ecclesiola de un diminutivo latino de iglesia. Emilio Nieto Ballester (p. 443) revisa críticamente el argumento documental: recoge las grafías Ecclesiola de 1188, 1192 y 1215, y El Guijuela de 1515. Advierte que las grafías latinas no prueban por sí solas la forma oral medieval. El topónimo no demuestra la existencia de un templo paleocristiano o visigodo ni permite fechar la fundación.
 
+## La villa a mediados del siglo XIX
+
+La entrada de Herguijuela de la Sierra del diccionario de Pascual Madoz (1847, tomo IX, p. 173), consultada mediante una transcripción secundaria, describe una villa con ayuntamiento al que estaba agregada Rebollosa, perteneciente al partido judicial de Sequeros. Registra 126 vecinos y 619 habitantes; no desglosa en esa cifra la población de ambos núcleos.
+
+La descripción de sus 120 casas incluye el edificio municipal y la alhóndiga, establecimiento relacionado con el almacenamiento y comercio de grano. La escuela elemental tenía cincuenta alumnos y una dotación de cien ducados, complementada por aportaciones de los escolares. La fuente menciona asimismo una pequeña cárcel, la iglesia de la Asunción, una ermita, una fuente pública y el cementerio.
+
+La recogida de correspondencia en Sequeros dos veces por semana muestra la dependencia de servicios supramunicipales. Los caminos hacia Cepeda y desde La Alberca hacia Sotoancho articulaban las comunicaciones con la Sierra y Las Hurdes. El estudio de la [economía tradicional](/pueblos/otros-pueblos/herguijuela-de-la-sierra/economia/) desarrolla los cultivos y manufacturas registrados por el mismo diccionario.
+
+## La memoria contemporánea
+
+La reconstrucción del siglo XX requiere fuentes diferentes de los diplomas medievales y los diccionarios geográficos. Las fotografías familiares y las entrevistas a vecinos constituyen un patrimonio documental para estudiar la escuela, los oficios, las celebraciones y las transformaciones del caserío. La sección de [habla y memoria oral](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/habla-memoria/) recoge las iniciativas locales de recuperación de estos materiales.
+
+La evolución de Rebollosa merece una lectura diferenciada, especialmente en relación con las propiedades agrarias y el embalse de Gabriel y Galán. Véase su [monografía](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/).
+
 ## Relaciones territoriales
 
 - [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
@@ -44,4 +58,6 @@ La explicación tradicional deriva Ecclesiola de un diminutivo latino de iglesia
 - [Emilio Nieto Ballester, De toponimia latino-románica salmantina: otra vez sobre Herguijuela, p. 443](https://www.academia.edu/49057743/De_toponimia_latino_rom%C3%A1nica_salmantina_otra_vez_sobre_Herguijuela).
 - [Clemente Ramos y de la Montaña, Repoblación y ocupación del espacio en Extremadura (1142-c. 1350), pp. 11–38](https://www.academia.edu/11086955/_Repoblaci%C3%B3n_y_ocupaci%C3%B3n_del_espacio_en_Extremadura_1142_c_1350_Actas_de_las_I_Jornadas_de_Historia_Medieval_de_Extremadura_C%C3%A1ceres_200_p%C3%A1gs_11_38_trabajo_realizado_por_Juli%C3%A1n_Clemente_Ramos_y_Juan_Luis_de_la_Monta%C3%B1a_).
 
-Consulta de extractos indexados el 11-12-2026. No se acredita lectura íntegra, consulta de diplomas originales ni inspección arqueológica.
+- [Madoz, 1847, tomo IX, p. 173, transcripción secundaria de la entrada municipal](https://es.wikipedia.org/wiki/Herguijuela_de_la_Sierra).
+
+Consulta de extractos indexados el 11-12-2026 y de la transcripción de Madoz el 12-12-2026. Pendientes las respuestas generales del Catastro de Ensenada y una cronología documentada de los siglos XVI–XVIII y XX. No se acredita lectura íntegra, consulta de diplomas originales ni inspección arqueológica.
