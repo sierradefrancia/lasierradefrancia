@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 1
 permalink: /zonas-cercanas/las-hurdes/pueblos-y-alquerias/caminomorisco/
 description: "Caminomorisco y sus siete alquerías: patrimonio, piscinas naturales, arquitectura hurdana y paisajes del Alagón."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Caminomorisco
@@ -35,7 +35,7 @@ La relación administrativa de estas localidades consta en el anexo II del DOE d
 
 ## Santa Catalina de Cambroncino
 
-El templo sobresale por su volumen respecto al pequeño caserío. La combinación de pizarra y ladrillo distingue su exterior de las viviendas tradicionales. Las guías consultadas discrepan entre los siglos XVII y XVIII para su datación; no debe confundirse una posible fecha de construcción con las de reformas posteriores. La visita exterior permite apreciar su singularidad sin depender de la apertura del interior.
+El templo sobresale por su volumen respecto al pequeño caserío. La combinación de pizarra y ladrillo distingue su exterior de las viviendas tradicionales. La Agenda Urbana Territorial Noroeste (2025) sitúa su construcción entre 1699 y 1703. Véase la [monografía de Santa Catalina](/zonas-cercanas/las-hurdes/patrimonio/santa-catalina-cambroncino/). La visita exterior permite apreciar su singularidad sin depender de la apertura del interior.
 
 ## Cambrón y la cultura del agua
 
