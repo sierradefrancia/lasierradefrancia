@@ -34,6 +34,21 @@ La recopilación etnobotánica del Instituto de las Identidades de Salamanca dis
 
 Extractos consultados el 12-12-2026. No se acredita un itinerario comercial específico.
 
+
+### Carboneo y circulación de productos entre comarcas
+
+La entrevista COSER-3624-01, realizada en Agallas (Salamanca), recoge memoria oral del transporte de carbón en caballerías hacia Ciudad Rodrigo y distingue el carbón producido en carboneras del cisco destinado al brasero. La informante describe prácticas que observó y recuerda, no un registro contable de mercancías. El testimonio permite comparar economías forestales de territorios próximos, sin atribuir automáticamente esas rutas a productores hurdanos.
+
+La obra etnográfica *Las Hurdes: tres estampas etnográficas* describe reuniones de visitantes hurdanos en El Casarito durante la jornada festiva de la Peña de Francia y encuentros musicales posteriores en La Alberca. Acredita una relación social narrada por el autor, no una ruta comercial carbonera. El índice del Centro de Documentación de Las Hurdes contiene entradas sobre carboneo y una fórmula rimada relativa a la venta del carbón; queda pendiente la consulta individual de sus registros.
+
+Fuentes consultadas el 12-12-2026 mediante extractos indexados:
+
+- [COSER, Agallas, entrevista 3624-01, p. 23 del PDF](https://corpusrural.es/coser/archivos/pdf/36_24_es.pdf#page=23).
+- [Las Hurdes: tres estampas etnográficas, Biblioteca Virtual Miguel de Cervantes](https://www.letrasmexicanas.mx/obra-visor/las-hurdes-tres-estampas-etnograficas/html/).
+- [Centro de Documentación de Las Hurdes, índice de lugares](https://lashurdescentrodedocumentacion.eu/archivo/lugares/).
+
+No se ha localizado evidencia independiente del transporte de cisco por el Paso de los Lobos hacia El Casarito.
+
 ## Los pinares históricos de Horcajo y Cambroncino
 
 Las actas del VII Congreso Forestal Español (2017, ruta 2, p. 6 impresa) recogen superficies históricas de 1.107 hectáreas en Horcajo, 59 en Cambroncino y 110 en Descargamaría, ya en el entorno de Sierra de Gata. La existencia de estos pinares sirvió de argumento para elegir el pino en las primeras políticas de repoblación. Bermejo Pinar y del Pozo Barrón (2009, p. 4 del PDF) califican el origen natural de Horcajo como posible; no es una demostración genética de continuidad hasta el presente.
