@@ -37,7 +37,17 @@ La publicación *Las Hurdes: visión interior*, p. 19 impresa, menciona olivares
 
 El Ministerio de Agricultura identifica el pliego de condiciones de la DOP Gata-Hurdes como vigente desde el 15 de febrero de 2007. Su documentación varietal de abril de 2026 señala la manzanilla cacereña como variedad exclusiva. La denominación abarca un territorio más amplio que Las Hurdes; no debe confundirse la continuidad paisajística del olivar con la delimitación jurídica de la protección. La presencia de olivos en la Sierra de Francia no implica pertenencia a esta DOP.
 
+## Paisaje agrario y transformación comercial
+
+El pliego oficial sitúa el olivar de la zona protegida hasta aproximadamente 800 metros de altitud, sobre terrenos predominantemente silíceos. Los bancales permiten aprovechar pendientes, aunque no todos están destinados al olivo. El apartado histórico describe pequeñas almazaras familiares hurdanas y el intercambio de aceite por alimentos. También recoge el desarrollo de la industria de aceituna de mesa durante los años sesenta y setenta, con cambios en la recolección y comercialización.
+
+La Manzanilla Cacereña tiene doble aptitud, para mesa y aceite. El Consejo Regulador indica su cultivo también en el sur de Salamanca, fuera de la denominación. Los 84 municipios amparados incluyen los seis hurdanos. El pliego recoge 449.430 hectáreas de ámbito territorial y 30.329 de olivar de esta variedad: cifras documentales de la zona completa, no estadísticas actuales de Las Hurdes. La certificación corresponde al aceite virgen extra que satisface las condiciones del pliego, no a cualquier producto de un olivar situado dentro de sus límites.
+
 ## Fuentes
+
+- [Pliego oficial Gata-Hurdes, Junta de Extremadura](https://www.juntaex.es/documents/77055/621148/DOP%2BGata-Hurdes.%2BPliego%2Bcondiciones.pdf/e734146d-d8ef-5e86-7abd-f198470fcdbb), extractos de pp. 2, 4 y 10 contrastados el 12-12-2026.
+- [Orden de 18 de abril de 2001, art. 4](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2001-8690), antecedente normativo y delimitación.
+- [Consejo Regulador, zona de producción](https://dopgatahurdes.com/nuestro-entorno/zona-de-produccion/) y [variedad](https://dopgatahurdes.com/nuestro-entorno/la-manzanilla-cacerena-variedad-autoctona/), fichas consultadas el 12-12-2026.
 
 - [Camarero Bullón, García Juan y Luna San Eugenio, 2023, p. 207](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=29), extracto consultado.
 - [Indumentaria tradicional en Las Hurdes (I)](https://www.cervantesvirtual.com/obra-visor/indumentaria-tradicional-en-las-hurdes-i/html/?indice=1), extracto con transcripción de 1734.
