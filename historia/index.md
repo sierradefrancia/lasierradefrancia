@@ -30,6 +30,21 @@ Queremos comprender qué sabemos, cómo lo sabemos y qué cuestiones permanecen 
 
 ---
 
+## Secciones de Historia
+
+La arquitectura temática y cronológica se encuentra en desarrollo. Los índices permiten recorrer las líneas de investigación previstas; las monografías existentes conservan su ubicación.
+
+- [Prehistoria y protohistoria](/historia/prehistoria/)
+- [Antigüedad y Alta Edad Media](/historia/antiguedad/)
+- [Edad Media](/historia/edad-media/)
+- [Edad Moderna](/historia/edad-moderna/)
+- [Historia religiosa](/historia/religion/)
+- [Siglo XIX](/historia/siglo-xix/)
+- [Siglos XX y XXI](/historia/siglos-xx-xxi/)
+- [Historia social y económica](/historia/sociedad-economia/)
+- [Historia del paisaje](/historia/paisaje/)
+- [Fuentes e investigación histórica](/historia/fuentes/)
+
 ## Historia documentada de los pueblos
 
 - [Historia de La Alberca](/pueblos/conjuntos-historicos/la-alberca/historia/)
