@@ -54,6 +54,6 @@ Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el 
 - [Diputación de Salamanca, subvenciones de capital, tercer trimestre de 2019, p. 13 del PDF](https://transparencia.lasalina.es/opencms/opencms/transparencia/informacioneconomica/documentos/2019/subvenciones/SUBVENCIONES_CAPITAL_3_TRIMESTRE_2019.pdf#page=13).
 - [El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168](https://www.cervantesvirtual.com/s3/BVMC_OBRAS/037/4b2/888/2b2/11d/fac/c70/021/85c/e60/64/mimes/0374b288-82b2-11df-acc7-002185ce6064.pdf#page=171).
 
-Cotejado el portal Sierras de Salamanca el 12-12-2026. Las restantes referencias anteriores requieren verificación independiente; no se acredita inspección de campo ni comprobación de protección jurídica individual.
+Referencias bibliográficas pendientes de cotejo independiente; no se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/) · [Rebollosa](/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/)
