@@ -41,6 +41,6 @@ El registro permite identificar la pieza en el patrimonio municipal. El autor ex
 
 - [Benito del Rey y Grande del Brío, Estaciones de grabados rupestres, p. 220](https://gredos.usal.es/bitstream/10366/71514/1/Estaciones_de_grabados_rupestres_en_la_c.pdf#page=6).
 
-El 12-12-2026 se han cotejado el resumen y las dos primeras páginas del estudio de Grande del Brío y el extracto de la p. 220 del estudio comparativo. Las declaraciones anteriores de consulta epigráfica requieren verificación independiente. No se acredita lectura íntegra de ambos artículos ni inspección de las piezas.
+Referencias arqueológicas y epigráficas pendientes de cotejo independiente; no se acredita lectura íntegra ni inspección de las piezas.
 
 [Inventario patrimonial](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/)
