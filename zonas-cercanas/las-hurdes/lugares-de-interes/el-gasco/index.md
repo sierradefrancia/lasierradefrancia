@@ -39,3 +39,11 @@ Las miniaturas de casas hurdanas reproducen a pequeña escala las soluciones de 
 El Centro de Interpretación de la Casa Hurdana presenta una reconstrucción de las dependencias domésticas, con cocina, habitaciones, bodega y espacios ganaderos. Su exposición permite relacionar la forma de los edificios con los usos familiares y productivos. Conviene distinguir la recreación museográfica de un interior histórico conservado intacto. Consultar previamente la apertura.
 
 Fuentes: [Turismo Hurdes, Centro de Interpretación](https://turismohurdes.es/las-hurdes/centros-tematicos/143-centro-de-interpretacion-de-la-casa-hurdana); [Las Casitas del Bodegón, descripción local de la artesanía](https://lascasitasdelbodegon.com/); [Guía comarcal, pp. 22–23](https://contenidos.plasencia.es/wp-content/uploads/2024/09/Guia_local_Hurdes.pdf#page=25). Extractos consultados el 12-12-2026; no se ha verificado la apertura ni realizado un censo de artesanos.
+
+## El Chorro de la Meancera y la red de caminos
+
+El salto de agua, también denominado Miacera, se encuentra en una garganta tributaria del Malvellido. La guía de Sabores Hurdanos estima su altura en unos 100 metros, cifra divulgativa que no equivale a una medición topográfica independiente. El itinerario publicado desde El Gasco suma 3,9 km de ida y vuelta, 253 m de ascenso acumulado y una duración orientativa de 85 minutos. Combina tramos empedrados, senderos y estructuras de madera.
+
+La documentación técnica del VII Congreso Forestal Español (2017, p. 9) recoge actuaciones de mejora del acceso a la cascada y de adecuación de 28 km de la ruta Luis Buñuel, entre Las Mestas y Fragosa, pasando por Aceitunilla, Nuñomoral y Cerezal. Estas intervenciones contemporáneas deben distinguirse de los caminos históricos: no acreditan por sí solas la antigüedad de cada tramo. La travesía entre Martilandrán y El Gasco permite relacionar el paisaje fluvial con las comunicaciones entre alquerías. No se ha comprobado el estado actual de las pasarelas ni de la señalización.
+
+Fuentes consultadas el 12-12-2026: [Sabores Hurdanos, ruta 10](https://www.saboreshurdanos.com/experiencia-hurdes/ruta-10-chorro-de-la-meancera/); [VII Congreso Forestal Español, documentación de campo, p. 9](https://7cfe.congresoforestal.es/sites/default/files/cfe_extenso_ruta2.pdf#page=10).
