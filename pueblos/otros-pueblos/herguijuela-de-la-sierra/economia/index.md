@@ -30,6 +30,28 @@ La fuente registra 126 vecinos y 619 habitantes. El término vecino designaba un
 
 Olivares, cerezos y viñas aparecen en la descripción territorial del municipio. Los caminos permiten observar cómo las parcelas se adaptan al relieve. La transformación de la aceituna en aceite vincula cultivo y actividad artesanal: el portal Sierras de Salamanca incluye una almazara ecológica local en su directorio. La ficha no permite determinar producción, empleo ni disponibilidad comercial actual.
 
+### El cerezo: un cultivo de importancia comarcal
+
+La tesis doctoral de Rodrigo Pérez Sánchez recoge estadísticas de la Junta de Castilla y León correspondientes a 2006 (tabla 6, p. 25). Herguijuela figura entre los principales municipios productores de cereza y guinda de la Sierra de Francia.
+
+| Municipio | Superficie de cerezo y guindo en 2006 (ha) |
+| --- | ---: |
+| Sotoserrano | 203 |
+| Herguijuela de la Sierra | 95 |
+| Santibáñez de la Sierra | 87 |
+| Garcibuey | 75 |
+| Madroñal | 73 |
+
+De las 95 hectáreas de Herguijuela, cinco correspondían a regadío. Estas cifras son históricas y no permiten estimar la superficie ni la cosecha actuales.
+
+El trabajo etnobotánico de E. Martín Martín (2007), recogido en CONECT-e, sitúa la expansión comarcal del cerezo en los años ochenta del siglo XX. Distingue la comercialización para consumo fresco y para transformación industrial, con participación de cooperativas. Un directorio sectorial identifica en Herguijuela la cooperativa Cofruher Monte Carmelo, dedicada a cerezas y aceitunas de mesa; queda por comprobar su situación actual.
+
+La vulnerabilidad de esta agricultura quedó reflejada en el pleno de las Cortes de Castilla y León del 15 de junio de 2004: el consejero de Agricultura cifró en unas 150 hectáreas la superficie afectada por una granizada en varios municipios, entre ellos Herguijuela. La cifra corresponde al conjunto de localidades afectadas, no exclusivamente a Herguijuela.
+
+El boletín turístico autonómico de mayo de 2025 distingue los pequeños cultivos tradicionales en terrazas, donde predomina el trabajo manual, de las explotaciones más extensas próximas a cauces en Herguijuela y Sotoserrano. El mismo boletín fecha en 2007 el reconocimiento de la Marca de Garantía de la cereza serrana. No se presupone que todas las explotaciones estén certificadas.
+
+La floración primaveral aporta también interés paisajístico. Una descripción de Rincones Forestales documenta fotográficamente los cerezos de Herguijuela y señala que suelen florecer antes que los de Madroñal y Cepeda. Las fechas concretas dependen de las condiciones meteorológicas de cada año. Los caminos públicos permiten apreciar el paisaje sin entrar en las fincas agrícolas.
+
 ### El olivar abancalado de Las Esposadas
 
 Los bancales permiten aprovechar laderas mediante superficies escalonadas. Su conservación depende del mantenimiento de los muros y del manejo del suelo; el abandono puede transformar tanto el paisaje como las condiciones de erosión.
@@ -71,6 +93,13 @@ Los antiguos caminos de arriería conectaban mercados y poblaciones a través de
 - [Irene Blanco, reportaje sobre Soleae, 23-9-2010](https://www.hosteleriasalamanca.es/reportajes/tematicos/soleae-aceite-produccion-herguijuela-sierra).
 - [Micocyl, folleto del sendero micológico Cepeda–Madroñal–Herguijuela](https://www.micocyl.es/sites/default/files/noticias_docs/folleto_cepeda-madronal-herguijuela.pdf#page=1).
 
-Consultados los extractos de las cuatro referencias añadidas y la reseña apícola de 2015. Pendientes la consulta íntegra de la monografía de Martín Martín, el Catastro de Ensenada original y las estadísticas agrícolas municipales. No se acredita inspección de campo.
+- [Pérez Sánchez, Rodrigo, tesis doctoral, Universidad de Salamanca, pp. 24–25](https://gredos.usal.es/bitstream/handle/10366/76315/DCA_Perez_Sanchez_R_Prospeccionycaracterizacion.pdf?isAllowed=y&sequence=1#page=34).
+- [CONECT-e, Prunus avium, comercialización, referencia a Martín Martín (2007)](https://conecte.es/index.php/es/plantas/1763-prunus-avium/manejo).
+- [Horticom, ficha Cofruher Monte Carmelo](https://www.horticom.com/empresas/e/coop-cofruher-monte-carmelo/42968).
+- [Cortes de Castilla y León, pleno de 15 de junio de 2004](https://www.ccyl.es/Publicaciones/TextoEntradaDiario?Legislatura=6&NumeroPublicacion=20&SeriePublicacion=DS%28P%29).
+- [Junta de Castilla y León, boletín turístico de mayo de 2025, p. 5](https://www.turismocastillayleon.com/es/espacio-profesionales/informaciones/boletin-turistico-castilla-leon/boletines-2025.ficheros/435042-Bolet%C3%ADn%20Mayo%202025_compressed.pdf#page=5).
+- [Rincones Forestales, cerezos en flor en la Sierra de Francia](https://rinconesforestales.com/donde-ver-los-cerezos-en-flor-del-parque-natural-de-las-batuecas-sierra-de-francia-salamanca/).
+
+Consultados los extractos de las seis referencias sobre el cerezo. Las referencias anteriores conservan sus límites documentales. Pendientes la consulta íntegra de la monografía de Martín Martín, el Catastro de Ensenada original y las estadísticas agrícolas municipales. No se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
