@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 3
 permalink: /zonas-cercanas/las-hurdes/historia/edad-media/
 last_modified_at: 2026-12-12
+description: "Poblamiento medieval de Las Hurdes, donación de las dehesas de Jurde y Batuecas, arrendamientos y relaciones con La Alberca."
 ---
 
 # Las Hurdes medievales

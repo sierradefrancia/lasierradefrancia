@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 7
 permalink: /zonas-cercanas/las-hurdes/historia/prehistoria-antiguedad/
 last_modified_at: 2026-12-12
+description: "Arqueología de Las Hurdes: grabados rupestres, estelas, propuestas cronológicas y límites de la evidencia sobre el poblamiento antiguo."
 ---
 
 # Prehistoria y Antigüedad de Las Hurdes

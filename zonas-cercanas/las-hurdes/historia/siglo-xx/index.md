@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 6
 permalink: /zonas-cercanas/las-hurdes/historia/siglo-xx/
 last_modified_at: 2026-12-12
+description: "El Real Patronato de Las Hurdes desde 1922: factorías, asistencia sanitaria, escuelas y transformaciones institucionales del siglo XX."
 ---
 
 # El Real Patronato y las transformaciones del siglo XX

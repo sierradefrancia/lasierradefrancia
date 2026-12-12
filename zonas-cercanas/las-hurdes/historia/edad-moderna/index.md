@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 4
 permalink: /zonas-cercanas/las-hurdes/historia/edad-moderna/
 last_modified_at: 2026-12-12
+description: "Jurisdicciones, ordenanzas albercanas, apicultura y conflictos por los aprovechamientos de Las Hurdes entre los siglos XVI y XVIII."
 ---
 
 # Las Hurdes en la Edad Moderna

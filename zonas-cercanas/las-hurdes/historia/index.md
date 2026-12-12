@@ -6,7 +6,7 @@ grand_parent: Zonas cercanas
 nav_order: 2
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/historia/
-description: "Historia de Las Hurdes: una aproximación desde la Sierra de Francia."
+description: "Historia de Las Hurdes desde la arqueología hasta el siglo XX: poblamiento, jurisdicciones, relaciones con La Alberca y transformaciones sociales."
 last_modified_at: 2026-12-12
 ---
 

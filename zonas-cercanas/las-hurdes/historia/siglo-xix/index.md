@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 5
 permalink: /zonas-cercanas/las-hurdes/historia/siglo-xix/
 last_modified_at: 2026-12-12
+description: "Las Hurdes en el siglo XIX: división provincial de 1833, reorganización municipal, concejos, parroquias y comunicaciones históricas."
 ---
 
 # Las Hurdes en el siglo XIX
