@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 5
 permalink: /zonas-cercanas/las-hurdes/cultura-y-gastronomia/olivar/
 last_modified_at: 2026-12-12
+description: "Historia del olivar hurdano, almazaras del siglo XVIII, técnicas domésticas y denominación de origen Gata-Hurdes."
 ---
 
 # Olivar, aceite y almazaras

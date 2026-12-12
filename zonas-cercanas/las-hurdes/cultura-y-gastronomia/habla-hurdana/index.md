@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 9
 permalink: /zonas-cercanas/las-hurdes/cultura-y-gastronomia/habla-hurdana/
 last_modified_at: 2026-12-12
+description: "Patrimonio lingüístico de Las Hurdes: investigación del habla espontánea, variación territorial, vocabulario y relaciones con Salamanca."
 ---
 
 # Habla hurdana y patrimonio lingüístico

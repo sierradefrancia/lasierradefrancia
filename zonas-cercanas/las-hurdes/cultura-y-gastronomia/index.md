@@ -6,7 +6,7 @@ grand_parent: Zonas cercanas
 nav_order: 6
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/cultura-y-gastronomia/
-description: "Cultura y gastronomía: una aproximación desde la Sierra de Francia."
+description: "Cultura y gastronomía de Las Hurdes: agricultura histórica, alimentación, tradiciones populares y relaciones con la Sierra de Francia."
 last_modified_at: 2026-12-12
 ---
 
