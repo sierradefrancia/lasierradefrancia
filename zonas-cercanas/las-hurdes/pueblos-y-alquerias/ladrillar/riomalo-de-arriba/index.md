@@ -74,6 +74,20 @@ Los identificadores anteriores son registros editoriales locales, no inscripcion
 
 Fuente directa: BOE-A-2025-25509, anexo I, apartado 3.2; contraste adicional con la nota de la [Junta de Extremadura de 12-11-2025](https://www.juntaex.es/w/la-junta-de-extremadura-inicia-los-tramites-para-declarar-bien-de-interes-cultural-la-alqueria-hurdana-de-riomalo-de-arriba?inheritRedirect=true). Consultados el 12-12-2026.
 
+## Historia local, población y calendario festivo
+
+La descripción histórica de Riomalo de Arriba en el diccionario de Pascual Madoz (1849, tomo XIII, p. 489) constituye una referencia para reconstruir el asentamiento decimonónico. Se ha localizado la referencia bibliográfica, pero no se ha cotejado todavía la página original. No debe confundirse con la entrada de Riomalo de Abajo.
+
+Una recopilación secundaria que remite al INE ofrece los siguientes datos: 69 habitantes en 1981, 16 en 2008 y 9 en 2024. Son cifras provisionales pendientes de comprobación en el Nomenclátor oficial, no una serie estadística validada. El INE advierte que desde 2024 la población de las unidades poblacionales procede del Censo Anual de Población, mientras que anteriormente se obtenía de las revisiones padronales. La comparación debe mantener la misma unidad territorial.
+
+El calendario festivo conserva una referencia a Santa Teresa de Jesús. El expediente patrimonial de 2025 sitúa su celebración local hacia mediados de agosto. Esta información refuerza la identificación de la patrona, aunque no resuelve por sí sola la discrepancia sobre la advocación formal del templo. No acredita tampoco las fechas de celebración de cada año.
+
+Fuentes consultadas el 12-12-2026:
+
+- [INE, Nomenclátor de población por unidad poblacional](https://www.ine.es/nomen2/): metodología; extracción de cifras locales pendiente.
+- [Riomalo de Arriba, recopilación secundaria](https://es.wikipedia.org/wiki/Riomalo_de_Arriba): referencia a Madoz y cifras demográficas pendientes de cotejo.
+- [BOE-A-2025-25509, anexo I, apartado 3.2](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25509): calendario festivo.
+
 ## Conocer el conjunto
 
 La visita debe realizarse por espacios públicos, respetando la privacidad y evitando edificios abandonados o inestables. La lectura del conjunto resulta más enriquecedora si se relaciona con los otros núcleos del valle y con [Las Batuecas](/lugares/las-batuecas/).
