@@ -78,3 +78,33 @@ El estudio comparativo publicado en Anuario de Estudios Medievales, volumen 20 (
 Extractos y registros recuperados el 12-12-2026. Pendientes lectura completa del fuero, identificación de aldeas y delimitaciones sucesivas, autoría y páginas específicas del artículo comparativo, y cotejo de diplomas originales.
 
 [Relaciones históricas de La Alberca y Las Hurdes](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/la-alberca/)
+
+
+## Los dominios de los Zúñiga y la administración señorial
+
+La ficha de autoridad del ducado en PARES sitúa los orígenes navarros del linaje y su expansión castellana desde el siglo XIII. Diego López de Zúñiga, justicia mayor de Castilla, reunió dominios mediante mercedes, compras y permutas. Entre ellos figuraban Bañares, Capilla y Burguillos del Cerro. Los testamentos de 1399 y 1417 organizaron mayorazgos para sus descendientes. Esta institución vinculaba bienes y derechos a una sucesión determinada; no equivale a una división administrativa moderna.
+
+La descripción del fondo OSUNA,F.3 interpreta la adquisición de Béjar en 1396 en relación con las vías pecuarias entre Castilla y Extremadura y los intereses ganaderos de la casa. El Plan Director de la Muralla de Béjar, p. 31, precisa la fecha de la permuta en 8 de junio de 1396. La relación entre trashumancia, rentas y manufacturas constituye una línea de investigación, no una demostración de que toda la lana bejarana procediera de los dominios ducales.
+
+### Una discrepancia sobre el título ducal
+
+PARES y el estudio de Serrano Rodríguez publicado en Anales de la Real Academia Matritense de Heráldica y Genealogía, 26 (2023), p. 265, sitúan la concesión del título de Béjar en 1485 a Álvaro López de Zúñiga y Guzmán. El estudio sobre el Estado de Béjar alojado en la web de Heras Santos ofrece, en cambio, 1476. Se conserva esta divergencia hasta localizar el instrumento regio y distinguir las concesiones relativas a Arévalo, Plasencia y Béjar.
+
+### Miranda del Castañar: parentesco y patrimonio
+
+Las capitulaciones conservadas bajo OSUNA,C.380,D.19-21, fechadas entre 1429 y 1439, relacionan a Pedro López de Zúñiga e Isabel de Guzmán con su hijo Diego, identificado por el catálogo como primer conde de Miranda del Castañar, y su matrimonio con Aldonza de Avellaneda. La descripción recoge donaciones de villas onubenses. Es evidencia de relaciones familiares y patrimoniales entre ramas nobiliarias, no de subordinación administrativa de Miranda al ducado de Béjar.
+
+### El archivo como patrimonio
+
+El fondo ducal OSUNA,F.3 del Archivo Histórico de la Nobleza comprende 495 cajas y 28 libros, con fechas extremas de 1156 a 1776. Según su historia archivística, hacia 1692 comenzó a concentrarse documentación de distintos estados en el palacio de Béjar. La incorporación a la casa de Osuna en 1777 favoreció una nueva organización de los fondos. El catálogo está parcialmente digitalizado; sus fechas extremas no equivalen a las fechas de existencia del ducado.
+
+### Referencias contrastadas en esta ampliación
+
+- [PARES, autoridad Ducado de Béjar](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/9253).
+- [Archivo Histórico de la Nobleza, fondo OSUNA,F.3](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3918078).
+- [Capitulaciones matrimoniales, OSUNA,C.380,D.19-21](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5019136).
+- [Plan Director de la Muralla de Béjar, p. 31](https://www.aytobejar.com/wp-content/uploads/2025/05/INFORME_Y_ANALISIS.pdf#page=32).
+- [Serrano Rodríguez, Ensalzar, ennoblecer, sublimar: el archivo de los Duques de Osuna, p. 265](https://www.ramhg.es/wp-content/uploads/2024/10/anales-26_2023-07_serrano_rodriguez.pdf#page=11).
+- [Estudio sobre el Estado de Béjar, extracto](https://www.heras-santos.net/Publicaciones/Historia%20de%20Bejar%20el%20Estado%20de%20Bejar.pdf#page=20).
+
+Consultadas descripciones y extractos recuperados el 12-12-2026; no se han leído las imágenes de los documentos originales ni la totalidad de los estudios. Pendientes: diploma ducal, mapa cronológico de dominios y estudio de rentas y administración.
