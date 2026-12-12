@@ -5,8 +5,9 @@ parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 2
 description: "Patrimonio monumental de Béjar: palacio ducal, murallas, iglesias, memoria judía y plaza de toros del Castañar."
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/patrimonio/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Patrimonio monumental
@@ -19,3 +20,7 @@ El casco histórico ocupa un espolón sobre el Cuerpo de Hombre. El palacio duca
 - <https://www.lasalina.es/web001/turismo/wtur/archivo/pdf/002_Sierra_Bejar_Candelario_es.pdf#page=3>
 
 [Béjar histórico](/zonas-cercanas/sierra-de-bejar/bejar/) · [Sierra de Béjar](/zonas-cercanas/sierra-de-bejar/)
+
+## Estudios especializados
+
+- [Murallas y evolución urbana de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/murallas/): recintos, puertas, arqueología y conservación.
