@@ -6,7 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 2
 permalink: /zonas-cercanas/las-hurdes/pueblos-y-alquerias/casar-de-palomero/
 description: "Casar de Palomero: barrios históricos, Cruz Bendita, patrimonio del olivar, Azabal, Pedro Muñoz y Ribera Oveja."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Casar de Palomero
@@ -17,7 +17,7 @@ En el extremo meridional de Las Hurdes, Casar de Palomero ofrece un paisaje de o
 
 La plaza Mayor porticada es un buen punto de partida. En ella se encuentra la casa vinculada a la estancia de Alfonso XIII en 1922. Desde la plaza pueden recorrerse los barrios identificados en la señalización local con símbolos cristianos, judíos y musulmanes. Los rótulos ayudan a interpretar la memoria urbana, pero no prueban por sí solos la antigüedad de cada edificio.
 
-La basílica de la Cruz Bendita y la parroquia del Espíritu Santo son los principales referentes religiosos. Las guías locales relacionan sus solares con una antigua sinagoga y una mezquita, respectivamente. Esta identificación requiere distinguir tradición local y evidencia arqueológica. Ambos templos se atribuyen al siglo XVIII en las referencias turísticas. En el barrio cristiano se encuentra la ermita del Cordero.
+La basílica de la Cruz Bendita y la parroquia del Espíritu Santo son los principales referentes religiosos. Las guías locales relacionan sus solares con una antigua sinagoga y una mezquita, respectivamente. Esta identificación requiere distinguir tradición local y evidencia arqueológica. Ambos templos se atribuyen al siglo XVIII en las referencias turísticas. En el barrio cristiano se encuentra la ermita del Cordero. La [monografía de la Cruz Bendita](/zonas-cercanas/las-hurdes/patrimonio/cruz-bendita/) distingue la devoción contemporánea de las acusaciones antijudías transmitidas por la tradición.
 
 ## El convento de San Marcos de Altamira
 
