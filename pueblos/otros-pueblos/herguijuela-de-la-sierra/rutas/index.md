@@ -42,6 +42,6 @@ Comprobar señalización, meteorología, restricciones ambientales y disponibili
 - [Diputación: recuperación de Las Pozas, 4-12-2026](https://www.lasalina.es/lasalina/presidencia/comunicacion/notasdeprensa/plan_sost_sf_merendero_herguijuela/).
 - [Turismo Sierra de Francia: Rincones mágicos](https://turismosierradefrancia.es/turismo-activo/otras-actividades-turismo-activo/rincones-magicos/).
 
-Estas dos últimas referencias fueron cotejadas el 12-12-2026. Las anteriores requieren verificación independiente; no reconocimiento actual de los senderos.
+Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
