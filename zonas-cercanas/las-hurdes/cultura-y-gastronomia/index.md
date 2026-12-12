@@ -110,3 +110,7 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## Gastronomía y alimentación tradicional
 
 [Monografía gastronómica](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/gastronomia/): alimentación pastoril, castañar, repertorio culinario y transformación contemporánea.
+
+## Olivar y aceite
+
+[Olivar, aceite y almazaras](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/olivar/): transformación agraria, molinos históricos y denominación de origen.
