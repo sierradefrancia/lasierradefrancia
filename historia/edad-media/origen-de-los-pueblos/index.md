@@ -23,7 +23,7 @@ La documentación medieval suele conservar mejor los actos de transmisión de de
 
 ## Cabeceras, aldeas y comunidades
 
-Miranda del Castañar constituye el caso mejor articulado en nuestro corpus para estudiar la formación de una cabecera concejil. Las referencias a 1213 y 1215 distinguen la población regia y la delimitación de términos. La posterior separación de Montemayor muestra que la red de dependencias no fue inmutable.
+Miranda del Castañar constituye el caso mejor articulado en la documentación conocida para estudiar la formación de una cabecera concejil. Las referencias a 1213 y 1215 distinguen la población regia y la delimitación de términos. La posterior separación de Montemayor muestra que la red de dependencias no fue inmutable.
 
 La Alberca siguió una trayectoria diferente, vinculada a Granada (Granadilla). Los privilegios de 1352–1355 muestran que una comunidad dependiente podía disponer de oficiales propios y competencias delimitadas. La existencia de instituciones locales no presupone plena independencia judicial.
 
@@ -31,9 +31,9 @@ San Martín del Castañar introduce la dimensión episcopal. La donación atribu
 
 Herguijuela y Sotoserrano permiten examinar la presencia de nombres de lugar en los diplomas relacionados con Compostela a finales del XII. La investigación Francia ha identificado referencias bibliográficas de 1188 y una transcripción secundaria de 1192. Las relaciones exactas entre Ecclesiola, Saltu de Francia y las denominaciones posteriores deben cotejarse en los documentos, no resolverse por semejanza de nombres.
 
-## Matriz comparativa de evidencias
+## Los pueblos y sus primeros testimonios
 
-| Localidad | Testimonio recuperado en el Atlas | Qué no demuestra |
+| Localidad | Testimonio histórico | Qué no demuestra |
 |---|---|---|
 | Miranda del Castañar | Población de 1213 y términos de 1215, según bibliografía | Primera presencia humana |
 | La Alberca | Cesión de derechos a finales del XIII; privilegios del XIV | Fecha de fundación o procedencia francesa |
@@ -57,11 +57,11 @@ La declaración patrimonial de Villanueva del Conde de 2016 relaciona su configu
 
 Los edificios religiosos, las inscripciones domésticas, las parcelas y los caminos deben estudiarse junto con la documentación escrita. Una advocación puede mantenerse tras reconstrucciones sucesivas; una piedra inscrita puede haber sido reutilizada; un camino puede preceder a la construcción de las casas que lo bordean.
 
-## Programa de investigación territorial
+## Mogarraz, Sequeros y Villanueva: tres trayectorias
 
-Para cada pueblo interesa reunir la primera mención localizada, la grafía literal, la fecha del acto y de su copia, la institución emisora, el referente geográfico y los derechos documentados. A continuación deben contrastarse las evidencias arqueológicas y arquitectónicas. El inventario debe admitir fechas desconocidas y testimonios contradictorios.
+Las pizarras de Mogarraz sitúan la actividad humana en el entorno durante la Alta Edad Media. Mucho después, su ejecutoria de 1671 remite a la transformación de las relaciones jurisdiccionales con Miranda. Entre ambos horizontes existe un amplio periodo cuya reconstrucción exige otros testimonios; no son los extremos de una continuidad urbana demostrada.
 
-La investigación sobre la procedencia de los habitantes exige evidencias específicas. No se asignará una población francesa, gallega o asturiana a un núcleo por la sola semejanza de un nombre o por una tradición local.
+En Sequeros, las noticias de una inscripción de 1430 y de casas concejiles anteriores a 1595 permiten acercarse a una comunidad organizada antes de su villazgo. En Villanueva del Conde, la disposición del caserío alrededor de espacios agrícolas muestra otra dimensión de la historia: la relación entre vivienda, trabajo y circulación. Las tres localidades permiten leer el paisaje construido como resultado de procesos prolongados, no de un acto fundacional único.
 
 ## Patrimonio documental y fuentes
 
