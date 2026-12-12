@@ -17,6 +17,17 @@ Rebollosa pertenece al municipio de Herguijuela de la Sierra, en Salamanca. Su e
 
 El directorio provincial de núcleos de población de 2020 registra 33 habitantes en Rebollosa y 211 en la capital municipal. Rebollosa representaba entonces el 13,5 % de los 244 habitantes del municipio. El anexo provincial de inversiones municipales de 2016 recoge 30 habitantes en Rebollosa y 244 en la capital. Estas referencias corresponden a documentos de épocas distintas; no son cifras actuales ni permiten deducir por sí solas una tendencia sostenida del núcleo.
 
+Las reproducciones secundarias de las estadísticas del INE ofrecen una aproximación más reciente:
+
+| Año | Habitantes |
+| --- | ---: |
+| 2022 | 33 |
+| 2023 | 30 |
+| 2024 | 28 |
+| 2025 | 30 |
+
+La cifra de 2025 procede de Todopueblos y las de 2022–2024 de Foro-ciudad. Deben cotejarse directamente con el Nomenclátor. El INE explica que desde 2024 la población por unidad poblacional se calcula mediante el Censo Anual de Población, en lugar de las revisiones padronales anteriores. En un núcleo pequeño, variaciones de pocas personas pueden producir cambios porcentuales importantes sin demostrar una tendencia duradera.
+
 ## De las majadas a la alquería
 
 Un estudio de Norba (vol. 25–26, 2012–2013, nota 53) remite a un documento de 1455 del Archivo Municipal de La Alberca, legajo 2, n.º 1. Describe la ocupación permanente de majadas por vecinos de La Alberca y Herguijuela mediante acuerdos económicos con el concejo albercano. Rebollosa figura entre los asentamientos relacionados con ese proceso. No se trata necesariamente de su fecha fundacional. Otro estudio, Las dos escalas de la señorialización, vincula Herguijuela y Rebollosa al señorío del arzobispo de Santiago.
@@ -24,6 +35,12 @@ Un estudio de Norba (vol. 25–26, 2012–2013, nota 53) remite a un documento d
 ## La alquería en el siglo XIX
 
 La entrada de Rebollosa del diccionario de Madoz (1849, tomo XIII, p. 384), reproducida en una fuente secundaria, contabiliza 14 casas y 70 habitantes. Una descripción histórica digitalizada por CDIEX (p. 126 del PDF) sitúa el núcleo al pie del Lomo Pinto, junto a una pequeña vega regada. Destaca que buena parte de sus olivos pertenecían a vecinos de La Alberca. La propiedad agraria atravesaba así las fronteras municipales. Las valoraciones sociales de los autores históricos deben leerse en su contexto, no como caracterizaciones de la población actual.
+
+## Una alquería entre dos territorios
+
+El estudio *Consideraciones en torno a la vivienda tradicional de Las Hurdes*, disponible en la Biblioteca Virtual Miguel de Cervantes, incluye expresamente La Rebollosa en su discusión sobre la delimitación del territorio hurdano. El autor cuestiona que se excluya del ámbito comarcal por depender administrativamente de Herguijuela. Esta interpretación constituye una aportación historiográfica, no una modificación de los límites administrativos ni una prueba de cómo se identifican todos sus habitantes.
+
+La distinción entre pertenencia municipal y ámbito cultural es particularmente útil en Rebollosa. Las relaciones de propiedad con La Alberca, los antecedentes de ocupación de majadas y la continuidad del valle del Ladrillar permiten estudiar el núcleo desde ambas perspectivas. La arquitectura tradicional hurdana constituye una línea de comparación pertinente, pero las tipologías generales descritas en aquel estudio no pueden atribuirse automáticamente a cada edificio de Rebollosa. Para ello se requiere un inventario arquitectónico local.
 
 ## El embalse y las propiedades
 
@@ -66,4 +83,9 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [Conferencia Episcopal Española: directorio parroquial](https://www.conferenciaepiscopal.es/parroquias-de-la-diocesis-de-salamanca/).
 - [Diócesis de Salamanca: arciprestazgos](https://www.diocesisdesalamanca.com/parroquias/).
 
-Referencias bibliográficas identificadas; su cotejo independiente permanece pendiente. No se acredita inspección de campo.
+- [Consideraciones en torno a la vivienda tradicional de Las Hurdes, Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/portales/la_caida_de_constantinopla/obra-visor/consideraciones-en-torno-a-la-vivienda-tradicional-de-las-hurdes/html/).
+- [Foro-ciudad, evolución demográfica de Rebollosa](https://www.foro-ciudad.com/salamanca/rebollosa/habitantes.html).
+- [Todopueblos, Rebollosa](https://www.todopueblos.com/rebollosa-salamanca/).
+- [INE, Nomenclátor: metodología y consulta por unidad poblacional](https://www.ine.es/nomen2/index.do?L=0).
+
+Consultados los extractos de las cuatro referencias añadidas. Las referencias heredadas y las cifras originales del Nomenclátor requieren cotejo independiente. No se acredita inspección de campo.
