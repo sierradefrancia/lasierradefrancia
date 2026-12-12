@@ -56,3 +56,45 @@ La inclusión en el catálogo abierto de patrimonio cultural inmaterial de las r
 Consulta de textos y extractos indexados: 12-12-2026. Pendientes: actas originales, resoluciones turísticas, lectura íntegra de monografías y documentación etnográfica de la confección.
 
 [Historia de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/historia/) · [Iglesias históricas](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/iglesias/)
+
+
+## Calendario festivo y cultura cotidiana
+
+Las celebraciones bejaranas combinan devoción, intercambio entre localidades, sociabilidad y alimentación estacional. El calendario siguiente recoge fechas tradicionales, no una agenda confirmada de actos.
+
+| Momento | Celebración | Dimensión cultural |
+|---|---|---|
+| 17 de enero | San Antón | Bendición de animales y pan anisado |
+| 3 de febrero | San Blas | Gargantillas bendecidas y devoción protectora |
+| Lunes de Pentecostés | Paporros | Romería ecuestre desde La Garganta |
+| Martes de Pentecostés | Peña de la Cruz | Ascensión ritual desde San Juan |
+| 24 de junio | San Juanito | Arcos festivos realizados por jóvenes |
+| Agosto | Calderillo y Bejarano Ausente | Cocina colectiva y retorno de emigrantes |
+| 8 de septiembre | Virgen del Castañar | Romería comarcal |
+| 29 de septiembre | San Miguel | Ferias y tradición ganadera |
+| 1 de noviembre | Calbotes | Castañas asadas y convivencia |
+
+### Romerías y vínculos comarcales
+
+La romería de los Paporros reúne a vecinos de La Garganta y Béjar en el Castañar. El intercambio ceremonial de bastones de autoridad entre municipios expresa una relación interlocal que atraviesa la actual frontera provincial. La romería de la Peña de la Cruz, en cambio, articula un itinerario ascendente desde el casco urbano, marcado por cruces pétreas. Son dos formas distintas de apropiación ritual del paisaje. Queda por investigar su cronología y organización histórica.
+
+### Gastronomía y estaciones
+
+El calderillo reúne ternera, patata y hortalizas en una preparación de cocción lenta. La ensalada de limones combina cítricos, huevo y productos porcinos; las versiones divulgadas difieren en la inclusión de naranja. El zorongollo se basa en hortalizas asadas y admite variantes. La mantelada de San Antón y las perrunillas representan otras formas de cocina tradicional. Estas descripciones no establecen recetas únicas ni atribuyen a Béjar la invención de platos compartidos.
+
+El concurso del calderillo se remonta a 1972 según el Ayuntamiento. Su organización moderna transforma una preparación doméstica en una actividad pública de transmisión culinaria. Los calbotes de Todos los Santos permiten comparar el uso alimentario del castaño con las prácticas otoñales de la Sierra de Francia y Las Hurdes. La coincidencia estacional no demuestra un origen común de las celebraciones.
+
+### Emigración y cultura material
+
+El Día del Bejarano Ausente convierte el retorno vacacional en un encuentro colectivo. Su estudio puede relacionarse con la historia demográfica e industrial, sin atribuir todos los desplazamientos a la crisis textil. La mancomunidad Ruta de la Plata identifica además paños bejaranos, bordados, joyería, charradas y acompañamiento de gaita y tamboril en la cultura comarcal. Esta referencia abre una comparación con la indumentaria serrana; queda pendiente identificar piezas, talleres y procedencias concretas.
+
+### Referencias del calendario
+
+- [Ayuntamiento de Béjar, De interés](https://www.aytobejar.com/de-interes/): romerías, San Juanito, ferias y concurso culinario.
+- [Portal turístico oficial, Gastronomía](https://bejar.es/gastronomia-bejar/): ingredientes y alimentos festivos.
+- [Portal turístico oficial, Tradición y festividades](https://turismobejar.com/tradicion-y-festividades/): San Antón, San Blas y variantes de la ensalada.
+- [Mancomunidad Ruta de la Plata, Cultura y tradiciones](https://www.turismorutadelaplata.es/descubre/cultural-y-tradiciones/): indumentaria y música comarcales.
+
+Textos divulgativos recuperados el 12-12-2026. Pendientes fuentes etnográficas primarias, programas históricos, testimonios y comparación de variantes locales.
+
+[El Castañar y los conventos](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/castanar-y-conventos/)
