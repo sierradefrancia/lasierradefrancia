@@ -30,3 +30,5 @@ El casco histórico ocupa un espolón sobre el Cuerpo de Hombre. El palacio duca
 - [Iglesias históricas de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/iglesias/): parroquias, arquitectura y patrimonio religioso.
 
 - [El Castañar y los conventos](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/castanar-y-conventos/): devoción comarcal y patrimonio conventual.
+
+- [La Ancianita: plaza de toros](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/plaza-de-toros/): historia constructiva y protección monumental.
