@@ -5,6 +5,7 @@ parent: Béjar histórico
 grand_parent: Sierra de Béjar
 nav_order: 4
 description: "Industria textil de Béjar: formación del paisaje lanero, manufacturas, auge industrial y memoria del río Cuerpo de Hombre."
+has_children: true
 permalink: /zonas-cercanas/sierra-de-bejar/bejar/industria-textil/
 last_modified_at: 2026-12-12
 ---
@@ -53,3 +54,7 @@ La procedencia de la lana, los circuitos de arriería y los mercados serranos so
 - [Estudios Bejaranos 10 (2006)](https://www.cebejaranos.com/publicaciones/revista-estudios-bejaranos/revista-estudios-bejaranos-no-10): índice consultado; destacan los trabajos sobre batanes ducales, protección industrial y casa-obrador de Higinio Cascón.
 
 Consulta de fichas y extractos: 12-12-2026. Pendientes: lectura completa, contrato original de 1691, Catastro de Ensenada, inventario fabril, mecanización y memoria obrera.
+
+## Estudios especializados
+
+- [El Cuerpo de Hombre y el paisaje fabril](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/cuerpo-de-hombre/): agua, batanes, turbinas e inventario histórico.
