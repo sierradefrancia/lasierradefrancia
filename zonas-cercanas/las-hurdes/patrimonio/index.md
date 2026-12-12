@@ -46,3 +46,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 - [Castillo de Palombeiro o Altamira](/zonas-cercanas/las-hurdes/patrimonio/castillo-palombeiro/): patrimonio defensivo desaparecido y conflictos señoriales.
 
 - [Factorías y escuelas del Real Patronato](/zonas-cercanas/las-hurdes/patrimonio/factorias-escuelas/): patrimonio sanitario y educativo del siglo XX.
+
+- [Agua y arquitectura productiva](/zonas-cercanas/las-hurdes/patrimonio/agua-y-arquitectura-productiva/): molinos, puentes, pasos tradicionales y bancales.
