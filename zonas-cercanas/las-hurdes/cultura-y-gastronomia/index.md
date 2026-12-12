@@ -114,3 +114,7 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## Olivar y aceite
 
 [Olivar, aceite y almazaras](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/olivar/): transformación agraria, molinos históricos y denominación de origen.
+
+## El castañar y la cultura de la castaña
+
+[El castañar](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/castanar/): historia agraria, conservación del fruto, comercio y transformación del paisaje.
