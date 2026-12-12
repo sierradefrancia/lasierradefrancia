@@ -7,7 +7,7 @@ nav_order: 4
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/patrimonio/
 description: "Patrimonio hurdano: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-12
 ---
 
 # Patrimonio hurdano
@@ -34,3 +34,5 @@ Comparar con la arquitectura de la Sierra de Francia permite apreciar diferencia
 
 - [Arquitectura tradicional hurdana](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/)
 - [Grabados rupestres](/zonas-cercanas/las-hurdes/patrimonio/grabados-rupestres/)
+
+- [Convento franciscano de Los Ángeles](/zonas-cercanas/las-hurdes/patrimonio/convento-los-angeles/): tradición fundacional, arquitectura y relaciones territoriales.
