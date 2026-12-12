@@ -59,7 +59,7 @@ Pendientes lectura integral, cartografía geológica MAGNA y comprobación altim
 
 - [Circos y lagunas glaciares](/zonas-cercanas/sierra-de-bejar/geografia/circos-y-lagunas/): Hoya Moros, Navamuño, Duque y Trampal.
 
-- [Lagunas y circos glaciares](/zonas-cercanas/sierra-de-bejar/geografia/lagunas-y-circos/).
+- [Hidrología y aprovechamientos del agua](/zonas-cercanas/sierra-de-bejar/geografia/hidrologia/).
 
 
 ## Cordales y divisorias hidrográficas
