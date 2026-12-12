@@ -31,3 +31,11 @@ Consultar información local y condiciones de acceso antes de salir. La descripc
 - [Turismo de Extremadura](https://www.turismoextremadura.com/): referencia general para ampliar.
 - [Pueblos y alquerías](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/)
 - [Lugares de interés](/zonas-cercanas/las-hurdes/lugares-de-interes/)
+
+## Artesanía y cultura doméstica
+
+Las miniaturas de casas hurdanas reproducen a pequeña escala las soluciones de la arquitectura local. Junto a ellas se documentan candiles y cachimbas de piedra, así como objetos de madera. La denominación comercial de piedra volcánica no acredita su origen magmático: véase la [monografía geológica](/zonas-cercanas/las-hurdes/lugares-de-interes/el-gasco/volcan/). La tradición artesanal no autoriza la extracción de materiales del enclave protegido.
+
+El Centro de Interpretación de la Casa Hurdana presenta una reconstrucción de las dependencias domésticas, con cocina, habitaciones, bodega y espacios ganaderos. Su exposición permite relacionar la forma de los edificios con los usos familiares y productivos. Conviene distinguir la recreación museográfica de un interior histórico conservado intacto. Consultar previamente la apertura.
+
+Fuentes: [Turismo Hurdes, Centro de Interpretación](https://turismohurdes.es/las-hurdes/centros-tematicos/143-centro-de-interpretacion-de-la-casa-hurdana); [Las Casitas del Bodegón, descripción local de la artesanía](https://lascasitasdelbodegon.com/); [Guía comarcal, pp. 22–23](https://contenidos.plasencia.es/wp-content/uploads/2024/09/Guia_local_Hurdes.pdf#page=25). Extractos consultados el 12-12-2026; no se ha verificado la apertura ni realizado un censo de artesanos.
