@@ -106,3 +106,7 @@ Fuente: [Revista Extremadura, n.º 85, diciembre de 2010, p. 9 del PDF](https://
 ## Fiestas y tradiciones populares
 
 [Calendario festivo y tradiciones](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/fiestas/): Carnaval Jurdanu, Enramá, Carvochá y encuentros comarcales.
+
+## Gastronomía y alimentación tradicional
+
+[Monografía gastronómica](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/gastronomia/): alimentación pastoril, castañar, repertorio culinario y transformación contemporánea.
