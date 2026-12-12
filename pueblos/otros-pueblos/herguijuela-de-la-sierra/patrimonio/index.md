@@ -24,7 +24,7 @@ El caserío serrano, los caminos y los restos de establecimientos religiosos y p
 | HER-PAT-006 | [Molino del camino del Haya](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/#molino-del-camino-del-haya) | Portal territorial |
 | HER-PAT-007 | [La Ferrería del Alagón](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/ferreria/) | Gil y Maestre, 1880, pp. 254–255; portal territorial |
 | HER-PAT-008 | [Fuente Mundo](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/#fuente-mundo-y-lavaderos) | Folleto PRSA-18 |
-| HER-PAT-009 | [Humilladero](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/#ermita-del-humilladero) | Inventario diocesano; fiesta de San Marcos |
+| HER-PAT-009 | [Humilladero](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/patrimonio-cotidiano/#ermita-del-humilladero) | Inventario diocesano |
 | HER-PAT-010 | [Fósiles en fachadas](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arquitectura/#fósiles-en-las-fachadas) | Portal territorial |
 | HER-PAT-011 | [Risco de los Altares](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arqueologia/#her-pat-011--risco-de-los-altares) | Grande del Brío, Zephyrus 28–29 |
 | HER-PAT-012 | [Ara votiva de Scitus](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/arqueologia/#her-pat-012--ara-votiva-de-scitus) | Olivares Pedreño, 2020; HEp 33301 |
@@ -45,7 +45,7 @@ El volumen El Patrimonio Cultural: Tradiciones, Educación y Turismo, p. 168, de
 
 Las viviendas con entramados de madera, piedra y balconadas caracterizan el paisaje urbano. Algunas fachadas incorporan rocas con huellas fósiles, un vínculo con el patrimonio etnopaleontológico de [Monsagro](/pueblos/otros-pueblos/monsagro/). La identificación paleontológica individual exige estudio especializado.
 
-Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el patrimonio hidráulico con el paisaje. La Ferrería es un paraje recreativo junto al Alagón. Gil y Maestre documentó en 1880 los restos de una herrería próxima a Herguijuela; su emplazamiento exacto requiere comprobación. El Humilladero se vincula a la celebración de San Marcos, según la descripción turística de la procesión.
+Los caminos del Molino y del Haya y de Fuente el Águila permiten relacionar el patrimonio hidráulico con el paisaje. La Ferrería es un paraje recreativo junto al Alagón. Gil y Maestre documentó en 1880 los restos de una herrería próxima a Herguijuela; su emplazamiento exacto requiere comprobación.
 
 ## Fuentes
 
