@@ -39,6 +39,27 @@ La ZEC hurdana limita con otros espacios protegidos del Sistema Central y de la 
 
 La conservación debe considerar tanto los ambientes naturales como la evolución de los usos agrarios y forestales. Para evaluar incendios, abandono agrícola o restauración se necesitan cartografía histórica, inventarios y seguimiento de campo.
 
+## Árboles singulares y formaciones protegidas
+
+El Decreto 36/2001, de 6 de marzo, incluye los Tejos del Cerezal (Taxus baccata) y el Enebro de Las Mestas entre los árboles singulares extremeños, según la relación normativa del INFOCAEX. El anexo II del decreto publicado en el DOE de 30 de mayo de 2023 precisa sus ámbitos territoriales.
+
+Los Tejos del Cerezal, en Nuñomoral, constituyen una formación arbórea protegida, no un único ejemplar. Su delimitación sigue el arroyo del Cerezal, una franja de protección de su margen izquierda y cortafuegos próximos al límite de Caminomorisco. La protección territorial permite considerar el entorno ecológico de los árboles además de su singularidad individual.
+
+El Enebro de Las Mestas se encuentra en la alquería del mismo nombre, perteneciente a Ladrillar. La norma de 2023 identifica su emplazamiento mediante coordenadas oficiales. No se asignan aquí edad, dimensiones ni estado sanitario sin una ficha biométrica comprobada.
+
+La Madroña de Guijarroblanco, en Pinofranqueado, aparece asimismo en el inventario territorial de espacios protegidos publicado en el DOE de 12 de noviembre de 2019 y en el cuadro 3.5.3-1 del informe comarcal del Consejo Económico y Social. Queda pendiente recuperar su declaración individual y ficha técnica.
+
+La comparación con el patrimonio botánico de la Sierra de Francia debe distinguir la singularidad biológica de la figura jurídica de protección, regulada de manera diferente en cada comunidad autónoma.
+
+### Fuentes específicas
+
+- [DOE de 30 de mayo de 2023, anexo II](https://doe.juntaex.es/otrosFormatos/html.php?anio=2023&doe=1020o&xml=2023040107): delimitaciones del enebro y los tejos.
+- [DOE de 12 de noviembre de 2019, p. 46943](https://doe.juntaex.es/pdfs/doe/2019/2180o/19062683.pdf#page=30): relación territorial de espacios protegidos.
+- [INFOCAEX, anexo capítulo 2, p. 241 del PDF](https://www.juntaex.es/documents/77055/406857/01_INFOCAEX_REV.FINAL2%2B%281%29.pdf/ab8e92c7-e5cd-7ca2-b7d3-12b31b0c3609?t=1682683165591#page=241): referencia al Decreto 36/2001.
+- [Consejo Económico y Social de Extremadura, Las Hurdes, p. 84](https://www.juntaex.es/documents/77055/2896954/HURDES_DEFINITIVO_PARA_WEB.pdf/a62b607b-0351-e954-d935-288ff29de36b?t=1698656534306#page=85): cuadro territorial.
+
+Extractos indexados de estas cuatro fuentes consultados el 12-12-2026. Pendientes las fichas biométricas, el estado de conservación actual y la revisión normativa completa.
+
 ## Fuentes
 
 - [Inventario Español del Patrimonio Natural y la Biodiversidad: ZEC Las Hurdes](https://iepnb.gob.es/areas-tematicas/espacios-protegidos/ES4320011_LIC_ZEC/las-hurdes), descripción consultada. La ficha contiene dos cifras distintas de superficie; queda pendiente contrastarlas con la cartografía oficial.
