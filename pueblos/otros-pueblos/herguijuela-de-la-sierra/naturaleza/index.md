@@ -18,11 +18,25 @@ El paisaje municipal se comprende mejor recorriendo sus contrastes: laderas fore
 
 [Vegetación y hábitats](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/vegetacion/) · [El haya monumental](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/haya-monumental/)
 
+## Un territorio protegido entre dos regiones
+
+Herguijuela forma parte del Parque Natural de Las Batuecas-Sierra de Francia y de los espacios de la Red Natura 2000 ES4150005 y ES4150107. La protección alcanza tanto los ambientes forestales como los roquedos, las riberas y los terrenos vinculados a usos tradicionales. El río Batuecas y el Ladrillar conectan los espacios naturales salmantinos con los de Las Hurdes.
+
+La [monografía sobre espacios protegidos](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/espacios-protegidos/) explica las figuras de conservación, sus diferencias y las condiciones de visita. Entre los enclaves que requieren especial atención figura La Torrita, cuyo acceso está sujeto a autorización según la información turística territorial.
+
+## La diversidad de los bosques
+
+Las descripciones históricas del valle de Belén y las guías del sendero entre La Alberca y Herguijuela permiten reconocer un mosaico de robledales, castañares, encinares, pinares y vegetación de ribera. El estudio arqueológico del Risco de los Altares de 1978 aporta además una perspectiva histórica de la vegetación y las repoblaciones forestales.
+
+En [Vegetación y hábitats](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/vegetacion/) se reúnen estas descripciones y las referencias ornitológicas del itinerario, distinguiendo los registros comarcales de las observaciones locales.
+
 ## El haya monumental
 
 El haya (Fagus sylvatica) figuraba con el código AS-SA-02 y 33 metros de altura en la relación de especímenes singulares reproducida en las normas urbanísticas de La Vellés (p. 99 del PDF). Esta referencia es indirecta respecto al catálogo autonómico. Las edades divulgadas difieren: Rincones Forestales habla de más de 250 años y La Crónica de Salamanca recoge una estimación de 400 años. No se dispone de datación dendrocronológica.
 
 El 20 de noviembre de 2025 La Crónica de Salamanca informó de su destrucción por el viento. El 25 de noviembre Rincones Forestales publicó fotografías y una descripción de la rotura de sus ramas principales. Su valor histórico permanece aunque ya no conserve su porte monumental. No está comprobado aquí el estado vital posterior del ejemplar ni su regeneración. Tampoco se acredita que fuera el haya más meridional de la península.
+
+La [monografía del haya monumental](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/haya-monumental/) desarrolla su contexto ecológico y las investigaciones sobre el polen fósil del entorno.
 
 ## Valles y caminos
 
