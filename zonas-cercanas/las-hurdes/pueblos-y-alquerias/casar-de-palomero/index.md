@@ -21,7 +21,7 @@ La basílica de la Cruz Bendita y la parroquia del Espíritu Santo son los princ
 
 ## El convento de San Marcos de Altamira
 
-A unos cuatro kilómetros de la villa se sitúa el antiguo enclave franciscano de Altamira. Ramos Rubio y Molano Caballero documentan el origen de la vicaría en 1488 y su incorporación a la custodia del Santo Evangelio a comienzos del XVI. Su emplazamiento elevado permite comprender la relación entre retiro religioso y montaña, también presente en otros territorios del Sistema Central. No se garantiza el acceso a los restos.
+A unos cuatro kilómetros de la villa se sitúa el antiguo enclave franciscano de Altamira. Ramos Rubio y Molano Caballero documentan el origen de la vicaría en 1488 y su incorporación a la custodia del Santo Evangelio a comienzos del XVI. Su emplazamiento elevado permite comprender la relación entre retiro religioso y montaña, también presente en otros territorios del Sistema Central. No se garantiza el acceso a los restos. La [monografía de San Marcos de Altamira](/zonas-cercanas/las-hurdes/patrimonio/san-marcos-altamira/) incorpora el anuncio de subasta de las ruinas de 1848.
 
 ## El olivar y el río de los Ángeles
 
