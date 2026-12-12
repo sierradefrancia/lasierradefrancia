@@ -4,9 +4,10 @@ title: "Ladrillar"
 parent: Pueblos y alquerías
 grand_parent: Las Hurdes
 nav_order: 4
+has_children: true
 permalink: /zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/
 description: "Ladrillar, Cabezo, Las Mestas y Riomalo de Arriba: arquitectura popular, valle fluvial y conexiones con Las Batuecas."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Ladrillar
@@ -18,6 +19,8 @@ En el norte de Las Hurdes, junto a Salamanca, el municipio se organiza a lo larg
 El barrio antiguo de Ladrillar conserva viviendas de piedra, pasadizos y calles adaptadas a la pendiente. Un paseo por sus calles públicas permite reconocer la relación entre el relieve y la construcción tradicional. La ermita y las zonas de baño del río completan los atractivos locales. Las condiciones del baño deben comprobarse en cada temporada.
 
 ## Riomalo de Arriba
+
+[Monografía de Riomalo de Arriba](/zonas-cercanas/las-hurdes/pueblos-y-alquerias/ladrillar/riomalo-de-arriba/): paisaje, arquitectura y protección patrimonial.
 
 Cerca del nacimiento del río, la alquería conserva una trama de calles estrechas y edificios escalonados. La resolución autonómica de 4 de noviembre de 2025 inició el procedimiento de protección de su zona histórica como Lugar de Interés Etnológico. La incoación no equivale a una declaración definitiva.
 
