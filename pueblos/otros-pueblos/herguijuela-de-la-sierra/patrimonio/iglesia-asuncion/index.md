@@ -31,7 +31,7 @@ El directorio episcopal contemporáneo identifica asimismo la parroquia de San L
 
 ## Iglesia y tradición viva
 
-La descripción de las fiestas de San Marcos y San Bartolomé en Sierras de Salamanca muestra el papel de la iglesia como punto de encuentro entre liturgia, procesiones y danzas. En abril la celebración de San Marcos conecta el Humilladero, el templo y la plaza; en agosto los danzantes participan en las celebraciones de San Bartolomé.
+El calendario festivo local recoge San Blas (3 de febrero) y la Virgen del Carmen (16 de julio). La relación entre devoción, imágenes, procesiones y música se desarrolla en [Fiestas y calendario tradicional](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/fiestas/). La crónica del Carmen de 2003 documenta dos imágenes de esa advocación, sin establecer su cronología artística.
 
 La visita debe respetar el culto. No se dispone de horarios de apertura turística confirmados.
 
