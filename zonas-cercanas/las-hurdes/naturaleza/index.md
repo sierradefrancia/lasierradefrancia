@@ -7,7 +7,7 @@ nav_order: 5
 has_children: true
 permalink: /zonas-cercanas/las-hurdes/naturaleza/
 description: "Naturaleza y paisaje: una aproximación desde la Sierra de Francia."
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 ---
 
 # Naturaleza y paisaje
@@ -37,3 +37,5 @@ La continuidad ambiental con el entorno de Las Batuecas permite plantear estudio
 - [Historia forestal y transformación del paisaje](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/)
 
 - [Espacios naturales protegidos](/zonas-cercanas/las-hurdes/naturaleza/espacios-protegidos/): Red Natura 2000, árboles singulares y conservación.
+
+- [Vegetación y hábitats](/zonas-cercanas/las-hurdes/naturaleza/vegetacion/): comunidades de montaña, bosques y hábitats prioritarios.
