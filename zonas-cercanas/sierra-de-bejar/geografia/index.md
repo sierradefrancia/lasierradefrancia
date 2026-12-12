@@ -60,3 +60,23 @@ Pendientes lectura integral, cartografía geológica MAGNA y comprobación altim
 - [Circos y lagunas glaciares](/zonas-cercanas/sierra-de-bejar/geografia/circos-y-lagunas/): Hoya Moros, Navamuño, Duque y Trampal.
 
 - [Lagunas y circos glaciares](/zonas-cercanas/sierra-de-bejar/geografia/lagunas-y-circos/).
+
+
+## Cordales y divisorias hidrográficas
+
+La superficie elevada no constituye una cresta uniforme. Los domos, collados y ramificaciones separan cabeceras fluviales y condicionan la comunicación entre vertientes. El inventario CI081 delimita su sector de interés entre el Canchal de la Portilla del Arenal (2176 m) y Peña Negra (2129 m), con el Canchal de la Ceja (2428 m) y El Torreón-El Calvitero (2400 m) como elevaciones culminantes. Estas cotas corresponden a la descripción del inventario, no a una comprobación independiente del IGN.
+
+La denominación Calvitero requiere cautela: el inventario agrupa Torreón y Calvitero, mientras que la bibliografía montañera distingue una elevación septentrional llamada Calvitero del Torreón meridional. No deben fusionarse entidades ni asignarse coordenadas hasta contrastar el nomenclátor y la cartografía oficial.
+
+La memoria geológica MAGNA 553 distingue dos grandes demarcaciones: el Tormes y el Aravalle pertenecen al Duero, mientras que el Cuerpo de Hombre pertenece al Tajo. Por tanto, el macizo participa en una divisoria entre grandes cuencas peninsulares. No todos los cordales internos separan esas dos demarcaciones: también existen divisorias entre afluentes de una misma cuenca. El Jerte y el Ambroz pertenecen al sistema del Alagón, como el Cuerpo de Hombre. El estudio geoambiental del Jerte depositado en Gredos identifica El Torreón como máxima elevación de la divisoria septentrional de ese valle y describe cambios de orientación hacia Collado Rubio. La delimitación precisa de las subcuencas queda pendiente de cartografía hidrográfica.
+
+La memoria MAGNA 553 contiene además una cota de 2773 m para Canchal Negro incompatible con las alturas culminantes descritas por CI081. No se adopta esa cifra ni se propone una corrección sin cotejo cartográfico.
+
+### Referencias comprobadas mediante extractos en SB-032
+
+- [IGME, CI081](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI081): descripción y cotas de los extremos del área inventariada.
+- [IGME, memoria MAGNA 553, apartado 1.1](https://info.igme.es/cartografiadigital/datos/magna50/memorias/MMagna0553.pdf#page=9): demarcaciones y anomalía altimétrica.
+- [Estudio geoambiental del Valle del Jerte, repositorio USAL, p. 34](https://gredos.usal.es/bitstream/handle/10366/148544/PDG_S%C3%A1nchezS%C3%A1nchezY_Estudiogeoambiental.pdf?isAllowed=y&sequence=1#page=42): divisoria septentrional.
+- [Montaña y Corazón, recorrido de octubre de 2026](https://montanaycorazon.com/canchal-de-la-ceja-talamanca-y-el-torreon-desde-el-travieso-subiendo-por-el-calvitero-y-bajando-por-hoya-moros/): uso diferenciado de topónimos en una fuente secundaria, no autoridad cartográfica.
+
+No se acredita lectura íntegra de las memorias. Pendiente cotejo IGN y delimitación de subcuencas.
