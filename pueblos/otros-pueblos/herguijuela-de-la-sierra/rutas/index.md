@@ -22,6 +22,12 @@ Los caminos históricos enlazan la vertiente salmantina con Las Hurdes. Una desc
 
 La información turística comarcal identifica recorridos hacia Fuente el Águila, el molino y el haya, la Torrita, los valles de Belén y las Esposas y la Ferrería del Alagón. Cada uno ofrece una lectura distinta del territorio: movilidad histórica, agua, bosque o patrimonio productivo. El haya sufrió daños graves según noticias de 2025; véase [naturaleza](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/). No se garantiza acceso a ruinas ni a enclaves arqueológicos.
 
+## Las Pozas y La Torrita
+
+La Diputación anunció el 4 de diciembre de 2026 la recuperación del merendero de Las Pozas, junto al arroyo del Pontón, con accesos acondicionados y mobiliario de descanso. Su nota denomina PR-SA 20 al camino de Fuente Mundo, mientras el folleto anterior lo identifica como PR-SA 18. Conviene comprobar la señalización vigente.
+
+El portal turístico comarcal advierte que La Torrita tiene restricciones durante todo el año y exige permiso especial de Medio Ambiente. No se recomienda recorrerla sin obtenerlo.
+
 ## Preparación
 
 Comprobar señalización, meteorología, restricciones ambientales y disponibilidad de agua. Los caminos lineales requieren organizar el retorno. No confundir las distancias de senderos con las de carretera.
@@ -33,6 +39,9 @@ Comprobar señalización, meteorología, restricciones ambientales y disponibili
 - [Turismo Sierra de Francia](https://turismosierradefrancia.es/nuestros-pueblos/herguijuela-de-la-sierra/).
 - [Descripción excursionista del circuito](https://viajeconpablo.com/ruta-herguijuela-riomalo-rebollosa/).
 
-Extractos recuperados el 12-12-2026; no reconocimiento actual de los senderos.
+- [Diputación: recuperación de Las Pozas, 4-12-2026](https://www.lasalina.es/lasalina/presidencia/comunicacion/notasdeprensa/plan_sost_sf_merendero_herguijuela/).
+- [Turismo Sierra de Francia: Rincones mágicos](https://turismosierradefrancia.es/turismo-activo/otras-actividades-turismo-activo/rincones-magicos/).
+
+Estas dos últimas referencias fueron cotejadas el 12-12-2026. Las anteriores requieren verificación independiente; no reconocimiento actual de los senderos.
 
 [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/)
