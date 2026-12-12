@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 7
 permalink: /zonas-cercanas/las-hurdes/naturaleza/hidrologia/
 last_modified_at: 2026-12-12
+description: "Ríos de Las Hurdes, tributarios del Alagón, planificación hidrológica del Tajo, ecosistemas ribereños y continuidad fluvial."
 ---
 
 # Hidrología y ecosistemas fluviales

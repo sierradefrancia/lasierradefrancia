@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 8
 permalink: /zonas-cercanas/las-hurdes/naturaleza/clima/
 last_modified_at: 2026-12-12
+description: "Clima de Las Hurdes: precipitaciones, estacionalidad, altitud, solanas y umbrías, con los límites de los datos disponibles."
 ---
 
 # Clima y microclimas de Las Hurdes

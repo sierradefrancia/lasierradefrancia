@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 6
 permalink: /zonas-cercanas/las-hurdes/naturaleza/geologia/
 last_modified_at: 2026-12-12
+description: "Geología de Las Hurdes: pizarras y grauvacas, deformación varisca, encajamiento fluvial y patrimonio geomorfológico."
 ---
 
 # Geología y geomorfología de Las Hurdes

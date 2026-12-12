@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 5
 permalink: /zonas-cercanas/las-hurdes/naturaleza/fauna/
 last_modified_at: 2026-12-12
+description: "Fauna de Las Hurdes: aves, mamíferos, reptiles, anfibios, peces y libélulas, con referencias ambientales y conectividad ecológica."
 ---
 
 # Fauna de Las Hurdes

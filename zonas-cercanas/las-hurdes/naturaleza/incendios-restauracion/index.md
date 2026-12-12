@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 9
 permalink: /zonas-cercanas/las-hurdes/naturaleza/incendios-restauracion/
 last_modified_at: 2026-12-12
+description: "Incendios de Las Hurdes de 2022 y 2023, erosión, recuperación de cuencas y diversificación de las masas forestales."
 ---
 
 # Incendios forestales y restauración ambiental

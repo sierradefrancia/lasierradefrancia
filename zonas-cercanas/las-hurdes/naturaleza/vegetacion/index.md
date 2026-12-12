@@ -6,6 +6,7 @@ grand_parent: Las Hurdes
 nav_order: 4
 permalink: /zonas-cercanas/las-hurdes/naturaleza/vegetacion/
 last_modified_at: 2026-12-12
+description: "Vegetación de Las Hurdes: robledales, encinares, castañares, pinares, comunidades ribereñas y hábitats de interés comunitario."
 ---
 
 # Vegetación y hábitats de Las Hurdes
