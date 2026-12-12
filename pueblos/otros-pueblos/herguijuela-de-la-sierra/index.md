@@ -37,7 +37,7 @@ Un estudio publicado en Norba. Revista de Historia, vol. 25–26 (2012–2013), 
 
 ## Naturaleza y paisaje
 
-[ Naturaleza de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/): patrimonio botánico, valles y evolución forestal.
+[Naturaleza de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/): patrimonio botánico, valles y evolución forestal.
 
 Los canchales de cuarcita, bosques de robles y castaños, pinares y vegetación de ribera conviven con cultivos de olivo, cerezo y vid. El haya de Herguijuela fue un referente botánico local. La Crónica de Salamanca informó el 20 de noviembre de 2025 de su destrucción por el viento. Su estado posterior no se ha comprobado sobre el terreno; las afirmaciones sobre su edad y posición biogeográfica requieren fuentes especializadas. Junto al Alagón, el paraje de La Ferrería conserva referencias a antiguas instalaciones metalúrgicas y dispone de un área recreativa según el portal territorial.
 
@@ -62,7 +62,7 @@ El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alag�
 
 ## Fuentes
 
-- [Diputación de Salamanca, ficha municipal 37158](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?codMunicipio=158&funcion=MuestraInformacionMunicipio&prestacion=Cipublico). La cifra municipal de población no coincide con la suma de núcleos; se omiten ambas hasta cotejar el INE.
+- [Diputación de Salamanca, ficha municipal 37158](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?codMunicipio=158&funcion=MuestraInformacionMunicipio&prestacion=Cipublico). Las cifras de población de distintas fechas no son directamente comparables.
 - [Luis Serrano-Piedecasas Fernández, p. 486](https://ojs.letras.up.pt/index.php/tae/article/download/9522/8736/31700#page=16), análisis del poblamiento y la morfología urbana.
 - [Sierras de Salamanca, Herguijuela](https://www.sierrasdesalamanca.es/herguijuela-de-la-sierra/).
 - [Turismo Sierra de Francia, Herguijuela](https://turismosierradefrancia.es/nuestros-pueblos/herguijuela-de-la-sierra/).
@@ -74,6 +74,6 @@ El casco urbano, los miradores y los caminos hacia el haya, Rebollosa y el Alag�
 
 - [Registro de Entidades Locales, Ministerio de Política Territorial](https://registroentidadeslocales.mpt.es/REL/frontend/inicio/municipios/all/all/3000), población a 1 de enero de 2025.
 
-- [La Crónica de Salamanca, 20 de noviembre de 2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/), noticia consultada el 12-12-2026.
+- [La Crónica de Salamanca, 20 de noviembre de 2025, destrucción del haya](https://lacronicadesalamanca.com/648426-el-viento-destruye-la-centenaria-haya-de-herguijuela-de-la-sierra/).
 
 Las declaraciones de consulta de bloques anteriores requieren cotejo independiente. No se acredita lectura íntegra ni inspección de campo.
