@@ -42,6 +42,8 @@ El estudio *Consideraciones en torno a la vivienda tradicional de Las Hurdes*, d
 
 La distinción entre pertenencia municipal y ámbito cultural es particularmente útil en Rebollosa. Las relaciones de propiedad con La Alberca, los antecedentes de ocupación de majadas y la continuidad del valle del Ladrillar permiten estudiar el núcleo desde ambas perspectivas. La arquitectura tradicional hurdana constituye una línea de comparación pertinente, pero las tipologías generales descritas en aquel estudio no pueden atribuirse automáticamente a cada edificio de Rebollosa. Para ello se requiere un inventario arquitectónico local.
 
+Un segundo estudio, *La casa típica en la comarca de Las Hurdes*, incluye Rebollosa, Cabaloría y Martinebrón en la extensión histórica de esta arquitectura hacia mediados del siglo XIX. Es una reconstrucción de su distribución territorial, no un inventario de edificios conservados actualmente.
+
 ## El embalse y las propiedades
 
 El BOE de 9 de noviembre de 1976, p. 22138, recoge un expediente expropiatorio vinculado al embalse de Gabriel y Galán. Registra solicitudes y reclamaciones sobre extensión y medición de fincas de propietarios de Rebollosa durante 1971 y 1972. El documento acredita la existencia de controversias sobre las propiedades afectadas, no que el núcleo habitado quedara inundado.
@@ -95,7 +97,7 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [Conferencia Episcopal Española: directorio parroquial](https://www.conferenciaepiscopal.es/parroquias-de-la-diocesis-de-salamanca/).
 - [Diócesis de Salamanca: arciprestazgos](https://www.diocesisdesalamanca.com/parroquias/).
 
-- [Consideraciones en torno a la vivienda tradicional de Las Hurdes, Biblioteca Virtual Miguel de Cervantes](https://cervantesvirtual.com/portales/bellas_artes_san_fernando/obra-visor/consideraciones-en-torno-a-la-vivienda-tradicional-de-las-hurdes/html/).
+- [Consideraciones en torno a la vivienda tradicional de Las Hurdes, Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/obra-visor/consideraciones-en-torno-a-la-vivienda-tradicional-de-las-hurdes/html/).
 - [Foro-ciudad, evolución demográfica de Rebollosa](https://www.foro-ciudad.com/salamanca/rebollosa/habitantes.html).
 - [Todopueblos, Rebollosa](https://www.todopueblos.com/rebollosa-salamanca/).
 - [INE, Nomenclátor: metodología y consulta por unidad poblacional](https://www.ine.es/nomen2/index.do?L=0).
@@ -105,4 +107,6 @@ La visita al núcleo puede combinarse con el paisaje del Ladrillar y una excursi
 - [La Iberia Mágica, crónica del Carnaval Jurdano de 2015](https://iberiamagica.blogspot.com/2015/03/?m=0).
 - [Revista de Folklore, número 286](https://www.funjdiaz.net/folklore/07ficha.php?ID=2863&NUM=286).
 
-Contrastados los extractos de estas cuatro nuevas referencias y corregida la dirección del estudio sobre vivienda tradicional en la Biblioteca Virtual Miguel de Cervantes. Las referencias heredadas y las cifras originales del Nomenclátor requieren cotejo independiente. No se acredita inspección de campo.
+- [La casa típica en la comarca de Las Hurdes, Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/obra-visor/la-casa-tipica-en-la-comarca-de-las-hurdes/html/?indice=1).
+
+Cotejados el estudio de vivienda tradicional, el segundo estudio arquitectónico y la crónica del carnaval durante HER-045. Contrastados los extractos de estas cuatro nuevas referencias y corregida la dirección del estudio sobre vivienda tradicional en la Biblioteca Virtual Miguel de Cervantes. Las referencias heredadas y las cifras originales del Nomenclátor requieren cotejo independiente. No se acredita inspección de campo.
