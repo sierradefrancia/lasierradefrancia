@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 layout: default
 title: Parque Natural
 nav_order: 4
@@ -59,18 +59,19 @@ Su conservación debe compatibilizarse con las actividades humanas que resulten 
 | Provincia | Salamanca |
 | Declaración | Ley 8/2000, de 11 de julio |
 | Ampliación | Ley 16/2008, de 18 de diciembre |
-| Superficie | Aproximadamente 31.500 hectáreas |
+| Superficie | Aproximadamente 31.802 hectáreas (art. 3 de la Ley 16/2008) |
 | Ámbito territorial | Sector de la Sierra de Francia y valle de Las Batuecas |
 | Administración competente | Junta de Castilla y León |
 | Sistema montañoso | Sistema Central |
 
 La superficie debe interpretarse de acuerdo con la delimitación legal y la fuente cartográfica utilizada. Algunas publicaciones históricas recogen cifras diferentes.
 
-Para una descripción precisa del territorio protegido será necesario consultar la cartografía oficial vigente.
+La ampliación incorporó íntegramente San Martín del Castañar (1.537 ha). El parque afecta a quince municipios. Consulta el [territorio del parque](/parque-natural/territorio/) para conocer su delimitación y las fuentes legales. Para una descripción precisa de parcelas será necesario consultar la cartografía oficial vigente.
 
 **Fuentes normativas:**
 
 - [Ley 8/2000 de declaración del parque](https://www.boe.es/buscar/act.php?id=BOE-A-2000-15356).
+- [Ley 16/2008 de ampliación del parque](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-815).
 - [Boletín Oficial de Castilla y León](https://bocyl.jcyl.es/).
 - [Inventario Español del Patrimonio Natural y la Biodiversidad](https://iepnb.gob.es/).
 
