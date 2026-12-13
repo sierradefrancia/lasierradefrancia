@@ -51,11 +51,17 @@ El reconocimiento de su participación permite comprender que el conocimiento ar
 
 ## De la casa al reconocimiento patrimonial
 
-El Acuerdo 147/2022, de 23 de junio, publicado en el BOE del 12 de julio, declaró el bordado popular salmantino de la Sierra de Francia Bien de Interés Cultural inmaterial. La declaración distingue las escuelas de La Alberca y Mogarraz y reconoce la transmisión de conocimientos entre mujeres de distintas edades y condiciones sociales.
+El Acuerdo 147/2022, de 23 de junio, publicado en el BOE del 12 de julio (pp. 98053–98057), declaró el bordado popular salmantino de la Sierra de Francia Bien de Interés Cultural inmaterial. La declaración distingue las escuelas de La Alberca y Mogarraz y reconoce la transmisión de conocimientos entre mujeres de distintas edades y condiciones sociales.
 
 El documento describe cambios en materiales, colores y densidad de las composiciones desde el siglo XIX y durante la segunda mitad del XX. La tradición no permaneció inmóvil: las artesanas adaptaron sus técnicas y diseños a nuevas circunstancias.
 
 El 25 de febrero de 2026 la Diputación de Salamanca inauguró la exposición *Tiempo de bordadoras*, realizada con Red Arrayán. Reunió 25 reproducciones fotográficas, piezas y testimonios audiovisuales. La exposición constituye un ejemplo reciente de reconocimiento público de una actividad históricamente vinculada al ámbito doméstico.
+
+## La transformación de los talleres textiles
+
+El anexo del Acuerdo 147/2022 distingue el trabajo de las maestras que diseñaban las composiciones del de las artesanas que las ejecutaban. Recoge asimismo la existencia histórica de alrededor de cuarenta telares en La Alberca y sitúa la desaparición de los últimos telares de lienzo a principios del siglo XX. Se trata de una síntesis patrimonial oficial, no de un padrón de talleres fechado. La llegada de tejidos industriales modificó la obtención del soporte sin extinguir la práctica del bordado.
+
+La declaración relaciona las piezas domésticas con bodas, fiestas y funerales, y documenta la continuidad de su exhibición pública durante el Corpus y otras celebraciones. El aprendizaje familiar convive actualmente con la enseñanza organizada por asociaciones y talleres. El reconocimiento protege los conocimientos de la comunidad, no solamente los objetos conservados.
 
 ## Educación y cambios generacionales
 
