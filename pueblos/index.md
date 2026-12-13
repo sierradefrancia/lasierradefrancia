@@ -196,3 +196,9 @@ Cada nueva investigación deberá ampliar el conocimiento disponible sin desvirt
 ---
 
 *La Sierra de Francia · Atlas territorial de conocimiento.*
+
+## Contexto histórico comarcal
+
+- [Historia de la Sierra de Francia](/historia/).
+- [Origen de los pueblos](/historia/edad-media/origen-de-los-pueblos/).
+- [Concejos, alfoces y jurisdicciones](/historia/edad-media/concejos-alfoces-y-jurisdicciones/).

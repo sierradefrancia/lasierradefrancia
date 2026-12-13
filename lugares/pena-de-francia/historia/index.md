@@ -616,3 +616,8 @@ Y las transformaciones de los siglos XIX y XX ayudan a comprender cómo el lugar
 ## Modernización contemporánea
 
 [Modernización de la Peña en el siglo XX](/lugares/pena-de-francia/historia/modernizacion-siglo-xx/): caminos, electricidad y televisión.
+
+## Contexto histórico comarcal
+
+- [Peña de Francia y Simón Vela en la historia comarcal](/historia/religion/pena-de-francia-y-simon-vela/).
+- [Dominicos y carmelitas](/historia/religion/dominicos-y-carmelitas/).

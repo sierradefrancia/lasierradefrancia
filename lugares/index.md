@@ -201,3 +201,9 @@ Comprender esas conexiones es una de las finalidades fundamentales de este atlas
 ---
 
 *La Sierra de Francia · Atlas territorial de conocimiento.*
+
+## Contexto histórico comarcal
+
+- [Historia de la Sierra de Francia](/historia/).
+- [Arte rupestre](/historia/prehistoria/arte-rupestre-y-mundo-simbolico/).
+- [Caminos históricos](/historia/paisaje/caminos-historicos/).

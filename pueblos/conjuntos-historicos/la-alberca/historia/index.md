@@ -331,3 +331,9 @@ Los documentos conservados permiten recuperar una parte de esa trayectoria. Otro
 La documentación de 1558 sobre comparecencias judiciales en Granadilla y el poder fiscal de 1791 para negociar en Plasencia muestran dependencias diferentes. La primera pertenece al ámbito señorial y judicial; la segunda al fiscal. La división provincial de 1833 no debe proyectarse retrospectivamente sobre ambas. Véanse [sociedad y vida cotidiana](./sociedad-vida-cotidiana/) y [siglos XIX y XX](./siglos-xix-xx/).
 
 *Integración del corpus existente; sin nuevo cotejo externo.*
+
+## Contexto histórico comarcal
+
+- [Historia de la Sierra de Francia](/historia/).
+- [Organización concejil y ordenanzas](/historia/edad-moderna/organizacion-concejil-y-ordenanzas/).
+- [Propiedad y aprovechamientos comunales](/historia/edad-moderna/propiedad-y-aprovechamientos-comunales/).
