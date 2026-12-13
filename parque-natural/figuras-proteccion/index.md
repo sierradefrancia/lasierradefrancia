@@ -33,6 +33,7 @@ La documentación de Red Natura de febrero de 2005 permite observar la relación
 ## Para profundizar
 
 - [Red Natura 2000](/parque-natural/figuras-proteccion/red-natura-2000/).
+- [Reserva de la Biosfera](/parque-natural/figuras-proteccion/reserva-de-la-biosfera/).
 - [Territorio del parque](/parque-natural/territorio/).
 - [Historia de la protección](/parque-natural/historia-proteccion/).
 - [Reserva Regional de Caza](/parque-natural/reserva-regional-de-caza/).
