@@ -61,7 +61,7 @@ Estas cifras no deben equipararse sin más a las de los censos posteriores: veci
 
 Las enfermedades de la vid y los episodios meteorológicos adversos afectaron a las cosechas durante la segunda mitad del siglo. Martín Rodrigo identifica en el Boletín Oficial de la Provincia de 1 de julio de 1898 una relación de superficies vitícolas necesitadas de protección ante la filoxera.
 
-El cuadro 4 del estudio suma 1.329,4741 hectáreas declaradas en doce localidades. Entre ellas destacan Miranda del Castañar (284,86 ha), Villanueva del Conde (244,02 ha), Cepeda (229,86 ha) y Sotoserrano (203,81 ha). Son superficies declaradas en un contexto fitosanitario concreto, no un inventario exhaustivo de todo el viñedo serrano.
+El cuadro 4 del estudio publica un total de 1.329,4741 hectáreas declaradas en doce localidades. La suma recalculada de las doce filas es 1329,2723 hectáreas; se conserva la distinción entre total impreso y suma de filas. Entre ellas destacan Miranda del Castañar (284,86 ha), Villanueva del Conde (244,02 ha), Cepeda (229,86 ha) y Sotoserrano (203,81 ha). Son superficies declaradas en un contexto fitosanitario concreto, no un inventario exhaustivo de todo el viñedo serrano.
 
 La crisis afectaba tanto a los propietarios como a quienes dependían de los jornales agrícolas. La diversificación de tareas y los intercambios con los pueblos cerealistas podían contribuir al sostenimiento de los hogares, pero no garantizaban ingresos suficientes.
 
@@ -79,7 +79,7 @@ Los datos demográficos, las declaraciones vitícolas y las noticias sobre camin
 
 ## Fuentes
 
-- [Ramón Martín Rodrigo, Delitos y faltas contra las personas en la Sierra de Francia en el siglo XIX, Salamanca 39 (1997), pp. 321–356](https://www.lasalina.es/documentacion/revistadeestudios/48-99-150.pdf#page=6), cuadros 2–4.
+- [Ramón Martín Rodrigo, Delitos y faltas contra las personas en la Sierra de Francia en el siglo XIX, Salamanca 39 (1997), pp. 321–356](https://www.lasalina.es/documentacion/revistadeestudios/48-99-150.pdf#page=6), cuadros 2–4, pp. 326–328; cotejo directo de la edición digital el 13 de diciembre de 2026.
 - [Diccionario de Madoz, Villanueva del Conde, transcripción digital](https://www.diccionariomadoz.com/page/350/).
 - [Vicente de la Fuente, Expedición científica a la Sierra de Francia, 1883](https://www.cervantesvirtual.com/obra-visor/boletin-de-la-real-academia-de-la-historia--23/html/02531a66-82b2-11df-acc7-002185ce6064_49.html), p. 187.
 - [Reseña del periódico Adelante, Salamanca 62 (2018), p. 35](https://www.lasalina.es/documentacion/revistadeestudios/321-2-2.pdf#page=35).
