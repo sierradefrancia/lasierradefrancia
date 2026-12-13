@@ -50,6 +50,7 @@ La [historia forestal](/historia/paisaje/bosques-y-aprovechamientos-forestales/)
 - [Pastizales y prados](/parque-natural/ecosistemas/pastizales/).
 - [Ecosistemas fluviales](/parque-natural/ecosistemas/ecosistemas-fluviales/).
 - [Roquedos y canchales](/parque-natural/ecosistemas/roquedos/).
+- [Agrosistemas serranos](/parque-natural/ecosistemas/agrosistemas/).
 - [Flora y fauna](/flora-fauna/).
 - [Geografía y paisaje](/geografia/).
 
