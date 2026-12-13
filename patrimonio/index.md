@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-13
 layout: default
 title: Patrimonio y cultura
 nav_order: 5
@@ -533,6 +533,16 @@ Cada fuente posee un alcance diferente.
 Nuestro objetivo será relacionarlas sin confundir tradición, interpretación y evidencia histórica.
 
 ---
+
+## El patrimonio a través de su historia
+
+Los testimonios materiales e inmateriales de la Sierra adquieren significado al conocer las sociedades que los produjeron. Estas lecturas permiten pasar del monumento, el oficio o el paisaje a su contexto histórico:
+
+- **Arqueología:** [Arte rupestre y mundo simbólico](/historia/prehistoria/arte-rupestre-y-mundo-simbolico/) y [Minería aurífera y Las Cávenes](/historia/antiguedad/mineria-aurifera-y-las-cavenes/), desde las representaciones prehistóricas hasta la transformación minera del paisaje romano.
+- **Instituciones y arquitectura religiosa:** [Ordenanzas concejiles](/historia/edad-moderna/organizacion-concejil-y-ordenanzas/) y [Monasterios y conventos](/historia/religion/monasterios-y-conventos/), para comprender los usos colectivos y la organización de los establecimientos religiosos.
+- **Patrimonio inmaterial:** [Mujeres en la sociedad serrana](/historia/sociedad-economia/mujeres-en-la-sociedad-serrana/) y [Oficios y economías domésticas](/historia/sociedad-economia/oficios-y-economias-domesticas/), sobre la transmisión de conocimientos, la producción textil y el trabajo doméstico.
+- **Paisaje cultural:** [Bancales y paisajes agrarios](/historia/paisaje/bancales-y-paisajes-agrarios/) y [Agua, molinos y regadíos](/historia/paisaje/agua-molinos-y-regadios/), sobre las infraestructuras que hicieron posible el aprovechamiento de las laderas y del agua.
+- **Conservación:** [Protección patrimonial](/historia/siglos-xx-xxi/proteccion-patrimonial/), con la evolución de las declaraciones de conjuntos históricos desde 1940.
 
 ## Un patrimonio conectado
 
