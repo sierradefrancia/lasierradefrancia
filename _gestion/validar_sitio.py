@@ -271,6 +271,59 @@ missing_parent_links = [entry["url"] for entry in parent_checks if not entry["br
 print(f"BREADCRUMB parent anchor checks: {len(parent_checks)}; missing: {len(missing_parent_links)}")
 for target in missing_parent_links:
     print(f"BREADCRUMB_PARENT_REVIEW {target}")
+# Structural editorial contract: source declarations versus rendered output.
+structural = {}
+for section in ("parque-natural", "flora-fauna", "geografia"):
+    for source in Path(section).rglob("*.md"):
+        raw = source.read_text(encoding="utf-8")
+        if not raw.startswith("---\n"):
+            continue
+        meta = yaml.safe_load(raw.split("---", 2)[1]) or {}
+        if meta.get("editorial_status") != "structural":
+            continue
+        route = meta.get("permalink") or "/" + source.parent.as_posix() + "/"
+        target = origin + route
+        if target in structural:
+            issues.append(f"Structural duplicate permalink: {target}")
+        structural[target] = source.as_posix()
+        for field, expected in (("sitemap", False), ("search_exclude", True), ("nav_exclude", True)):
+            if meta.get(field) is not expected:
+                issues.append(f"Structural flag mismatch {source}: {field}")
+rendered_by_url = {entry["url"]: entry for entry in inventory}
+llms_text = (root / "llms.txt").read_text(encoding="utf-8") if (root / "llms.txt").is_file() else ""
+llms_index = set(re.findall(r"\]\((https://lasierradefrancia\.es/[^)\s]*)\)", llms_text))
+html_map = Page()
+if (root / "sitemap/index.html").is_file():
+    html_map.feed((root / "sitemap/index.html").read_text(encoding="utf-8"))
+map_targets = {urljoin(origin + "/sitemap/", href).split("#", 1)[0] for href in html_map.links}
+search_path = root / "assets/js/search-data.json"
+search_targets = set()
+if search_path.is_file():
+    try:
+        search_data = json.loads(search_path.read_text(encoding="utf-8"))
+        records = search_data.values() if isinstance(search_data, dict) else search_data
+        for record in records:
+            if isinstance(record, dict) and record.get("url"):
+                search_targets.add(urljoin(origin, record["url"]).split("#", 1)[0])
+    except (ValueError, TypeError):
+        issues.append("Structural search index unreadable")
+elif structural:
+    issues.append("Structural search index not located")
+structural_failures = 0
+for target, source in structural.items():
+    failures = []
+    if target not in rendered_by_url:
+        failures.append("missing rendered page")
+    elif target not in noindex_urls:
+        failures.append("missing rendered noindex")
+    for label, targets in (("sitemap", sitemap_urls), ("llms", llms_index), ("HTML map", map_targets), ("search", search_targets)):
+        if target in targets:
+            failures.append("exposed in " + label)
+    if failures:
+        structural_failures += 1
+        issues.append(f"Structural exposure {source}: {', '.join(failures)}")
+print(f"STRUCTURAL contract: {len(structural)} pages; rendered/exclusion failures: {structural_failures}; search index present: {search_path.is_file()}")
+
 print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
