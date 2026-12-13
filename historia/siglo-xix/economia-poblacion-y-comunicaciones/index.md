@@ -35,10 +35,11 @@ Ramón Martín Rodrigo publicó en 1997 una reconstrucción demográfica de trec
 | Sotoserrano | 775 | 1005 | 883 |
 | Villanueva del Conde | 1122 | 1219 | 1194 |
 | Total publicado | 12048 | 12840 | 12283 |
+| Suma recalculada de las filas | 14225 | 14727 | 14183 |
 
-Fuente: Martín Rodrigo, 1997, cuadro 2. Cifras reproducidas como datos de una compilación histórica, pendientes de cotejo con los censos originales. El descenso de Monforte merece comprobación específica.
+Fuente: Martín Rodrigo, 1997, cuadro 2. Cotejo del cuadro impreso, p. 326, realizado el 13 de diciembre de 2026: las filas y los totales reproducen la publicación, pero sus sumas discrepan en 1877 y 1887. Se conservan ambos valores sin corregir arbitrariamente ningún municipio. Pendiente cotejo con los censos originales, incluido Monforte.
 
-Entre 1887 y 1900 el total publicado disminuye en 557 habitantes (4,34 %). Miranda y Garcibuey, en cambio, crecen. La evolución no fue uniforme. El autor ofrece también estimaciones de 14.128 habitantes en 1828 y 9.976 hacia 1850, pero advierte de su fiabilidad limitada. No deben interpretarse como una serie censal homogénea.
+Entre 1887 y 1900 el total publicado disminuye en 557 habitantes (4,34 %), pero la discrepancia aritmética impide adoptar ese porcentaje como resultado validado. La suma de filas pasa de 14727 a 14183 habitantes. Miranda y Garcibuey, en cambio, crecen. La evolución no fue uniforme. El autor ofrece también estimaciones de 14.128 habitantes en 1828 y 9.976 hacia 1850, pero advierte de su fiabilidad limitada. No deben interpretarse como una serie censal homogénea.
 
 ## Una economía de cultivos especializados
 
