@@ -8,7 +8,7 @@ has_children: false
 permalink: /historia/edad-moderna/agricultura-ganaderia-y-comercio/
 description: "La economía serrana de los siglos XVI al XVIII: viñedos, lino, castañas, ganadería, apicultura, abastecimiento y rentas."
 editorial_status: developing
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Agricultura, ganadería y comercio
@@ -35,7 +35,7 @@ Antonio Cea Gutiérrez dedicó al cultivo del lino y los telares serranos un est
 
 ## Una agricultura diferente de la llanura
 
-El estudio Producción y propiedad agrarias en la provincia de Salamanca a mediados del siglo XVIII, basado en documentación fiscal, sitúa el viñedo en algo más del 45 % de las tierras labradas del partido de Miranda. El lino alcanzaba aproximadamente el 20 % en Miranda y el 37 % en Montemayor.
+El estudio de Amparo Bejarano Rubio y María Luz Sanfeliciano López (1999, p. 425), basado en los Estados Generales del Catastro de Ensenada, sitúa el viñedo en algo más del 45 % de las tierras labradas del partido de Miranda. El lino alcanzaba aproximadamente el 20 % en Miranda y el 37 % en Montemayor.
 
 Estas proporciones corresponden a las unidades territoriales y categorías del estudio, no a la superficie total de los municipios actuales. Permiten reconocer una especialización agraria diferente de la de los grandes espacios cerealistas salmantinos. No son cifras de producción ni de ingresos.
 
@@ -45,7 +45,7 @@ El castañar aportaba alimento y recursos forestales. Las ordenanzas albercanas 
 
 La ganadería proporcionaba alimentos, fuerza de trabajo y otros productos. Los pastos y los espacios de monte eran esenciales para su mantenimiento. La regulación de los colmenares, por su parte, demuestra que la apicultura necesitaba derechos de asentamiento, distancias y protección frente a quemas y roturaciones. En el ámbito de Las Hurdes y Las Batuecas, la introducción de Berrogain menciona también cabras, olivos y corcho.
 
-No disponemos aún de una serie comarcal de cabezas de ganado, colmenas o producción de miel para los siglos XVI–XVIII. Las ordenanzas muestran la diversidad de actividades, pero no permiten calcular por sí solas su peso económico.
+El cuadro 10 de Bejarano Rubio y Sanfeliciano López (1999, p. 435) ofrece una comparación ganadera por partidos en unidades ganaderas, no en cabezas. No disponemos aún de una serie temporal comarcal de cabezas de ganado, colmenas o producción de miel para los siglos XVI–XVIII. Las ordenanzas muestran la diversidad de actividades, pero no permiten calcular por sí solas su peso económico.
 
 ## Molinos, carnicerías y mercados
 
@@ -67,14 +67,14 @@ Una comparación cuantitativa permite observar la singularidad serrana a finales
 | Castañas | 1,95 | 11,63 |
 | Propiedades | 6,25 | 9,30 |
 
-Fuente: Díaz Bouzas, Tiempos Modernos 38 (2019), p. 51, cuadro 11. Selección de categorías, no suma completa.
+Fuente: Díaz Bouzas, Tiempos Modernos 38 (2019), p. 51, cuadro 11. Selección de categorías, no suma completa. Las diez cifras se han contrastado con el cuadro 11 reproducido en las versiones digitales del artículo.
 
 El contraste es notable: mientras los cereales predominaban como fuente principal de renta en el conjunto diocesano, en la vicaría mirandeña destacaban los censos y el vino. Las castañas también tenían mayor presencia relativa. Los censos eran instrumentos de financiación que generaban prestaciones periódicas. Estas cifras describen la distribución de las capellanías por su renta principal, no el reparto de la riqueza total ni el porcentaje de producción agraria.
 
 ## Fuentes y lecturas
 
 - [Gabriel Calvo García, Notas tradicionales sobre el cultivo de la vid en la Sierra de Francia](https://www.cervantesvirtual.com/obra-visor/notas-tradicionales-sobre-el-cultivo-de-la-vid-en-la-sierra-de-francia-salamanca/html/), apuntes históricos y notas 5–7.
-- [Producción y propiedad agrarias en la provincia de Salamanca a mediados del siglo XVIII](https://www.lasalina.es/documentacion/revistadeestudios/51-99-187.pdf#page=21), extracto sobre distribución de cultivos.
+- [Amparo Bejarano Rubio y María Luz Sanfeliciano López, Producción y propiedad agrarias en la provincia de Salamanca a mediados del siglo XVIII, Salamanca 42 (1999)](https://www.lasalina.es/documentacion/revistadeestudios/51-99-187.pdf#page=21), extracto sobre distribución de cultivos.
 - [Guillermo Díaz Bouzas, Las rentas del bajo clero secular en la diócesis de Salamanca a finales del siglo XVIII, Tiempos Modernos 38 (2019)](https://gredos.usal.es/bitstream/handle/10366/167909/DHMMC_DiazBouzasG_RentasBajoClero.pdf?sequence=1), pp. 50–51, cuadros 10–11.
 - [José Luis de las Heras y Carlos García Figuerola, El mapa agrario de la provincia de Salamanca en el siglo XVIII](https://gredos.usal.es/bitstream/handle/10366/21678/DHMMC_Mapa%20agrario.pdf?isAllowed=y&sequence=1), referencia metodológica.
 - [Gabrielle Berrogain, Ordenanzas de La Alberca y sus términos (1930)](https://revistas.mjusticia.gob.es/index.php/AHDE/article/download/5060/5060/4833).
