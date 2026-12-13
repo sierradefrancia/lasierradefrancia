@@ -32,6 +32,10 @@ La documentación de Red Natura de febrero de 2005 permite observar la relación
 
 ## Para profundizar
 
+- [El parque natural como figura de protección](/parque-natural/figuras-proteccion/parque-natural/).
+- [Montes públicos y otras figuras](/parque-natural/figuras-proteccion/otras-figuras/).
+- [Solapamientos territoriales](/parque-natural/figuras-proteccion/solapamientos/).
+
 - [Red Natura 2000](/parque-natural/figuras-proteccion/red-natura-2000/).
 - [Reserva de la Biosfera](/parque-natural/figuras-proteccion/reserva-de-la-biosfera/).
 - [Territorio del parque](/parque-natural/territorio/).
