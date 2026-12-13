@@ -29,6 +29,7 @@ La titularidad, la catalogación de un monte de utilidad pública y su inclusió
 ## Instrumentos y territorio
 
 - [Planificación y ordenación](/parque-natural/gestion/planificacion/).
+- [Montes públicos](/parque-natural/gestion/montes-publicos/).
 - [Zonificación del parque](/parque-natural/territorio/zonificacion/).
 - [Figuras de protección](/parque-natural/figuras-proteccion/).
 - [Historia de los aprovechamientos forestales](/historia/paisaje/bosques-y-aprovechamientos-forestales/).
