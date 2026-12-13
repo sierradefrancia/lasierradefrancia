@@ -33,7 +33,7 @@ Estas noticias proceden de una síntesis que reproduce investigaciones anteriore
 
 ## La arriería en el Catastro de Ensenada
 
-Concepción Camarero Bullón y colaboradores publicaron en 2023 un estudio de La Alberca y los concejos hurdanos basado en las respuestas del Catastro de Ensenada. En la página 210 distinguen dos modalidades de transporte albercano.
+Concepción Camarero Bullón, Laura García Juan y Ana Luna San Eugenio publicaron en 2023 un estudio de La Alberca y los concejos hurdanos basado en las respuestas del Catastro de Ensenada. En la página 210 distinguen dos modalidades de transporte albercano.
 
 | Modalidad | Personas | Destinos referidos |
 |---|---:|---|
@@ -42,7 +42,7 @@ Concepción Camarero Bullón y colaboradores publicaron en 2023 un estudio de La
 
 Los primeros efectuaban seis viajes anuales según la respuesta fiscal estudiada. La actividad comercial se adaptaba al calendario agrícola, en lugar de sustituir necesariamente al cultivo. No conocemos las cargas de cada viaje ni si todos los declarantes cumplían la frecuencia indicada.
 
-El mismo estudio identifica trece arrieros a tiempo parcial en el concejo hurdano de lo Franqueado, dedicados al transporte de aceite hacia Béjar. En Caminomorisco, la estimación fiscal de ingresos distinguía entre caballerías mayores y menores. El contraste permite reconocer diferentes estrategias de transporte en territorios vecinos sin confundir sus respectivas jurisdicciones.
+El mismo estudio identifica trece arrieros a tiempo parcial en el concejo hurdano de lo Franqueado, dedicados al transporte de aceite hacia Béjar. En Caminomorisco, sin número determinado de arrieros, la estimación anual era de 200 reales por caballería mayor y 150 por menor. La investigación remite a las Respuestas Generales de La Alberca (AGS, DGR, primera remesa, leg. 135, fol. 469 y siguientes) y lo Franqueado (leg. 140, fol. 424 y siguientes). La respuesta 32 permite localizar estos oficios; las declaraciones se efectuaron el 6 de octubre y el 28 de julio de 1753, respectivamente (pp. 182–183 y 210). El contraste permite reconocer diferentes estrategias de transporte en territorios vecinos sin confundir sus respectivas jurisdicciones.
 
 ## La feria de la Peña y El Casarito
 
@@ -66,7 +66,7 @@ Las plazas, tiendas, bodegas y establecimientos de alojamiento conservan testimo
 
 ## Fuentes y lecturas
 
-- [Camarero Bullón y colaboradores, Boletín de la Real Sociedad Geográfica CLX (2023), pp. 179–218, especialmente p. 210](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=32).
+- [Camarero Bullón, García Juan y Luna San Eugenio, Las Hurdes en el siglo XVIII: ¿alquerías aisladas entre bosques, pastos y peñascales?, Boletín de la Real Sociedad Geográfica CLX (2023), pp. 179–218, especialmente p. 210](https://www.boletinrsg.com/index.php/boletinrsg/article/download/180/189/#page=32).
 - [Red Arrayán, El bordado popular en la Sierra de Francia (2018), p. 167](https://red-arrayan.com/wp-content/uploads/2020/11/Estudio-BPS.pdf#page=167).
 - [Ramón Martín Rodrigo, Salamanca. Revista de Estudios 39 (1997), p. 327](https://www.lasalina.es/documentacion/revistadeestudios/48-99-150.pdf#page=7).
 - [Gabrielle Berrogain, Ordenanzas de La Alberca y sus términos (1930)](https://revistas.mjusticia.gob.es/index.php/AHDE/article/download/5060/5060/4833).
@@ -75,4 +75,4 @@ Las plazas, tiendas, bodegas y establecimientos de alojamiento conservan testimo
 
 [Agricultura y comercio en la Edad Moderna](/historia/edad-moderna/agricultura-ganaderia-y-comercio/) · [Oficios y economías domésticas](/historia/sociedad-economia/oficios-y-economias-domesticas/) · [Historia social y económica](/historia/sociedad-economia/)
 
-Las tres primeras fuentes se han consultado mediante extractos digitales de las páginas indicadas. Los originales fiscales y notariales siguen pendientes de cotejo.
+El artículo de 2023 ha sido cotejado directamente en su edición digital, pp. 182–183 y 210, el 13 de diciembre de 2026. La referencia de Red Arrayán sigue pendiente de nuevo cotejo. Los originales fiscales y notariales siguen pendientes de cotejo.
