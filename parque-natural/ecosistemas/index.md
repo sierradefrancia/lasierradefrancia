@@ -46,6 +46,8 @@ La [historia forestal](/historia/paisaje/bosques-y-aprovechamientos-forestales/)
 ## Conocer los ecosistemas
 
 - [Bosques de la Sierra de Francia](/parque-natural/ecosistemas/bosques/).
+- [Matorrales serranos](/parque-natural/ecosistemas/matorrales/).
+- [Pastizales y prados](/parque-natural/ecosistemas/pastizales/).
 - [Flora y fauna](/flora-fauna/).
 - [Geografía y paisaje](/geografia/).
 
