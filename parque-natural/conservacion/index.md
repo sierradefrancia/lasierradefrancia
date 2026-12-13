@@ -36,6 +36,7 @@ Los castañares de fruto, prados y bancales pueden depender de determinadas prá
 - [Especies protegidas](/parque-natural/conservacion/especies-protegidas/).
 - [Restauración ecológica](/parque-natural/conservacion/restauracion/).
 - [Seguimiento ecológico](/parque-natural/conservacion/seguimiento/).
+- [Prioridades de conservación](/parque-natural/conservacion/prioridades/).
 - [Ecosistemas serranos](/parque-natural/ecosistemas/).
 - [Red Natura 2000](/parque-natural/figuras-proteccion/red-natura-2000/).
 - [Los tejos de la Sierra de Francia](/flora-fauna/tejos/).
