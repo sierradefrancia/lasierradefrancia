@@ -40,6 +40,12 @@ Las 31.802 hectáreas corresponden a la cifra aproximada establecida por la ley 
 
 La delimitación precisa de una finca exige consultar la cartografía oficial y, cuando corresponda, la administración competente. La pertenencia municipal por sí sola no resuelve el régimen aplicable a una parcela.
 
+## Conocer el territorio en detalle
+
+- [Límites legales](/parque-natural/territorio/limites/).
+- [Municipios](/parque-natural/territorio/municipios/).
+- [Superficie](/parque-natural/territorio/superficie/).
+
 ## Fuentes
 
 - [Ley 8/2000, de 11 de julio, artículo 3 y anexo I](https://www.boe.es/buscar/act.php?id=BOE-A-2000-15356).
