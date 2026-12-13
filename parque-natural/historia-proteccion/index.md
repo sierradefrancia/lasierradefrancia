@@ -43,6 +43,8 @@ El [territorio del parque](/parque-natural/territorio/) explica el resultado esp
 - [Antecedentes de la protección](/parque-natural/historia-proteccion/antecedentes/).
 - [Declaración de 2000](/parque-natural/historia-proteccion/declaracion/).
 - [Ampliación de 2008](/parque-natural/historia-proteccion/ampliaciones/).
+- [Evolución de la protección](/parque-natural/historia-proteccion/evolucion/).
+- [Fuentes documentales](/parque-natural/historia-proteccion/documentacion/).
 - [Ley 2/1973, artículo primero](https://www.boe.es/eli/es/l/1973/03/17/2).
 - [Decreto 141/1998, preámbulo](https://hispagua.cedex.es/sites/default/files/hispagua_legislacion/BOCYL19980721.pdf#page=1).
 - [Ley 8/2000, texto original y consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2000-15356).
