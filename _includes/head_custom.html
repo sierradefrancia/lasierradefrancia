@@ -40,6 +40,12 @@ METADATOS COMPLEMENTARIOS
 
 <meta name="theme-color" content="#ffffff">
 
+{% if page.editorial_status == "structural" or page.noindex == true %}
+<meta name="robots" content="noindex, follow">
+{% elsif page.robots %}
+<meta name="robots" content="{{ page.robots | escape }}">
+{% endif %}
+
 {% comment %}
 IDENTIDAD EDITORIAL
 
