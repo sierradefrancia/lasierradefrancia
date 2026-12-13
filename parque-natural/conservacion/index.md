@@ -34,6 +34,7 @@ Los castañares de fruto, prados y bancales pueden depender de determinadas prá
 
 - [Hábitats amenazados y vulnerables](/parque-natural/conservacion/habitats-amenazados/).
 - [Especies protegidas](/parque-natural/conservacion/especies-protegidas/).
+- [Restauración ecológica](/parque-natural/conservacion/restauracion/).
 - [Ecosistemas serranos](/parque-natural/ecosistemas/).
 - [Red Natura 2000](/parque-natural/figuras-proteccion/red-natura-2000/).
 - [Los tejos de la Sierra de Francia](/flora-fauna/tejos/).
