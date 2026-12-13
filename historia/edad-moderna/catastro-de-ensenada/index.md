@@ -8,12 +8,12 @@ has_children: false
 permalink: /historia/edad-moderna/catastro-de-ensenada/
 description: "El Catastro de Ensenada y la Sierra de Francia del siglo XVIII: población, tierras, oficios, rentas y documentación histórica."
 editorial_status: developing
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Catastro de Ensenada
 
-A mediados del siglo XVIII, cuando Sequeros y Villanueva del Conde se acercaban a su emancipación jurisdiccional, la Corona emprendió una investigación fiscal de una amplitud excepcional. El decreto de Fernando VI de octubre de 1749 impulsó la averiguación conocida como Catastro de Ensenada. Su finalidad era preparar una contribución que sustituyera las rentas provinciales. La reforma no llegó a implantarse como se había proyectado, pero sus documentos permiten conocer la sociedad rural con una precisión difícil de alcanzar mediante otras fuentes.
+A mediados del siglo XVIII, cuando Sequeros y Villanueva del Conde se acercaban a su emancipación jurisdiccional, la Corona emprendió una investigación fiscal de una amplitud excepcional. El decreto de Fernando VI de 10 de octubre de 1749 impulsó la averiguación conocida como Catastro de Ensenada. Su finalidad era preparar una contribución que sustituyera las rentas provinciales. La reforma no llegó a implantarse como se había proyectado, pero sus documentos permiten conocer la sociedad rural con una precisión difícil de alcanzar mediante otras fuentes.
 
 ## Una investigación que llegaba hasta cada casa
 
@@ -35,7 +35,8 @@ El interrogatorio permite abordar cuestiones concretas de la vida cotidiana. Est
 | 21–22 | Vecindario y edificios |
 | 23–28 | Patrimonio municipal, ingresos, obligaciones y derechos fiscales |
 | 29–34 | Servicios, comercio, asistencia y actividades profesionales |
-| 35–40 | Trabajo jornalero, pobreza, otros grupos y rentas de la Corona |
+| 35–36 | Jornaleros y pobres de solemnidad |
+| 37–40 | Embarcaciones, clérigos, conventos y rentas reales |
 
 La numeración procede del interrogatorio descrito en [Modernalia, Universidad de Castilla-La Mancha](https://modernalia.web.uclm.es/items/show/812).
 
@@ -45,7 +46,7 @@ Las preguntas agrarias distinguen regadíos, secanos y otras clases de terrenos,
 
 La comparación de las respuestas permite estudiar cómo cambiaba la economía con la altitud y la orientación de las laderas. Sin embargo, la fanega podía expresar una medida de capacidad o de superficie, y su equivalencia territorial no era necesariamente uniforme. Las conversiones requieren consultar la respuesta novena de cada localidad.
 
-Los estudios agrarios provinciales permiten reconocer la importancia del viñedo y del lino en los partidos históricos de Miranda y Montemayor. Sus resultados se presentan en [Agricultura, ganadería y comercio](/historia/edad-moderna/agricultura-ganaderia-y-comercio/). No deben trasladarse como porcentajes propios de cada municipio.
+Los estudios agrarios provinciales permiten reconocer la importancia del viñedo y del lino en los partidos históricos de Miranda y Montemayor. Sus resultados se presentan en [Agricultura, ganadería y comercio](/historia/edad-moderna/agricultura-ganaderia-y-comercio/). No deben trasladarse como porcentajes propios de cada municipio. El estudio de Bejarano Rubio y Sanfeliciano López (1999, pp. 424–425, cuadro 7 y comentario) permite comparar la especialización del lino: 37 % de las tierras de labor en Montemayor, 20 % en Miranda y 12,6 % en Béjar, frente al 1,17 % provincial. Los porcentajes proceden de las Respuestas Generales y no expresan producción ni ingresos. Las autoras advierten de las limitaciones de las medidas históricas.
 
 ## Vecinos, casas y familias
 
@@ -72,6 +73,8 @@ Las referencias de las imágenes identifican el Archivo General de Simancas, la 
 La búsqueda inicial debe abarcar La Alberca, Miranda del Castañar, Mogarraz, San Martín del Castañar, Sequeros y Villanueva del Conde, ampliándose después al conjunto serrano. Esta selección es un punto de partida, no un inventario de expedientes ya localizados. Todavía no se han recuperado las imágenes individuales ni transcrito sus cifras en esta página.
 
 ## Fuentes y lecturas
+
+- [Bejarano Rubio y Sanfeliciano López, Producción y propiedad agrarias, Salamanca 42 (1999), pp. 424–425](https://www.lasalina.es/documentacion/revistadeestudios/51-99-187.pdf#page=20). Cotejo textual de las páginas indicadas el 13 de diciembre de 2026.
 
 - [PARES: búsqueda de Respuestas Generales](https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=0&ini=0&mapas=0&tipo=0).
 - [PARES: documentos catastrales y respuestas particulares](https://pares.cultura.gob.es/catastro/servlets/ServletController?accion=2&opcion=42).
