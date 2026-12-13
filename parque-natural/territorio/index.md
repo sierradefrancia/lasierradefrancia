@@ -45,6 +45,8 @@ La delimitación precisa de una finca exige consultar la cartografía oficial y,
 - [Límites legales](/parque-natural/territorio/limites/).
 - [Municipios](/parque-natural/territorio/municipios/).
 - [Superficie](/parque-natural/territorio/superficie/).
+- [Zonificación](/parque-natural/territorio/zonificacion/).
+- [Enclaves naturales y culturales](/parque-natural/territorio/enclaves/).
 
 ## Fuentes
 
