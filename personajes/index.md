@@ -102,3 +102,10 @@ Esta sección reúne investigaciones sobre personas cuya trayectoria ayuda a com
 ## Investigación abierta
 
 El [inventario documental de personajes](/personajes/inventario/) conserva las redes territoriales, los registros históricos, los candidatos, las referencias y los problemas de identificación. Los identificadores locales no equivalen a personas únicas ni a biografías verificadas. La sección incluye aportaciones históricas y contemporáneas; no es un censo ni un ranking. Las fuentes y sus límites se indican en cada expediente.
+
+## Contexto histórico de los personajes
+
+- [Historia de la Sierra de Francia](/historia/).
+- [Peña de Francia y Simón Vela](/historia/religion/pena-de-francia-y-simon-vela/).
+- [Mujeres en la sociedad serrana](/historia/sociedad-economia/mujeres-en-la-sociedad-serrana/).
+- [Cartografía y fotografía antigua](/historia/fuentes/cartografia-y-fotografia-antigua/).

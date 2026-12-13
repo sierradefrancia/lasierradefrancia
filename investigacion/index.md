@@ -329,3 +329,11 @@ La Sierra de Francia es nuestro punto de partida.
 No sabemos hasta dónde nos llevará cada pregunta.
 
 **Precisamente por eso queremos investigarla.**
+
+## Historia: fuentes y líneas de investigación
+
+- [Historia de la Sierra de Francia](/historia/).
+- [Archivos y fondos documentales](/historia/fuentes/archivos-y-fondos-documentales/).
+- [Bibliografía histórica](/historia/fuentes/bibliografia-historica/).
+- [Debates historiográficos y preguntas abiertas](/historia/fuentes/debates-historiograficos-y-preguntas-abiertas/).
+- [Origen del nombre Francia](/historia/edad-media/origen-del-nombre-francia/).
