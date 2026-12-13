@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-13
 layout: default
 title: Parque Natural
 nav_order: 4
@@ -499,6 +499,21 @@ Cada fuente aporta información de naturaleza diferente.
 No consideraremos equivalentes una disposición legal, una publicación científica, una tradición oral y una observación personal.
 
 Nuestro compromiso es identificar su procedencia y valorar sus límites.
+
+---
+
+## La historia del paisaje protegido
+
+El paisaje del parque reúne procesos naturales y huellas de actividades humanas de distintas épocas. Las ordenanzas históricas documentan la regulación de castañares, colmenares, pastos y aprovechamientos forestales. Los bancales y las infraestructuras hidráulicas muestran otras formas de adaptación al relieve y a la disponibilidad de agua. Su presencia actual no permite atribuir automáticamente cada estructura a una fecha concreta.
+
+- [Bosques y aprovechamientos forestales](/historia/paisaje/bosques-y-aprovechamientos-forestales/): regulación histórica del monte, madera, corcho y castañas.
+- [Bancales y paisajes agrarios](/historia/paisaje/bancales-y-paisajes-agrarios/): transformación de las laderas y conservación de las terrazas.
+- [Agua, molinos y regadíos](/historia/paisaje/agua-molinos-y-regadios/): usos productivos del agua e infraestructuras tradicionales.
+- [Caminos históricos](/historia/paisaje/caminos-historicos/): conexiones entre poblaciones, aprovechamientos y mercados.
+- [Transformaciones ambientales](/historia/paisaje/transformaciones-ambientales/): cambios de usos del suelo y límites de la evidencia histórica.
+- [Emigración y despoblación](/historia/siglos-xx-xxi/emigracion-y-despoblacion/): evolución demográfica y sus posibles efectos sobre la gestión rural.
+
+La historia de estos usos ayuda a interpretar el paisaje actual, pero no sustituye los inventarios ecológicos ni los estudios de conservación. La delimitación histórica de los aprovechamientos tampoco coincide necesariamente con los límites administrativos del parque.
 
 ---
 
