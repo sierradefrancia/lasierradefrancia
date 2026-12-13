@@ -48,6 +48,7 @@ La [historia forestal](/historia/paisaje/bosques-y-aprovechamientos-forestales/)
 - [Bosques de la Sierra de Francia](/parque-natural/ecosistemas/bosques/).
 - [Matorrales serranos](/parque-natural/ecosistemas/matorrales/).
 - [Pastizales y prados](/parque-natural/ecosistemas/pastizales/).
+- [Ecosistemas fluviales](/parque-natural/ecosistemas/ecosistemas-fluviales/).
 - [Flora y fauna](/flora-fauna/).
 - [Geografía y paisaje](/geografia/).
 
