@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Guerra de la Independencia"
+title: "Guerra de la Independencia en Ciudad Rodrigo"
 parent: Historia de Ciudad Rodrigo
 grand_parent: Ciudad Rodrigo y su entorno
 nav_order: 6

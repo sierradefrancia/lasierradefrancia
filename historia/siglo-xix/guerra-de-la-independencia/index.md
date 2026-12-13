@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Guerra de la Independencia"
+title: "Guerra de la Independencia en la Sierra de Francia"
 parent: "Siglo XIX"
 grand_parent: "Historia de la Sierra de Francia"
 nav_order: 1
