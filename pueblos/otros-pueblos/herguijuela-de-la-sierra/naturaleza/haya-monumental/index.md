@@ -62,3 +62,6 @@ La historia del ejemplar permite reflexionar sobre la conservación de árboles 
 Consultados los extractos pertinentes de estas cuatro aportaciones; los trabajos originales de Atienza y las referencias históricas anteriores requieren cotejo adicional.
 
 [Naturaleza](/pueblos/otros-pueblos/herguijuela-de-la-sierra/naturaleza/) · [Árboles singulares de la Sierra](/flora-fauna/arboles-singulares/)
+
+
+[Monografía botánica y biogeográfica del haya](/flora-fauna/flora-vascular/arboles/haya/).
