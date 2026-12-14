@@ -24,7 +24,7 @@ Su importancia no se limita al número de especies. Intervienen en la formación
 | [Arácnidos](/flora-fauna/invertebrados/aracnidos/) | Arañas, opiliones, ácaros y otros grupos |
 | [Crustáceos](/flora-fauna/invertebrados/crustaceos/) | Fauna de aguas continentales y ambientes terrestres |
 | [Moluscos](/flora-fauna/invertebrados/moluscos/) | Caracoles, babosas y moluscos acuáticos |
-| Otros invertebrados | Anélidos, miriápodos y diversidad del suelo |
+| [Otros invertebrados](/flora-fauna/invertebrados/otros-invertebrados/) | Anélidos, miriápodos y diversidad del suelo |
 
 No se dispone en esta síntesis de un inventario nominal completo ni de una cifra contrastada de riqueza para el Parque Natural. Los grupos se desarrollarán mediante referencias ecológicas y registros territoriales cuya procedencia pueda verificarse.
 
