@@ -79,6 +79,8 @@ El haya de Herguijuela (*Fagus sylvatica*) representa un caso singular. La docum
 
 ## Árboles de ribera
 
+[Monografía del aliso de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/aliso/).
+
 El aliso (*Alnus glutinosa*) se reconoce por sus hojas generalmente redondeadas y por las infrutescencias leñosas que pueden permanecer en las ramas. Sus raíces pueden asociarse con bacterias fijadoras de nitrógeno del género *Frankia*. Esta relación muestra que la nutrición de un árbol no depende exclusivamente de la absorción directa de minerales.
 
 Los bosques ribereños proporcionan sombra, materia orgánica y estructuras que influyen en los ambientes acuáticos. La caída de hojas y ramas conecta las redes tróficas terrestres y fluviales. La regeneración depende de la disponibilidad de agua, las crecidas y las condiciones de las orillas. Los tramos protegidos de Francia y Batuecas ofrecen contextos para estudiar estas relaciones, sin que su longitud constituya un inventario de árboles.
