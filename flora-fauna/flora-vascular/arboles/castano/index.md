@@ -25,6 +25,10 @@ Las flores masculinas se agrupan en amentos alargados. Las femeninas aparecen en
 
 No debe confundirse con el castaño de Indias (*Aesculus hippocastanum*), que pertenece a otra familia, presenta hojas compuestas palmeadas y produce semillas no aptas para el consumo ordinario. La identificación de frutos aislados debe apoyarse en caracteres fiables.
 
+## Origen y distribución
+
+[Origen, evolución y distribución del castaño](/flora-fauna/flora-vascular/arboles/castano/origen-distribucion/).
+
 ## El castañar como paisaje
 
 El aspecto de un castañar depende en gran medida de su historia. Los árboles destinados a fruto pueden presentar copas amplias, injertos y una distribución espaciada. Los montes aprovechados para madera pueden contener numerosos tallos procedentes de cepas. Existen también masas mixtas y terrenos donde antiguos cultivos han evolucionado hacia estructuras forestales más cerradas.
