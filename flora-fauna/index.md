@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-14
 layout: default
 title: Flora y fauna
 nav_order: 7
@@ -75,6 +75,36 @@ Los inventarios de especies de estos tres ámbitos no son necesariamente equival
 No atribuiremos automáticamente a toda la Sierra de Francia especies documentadas únicamente en otras áreas de la reserva de la biosfera.
 
 Tampoco consideraremos que una especie está presente actualmente en el parque por el mero hecho de aparecer en un inventario histórico.
+
+---
+
+## El bosque como sistema vivo
+
+El rebollo, el castaño y el tejo representan formas distintas de importancia natural. El primero configura extensos paisajes forestales; el segundo vincula biodiversidad y cultura rural; el tercero destaca por su interés biogeográfico y por las investigaciones sobre regeneración. La rareza de una especie no es una medida de todas sus funciones ecológicas.
+
+### Del árbol al suelo y al río
+
+Una hoja de rebollo cambia durante su crecimiento, envejecimiento y caída. Tras alcanzar el suelo, la humedad, la temperatura, los hongos, las bacterias y los invertebrados intervienen en su transformación. Parte de su materia orgánica se incorpora al suelo, parte se mineraliza y parte puede desplazarse con el agua en forma disuelta o particulada. Estos destinos dependen de las condiciones ambientales: no toda hoja termina en un río ni toda materia orgánica disuelta procede directamente del arbolado.
+
+Los trabajos de Ammar y colaboradores (2004) sobre follaje de especies leñosas de las montañas leonesas, recuperados en la biblioteca de Quercus Flumen, ofrecen antecedentes sobre variación estacional de la composición de hojas de *Quercus pyrenaica*. Distinguen fracciones fenólicas y componentes estructurales. Su ámbito no es la Sierra de Francia y sus ensayos de nutrición animal no permiten deducir directamente la química de las aguas serranas. Constituyen una vía de investigación comparativa, no mediciones locales.
+
+El bosque de El Casarito permite observar la continuidad entre copa, corteza, hojarasca y suelo. La documentación de Quercus Flumen describe observaciones prolongadas de transformación foliar en este entorno. Se trata de observaciones comunicadas por el proyecto, no de un inventario científico independiente ni de una serie analítica local validada.
+
+### Árboles veteranos y biodiversidad asociada
+
+Las cortezas rugosas, cavidades, ramas muertas y zonas de madera en descomposición ofrecen sustratos y refugios distintos. Los líquenes epífitos utilizan la corteza como soporte; los hongos lignícolas pueden transformar la madera. Los organismos asociados no constituyen una comunidad uniforme y su identificación exige caracteres diagnósticos. La presencia de cuerpos fructíferos de hongos en la base de un árbol puede justificar una evaluación profesional de estabilidad cuando existe tránsito de personas.
+
+La investigación liquénica de Bernarda Marcos Laso en las sierras meridionales salmantinas ofrece un antecedente para comprender estas comunidades. Sus cifras regionales no deben trasladarse automáticamente a un solo árbol o municipio. Véanse [estudios científicos](/parque-natural/investigacion/estudios-cientificos/) y [árboles singulares](/flora-fauna/arboles-singulares/).
+
+### Una lectura conectada de la biodiversidad
+
+- [Flora vascular](/flora-fauna/flora-vascular/): plantas, adaptación y diversidad territorial.
+- [Briófitos](/flora-fauna/briofitos/) y [hongos y líquenes](/flora-fauna/hongos-liquenes/): organismos y procesos que suelen pasar inadvertidos.
+- [Comunidades biológicas](/flora-fauna/comunidades/): relaciones entre especies, redes tróficas y simbiosis.
+- [Biogeografía y fenología](/flora-fauna/biogeografia-fenologia/): distribución y cambios estacionales.
+- [Inventarios](/flora-fauna/inventarios/): evidencias de presencia y límites de identificación.
+
+Referencia bibliográfica recuperada de Quercus Flumen: Ammar, H., López, S., González, J. S. y Ranilla, M. J. (2004), *Tannin levels in the foliage of some Spanish shrub species at different stages of development*, Options Méditerranéennes A59, 159–163 ([PDF](https://om.ciheam.org/om/pdf/a59/04600023.pdf)); y *Chemical composition and in vitro digestibility of some Spanish browse plant species*, JSFA 84, 197–204 ([DOI](https://doi.org/10.1002/jsfa.1635)). Referencias secundarias recuperadas; originales pendientes de cotejo en esta intervención.
 
 ---
 
