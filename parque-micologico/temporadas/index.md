@@ -27,7 +27,7 @@ No existe una fecha fija que garantice la aparición de setas. Esta guía ofrece
 
 Las especies mencionadas son ejemplos ecológicos, no promesas de presencia en una localidad concreta. Una visita sin hallazgos puede seguir siendo una experiencia de naturaleza valiosa.
 
-## Primavera: el despertar del bosque
+## [Primavera: el despertar del bosque](/parque-micologico/temporadas/primavera/)
 
 La evolución de la humedad del suelo y el aumento de las temperaturas pueden favorecer distintas comunidades fúngicas. Los pastizales, los claros herbosos y los bosques caducifolios presentan dinámicas diferentes. Los arroyos y manantiales ofrecen oportunidades para observar pequeños hongos asociados a restos vegetales húmedos.
 
