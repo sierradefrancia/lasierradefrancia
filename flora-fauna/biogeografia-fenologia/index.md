@@ -21,7 +21,7 @@ La biogeografía investiga dónde viven los organismos y por qué presentan dete
 | Apartado | Objeto de estudio |
 |---|---|
 | [Distribución territorial](/flora-fauna/biogeografia-fenologia/distribucion-territorial/) | Cuencas, valles, bosques y conexiones geográficas |
-| Distribución altitudinal | Gradientes de temperatura, humedad y exposición |
+| [Distribución altitudinal](/flora-fauna/biogeografia-fenologia/distribucion-altitudinal/) | Gradientes de temperatura, humedad y exposición |
 | Endemismos | Distribuciones restringidas e historia evolutiva |
 | Migraciones | Desplazamientos estacionales y conectividad |
 | Ciclos estacionales | Ritmos de actividad, reproducción y disponibilidad de recursos |
