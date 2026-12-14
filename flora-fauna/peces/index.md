@@ -20,7 +20,7 @@ La documentación institucional heredada por el Atlas recoge nueve especies de p
 
 | Apartado | Contenido |
 |---|---|
-| Autóctonos | Diversidad nativa y endemismos ibéricos |
+| [Autóctonos](/flora-fauna/peces/autoctonos/) | Diversidad nativa y endemismos ibéricos |
 | Introducidos | Traslocaciones, invasiones y efectos ecológicos |
 | Distribución fluvial | Cuencas, afluentes y conectividad |
 | Ecología | Hábitat, reproducción y redes alimentarias |
