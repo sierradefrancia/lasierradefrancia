@@ -32,6 +32,7 @@ La investigación de la lagartija batueca identifica la conectividad como factor
 - [Cambio climático](/parque-natural/amenazas/cambio-climatico/).
 - [Fragmentación y conectividad](/parque-natural/amenazas/fragmentacion/).
 - [Especies exóticas invasoras](/parque-natural/amenazas/especies-invasoras/).
+- [Abandono rural y transformación del paisaje](/parque-natural/amenazas/abandono-rural/).
 - [Transformaciones ambientales históricas](/historia/paisaje/transformaciones-ambientales/).
 - [Seguimiento ecológico](/parque-natural/conservacion/seguimiento/).
 - [Prioridades de conservación](/parque-natural/conservacion/prioridades/).
