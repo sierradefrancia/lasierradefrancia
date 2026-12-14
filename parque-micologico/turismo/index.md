@@ -80,6 +80,8 @@ Para iniciarse, una actividad dirigida por una persona cualificada resulta más 
 
 Las rutas de naturaleza pueden complementar una visita micológica, pero un sendero señalizado no concede derechos de recolección. Consulta la sección de [Rutas](/rutas/) y verifica las condiciones actuales.
 
+Consulta también [Guías y actividades micológicas](/parque-micologico/turismo/guias-y-actividades/).
+
 Las jornadas y ferias pueden ofrecer exposiciones, actividades formativas y propuestas gastronómicas. Sus fechas y programas deben comprobarse en las convocatorias de cada edición. No se anuncian aquí eventos futuros sin confirmación.
 
 ## Gastronomía y productos locales
