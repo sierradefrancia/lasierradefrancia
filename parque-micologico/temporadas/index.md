@@ -85,6 +85,10 @@ Prepara un itinerario alternativo que incluya patrimonio, pueblos o interpretaci
 
 Nunca consumas ejemplares sin identificación experta. Ante sospecha de intoxicación, llama al 112 sin esperar síntomas. Véase [Setas tóxicas y seguridad](/parque-micologico/setas/setas-toxicas-y-seguridad/).
 
+## [Calendario de fructificación](/parque-micologico/temporadas/calendario-de-fructificacion/)
+
+Consulta las tablas orientativas por meses, grupos de especies y hábitats.
+
 ## Construir un calendario serrano propio
 
 El objetivo del Atlas es reunir observaciones fechadas y validadas que permitan comparar temporadas. Cada registro debería incluir localidad, hábitat, altitud aproximada, fecha, identificación y esfuerzo de búsqueda. Las visitas sin hallazgos también aportan información.
