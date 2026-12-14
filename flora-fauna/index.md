@@ -445,7 +445,7 @@ La lagartija de la Peña de Francia (*Iberolacerta martinezricai*) constituye un
 
 Su distribución extremadamente restringida y su estado de conservación la convierten en una prioridad científica.
 
-La especie está clasificada como En Peligro en la Lista Roja de la UICN.
+La Lista Roja Nacional y el proyecto Chelonia 2025–2026 recogen la categoría En Peligro Crítico (CR). Véase la [investigación sobre lagartijas](/flora-fauna/reptiles/lagartijas/), con fuentes y límites de la actualización.
 
 Las investigaciones recientes han aportado información sobre su distribución y abundancia, aunque las estimaciones poblacionales presentan incertidumbres que deben explicarse.
 

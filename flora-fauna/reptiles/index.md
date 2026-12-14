@@ -21,7 +21,7 @@ La portada de Flora y fauna conserva una cifra institucional de 19 especies de r
 | Apartado | Contenido |
 |---|---|
 | [Lagartos](/flora-fauna/reptiles/lagartos/) | Grandes lacértidos y sus relaciones ecológicas |
-| Lagartijas | Diversidad de pequeños lacértidos y especies montanas |
+| [Lagartijas](/flora-fauna/reptiles/lagartijas/) | Diversidad de pequeños lacértidos y especies montanas |
 | Serpientes | Ecología, identificación y convivencia |
 | Quelonios | Galápagos y conservación fluvial |
 | Inventario | Registros, fuentes, taxonomía y validación territorial |
@@ -30,7 +30,7 @@ Los grupos se desarrollan en los apartados especializados de esta sección. Los 
 
 ## La lagartija de la Peña de Francia
 
-La lagartija de la Peña de Francia (Iberolacerta martinezricai) constituye una prioridad del Atlas por su distribución extremadamente restringida. La documentación anterior la identifica como especie de interés singular de los ambientes montañosos del territorio y recoge su evaluación como En Peligro en la Lista Roja de la UICN. La fecha y versión de esa evaluación deberán comprobarse antes de actualizar la ficha.
+La lagartija de la Peña de Francia (Iberolacerta martinezricai) constituye una prioridad del Atlas por su distribución extremadamente restringida. La documentación anterior la identifica como especie de interés singular de los ambientes montañosos del territorio y recogía una evaluación anterior como En Peligro. La Lista Roja Nacional y la ficha del proyecto Chelonia 2025–2026 indican En Peligro Crítico (CR); véase el apartado de lagartijas. Pendiente cotejo directo de la evaluación original de la UICN.
 
 Su interés no reside únicamente en su rareza. La existencia de una especie de distribución reducida plantea preguntas sobre la historia biogeográfica del Sistema Central, el aislamiento de poblaciones montanas y la continuidad de microhábitats adecuados.
 
