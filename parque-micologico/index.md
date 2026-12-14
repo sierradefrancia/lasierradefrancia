@@ -27,6 +27,10 @@ Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulado
 
 [Cuándo visitar la Sierra para conocer sus setas](/parque-micologico/temporadas/).
 
+## Bosques y hábitats micológicos
+
+[Conocer los ecosistemas fúngicos de los bosques y pastizales serranos](/parque-micologico/habitats/).
+
 ## Conocer el territorio
 
 Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
