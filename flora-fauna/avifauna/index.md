@@ -41,7 +41,7 @@ La distribución de las aves depende de la estructura de la vegetación, disponi
 | [Aves forestales](/flora-fauna/avifauna/aves-forestales/) | Pícidos, páridos, trepadores y fringílidos | Rebollares, castañares y pinares |
 | [Aves rupícolas](/flora-fauna/avifauna/aves-rupicolas/) | Aviones, vencejos, roqueros | Cortados, canchales y construcciones |
 | [Aves acuáticas y ribereñas](/flora-fauna/avifauna/aves-acuaticas/) | Mirlo acuático, martín pescador, lavanderas | Ríos, arroyos y humedales |
-| Otros grupos | Alcaudones, currucas, escribanos y golondrinas | Matorrales, cultivos y pueblos |
+| [Otros grupos](/flora-fauna/avifauna/otros-grupos-de-aves/) | Alcaudones, currucas, escribanos y golondrinas | Matorrales, cultivos y pueblos |
 
 Los ejemplos no acreditan presencia local de todos los taxones. Los desarrollos especializados deberán recuperar citas y distinguir reproducción, paso migratorio e invernada.
 
