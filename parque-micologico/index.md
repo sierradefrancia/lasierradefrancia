@@ -39,6 +39,10 @@ Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulado
 
 [Conocer la cocina de las setas, los productos serranos y la seguridad alimentaria](/parque-micologico/gastronomia/).
 
+## Economía y sostenibilidad micológica
+
+[Producción forestal, comercialización, desarrollo rural y conservación del recurso](/parque-micologico/economia/).
+
 ## Conocer el territorio
 
 Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
