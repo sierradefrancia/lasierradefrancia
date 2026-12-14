@@ -64,7 +64,7 @@ Los hongos comercializados deben prepararse siguiendo las instrucciones específ
 
 Las preparaciones sencillas permiten apreciar el producto sin enmascarar sus aromas. En cocina doméstica conviene utilizar cantidades moderadas, especialmente cuando se prueba por primera vez una especie comercializada, y evitar mezclas de ejemplares de procedencia incierta.
 
-## Conservación y aprovechamiento
+## [Conservación de setas](/parque-micologico/gastronomia/conservacion-de-setas/) y aprovechamiento
 
 La refrigeración, la congelación y la deshidratación permiten prolongar la disponibilidad de productos adecuados para cada técnica. No todos los hongos responden de la misma manera a estos tratamientos.
 
