@@ -51,6 +51,8 @@ La caída otoñal de hojas incorpora materia orgánica al suelo. Su transformaci
 
 ## Fruto, variedades e injertos
 
+[Reproducción y regeneración del castaño](/flora-fauna/flora-vascular/arboles/castano/reproduccion/).
+
 La reproducción por semilla genera descendientes que no reproducen necesariamente las características del árbol progenitor. El injerto permite multiplicar vegetativamente una variedad seleccionada sobre un patrón compatible. El árbol resultante reúne tejidos de dos procedencias genéticas.
 
 La época de maduración, tamaño, facilidad de pelado y comportamiento durante el almacenamiento son características relevantes para el aprovechamiento del fruto. Los nombres tradicionales pueden conservar información sobre selecciones locales, pero un mismo nombre no garantiza identidad genética y nombres distintos pueden corresponder a materiales próximos.
