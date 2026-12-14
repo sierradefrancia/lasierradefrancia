@@ -22,7 +22,7 @@ Esta sección organiza los criterios para transformar el patrimonio natural docu
 |---|---|
 | [Criterios de validación](/flora-fauna/inventarios/criterios-de-validacion/) | Evaluar la identificación y la evidencia |
 | [Fuentes](/flora-fauna/inventarios/fuentes/) | Recuperar publicaciones, colecciones y bases de datos |
-| Observaciones de campo | Documentar nuevos acontecimientos biológicos |
+| [Observaciones de campo](/flora-fauna/inventarios/observaciones-de-campo/) | Documentar nuevos acontecimientos biológicos |
 | Registros de presencia | Organizar evidencias territoriales |
 | Taxonomía | Mantener nombres, sinonimias y revisiones |
 
