@@ -65,6 +65,8 @@ El alcornoque (*Quercus suber*) se distingue especialmente por su corteza subero
 
 Las ordenanzas albercanas de 1515 contienen disposiciones sobre el corcho. Los expedientes históricos recuperados en el Atlas incluyen anuncios de subasta de principios del siglo XX relacionados con Las Batuecas. Estos antecedentes permiten investigar la relación entre el bosque y la economía local. Un anuncio no acredita adjudicación ni ejecución, y el número de árboles objeto de un aprovechamiento no permite deducir la extensión actual del alcornocal.
 
+[Monografía del madroño de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/madrono/).
+
 El madroño (*Arbutus unedo*), que puede alcanzar porte arbóreo, acompaña comunidades mediterráneas. Sus flores y frutos pueden coincidir en el mismo ejemplar debido al prolongado desarrollo de los frutos. Aporta recursos a animales en épocas distintas de muchas frondosas caducifolias.
 
 ## Frondosas de ambientes frescos
