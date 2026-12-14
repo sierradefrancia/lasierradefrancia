@@ -103,6 +103,8 @@ La visita responsable debe evitar dañar la corteza, introducir objetos en cavid
 
 ## Biodiversidad y sanidad forestal
 
+[Enfermedades y sanidad del castaño](/flora-fauna/flora-vascular/arboles/castano/sanidad/).
+
 [Biodiversidad y suelo del castañar](/flora-fauna/flora-vascular/arboles/castano/biodiversidad-suelo/).
 
 Las cavidades, cortezas y ramas envejecidas pueden ofrecer microhábitats a hongos, líquenes, invertebrados y vertebrados. Su presencia debe documentarse mediante observaciones identificables, sin atribuir especies concretas a un árbol por la mera disponibilidad de refugios.
