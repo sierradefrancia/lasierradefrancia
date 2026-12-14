@@ -18,6 +18,8 @@ La proximidad a La Alberca y a la Peña facilita conocer distintos paisajes y lo
 
 ## Visita y relaciones
 
+[Senda de los Castaños Centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/).
+
 - [Nava de Francia](/pueblos/otros-pueblos/nava-de-francia/).
 - [La Alberca](/pueblos/conjuntos-historicos/la-alberca/).
 - [Peña de Francia](/lugares/pena-de-francia/).
