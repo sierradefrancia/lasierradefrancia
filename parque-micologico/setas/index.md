@@ -49,7 +49,7 @@ El nombre níscalo se aplica habitualmente a varios lactarios próximos, asociad
 
 La gestión del recurso debe considerar la estructura del pinar, la humedad y las condiciones del suelo, además de la presión recolectora.
 
-### Oronjas
+### [Oronjas](/parque-micologico/setas/oronjas/)
 
 Amanita caesarea es una especie de interés gastronómico vinculada a ambientes relativamente cálidos y bosques de frondosas. Su pertenencia al género Amanita obliga a extremar las precauciones: en ese mismo género existen especies mortalmente tóxicas.
 
