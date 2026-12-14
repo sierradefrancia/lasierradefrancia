@@ -58,6 +58,8 @@ La regeneración vegetativa y la sexual no son equivalentes. La primera conserva
 
 ## Química foliar y transformación
 
+[Química foliar del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/quimica-foliar/).
+
 La hoja no es un material químicamente constante. Contiene compuestos estructurales, nutrientes y metabolitos secundarios cuyas proporciones pueden cambiar durante su desarrollo. Entre ellos se encuentran compuestos fenólicos y taninos. Los taninos condensados y otras fracciones fenólicas no son categorías intercambiables; sus valores dependen también del procedimiento analítico.
 
 La biblioteca de Quercus Flumen recoge investigaciones de Ammar y colaboradores sobre la composición del follaje de plantas leñosas de las montañas leonesas. Constituyen antecedentes comparativos de interés para estudiar la variación estacional del rebollo. No son mediciones de El Casarito. Tampoco permiten trasladar directamente resultados de digestibilidad animal a procesos de descomposición acuática.
