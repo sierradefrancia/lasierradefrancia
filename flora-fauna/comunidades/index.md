@@ -20,7 +20,7 @@ Una comunidad biológica es el conjunto de poblaciones que conviven en un ámbit
 
 | Apartado | Objeto de estudio |
 |---|---|
-| Comunidades vegetales | Composición, estructura y mosaicos de vegetación |
+| [Comunidades vegetales](/flora-fauna/comunidades/comunidades-vegetales/) | Composición, estructura y mosaicos de vegetación |
 | Polinizadores | Relaciones entre flores y animales |
 | Redes tróficas | Transferencias de materia y energía |
 | Simbiosis | Asociaciones estrechas entre organismos |
