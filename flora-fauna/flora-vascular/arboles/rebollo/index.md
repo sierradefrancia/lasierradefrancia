@@ -68,6 +68,8 @@ Para estudiar la química local sería necesario distinguir hojas jóvenes, madu
 
 ## Del árbol al suelo
 
+[Hojarasca y suelo forestal](/flora-fauna/flora-vascular/arboles/rebollo/hojarasca-suelo/).
+
 La caída de hojas y ramas transfiere materia orgánica desde la copa al suelo. Los hongos, bacterias e invertebrados intervienen en su transformación. La fragmentación física aumenta la superficie disponible para los procesos biológicos, mientras que la actividad microbiana transforma componentes orgánicos y libera nutrientes.
 
 La descomposición no ocurre a velocidad constante. La humedad y la temperatura cambian durante el año; la composición del material también evoluciona. Una hoja que permanece reconocible no está necesariamente intacta desde el punto de vista químico. Parte de sus compuestos solubles puede haberse perdido antes de que desaparezca su estructura.
