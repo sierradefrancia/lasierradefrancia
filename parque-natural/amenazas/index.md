@@ -31,6 +31,7 @@ La investigación de la lagartija batueca identifica la conectividad como factor
 - [Incendios forestales: Monsagro 2022](/parque-natural/amenazas/incendios/).
 - [Cambio climático](/parque-natural/amenazas/cambio-climatico/).
 - [Fragmentación y conectividad](/parque-natural/amenazas/fragmentacion/).
+- [Especies exóticas invasoras](/parque-natural/amenazas/especies-invasoras/).
 - [Transformaciones ambientales históricas](/historia/paisaje/transformaciones-ambientales/).
 - [Seguimiento ecológico](/parque-natural/conservacion/seguimiento/).
 - [Prioridades de conservación](/parque-natural/conservacion/prioridades/).
