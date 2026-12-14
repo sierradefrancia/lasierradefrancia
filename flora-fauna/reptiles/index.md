@@ -22,7 +22,7 @@ La portada de Flora y fauna conserva una cifra institucional de 19 especies de r
 |---|---|
 | [Lagartos](/flora-fauna/reptiles/lagartos/) | Grandes lacértidos y sus relaciones ecológicas |
 | [Lagartijas](/flora-fauna/reptiles/lagartijas/) | Diversidad de pequeños lacértidos y especies montanas |
-| Serpientes | Ecología, identificación y convivencia |
+| [Serpientes](/flora-fauna/reptiles/serpientes/) | Ecología, identificación y convivencia |
 | Quelonios | Galápagos y conservación fluvial |
 | Inventario | Registros, fuentes, taxonomía y validación territorial |
 
