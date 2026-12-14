@@ -558,6 +558,7 @@ Por ello, esta sección actúa como una visión de conjunto y conecta con otras 
 - [Lugares de interés](/lugares/): montañas, valles y enclaves singulares.
 - [Rutas y caminos](/rutas/): senderismo y caminos históricos.
 - [Flora y fauna](/flora-fauna/): especies y ecosistemas.
+- [Parque Micológico](/parque-micologico/): recursos fúngicos, permisos y turismo micológico.
 - [Geografía y paisaje](/geografia/): relieve, clima y formación territorial.
 - [Historia](/historia/): evolución histórica del territorio.
 - [Patrimonio y cultura](/patrimonio/): patrimonio material e inmaterial.

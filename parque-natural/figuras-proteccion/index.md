@@ -105,6 +105,9 @@ Los procesos ecológicos atraviesan límites administrativos. El agua, los incen
 
 Para conocer el régimen de un lugar concreto es necesario identificar su localización, consultar las delimitaciones oficiales vigentes, comprobar la zonificación y determinar las normas sectoriales aplicables. Esta síntesis divulgativa no sustituye una autorización administrativa.
 
+
+Como ámbito de gestión sectorial diferenciado, véase también [El Parque Micológico: identidad, territorio y gestión](/parque-micologico/el-parque/). No debe confundirse con la delimitación del espacio natural protegido.
+
 ## Fuentes y lecturas complementarias
 
 Las referencias de cada cifra y sus fechas se desarrollan en las cinco monografías enlazadas. Entre las fuentes fundamentales se encuentran la [Ley 8/2000](https://www.boe.es/eli/es-cl/l/2000/07/11/8), la [Ley 16/2008](https://www.boe.es/eli/es-cl/l/2008/12/18/16), el [formulario histórico ES4150107](https://rednatura.jcyl.es/natura2000/LIC/Formularios%20oficiales/PDF%20LIC%20resumen/ES4150107.pdf#page=1) y la [ficha UNESCO](https://www.unesco.org/en/mab/las-sierras-de-bejar-y-francia).

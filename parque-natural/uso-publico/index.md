@@ -160,6 +160,9 @@ Para evaluar la calidad de los equipamientos interesa conocer su estado físico,
 
 Las memorias de ejecución y las inspecciones de campo permitirían contrastar las actuaciones previstas en el proyecto de 2023. También sería útil registrar la evolución de la señalización, los cierres temporales y las incidencias comunicadas por visitantes y habitantes. Estos datos deben fecharse para evitar que una observación antigua se presente como estado actual.
 
+
+Para las actividades micológicas, véase la [guía de permisos y normativa](/parque-micologico/permisos/). Para preparar itinerarios, consulta las [rutas del Atlas](/rutas/).
+
 ## Fuentes y lecturas
 
 - [Fundación Patrimonio Natural, ficha del Parque Natural y relación de rutas](https://patrimonionatural.org/espacios-naturales/parque-natural/parque-natural-las-batuecas-sierra-de-francia). Extracto consultado.
