@@ -118,10 +118,12 @@ Los árboles veteranos y la madera muerta tienen funciones ecológicas difícile
 
 ## Fuentes y continuidad de estudio
 
+[Investigación local del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/investigacion/).
+
 - [Bosques del Parque Natural](/parque-natural/ecosistemas/bosques/): documentación territorial y hábitats.
 - [Árboles de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/): contexto botánico.
 - [Árboles singulares](/flora-fauna/arboles-singulares/): patrimonio documental.
 - [Estudios científicos](/parque-natural/investigacion/estudios-cientificos/): antecedentes botánicos y liquénicos.
 - Quercus Flumen: documentación sobre química foliar y transformación vegetal recuperada previamente por el Atlas.
 
-Esta síntesis distingue conocimiento botánico general, referencias territoriales heredadas y observaciones locales comunicadas. No constituye un inventario exhaustivo ni un nuevo cotejo de las publicaciones originales. Las líneas especializadas de investigación se desarrollarán progresivamente.
+Esta síntesis distingue conocimiento botánico general, referencias territoriales heredadas y observaciones locales comunicadas. No constituye un inventario exhaustivo ni un nuevo cotejo de las publicaciones originales. Las líneas especializadas se articulan en los documentos de esta monografía; las propuestas de campo y los cotejos pendientes permanecen abiertos.
