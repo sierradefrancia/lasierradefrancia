@@ -82,7 +82,7 @@ Nunca consumas ejemplares cuya identidad y aptitud alimentaria no hayan sido est
 
 Ante sospecha de intoxicación, llama al 112 sin esperar a que aparezcan síntomas. Conserva, si es posible, restos del alimento y ejemplares para facilitar la identificación sanitaria. No provoques el vómito salvo indicación profesional.
 
-## Gastronomía y turismo rural
+## [Restauración y productos locales](/parque-micologico/gastronomia/restauracion-y-productos-locales/) y turismo rural
 
 Las jornadas micológicas pueden acercar a los visitantes a productos y técnicas culinarias, mientras los restaurantes y comercios contribuyen a distribuir el valor económico de la actividad. El alojamiento permite combinar experiencias de naturaleza y gastronomía durante varios días.
 
