@@ -101,7 +101,7 @@ El inventario también recoge los castaños de El Hueco, en Valero, como ARB-013
 
 El Casarito ofrece un contexto privilegiado para interpretar la relación entre el bosque, los caminos y los árboles veteranos. La senda de los castaños centenarios merece un tratamiento territorial propio, conectado con el patrimonio arbóreo y la historia de los aprovechamientos.
 
-Antes de publicar una descripción práctica del itinerario deben comprobarse su denominación, trazado, longitud, condiciones de acceso y relación con otros caminos señalizados. No se presupone que coincida con una ruta accesible concreta ni se garantiza el acceso a ejemplares situados en terrenos privados.
+La ficha de la senda recoge su identificación SA5 y las longitudes publicadas discrepantes. Permanecen pendientes el trazado georreferenciado y la comprobación actual de accesibilidad y servicios. No se garantiza el acceso a ejemplares situados en terrenos privados.
 
 La visita responsable debe evitar dañar la corteza, introducir objetos en cavidades o compactar innecesariamente el suelo alrededor de los árboles. La observación de estructuras veteranas no requiere entrar en zonas restringidas.
 
@@ -119,9 +119,11 @@ La conservación debe considerar simultáneamente la renovación de árboles, el
 
 ## Un patrimonio conectado
 
+[Conservación e investigación del castaño](/flora-fauna/flora-vascular/arboles/castano/conservacion-investigacion/).
+
 El castaño permite relacionar la flora vascular con la historia, la gastronomía, la economía rural y el patrimonio de los pueblos. Su estudio complementa la monografía del rebollo sin duplicar los mecanismos ecológicos generales ya desarrollados allí.
 
-Las líneas de investigación incluyen botánica, origen y distribución, castañares serranos, fenología, reproducción, variedades e injertos, cultivo, fruto y alimentación, historia y madera, biodiversidad y suelo, sanidad, árboles veteranos, senda de El Casarito y conservación. Su desarrollo permitirá distinguir evidencias territoriales, conocimiento general y preguntas abiertas.
+Las líneas de investigación incluyen botánica, origen y distribución, castañares serranos, fenología, reproducción, variedades e injertos, cultivo, fruto y alimentación, historia y madera, biodiversidad y suelo, sanidad, árboles veteranos, senda de El Casarito y conservación. Los documentos enlazados desarrollan estas líneas y distinguen evidencias territoriales, conocimiento general y preguntas abiertas.
 
 ## Fuentes y lecturas
 
@@ -132,4 +134,4 @@ Las líneas de investigación incluyen botánica, origen y distribución, casta�
 - [Castañas y bodas, La Alberca](/pueblos/conjuntos-historicos/la-alberca/articulos/castanas-y-bodas/).
 - [Monografía del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/).
 
-Los cinco primeros documentos se han releído para esta síntesis. Las referencias externas y observaciones fotográficas se recuperan de ellos, sin nuevo cotejo de originales ni inspección de campo. No se publican datos personales ni fotografías aportadas. La documentación de la senda y la identificación de variedades locales permanecen pendientes.
+Los cinco primeros documentos se han releído para esta síntesis. Las referencias externas y observaciones fotográficas se recuperan de ellos, sin nuevo cotejo de originales ni inspección de campo. No se publican datos personales ni fotografías aportadas. Permanecen pendientes el contraste de originales, la verificación actual de la senda y la caracterización de variedades locales.
