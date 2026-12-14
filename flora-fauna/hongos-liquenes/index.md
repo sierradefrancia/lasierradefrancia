@@ -117,7 +117,7 @@ El estudio de los hongos serranos requiere combinar inventarios de fructificacio
 
 La conservación debe atender a la diversidad de sustratos, continuidad forestal, régimen hídrico y prácticas de manejo. Un bosque con abundantes setas comestibles no representa necesariamente toda la diversidad fúngica.
 
-La arquitectura original de esta sección comprende cinco desarrollos especializados: hongos, líquenes, micología, simbiosis e inventario. Cada uno abordará una dimensión distinta, evitando duplicar los estudios botánicos y forestales existentes.
+La arquitectura original de esta sección comprende cinco desarrollos especializados: [hongos](/flora-fauna/hongos-liquenes/hongos/), líquenes, micología, simbiosis e inventario. Cada uno abordará una dimensión distinta, evitando duplicar los estudios botánicos y forestales existentes.
 
 ## Fuentes y conexiones
 
