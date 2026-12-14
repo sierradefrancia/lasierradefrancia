@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Simbiosis"
+title: Simbiosis de hongos y líquenes
 parent: "Hongos y líquenes"
 grand_parent: "Flora y fauna"
 nav_order: 4

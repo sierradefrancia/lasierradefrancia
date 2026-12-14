@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Inventario"
+title: Inventario de briófitos
 parent: "Briófitos"
 grand_parent: "Flora y fauna"
 nav_order: 5

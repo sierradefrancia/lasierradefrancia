@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Ecología"
+title: Ecología de los briófitos
 parent: "Briófitos"
 grand_parent: "Flora y fauna"
 nav_order: 4

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Inventario"
+title: Inventario de anfibios
 parent: "Anfibios"
 grand_parent: "Flora y fauna"
 nav_order: 5

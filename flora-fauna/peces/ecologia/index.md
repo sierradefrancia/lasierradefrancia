@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Ecología"
+title: Ecología de los peces serranos
 parent: "Peces"
 grand_parent: "Flora y fauna"
 nav_order: 4

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Simbiosis"
+title: Simbiosis en las comunidades biológicas
 parent: "Comunidades biológicas"
 grand_parent: "Flora y fauna"
 nav_order: 4

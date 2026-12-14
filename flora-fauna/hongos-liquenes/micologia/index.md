@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Micología"
+title: Micología de la Sierra de Francia
 parent: "Hongos y líquenes"
 grand_parent: "Flora y fauna"
 nav_order: 3
