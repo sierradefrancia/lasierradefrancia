@@ -98,6 +98,8 @@ El valor ecológico de la madera en descomposición no elimina la necesidad de e
 
 ## Historia y árboles veteranos
 
+[Robles veteranos y patrimonio arbóreo](/flora-fauna/flora-vascular/arboles/rebollo/robles-veteranos/).
+
 [Historia y aprovechamientos del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/historia/).
 
 El monte de rebollo ha proporcionado leña, madera y recursos para la ganadería. Las cortas periódicas pueden originar masas de rebrote, mientras que las podas repetidas de ramas a cierta altura pueden producir árboles trasmochos. Son formas de manejo diferentes y no deben confundirse.
