@@ -30,7 +30,7 @@ El Atlas debe recuperar los listados originales antes de presentar un catálogo 
 |---|---|---|
 | [Ungulados](/flora-fauna/mamiferos/ungulados/) | Cabra montés, ciervo, corzo, jabalí | Consumo vegetal, dispersión, alteración del suelo |
 | [Carnívoros](/flora-fauna/mamiferos/carnivoros/) | Zorro, tejón, garduña, gineta, nutria | Depredación, consumo de frutos y carroña |
-| Micromamíferos | Ratones, topillos, musarañas | Redes tróficas, consumo de semillas e invertebrados |
+| [Micromamíferos](/flora-fauna/mamiferos/micromamiferos/) | Ratones, topillos, musarañas | Redes tróficas, consumo de semillas e invertebrados |
 | Murciélagos | Quirópteros forestales, cavernícolas y fisurícolas | Consumo de insectos y conexión entre hábitats |
 | Otros mamíferos | Conejo, liebre, erizo | Herbivoría, depredación de invertebrados y función de presa |
 
