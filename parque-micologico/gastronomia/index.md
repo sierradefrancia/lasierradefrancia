@@ -56,7 +56,7 @@ El aceite de oliva, las hortalizas, las legumbres y las patatas ofrecen bases pa
 
 Estas combinaciones son posibilidades culinarias, no afirmaciones sobre recetas tradicionales concretas de Nava de Francia, La Alberca u otros pueblos. La procedencia serrana de cada ingrediente debe comprobarse cuando se anuncie como producto local.
 
-## Técnicas culinarias
+## [Recetas y técnicas culinarias](/parque-micologico/gastronomia/recetas/)
 
 El salteado, el guiso, el asado y la incorporación a arroces o sopas ofrecen resultados diferentes. La cantidad de agua que libera un producto, su textura y su intensidad aromática condicionan la técnica adecuada.
 
