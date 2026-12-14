@@ -97,6 +97,8 @@ El tejo (*Taxus baccata*) es una gimnosperma de hojas aciculares aplanadas. Sus 
 
 La monografía de tejos del Atlas recoge un estudio de 2015 con aproximadamente 2.450 ejemplares en cinco cuencas. La cifra corresponde al periodo y ámbito investigados, no al presente. Las diferencias entre los recuentos publicados y la referencia bibliográfica requieren cotejo. El interés de esta investigación reside también en la regeneración y la estructura de las poblaciones, no solo en el número de árboles.
 
+[Monografía de los pinos de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/pinos/).
+
 Los pinos se distinguen del tejo por sus acículas agrupadas en fascículos y sus conos leñosos. La documentación serrana menciona *Pinus sylvestris*, *P. pinaster* y *P. nigra*. Los documentos recuperados discrepan sobre la ubicación de algunas repoblaciones de esta última especie. No se asigna origen natural o artificial a una masa concreta sin evidencia histórica.
 
 ## Reconocer los árboles durante el año
