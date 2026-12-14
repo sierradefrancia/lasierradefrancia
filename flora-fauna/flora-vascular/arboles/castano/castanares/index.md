@@ -61,7 +61,7 @@ Los castaños veteranos del entorno ofrecen una perspectiva sobre el tiempo que 
 
 El registro ARB-002 conserva una referencia histórica a un castaño del camping con 8,96 metros de perímetro. No se trata de una medición actual. La correspondencia con el ejemplar fotografiado permanece abierta. El paisaje incluye también robles veteranos cuya historia de manejo requiere investigación individual.
 
-No conocemos todavía la proporción de castaños injertados, la edad de las distintas generaciones ni la superficie histórica dedicada a fruto en este enclave. La senda de los castaños centenarios deberá documentarse específicamente antes de ofrecer datos prácticos de recorrido. Su valor interpretativo reside en relacionar los árboles con el paisaje, no en asignar una edad sin evidencia a cada ejemplar.
+No conocemos todavía la proporción de castaños injertados, la edad de las distintas generaciones ni la superficie histórica dedicada a fruto en este enclave. La [senda de los castaños centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/) dispone de una ficha propia con datos institucionales y límites de verificación. Su valor interpretativo reside en relacionar los árboles con el paisaje, no en asignar una edad sin evidencia a cada ejemplar.
 
 ## Miranda y la regulación del recurso
 
@@ -86,6 +86,56 @@ La fotografía aérea histórica permite observar cambios de cobertura y disposi
 El Mapa Forestal de España, el Inventario Forestal Nacional y los registros agrarios constituyen fuentes complementarias. Antes de comparar superficies deben establecerse límites territoriales comunes y reglas de clasificación compatibles.
 
 Un inventario de campo podría registrar parcelas con castaño dominante, mezclas y árboles dispersos. La cobertura de copa, densidad de fustes, regeneración y presencia de estructuras veteranas aportarían información sobre la diversidad de formaciones. No se ha ejecutado ese inventario.
+
+## La arquitectura del bosque como archivo del manejo
+
+La distribución espacial de los árboles permite formular hipótesis sobre el pasado agrícola. Una alineación regular de troncos gruesos puede sugerir plantación; una agrupación de fustes unidos por la base puede indicar rebrote de cepa. Sin embargo, la mortalidad selectiva, las reposiciones y las cortas posteriores pueden borrar o modificar estos patrones.
+
+En un antiguo soto, los árboles adultos que crecieron con abundante luz pueden conservar ramas principales bajas y copas anchas incluso cuando una generación posterior de árboles los rodea. La comparación entre la arquitectura de los veteranos y la de los árboles jóvenes ayuda a reconocer cambios de estructura. No permite fechar por sí sola el abandono.
+
+En un monte bajo, interesa distinguir cepa, fuste y copa. Contar fustes como árboles independientes puede sobreestimar el número de individuos genéticos. Para comparar parcelas conviene registrar ambas unidades y explicar cómo se han reconocido las agrupaciones.
+
+La presencia de injertos, cuando pueda establecerse sin dañar el árbol, añade otra dimensión. El patrón puede sobrevivir a la desaparición de la copa cultivada y producir nuevos tallos. Por tanto, una masa con numerosos rebrotes de castaño no garantiza la conservación de sus antiguas variedades de fruto.
+
+## Del soto abierto a la masa cerrada
+
+El abandono de las labores puede modificar la competencia por la luz, la distribución de la humedad y la composición del sotobosque. Los árboles jóvenes pueden establecerse entre los adultos y cerrar progresivamente los espacios abiertos. También pueden persistir claros por mortalidad, pastoreo u otras perturbaciones.
+
+No existe una secuencia universal. La disponibilidad de semillas, la presión de herbívoros, el suelo y los episodios de sequía condicionan la trayectoria. Un terreno puede evolucionar hacia una masa mixta de frondosas, mantener el dominio del castaño o experimentar pérdidas de cobertura.
+
+En árboles veteranos que crecieron aislados, el cierre del dosel puede alterar las condiciones de iluminación de las ramas inferiores. Cualquier intervención para recuperar espacios abiertos debe considerar el cambio brusco de exposición al viento y al sol. No se recomienda una apertura generalizada sin evaluación individual y territorial.
+
+La recuperación de un soto productivo y la conservación de una masa forestal madura pueden ser objetivos legítimos pero distintos. El interés de un paisaje serrano reside también en mantener un mosaico de estructuras, en lugar de imponer una única forma de gestión.
+
+## Escalas cartográficas y fuentes comparables
+
+El Mapa Forestal de España describe formaciones y composición arbórea mediante unidades cartográficas. El Inventario Forestal Nacional aporta mediciones de parcelas de muestreo. SIGPAC identifica recintos y usos agrarios para finalidades administrativas. La cartografía de hábitats responde a criterios de conservación. Ninguno de estos instrumentos es intercambiable con los demás.
+
+Para reconstruir la superficie del castañar serrano habría que definir primero el ámbito: comarca cultural, municipios seleccionados, Parque Natural o ZEC. La superficie histórica de 954 hectáreas derivada del formulario de la ZEC solo tiene sentido dentro de su delimitación y fecha originales.
+
+La comparación de fotografías aéreas puede realizarse con los vuelos históricos disponibles en el Centro Nacional de Información Geográfica y las ortofotografías del PNOA. La lectura de copas, bancales y claros permite localizar áreas candidatas para investigación. La identificación de especies a partir de imágenes requiere contraste adicional, especialmente donde conviven castaños y rebollos.
+
+Un resultado cartográfico reproducible debería conservar la versión de cada fuente, su escala, fecha, límites, criterio de inclusión y tratamiento de masas mixtas. Una superficie calculada por intersección espacial no es automáticamente una estimación exacta de cobertura de copa.
+
+## Tres ámbitos territoriales para contrastar
+
+El Casarito permite estudiar la convivencia de castaños y rebollos, el patrimonio veterano y la relación entre bosque y poblamiento. La senda SA5 ofrece un acceso interpretativo al paisaje, sin que sus observaciones puedan extrapolarse a toda la comarca.
+
+Miranda del Castañar ofrece una línea de investigación documental sobre la regulación histórica de los aprovechamientos. Las ordenanzas citadas en la monografía pueden ayudar a comprender los derechos y restricciones asociados a la madera, una vez contrastados sus textos originales.
+
+Valero conserva la referencia documental a los castaños de El Hueco, inventariados provisionalmente como ARB-013. Su localización individual y estado actual permanecen pendientes. Este registro permite plantear una comparación entre enclaves veteranos, no afirmar que tengan idéntico origen agrícola o condiciones ecológicas.
+
+Estos ámbitos no constituyen una clasificación completa de los castañares de la Sierra de Francia. Son puntos de partida documentados para ampliar el conocimiento sin atribuir superficies, variedades o estructuras no observadas.
+
+## Lecturas y recursos cartográficos
+
+- [Centro de Descargas del CNIG](https://centrodedescargas.cnig.es/): acceso a cartografía y fotografía aérea.
+- [SIGPAC](https://sigpac.mapa.gob.es/fega/visor/): consulta de recintos agrarios.
+- [Senda de los Castaños Centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/).
+- [Variedades tradicionales](/flora-fauna/flora-vascular/arboles/castano/variedades-injertos/).
+- [Conservación e investigación](/flora-fauna/flora-vascular/arboles/castano/conservacion-investigacion/).
+
+Los recursos cartográficos se proponen para una investigación posterior; no se han descargado ni analizado capas en esta ampliación.
 
 ## Fuentes y alcance
 
