@@ -43,7 +43,7 @@ Las tormentas pueden generar condiciones favorables de forma localizada, pero su
 
 La observación de árboles veteranos, madera muerta y diversidad de sustratos ofrece alternativas durante los periodos secos. Es imprescindible respetar las restricciones por riesgo de incendios y evitar actividades que puedan dañar el monte.
 
-## Otoño: la temporada tradicional
+## [Otoño: la temporada tradicional](/parque-micologico/temporadas/otono/)
 
 La combinación de precipitaciones y temperaturas moderadas explica el interés habitual del otoño. Los boletos, níscalos y oronjas presentan tendencias estacionales distintas, relacionadas con sus hospedadores y condiciones ecológicas.
 
