@@ -102,7 +102,7 @@ No debe consumirse ninguna seta de identidad dudosa. Una fotografía, un nombre 
 
 ## Desarrollo de esta sección
 
-La arquitectura comprende cinco documentos especializados: [historia y declaración](/parque-micologico/el-parque/historia-y-declaracion/), [territorio y delimitación](/parque-micologico/el-parque/territorio-y-delimitacion/), [municipios integrantes](/parque-micologico/el-parque/municipios-integrantes/), montes y superficies, y organización y gestión. Los enlaces se incorporarán conforme se desarrollen sus contenidos.
+La arquitectura comprende cinco documentos especializados: [historia y declaración](/parque-micologico/el-parque/historia-y-declaracion/), [territorio y delimitación](/parque-micologico/el-parque/territorio-y-delimitacion/), [municipios integrantes](/parque-micologico/el-parque/municipios-integrantes/), [montes y superficies](/parque-micologico/el-parque/montes-y-superficies/), y organización y gestión. Los enlaces se incorporarán conforme se desarrollen sus contenidos.
 
 ## Fuentes y conexiones
 
