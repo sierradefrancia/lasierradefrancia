@@ -24,7 +24,7 @@ La primavera permite conocer otras comunidades de hongos y la renovación de los
 
 Consulta el [calendario de fructificación](/parque-micologico/temporadas/calendario-de-fructificacion/) y los avisos recientes de [Micocyl](https://www.micocyl.es/) y [AEMET](https://www.aemet.es/) antes de viajar.
 
-## Antes de salir al monte
+## [Preparar una visita: antes de salir al monte](/parque-micologico/turismo/preparar-una-visita/)
 
 Comprueba si la parcela que deseas visitar está incluida en un terreno regulado y qué autorización necesitas. El permiso de un acotado no habilita automáticamente la recogida en otro. La propiedad privada, las restricciones temporales y las actividades forestales o cinegéticas también deben respetarse.
 
