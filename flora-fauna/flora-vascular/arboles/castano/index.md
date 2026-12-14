@@ -41,6 +41,8 @@ El formulario histórico de la ZEC ES4150107, recogido en la documentación del 
 
 ## Agua, suelo y estacionalidad
 
+[Fenología y ciclo anual del castaño](/flora-fauna/flora-vascular/arboles/castano/fenologia/).
+
 El castaño se desarrolla generalmente en suelos con buen drenaje y condiciones de humedad compatibles con su crecimiento. La disponibilidad de agua durante el verano influye en el desarrollo vegetativo y reproductivo. Los encharcamientos prolongados pueden limitar la aireación de las raíces.
 
 En la montaña serrana, la orientación, profundidad del suelo y exposición al viento pueden producir diferencias importantes entre parcelas próximas. No se dispone aquí de mediciones que permitan establecer umbrales locales de crecimiento o producción.
