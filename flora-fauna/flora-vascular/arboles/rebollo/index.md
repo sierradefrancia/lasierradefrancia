@@ -48,6 +48,8 @@ Un seguimiento fenológico útil registra fechas de apertura de yemas, expansió
 
 ## Regeneración por semilla y por brote
 
+[Reproducción y regeneración del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/regeneracion/).
+
 Las bellotas proporcionan alimento a numerosos animales. Algunas son consumidas inmediatamente; otras pueden ser transportadas y almacenadas. Las que permanecen viables en condiciones favorables pueden germinar. La supervivencia de una plántula depende de factores como humedad, competencia, herbivoría y disponibilidad de luz.
 
 El rebollo también puede regenerarse mediante brotes de cepa y raíz. Esta capacidad permite que sobreviva a la pérdida de parte aérea y explica la persistencia de muchos montes sometidos históricamente a cortas. Varios troncos pueden pertenecer a un mismo individuo genético, aunque no se puede establecer esa relación únicamente por su proximidad.
