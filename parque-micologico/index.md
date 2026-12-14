@@ -43,6 +43,10 @@ Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulado
 
 [Producción forestal, comercialización, desarrollo rural y conservación del recurso](/parque-micologico/economia/).
 
+## Investigación micológica
+
+[Patrimonio científico, inventarios, seguimiento y fuentes](/parque-micologico/investigacion/).
+
 ## Conocer el territorio
 
 Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
