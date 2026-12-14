@@ -23,6 +23,10 @@ Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes 
 
 La visita puede combinarse con los [pueblos](/pueblos/), [rutas](/rutas/) y [gastronomía](/gastronomia/) de la Sierra. Esta sección desarrollará nueve áreas: territorio, permisos, setas, temporadas, hábitats, turismo, gastronomía, economía e investigación.
 
+## Conocer el Parque
+
+[El Parque Micológico: identidad, territorio y gestión](/parque-micologico/el-parque/).
+
 ## Fuentes oficiales
 
 - [Micocyl](https://www.micocyl.es/).
