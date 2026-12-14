@@ -37,7 +37,7 @@ El Parque Micológico comprende también territorios de Béjar, Quilamas y El Re
 
 Consulta [Montes y superficies](/parque-micologico/el-parque/montes-y-superficies/) y [Seguimiento de temporadas](/parque-micologico/temporadas/seguimiento-de-temporadas/).
 
-## Del monte al mercado
+## [Comercialización: del monte al mercado](/parque-micologico/economia/comercializacion/)
 
 La cadena comercial puede incluir recolectores autorizados, compradores, centros de clasificación, transportistas, transformadores, distribuidores y establecimientos de restauración. Cada etapa incorpora costes, riesgos y posibilidades de generar valor.
 
