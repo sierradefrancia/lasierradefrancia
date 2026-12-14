@@ -54,7 +54,7 @@ Los castaños veteranos añaden cavidades, cortezas y madera en distintos estado
 
 Consulta la [monografía del castaño](/flora-fauna/flora-vascular/arboles/castano/) y la [senda de los castaños centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/).
 
-## Pinares: comunidades de coníferas
+## [Pinares: comunidades de coníferas](/parque-micologico/habitats/pinares/)
 
 Los pinares ofrecen hospedadores y sustratos distintos de los bosques caducifolios. Los níscalos del grupo de Lactarius deliciosus ilustran la importancia de las relaciones entre determinados hongos y pinos.
 
