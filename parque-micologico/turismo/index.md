@@ -90,7 +90,7 @@ La gastronomía permite disfrutar del patrimonio micológico sin necesidad de re
 
 La coincidencia otoñal de las castañas y las setas ofrece oportunidades para conocer distintos aprovechamientos rurales. Son productos sujetos a derechos y condiciones de recogida diferentes. Un permiso micológico no autoriza a recoger castañas ajenas.
 
-## Alojamientos y servicios
+## [Alojamientos y servicios](/parque-micologico/turismo/alojamientos-y-servicios/)
 
 Al elegir alojamiento, considera su proximidad a los sectores que deseas visitar, las fechas de apertura, las condiciones de acceso y los servicios que realmente ofrece. Si viajas con animales, confirma las normas aplicables al establecimiento y a los espacios naturales.
 
