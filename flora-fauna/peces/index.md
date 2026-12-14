@@ -24,7 +24,7 @@ La documentación institucional heredada por el Atlas recoge nueve especies de p
 | [Introducidos](/flora-fauna/peces/introducidos/) | Traslocaciones, invasiones y efectos ecológicos |
 | [Distribución fluvial](/flora-fauna/peces/distribucion-fluvial/) | Cuencas, afluentes y conectividad |
 | [Ecología](/flora-fauna/peces/ecologia/) | Hábitat, reproducción y redes alimentarias |
-| Inventario | Registros, fuentes y validación taxonómica |
+| [Inventario](/flora-fauna/peces/inventario/) | Registros, fuentes y validación taxonómica |
 
 ## La divisoria hidrográfica
 
