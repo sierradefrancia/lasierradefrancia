@@ -111,7 +111,7 @@ La protección de comunidades briológicas puede requerir conservar sombra, made
 La arquitectura del Atlas distingue cinco ámbitos complementarios, que se desarrollarán en sus páginas originales:
 
 - [Musgos](/flora-fauna/briofitos/musgos/): diversidad, anatomía y estrategias ecológicas.
-- Hepáticas: formas foliosas y talosas.
+- [Hepáticas](/flora-fauna/briofitos/hepaticas/): formas foliosas y talosas.
 - Antocerotas: biología y ambientes de establecimiento.
 - Ecología: relaciones con agua, sustratos y comunidades forestales.
 - Inventario: registros territoriales, bibliografía y criterios de identificación.
