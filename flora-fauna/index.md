@@ -470,7 +470,7 @@ La identificación científica será especialmente importante en especies con ap
 
 ---
 
-## Anfibios
+## [Anfibios](/flora-fauna/anfibios/)
 
 Los anfibios dependen de condiciones ambientales particulares y, en muchas especies, de la disponibilidad de agua durante parte de su ciclo vital.
 
