@@ -926,3 +926,29 @@
   type: Place
   name: "Almeida"
   url: "/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/almeida/"
+
+# SEO008: entidades naturales con monografía canónica.
+- id: quercus-pyrenaica
+  type: Taxon
+  name: "Quercus pyrenaica"
+  url: "/flora-fauna/flora-vascular/arboles/rebollo/"
+
+- id: castanea-sativa
+  type: Taxon
+  name: "Castanea sativa"
+  url: "/flora-fauna/flora-vascular/arboles/castano/"
+
+- id: taxus-baccata
+  type: Taxon
+  name: "Taxus baccata"
+  url: "/flora-fauna/tejos/"
+
+- id: capra-pyrenaica
+  type: Taxon
+  name: "Capra pyrenaica"
+  url: "/flora-fauna/cabra-montes/"
+
+- id: parque-micologico-sierras-salmantinas
+  type: Place
+  name: "Parque Micológico Sierras de Francia, Béjar, Quilamas y El Rebollar"
+  url: "/parque-micologico/"
