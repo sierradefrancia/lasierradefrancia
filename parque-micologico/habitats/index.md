@@ -44,7 +44,7 @@ La hojarasca aporta materia orgánica y modifica el ambiente próximo al suelo. 
 
 Los rebollares de El Casarito y Nava de Francia ofrecen un contexto territorial para estudiar estas relaciones. No se asignan especies ni rendimientos concretos a sus montes sin inventarios validados.
 
-## Castañares: bosque y aprovechamiento
+## [Castañares: bosque y aprovechamiento](/parque-micologico/habitats/castanares/)
 
 Los castañares reúnen funciones ecológicas, culturales y productivas. Un soto de fruto con árboles separados puede diferir notablemente de una masa densa orientada a madera o de un bosque mixto con regeneración espontánea.
 
