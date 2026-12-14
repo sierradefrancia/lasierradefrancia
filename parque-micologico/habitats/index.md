@@ -36,7 +36,7 @@ Rebollos, castaños, encinas, alcornoques y pinos son hospedadores de numerosas 
 
 Encontrar una seta bajo una copa no demuestra que esté asociada a ese árbol concreto. Las raíces de distintos ejemplares pueden entremezclarse y extenderse más allá de la proyección de sus copas. La confirmación de una asociación requiere evidencia apropiada.
 
-## Rebollares: el bosque de media montaña
+## [Rebollares: el bosque de media montaña](/parque-micologico/habitats/rebollares/)
 
 El rebollo constituye una referencia para interpretar numerosos paisajes serranos. Sus masas pueden presentar estructuras muy distintas según la historia de aprovechamiento, la densidad, la edad de los árboles y la regeneración.
 
