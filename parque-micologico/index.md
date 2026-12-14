@@ -23,6 +23,10 @@ Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulado
 
 [Conocer los principales grupos de setas, sus hábitats y temporadas](/parque-micologico/setas/).
 
+## Temporadas micológicas
+
+[Cuándo visitar la Sierra para conocer sus setas](/parque-micologico/temporadas/).
+
 ## Conocer el territorio
 
 Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
