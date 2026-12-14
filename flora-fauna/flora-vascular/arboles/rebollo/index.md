@@ -78,6 +78,8 @@ Las raíces establecen relaciones con hongos ectomicorrícicos. Estas asociacion
 
 ## Continuidad entre bosque y agua
 
+[Bosque y agua](/flora-fauna/flora-vascular/arboles/rebollo/bosque-agua/).
+
 La lluvia que alcanza la copa y el suelo puede movilizar materia orgánica disuelta o particulada. Una parte queda retenida o transformada en el suelo; otra puede llegar a arroyos y ríos. La intensidad de estos flujos depende del relieve, la conectividad hidrológica y las condiciones de cada episodio de lluvia.
 
 En los cursos fluviales, la hojarasca procedente de la vegetación ribereña y de otros sectores conectados de la cuenca puede alimentar comunidades microbianas y de invertebrados. No toda la materia orgánica transportada por un río procede del rebollo. La contribución de cada fuente requiere mediciones específicas.
