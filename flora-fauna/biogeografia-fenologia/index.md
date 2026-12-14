@@ -23,7 +23,7 @@ La biogeografía investiga dónde viven los organismos y por qué presentan dete
 | [Distribución territorial](/flora-fauna/biogeografia-fenologia/distribucion-territorial/) | Cuencas, valles, bosques y conexiones geográficas |
 | [Distribución altitudinal](/flora-fauna/biogeografia-fenologia/distribucion-altitudinal/) | Gradientes de temperatura, humedad y exposición |
 | [Endemismos](/flora-fauna/biogeografia-fenologia/endemismos/) | Distribuciones restringidas e historia evolutiva |
-| Migraciones | Desplazamientos estacionales y conectividad |
+| [Migraciones](/flora-fauna/biogeografia-fenologia/migraciones/) | Desplazamientos estacionales y conectividad |
 | Ciclos estacionales | Ritmos de actividad, reproducción y disponibilidad de recursos |
 
 La sección reúne perspectivas complementarias. Una especie puede ocupar un área extensa, utilizar únicamente determinados hábitats y mostrar actividad visible durante un periodo breve. Ninguna de estas dimensiones sustituye a las demás.
