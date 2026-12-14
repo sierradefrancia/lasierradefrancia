@@ -4,7 +4,7 @@ title: "Castaño — Castanea sativa"
 parent: "Árboles"
 grand_parent: "Flora vascular"
 nav_order: 2
-has_children: false
+has_children: true
 permalink: /flora-fauna/flora-vascular/arboles/castano/
 editorial_status: developed
 last_modified_at: 2026-12-14
@@ -16,6 +16,8 @@ description: "El castaño de la Sierra de Francia: botánica, castañares, culti
 El castaño europeo (*Castanea sativa* Mill.) reúne en un mismo árbol funciones forestales, agrícolas y culturales. Sus frutos han formado parte de la alimentación rural, su madera ha proporcionado recursos y sus ejemplares veteranos conservan estructuras de interés ecológico. En la Sierra de Francia, comprender el castaño exige estudiar tanto la especie como la historia de los terrenos donde crece.
 
 ## Reconocer el castaño
+
+[Botánica y taxonomía del castaño](/flora-fauna/flora-vascular/arboles/castano/botanica/).
 
 Pertenece a la familia Fagaceae, como los robles y las hayas. Es caducifolio y presenta hojas simples, alternas, alargadas y con dientes conspicuos en el margen. Los nervios laterales se dirigen hacia los dientes. En los árboles adultos la corteza puede adquirir surcos profundos.
 
