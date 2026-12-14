@@ -22,7 +22,7 @@ Su importancia no se limita al número de especies. Intervienen en la formación
 |---|---|
 | [Insectos](/flora-fauna/invertebrados/insectos/) | Polinizadores, coleópteros, mariposas y fauna forestal |
 | [Arácnidos](/flora-fauna/invertebrados/aracnidos/) | Arañas, opiliones, ácaros y otros grupos |
-| Crustáceos | Fauna de aguas continentales y ambientes terrestres |
+| [Crustáceos](/flora-fauna/invertebrados/crustaceos/) | Fauna de aguas continentales y ambientes terrestres |
 | Moluscos | Caracoles, babosas y moluscos acuáticos |
 | Otros invertebrados | Anélidos, miriápodos y diversidad del suelo |
 
