@@ -88,6 +88,8 @@ Esta continuidad constituye una línea de interés compartida con Quercus Flumen
 
 ## El roble como hábitat
 
+[Biodiversidad asociada al rebollo](/flora-fauna/flora-vascular/arboles/rebollo/biodiversidad/).
+
 La corteza rugosa ofrece superficies de colonización para líquenes y musgos. Las ramas muertas, cavidades y heridas crean microambientes que pueden ser utilizados por organismos especializados. Los insectos saproxílicos dependen de la madera muerta o en descomposición durante alguna fase de su ciclo. Aves y mamíferos pueden utilizar cavidades, aunque su presencia debe comprobarse mediante observación.
 
 Las fotografías aportadas desde El Casarito muestran un roble de porte forestal con comunidades epífitas visibles y fructificaciones de un hongo lignícola en su base. Se distinguen formas liquénicas foliosas y fruticulosas, pero no se dispone de identificación específica confirmada. La morfología del hongo es compatible con un poliporo; su género y especie requieren estudio.
