@@ -994,3 +994,9 @@
   type: Taxon
   name: "Pinus"
   url: "/flora-fauna/flora-vascular/arboles/pinos/"
+
+# SEO008: monografía micológica de especie individual.
+- id: amanita-caesarea
+  type: Taxon
+  name: "Amanita caesarea"
+  url: "/parque-micologico/setas/oronjas/"
