@@ -121,6 +121,18 @@ La memoria oral complementaría los documentos escritos, respetando consentimien
 
 Véase [Fuentes documentales](/parque-natural/investigacion/fuentes/).
 
+## Línea propuesta 8. Seguimiento de fauna y conectividad
+
+Los estudios sobre la lagartija batueca publicados en 2021 y 2025 ofrecen un punto de partida para estudiar la continuidad de las poblaciones de montaña. La campaña de 2018 registró detecciones en 30 de 67 canchales prospectados. Antes de plantear nuevas prospecciones conviene recuperar el método original y comprobar si existen campañas posteriores independientes.
+
+La pregunta principal es si ha cambiado la distribución documentada, teniendo en cuenta las diferencias de esfuerzo y detectabilidad. La comparación de modelos de hábitat con observaciones permitiría distinguir cambios potenciales de cambios constatados. La información pública debe mantenerse agregada para proteger las poblaciones sensibles.
+
+En la cabra montés, las referencias históricas de 1978, 1985 y 2001 permiten investigar la evolución de una población reintroducida. La prioridad documental sería recuperar los métodos de estimación y los censos posteriores, junto con información sanitaria y de regeneración vegetal. No procede calcular una tendencia actual a partir de cifras históricas de comparabilidad desconocida.
+
+Ambas líneas requieren métodos distintos y, cuando corresponda, colaboración especializada y autorización administrativa. El Atlas puede comenzar por recuperar publicaciones y organizar evidencias existentes sin intervenir sobre los animales.
+
+Véanse [Estudios científicos](/parque-natural/investigacion/estudios-cientificos/), [Inventarios](/parque-natural/investigacion/inventarios/) y [Gestión cinegética](/parque-natural/gestion/gestion-cinegetica/).
+
 ## Cómo convertir una pregunta en investigación
 
 | Fase | Resultado esperado |
@@ -148,6 +160,6 @@ Una investigación puede concluir que la evidencia es insuficiente. Ese resultad
 - [IGN, fotogramas y ortofotos históricas](https://pnoa.ign.es/pnoa-imagen/fotogramas-y-ortofotos-historicas).
 - [MITECO, Banco de Datos de la Naturaleza](https://www.miteco.gob.es/es/biodiversidad/servicios/banco-datos-naturaleza.html).
 
-Referencias recuperadas del patrimonio previo del Atlas, sin nuevo cotejo externo. Las siete líneas propuestas no constituyen compromisos de financiación, colaboración institucional ni ejecución. No se han realizado nuevos trabajos de campo o análisis espaciales.
+Referencias recuperadas del patrimonio previo del Atlas, sin nuevo cotejo externo. Las ocho líneas propuestas no constituyen compromisos de financiación, colaboración institucional ni ejecución. No se han realizado nuevos trabajos de campo o análisis espaciales.
 
 [Investigación y seguimiento](/parque-natural/investigacion/) · [Inventarios](/parque-natural/investigacion/inventarios/) · [Flora y fauna](/flora-fauna/)
