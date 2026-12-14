@@ -85,6 +85,8 @@ La documentación de la flora y los bosques del Atlas permite relacionar los hon
 
 ## Seguridad y conservación
 
+[Setas tóxicas y seguridad: prevención y actuación ante intoxicaciones](/parque-micologico/setas/setas-toxicas-y-seguridad/).
+
 Nunca consumas una seta sin identificación experta. Los nombres populares varían entre localidades y pueden referirse a especies diferentes. Una fotografía, una aplicación o un texto divulgativo no garantizan la comestibilidad. No existen pruebas caseras universales de toxicidad.
 
 Ante sospecha de intoxicación, solicita asistencia sanitaria urgente mediante el 112. Conserva restos de la comida o ejemplares si es posible, y no esperes a que aparezcan síntomas graves.
