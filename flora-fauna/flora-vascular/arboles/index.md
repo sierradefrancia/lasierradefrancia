@@ -79,6 +79,8 @@ La descripción de la ZEC recuperada en el Atlas menciona abedulares y carballos
 
 El carballo es un nombre tradicional asociado frecuentemente a *Quercus robur*, pero no basta para confirmar la identidad de cada árbol mencionado en documentos históricos. La comparación de hojas, pecíolos y pedúnculos fructíferos permite diferenciar robles próximos, teniendo en cuenta la variabilidad y la posible hibridación.
 
+[Monografía del haya de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/haya/).
+
 El haya de Herguijuela (*Fagus sylvatica*) representa un caso singular. La documentación académica recuperada plantea incertidumbre sobre su origen. Su presencia no demuestra por sí sola la existencia de un hayedo natural histórico ni permite establecer un límite meridional de distribución europea.
 
 ## Árboles de ribera
