@@ -64,7 +64,7 @@ Las actuaciones forestales pueden modificar simultáneamente la disponibilidad d
 
 Véase [Pinos](/flora-fauna/flora-vascular/arboles/pinos/) y [Níscalos](/parque-micologico/setas/niscalos/).
 
-## Encinares y alcornocales
+## [Encinares y alcornocales](/parque-micologico/habitats/encinares-y-alcornocales/)
 
 Los bosques mediterráneos de frondosas permiten estudiar comunidades adaptadas a regímenes de humedad y temperatura distintos de los ambientes más elevados. La sequía estival y la recuperación hídrica otoñal constituyen variables de interés.
 
