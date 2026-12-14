@@ -30,6 +30,22 @@ Queremos construir una base de conocimiento territorial, documentada y en perman
 
 ---
 
+## Explorar el Parque Natural
+
+| Área | Qué permite conocer |
+|---|---|
+| [Territorio](/parque-natural/territorio/) | Superficie, quince municipios, límites, enclaves y zonificación |
+| [Historia de la protección](/parque-natural/historia-proteccion/) | Antecedentes, declaración de 2000 y ampliación de 2008 |
+| [Figuras de protección](/parque-natural/figuras-proteccion/) | Parque, Red Natura, biosfera y solapamientos |
+| [Ecosistemas](/parque-natural/ecosistemas/) | Bosques, ríos, roquedos, matorrales, pastizales y agrosistemas |
+| [Conservación](/parque-natural/conservacion/) | Especies, hábitats, restauración y seguimiento |
+| [Gestión](/parque-natural/gestion/) | Planificación, montes, aprovechamientos y gobernanza |
+| [Amenazas](/parque-natural/amenazas/) | Incendios, clima, fragmentación, invasoras y abandono |
+| [Naturaleza y sociedad](/parque-natural/naturaleza-sociedad/) | Agricultura, ganadería, aprovechamientos y desarrollo rural |
+| [Uso público](/parque-natural/uso-publico/) | Accesibilidad, Casa del Parque, interpretación y normativa |
+| [Investigación y seguimiento](/parque-natural/investigacion/) | Estudios científicos, cartografía, inventarios y fuentes |
+| [Reserva Regional de Caza](/parque-natural/reserva-regional-de-caza/) | Historia y gestión de una figura territorial diferenciada |
+
 ## Conoce los enclaves y sus estudios ambientales
 
 - [Valle de Las Batuecas](/lugares/las-batuecas/).
@@ -105,7 +121,7 @@ Las diferencias de altitud y orientación generan condiciones ambientales divers
 
 ### La Peña de Francia
 
-La Peña de Francia, con una altitud aproximada de 1.723 metros, constituye uno de los referentes geográficos y paisajísticos más reconocibles de la comarca.
+La Peña de Francia, con una altitud aproximada de 1.727 metros según la referencia geodésica utilizada en la monografía territorial, constituye uno de los referentes geográficos y paisajísticos más reconocibles de la comarca.
 
 Su posición y su relieve permiten observar amplias panorámicas del territorio.
 
@@ -211,7 +227,7 @@ En las zonas elevadas y en otros espacios donde las condiciones limitan el desar
 
 Su estudio permite comprender la influencia de la altitud, el viento, las temperaturas y los usos históricos del territorio.
 
-**Desarrollo especializado:** los ecosistemas se estudiarán en profundidad en [Flora y fauna](/flora-fauna/), mediante fichas de especies, comunidades vegetales y procesos ecológicos.
+**Desarrollo especializado:** [Ecosistemas del parque](/parque-natural/ecosistemas/) reúne las monografías ambientales; [Flora y fauna](/flora-fauna/) aborda las especies y comunidades.
 
 ---
 
@@ -221,7 +237,7 @@ El parque alberga especies vegetales de notable interés biogeográfico y de con
 
 Algunas presentan distribuciones restringidas o están vinculadas a condiciones ambientales particulares.
 
-Entre las plantas que merecen una investigación específica destaca *Armeria salmantica*, relacionada con los ambientes de montaña del entorno de la Peña de Francia.
+Entre las plantas que merecen una investigación específica destaca *Armeria × salmantica*, relacionada con los ambientes de montaña del entorno de la Peña de Francia.
 
 Su estudio requiere examinar la distribución conocida, las características ecológicas, la taxonomía y el estado de conservación documentado.
 
@@ -385,7 +401,7 @@ Sus delimitaciones y objetivos deben estudiarse a través de los instrumentos of
 
 La gestión del parque requiere considerar los instrumentos normativos y de planificación aplicables, incluidas sus modificaciones.
 
-Antes de publicar información detallada sobre restricciones, actividades permitidas o condiciones de acceso, verificaremos la normativa vigente.
+La [normativa de visita](/parque-natural/uso-publico/normativa-de-visita/) reúne referencias legales y sus límites; antes de realizar actividades sujetas a restricciones debe comprobarse la normativa vigente y las condiciones temporales.
 
 **Fuentes institucionales:**
 
@@ -395,6 +411,18 @@ Antes de publicar información detallada sobre restricciones, actividades permit
 - [UNESCO — Programa sobre el Hombre y la Biosfera](https://www.unesco.org/es/mab).
 
 ---
+
+## El conocimiento documentado en cifras
+
+| Referencia | Magnitud y alcance |
+|---|---|
+| Ampliación de 2008 | 1.537 ha de San Martín del Castañar |
+| Formulario histórico de Red Natura de 2005 | 20 tipos de hábitats comunitarios |
+| Censo de tejos publicado en 2015 | Aproximadamente 2.450 ejemplares en cinco cuencas |
+| Prospección de lagartija batueca de 2018 | Detecciones en 30 de 67 canchales estudiados |
+| Reservas naturales fluviales | 13,93 km del Francia y 10,48 km de Las Batuecas |
+
+Las cifras ambientales proceden de las referencias históricas recogidas en [Inventarios](/parque-natural/investigacion/inventarios/), [Estudios científicos](/parque-natural/investigacion/estudios-cientificos/) y [Ecosistemas fluviales](/parque-natural/ecosistemas/ecosistemas-fluviales/). No constituyen un censo contemporáneo ni una nueva medición. La suma de las longitudes fluviales, 24,41 km, tampoco implica continuidad física entre ambos tramos.
 
 ## Conservación y desafíos ambientales
 
@@ -536,7 +564,7 @@ Por ello, esta sección actúa como una visión de conjunto y conecta con otras 
 
 Cada tema tendrá su lugar principal de referencia.
 
-Desde esta página se ofrecerá el contexto necesario para comprenderlo y se enlazará a los contenidos especializados cuando estén disponibles.
+Esta página ofrece el contexto general y enlaza las monografías especializadas de las diez áreas del parque.
 
 ---
 
