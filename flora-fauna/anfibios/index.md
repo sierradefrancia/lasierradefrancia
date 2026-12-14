@@ -20,7 +20,7 @@ La documentación institucional recuperada anteriormente por el Atlas recoge 13 
 
 | Apartado | Contenido |
 |---|---|
-| Salamandras | Bosques húmedos, refugios terrestres y reproducción |
+| [Salamandras](/flora-fauna/anfibios/salamandras/) | Bosques húmedos, refugios terrestres y reproducción |
 | Tritones | Charcas, vegetación acuática y ciclos vitales |
 | Ranas | Cursos fluviales, humedales y diversidad ecológica |
 | Sapos | Hábitats terrestres y reproducción acuática |
