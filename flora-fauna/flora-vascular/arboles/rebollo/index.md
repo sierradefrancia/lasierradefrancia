@@ -3,6 +3,7 @@ layout: default
 title: "Rebollo — Quercus pyrenaica"
 parent: "Árboles"
 grand_parent: "Flora vascular"
+nav_order: 1
 has_children: true
 permalink: /flora-fauna/flora-vascular/arboles/rebollo/
 editorial_status: developed
