@@ -43,7 +43,7 @@ La denominación popular boleto comprende hongos de diferentes géneros y especi
 
 La relación con los árboles resulta fundamental para comprender su ecología. La presencia de un hospedador compatible no garantiza la presencia de una especie ni su fructificación en una fecha concreta.
 
-### Níscalos
+### [Níscalos](/parque-micologico/setas/niscalos/)
 
 El nombre níscalo se aplica habitualmente a varios lactarios próximos, asociados a coníferas. Los pinares del territorio ofrecen ambientes potencialmente favorables, pero la identificación a nivel de especie requiere examinar caracteres que exceden el alcance de esta portada.
 
