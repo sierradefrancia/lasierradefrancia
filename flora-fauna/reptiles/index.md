@@ -16,7 +16,7 @@ Desde las cumbres rocosas de la Peña de Francia hasta los valles cálidos del A
 
 ## Diversidad documentada y escalas territoriales
 
-La portada de Flora y fauna conserva una cifra institucional de 19 especies de reptiles para el Parque Natural Las Batuecas–Sierra de Francia, dentro de un inventario divulgado de 213 vertebrados. No se ha recuperado en esta intervención el listado original de los 19 taxones ni su fecha de actualización. La cifra no constituye un inventario contemporáneo de toda la comarca.
+La portada de Flora y fauna conserva una cifra institucional de 19 especies de reptiles para el Parque Natural Las Batuecas–Sierra de Francia, dentro de un inventario divulgado de 213 vertebrados. La cifra ha sido contrastada en la Fundación Patrimonio Natural. El inventario especializado recupera cuatro taxones con respaldo institucional explícito; sigue pendiente la relación completa de 19. La cifra no constituye un inventario contemporáneo de toda la comarca.
 
 | Apartado | Contenido |
 |---|---|
@@ -24,7 +24,7 @@ La portada de Flora y fauna conserva una cifra institucional de 19 especies de r
 | [Lagartijas](/flora-fauna/reptiles/lagartijas/) | Diversidad de pequeños lacértidos y especies montanas |
 | [Serpientes](/flora-fauna/reptiles/serpientes/) | Ecología, identificación y convivencia |
 | [Quelonios](/flora-fauna/reptiles/quelonios/) | Galápagos y conservación fluvial |
-| Inventario | Registros, fuentes, taxonomía y validación territorial |
+| [Inventario](/flora-fauna/reptiles/inventario/) | Registros, fuentes, taxonomía y validación territorial |
 
 Los grupos se desarrollan en los apartados especializados de esta sección. Los nombres comunes lagarto y lagartija no definen por sí solos categorías taxonómicas formales.
 
