@@ -38,7 +38,7 @@ Los nombres comunes pueden designar especies diferentes según la localidad. Est
 
 Consulta las monografías de [boletos](/parque-micologico/setas/boletos/), [níscalos](/parque-micologico/setas/niscalos/) y [otras especies](/parque-micologico/setas/otras-especies-de-interes/).
 
-## Tradición serrana y cocina contemporánea
+## [Tradición serrana](/parque-micologico/gastronomia/tradicion-serrana/) y cocina contemporánea
 
 La cocina de la Sierra de Francia se relaciona con los productos disponibles en cada estación, las posibilidades de conservación y la economía doméstica. El castaño, los cultivos de huerta y la ganadería han contribuido a configurar ese paisaje alimentario.
 
