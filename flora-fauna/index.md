@@ -433,7 +433,7 @@ La investigación permitirá analizar sus relaciones con la calidad del agua, la
 
 ---
 
-## Reptiles
+## [Reptiles](/flora-fauna/reptiles/)
 
 Los reptiles forman parte de la biodiversidad de los roquedos, bosques, matorrales y otros ambientes serranos.
 
