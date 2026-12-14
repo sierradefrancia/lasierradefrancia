@@ -119,6 +119,8 @@ La conservación debe atender a la diversidad de sustratos, continuidad forestal
 
 La arquitectura original de esta sección comprende cinco desarrollos especializados: [hongos](/flora-fauna/hongos-liquenes/hongos/), [líquenes](/flora-fauna/hongos-liquenes/liquenes/), [micología](/flora-fauna/hongos-liquenes/micologia/), [simbiosis](/flora-fauna/hongos-liquenes/simbiosis/) e [inventario](/flora-fauna/hongos-liquenes/inventario/). Cada uno abordará una dimensión distinta, evitando duplicar los estudios botánicos y forestales existentes.
 
+Para conocer la gestión del recurso, los permisos y la visita responsable, consulta el [Parque Micológico](/parque-micologico/).
+
 ## Fuentes y conexiones
 
 - [Pérez Gorjón, García Jiménez y Sánchez Sánchez, 2007, Studia Botanica 26, pp. 125–129](https://revistas.usal.es/historico/index.php/0211-9714/es/article/download/807/980): catálogo preliminar de Ascomycota del Parque Natural.

@@ -115,4 +115,4 @@ El seguimiento de permisos, producción y esfuerzo recolector permitiría evalua
 - [Hongos de la Sierra de Francia](/flora-fauna/hongos-liquenes/hongos/).
 - [Micología de La Alberca](/pueblos/conjuntos-historicos/la-alberca/naturaleza/micologia/).
 
-Consulta de extractos institucionales el 14-12-2026. Pendientes texto legal consolidado, cartografía detallada, series económicas, testimonios etnomicológicos y comprobación de restricciones de cada monte. La ampliación territorial del Parque Micológico se realizará separadamente.
+Consulta de extractos institucionales el 14-12-2026. Pendientes texto legal consolidado, cartografía detallada, series económicas, testimonios etnomicológicos y comprobación de restricciones de cada monte. La sección especializada del [Parque Micológico](/parque-micologico/) amplía la dimensión territorial, con apartados de [permisos](/parque-micologico/permisos/), [economía](/parque-micologico/economia/) e [investigación](/parque-micologico/investigacion/).
