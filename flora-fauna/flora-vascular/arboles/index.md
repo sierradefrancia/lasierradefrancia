@@ -39,6 +39,8 @@ En El Casarito se pueden observar robles adultos con cortezas rugosas colonizada
 
 ## El castaño: bosque y cultura
 
+[Monografía del castaño de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/castano/).
+
 *Castanea sativa* presenta hojas simples, alargadas, con margen dentado y nervios laterales conspicuos. Sus frutos se desarrollan dentro de una cubierta espinosa. Aunque comparte familia con los robles, sus hojas y frutos permiten distinguirlo con facilidad cuando están disponibles.
 
 La arquitectura de un castaño depende de su historia. Los árboles de fruto pueden desarrollar copas amplias y conservar huellas de injerto y poda; los montes destinados a madera pueden presentar numerosos fustes de menor diámetro. No debe interpretarse toda forma irregular como una característica natural de la especie.
