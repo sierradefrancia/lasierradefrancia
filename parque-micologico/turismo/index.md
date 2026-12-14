@@ -76,7 +76,7 @@ La observación de setas puede convertirse en una actividad educativa: comparar 
 
 Para iniciarse, una actividad dirigida por una persona cualificada resulta más apropiada que intentar identificar especies comestibles mediante fotografías. Confirma la experiencia del guía, el contenido de la actividad, los permisos y las condiciones de participación.
 
-## Rutas, guías y jornadas
+## [Rutas e interpretación](/parque-micologico/turismo/rutas-e-interpretacion/), guías y jornadas
 
 Las rutas de naturaleza pueden complementar una visita micológica, pero un sendero señalizado no concede derechos de recolección. Consulta la sección de [Rutas](/rutas/) y verifica las condiciones actuales.
 
