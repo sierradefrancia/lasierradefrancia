@@ -97,6 +97,8 @@ El inventario también recoge los castaños de El Hueco, en Valero, como ARB-013
 
 ## La senda de los castaños centenarios
 
+[Senda de los Castaños Centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/).
+
 El Casarito ofrece un contexto privilegiado para interpretar la relación entre el bosque, los caminos y los árboles veteranos. La senda de los castaños centenarios merece un tratamiento territorial propio, conectado con el patrimonio arbóreo y la historia de los aprovechamientos.
 
 Antes de publicar una descripción práctica del itinerario deben comprobarse su denominación, trazado, longitud, condiciones de acceso y relación con otros caminos señalizados. No se presupone que coincida con una ruta accesible concreta ni se garantiza el acceso a ejemplares situados en terrenos privados.
