@@ -98,6 +98,8 @@ El valor ecológico de la madera en descomposición no elimina la necesidad de e
 
 ## Historia y árboles veteranos
 
+[Historia y aprovechamientos del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/historia/).
+
 El monte de rebollo ha proporcionado leña, madera y recursos para la ganadería. Las cortas periódicas pueden originar masas de rebrote, mientras que las podas repetidas de ramas a cierta altura pueden producir árboles trasmochos. Son formas de manejo diferentes y no deben confundirse.
 
 En El Casarito se ha documentado fotográficamente otro roble con tronco grueso, grandes engrosamientos y ejes verticales sobre ramificaciones antiguas. Su arquitectura es compatible con un historial de trasmocho, pero esta interpretación no está confirmada documentalmente. Un testimonio oral local anonimizado indica que el ejemplar presentaba ya su aspecto característico desde hace muchas décadas. No permite fijar su edad ni fechar intervenciones concretas.
