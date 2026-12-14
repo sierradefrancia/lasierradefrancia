@@ -39,7 +39,7 @@ La distribución de las aves depende de la estructura de la vegetación, disponi
 |---|---|---|
 | [Rapaces](/flora-fauna/avifauna/rapaces/) | Buitres, águilas, milanos y búhos | Bosques, roquedos y espacios abiertos |
 | [Aves forestales](/flora-fauna/avifauna/aves-forestales/) | Pícidos, páridos, trepadores y fringílidos | Rebollares, castañares y pinares |
-| Aves rupícolas | Aviones, vencejos, roqueros | Cortados, canchales y construcciones |
+| [Aves rupícolas](/flora-fauna/avifauna/aves-rupicolas/) | Aviones, vencejos, roqueros | Cortados, canchales y construcciones |
 | Aves acuáticas y ribereñas | Mirlo acuático, martín pescador, lavanderas | Ríos, arroyos y humedales |
 | Otros grupos | Alcaudones, currucas, escribanos y golondrinas | Matorrales, cultivos y pueblos |
 
