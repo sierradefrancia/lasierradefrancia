@@ -24,7 +24,7 @@ Esta sección organiza los criterios para transformar el patrimonio natural docu
 | [Fuentes](/flora-fauna/inventarios/fuentes/) | Recuperar publicaciones, colecciones y bases de datos |
 | [Observaciones de campo](/flora-fauna/inventarios/observaciones-de-campo/) | Documentar nuevos acontecimientos biológicos |
 | [Registros de presencia](/flora-fauna/inventarios/registros-de-presencia/) | Organizar evidencias territoriales |
-| Taxonomía | Mantener nombres, sinonimias y revisiones |
+| [Taxonomía](/flora-fauna/inventarios/taxonomia/) | Mantener nombres, sinonimias y revisiones |
 
 Estos componentes deben funcionar conjuntamente. Un nombre taxonómico correcto no demuestra presencia local, y una fotografía fechada puede documentar un organismo sin permitir identificarlo hasta especie.
 
