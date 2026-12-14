@@ -55,6 +55,8 @@ El chancro, asociado a *Cryphonectria parasitica*, y la tinta, asociada a especi
 
 ## Encinas y alcornoques
 
+[Monografía del alcornoque de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/alcornoque/).
+
 La encina (*Quercus ilex*, en sentido amplio) conserva hojas durante todo el año. Su morfología foliar es variable: las hojas de brotes juveniles pueden presentar márgenes espinosos, mientras que otras son enteras. La persistencia foliar y la consistencia coriácea forman parte de una estrategia de adaptación a condiciones mediterráneas.
 
 El alcornoque (*Quercus suber*) se distingue especialmente por su corteza suberosa. El corcho protege tejidos internos y constituye un recurso renovable cuando se extrae mediante técnicas adecuadas. El descorche no equivale a talar el árbol; sin embargo, una extracción defectuosa puede causar lesiones.
