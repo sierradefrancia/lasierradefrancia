@@ -71,7 +71,7 @@ Para estudiar el desarrollo rural interesa conocer qué proporción del valor re
 
 La transformación local puede aumentar el valor añadido, pero requiere suficiente suministro, instalaciones adecuadas, demanda y capacidad de gestión. Una planta de secado o congelación no es necesariamente viable por el mero hecho de existir recursos forestales.
 
-## Conservación como condición económica
+## [Conservación del recurso](/parque-micologico/economia/conservacion-del-recurso/) como condición económica
 
 El micelio y sus relaciones con el suelo y la vegetación sostienen la producción futura. La protección de hábitats, la prevención de daños al suelo y la gestión de la presión recolectora son condiciones para preservar el recurso.
 
