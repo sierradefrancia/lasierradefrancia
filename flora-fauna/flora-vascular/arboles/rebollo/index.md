@@ -38,6 +38,8 @@ En El Casarito el rebollo comparte paisaje con castaños. Hacia ambientes más c
 
 ## La hoja durante el año
 
+[Fenología y marcescencia](/flora-fauna/flora-vascular/arboles/rebollo/fenologia/).
+
 En primavera se despliegan hojas jóvenes que todavía están formando sus tejidos. A medida que maduran cambian sus propiedades físicas y químicas. Durante el verano la disponibilidad de agua influye en la actividad fotosintética. En otoño, la senescencia implica una reorganización fisiológica y la recuperación de parte de los nutrientes antes de la pérdida de las hojas.
 
 La marcescencia es la persistencia de hojas secas en las ramas después de la senescencia. Se aprecia especialmente en ejemplares jóvenes y en determinados brotes. No equivale a follaje perenne funcional: la hoja seca ya no desempeña el mismo papel fotosintético que una hoja verde. El grado de persistencia varía entre árboles y años. El viento, la nieve y la renovación de las yemas contribuyen a la pérdida de las hojas retenidas.
