@@ -27,7 +27,7 @@ La economía micológica depende de ecosistemas vivos. No es equivalente a una e
 
 Estas dimensiones se relacionan, pero no son intercambiables. Un hongo sin interés comercial puede desempeñar funciones ecológicas importantes. Una visita sin recolección puede generar actividad económica. Una campaña con elevada producción no garantiza rentabilidad.
 
-## Producción biológica y aprovechamiento
+## [Producción micológica](/parque-micologico/economia/produccion-micologica/) y aprovechamiento
 
 Conviene distinguir la biomasa de cuerpos fructíferos producida en el bosque, la fracción perteneciente a especies aprovechables, la cantidad cuya recogida se autoriza y la cantidad efectivamente recogida.
 
