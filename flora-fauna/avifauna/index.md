@@ -2,6 +2,7 @@
 layout: default
 title: Avifauna y conservación de la Sierra de Francia
 parent: Flora y fauna
+nav_order: 5
 last_modified_at: 2026-12-14
 has_children: true
 editorial_status: developed
