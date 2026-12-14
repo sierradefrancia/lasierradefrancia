@@ -112,7 +112,7 @@ La arquitectura del Atlas distingue cinco ámbitos complementarios, que se desar
 
 - [Musgos](/flora-fauna/briofitos/musgos/): diversidad, anatomía y estrategias ecológicas.
 - [Hepáticas](/flora-fauna/briofitos/hepaticas/): formas foliosas y talosas.
-- Antocerotas: biología y ambientes de establecimiento.
+- [Antocerotas](/flora-fauna/briofitos/antocerotas/): biología y ambientes de establecimiento.
 - Ecología: relaciones con agua, sustratos y comunidades forestales.
 - Inventario: registros territoriales, bibliografía y criterios de identificación.
 
