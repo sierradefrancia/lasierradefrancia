@@ -84,7 +84,7 @@ La evaluación de sus resultados requiere distinguir objetivos, actuaciones real
 
 ## Producción y capacidad de aprovechamiento
 
-La ficha de planificación de Micocyl muestra una estimación media anual sostenible de 344.648 kilogramos y un máximo de 17.924 permisos, con fecha de actualización de producción indicada de 7 de agosto de 2026.
+La ficha de planificación de Micocyl muestra una estimación media anual sostenible de 344.648 kilogramos y un máximo de 17.924 permisos, con fecha de actualización de producción indicada de 10 de diciembre de 2026.
 
 Estas magnitudes tienen funciones distintas. La producción sostenible es una estimación de recurso aprovechable; el máximo de permisos es un parámetro de planificación. Ninguno representa ventas efectivas ni garantiza una cosecha anual determinada.
 
@@ -102,7 +102,7 @@ No debe consumirse ninguna seta de identidad dudosa. Una fotografía, un nombre 
 
 ## Desarrollo de esta sección
 
-La arquitectura comprende cinco documentos especializados: [historia y declaración](/parque-micologico/el-parque/historia-y-declaracion/), [territorio y delimitación](/parque-micologico/el-parque/territorio-y-delimitacion/), municipios integrantes, montes y superficies, y organización y gestión. Los enlaces se incorporarán conforme se desarrollen sus contenidos.
+La arquitectura comprende cinco documentos especializados: [historia y declaración](/parque-micologico/el-parque/historia-y-declaracion/), [territorio y delimitación](/parque-micologico/el-parque/territorio-y-delimitacion/), [municipios integrantes](/parque-micologico/el-parque/municipios-integrantes/), montes y superficies, y organización y gestión. Los enlaces se incorporarán conforme se desarrollen sus contenidos.
 
 ## Fuentes y conexiones
 
