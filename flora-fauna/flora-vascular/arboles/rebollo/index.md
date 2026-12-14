@@ -3,7 +3,7 @@ layout: default
 title: "Rebollo — Quercus pyrenaica"
 parent: "Árboles"
 grand_parent: "Flora vascular"
-has_children: false
+has_children: true
 permalink: /flora-fauna/flora-vascular/arboles/rebollo/
 editorial_status: developed
 last_modified_at: 2026-12-14
@@ -15,6 +15,8 @@ description: "El rebollo de la Sierra de Francia: biología, paisaje, regeneraci
 El rebollo (*Quercus pyrenaica* Willd.), también llamado melojo, es uno de los árboles que mejor permiten comprender la Sierra de Francia. Su importancia no reside exclusivamente en la dimensión de sus ejemplares monumentales, sino en la capacidad de sus poblaciones para configurar el paisaje, sostener comunidades de organismos y transformar el suelo durante generaciones. Un rebollar es simultáneamente una comunidad vegetal, un hábitat para animales y hongos, un sistema de circulación de nutrientes y el resultado de una historia de relaciones humanas con el monte.
 
 ## Identidad botánica
+
+[Botánica y taxonomía del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/botanica/).
 
 Pertenece a la familia Fagaceae, junto con castaños, hayas y otros robles. Es un árbol caducifolio cuyas hojas presentan habitualmente lóbulos profundos y pilosidad en el envés. La densidad de pelos cambia con la edad de la hoja; también existe variación entre brotes y ejemplares. La identificación requiere combinar caracteres y no limitarse a la silueta de una hoja. Los nombres populares roble, rebollo y melojo no tienen necesariamente el mismo alcance en todas las localidades.
 
