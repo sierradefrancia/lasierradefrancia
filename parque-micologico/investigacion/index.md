@@ -77,7 +77,7 @@ Los datos negativos, las visitas sin fructificaciones y las limitaciones de acce
 
 La investigación micológica debe incluir organismos sin interés gastronómico. La diversidad de hongos de madera, suelo y otros sustratos constituye patrimonio científico por derecho propio.
 
-## Fuentes de partida
+## [Bibliografía y fuentes](/parque-micologico/investigacion/bibliografia-y-fuentes/)
 
 - [Repositorio institucional de la Universidad de Salamanca](https://gredos.usal.es/).
 - [Revistas de la Universidad de Salamanca](https://revistas.usal.es/).
