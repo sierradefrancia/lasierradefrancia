@@ -71,6 +71,8 @@ El inventario de variedades serranas debe partir de fuentes agrarias, testimonio
 
 ## Una economía que dejó documentos
 
+[Historia, madera y aprovechamientos del castaño](/flora-fauna/flora-vascular/arboles/castano/historia-madera/).
+
 La historia del castaño puede estudiarse mediante ordenanzas, catastros, rentas y documentación de aprovechamientos. La investigación del Atlas sobre Miranda del Castañar conserva una referencia secundaria a restricciones de corta y a una posible prescripción de roble o encina para fabricar escalones. El pasaje original permanece pendiente de cotejo. No constituye todavía una disposición verificada directamente.
 
 En La Alberca, una ficha de la grabación de Tomás Hoyos de 1984 relaciona castañas y matrimonios. El Atlas ha conservado esta pista como investigación abierta: no se ha escuchado el audio y no se puede reconstruir una costumbre concreta a partir de su descripción.
