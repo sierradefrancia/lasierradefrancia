@@ -31,6 +31,8 @@ No debe confundirse con el castaño de Indias (*Aesculus hippocastanum*), que pe
 
 ## El castañar como paisaje
 
+[Los castañares serranos](/flora-fauna/flora-vascular/arboles/castano/castanares/).
+
 El aspecto de un castañar depende en gran medida de su historia. Los árboles destinados a fruto pueden presentar copas amplias, injertos y una distribución espaciada. Los montes aprovechados para madera pueden contener numerosos tallos procedentes de cepas. Existen también masas mixtas y terrenos donde antiguos cultivos han evolucionado hacia estructuras forestales más cerradas.
 
 Estas formas no son categorías rígidas. Un castaño puede haber tenido usos diferentes a lo largo de su vida. La arquitectura visible ofrece indicios, pero no permite reconstruir por sí sola el manejo histórico.
