@@ -510,7 +510,7 @@ Distinguir ambos grupos es fundamental para comprender la conservación de los e
 
 ---
 
-## Invertebrados
+## [Invertebrados](/flora-fauna/invertebrados/)
 
 Los invertebrados representan una parte fundamental de la biodiversidad.
 
