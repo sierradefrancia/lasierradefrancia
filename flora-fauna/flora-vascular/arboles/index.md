@@ -4,7 +4,7 @@ title: "Árboles"
 parent: "Flora vascular"
 grand_parent: "Flora y fauna"
 nav_order: 1
-has_children: false
+has_children: true
 permalink: /flora-fauna/flora-vascular/arboles/
 editorial_status: developed
 last_modified_at: 2026-12-14
@@ -24,6 +24,8 @@ El Agadón pertenece a la cuenca del Duero; Francia, Batuecas y Alagón a la del
 El formulario histórico de Red Natura de 2005, recuperado en la sección de protección del Atlas, atribuía al hábitat 9230 un 20 % del lugar, al 9260 un 3 %, al 9330 un 2 % y al 9340 un 3 %. Son referencias históricas de hábitats, no porcentajes actuales de cobertura de cada especie. Un árbol aislado no basta para identificar un hábitat comunitario.
 
 ## El rebollo: arquitectura del paisaje
+
+[Monografía del rebollo de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/rebollo/).
 
 *Quercus pyrenaica* pertenece a las fagáceas. Sus hojas presentan lóbulos profundos y una pilosidad particularmente apreciable en el envés y en hojas jóvenes. La forma varía entre ejemplares y brotes, por lo que la identificación debe considerar varios caracteres. Las bellotas se desarrollan en cúpulas escamosas; las flores masculinas aparecen en amentos y las femeninas son menos conspicuas.
 
