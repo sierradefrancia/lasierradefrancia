@@ -110,7 +110,7 @@ La protección de comunidades briológicas puede requerir conservar sombra, made
 
 La arquitectura del Atlas distingue cinco ámbitos complementarios, que se desarrollarán en sus páginas originales:
 
-- Musgos: diversidad, anatomía y estrategias ecológicas.
+- [Musgos](/flora-fauna/briofitos/musgos/): diversidad, anatomía y estrategias ecológicas.
 - Hepáticas: formas foliosas y talosas.
 - Antocerotas: biología y ambientes de establecimiento.
 - Ecología: relaciones con agua, sustratos y comunidades forestales.
