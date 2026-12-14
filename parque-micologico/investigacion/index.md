@@ -51,7 +51,7 @@ El Casarito y Nava de Francia ofrecen un posible contexto para estudiar frondosa
 
 Estos sectores son propuestas de comparación, no parcelas ya instaladas ni inventarios completos. Los lugares de especies sensibles deben protegerse frente a la difusión indiscriminada de coordenadas.
 
-## Investigación y aprovechamiento
+## [Seguimiento y productividad](/parque-micologico/investigacion/seguimiento-y-productividad/): investigación y aprovechamiento
 
 El seguimiento productivo requiere separar biomasa fructificada, producción comercial potencial, aprovechamiento autorizado y recogida efectiva. Cada magnitud responde a una pregunta diferente.
 
