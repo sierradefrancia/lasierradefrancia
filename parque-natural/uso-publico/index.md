@@ -44,7 +44,7 @@ Las cumbres presentan condiciones meteorológicas diferentes de las poblaciones 
 
 ### Bosques y paisajes agrarios
 
-En El Casarito, la senda de los castaños centenarios permite observar árboles veteranos y comunidades forestales sin necesidad de ascender a las cumbres. Su folleto institucional describe un circuito de 1.620 metros y 20 metros de desnivel. Son características del trazado documentado, no una certificación actual del firme o de todos sus servicios.
+En El Casarito, la senda de los castaños centenarios permite observar árboles veteranos y comunidades forestales sin necesidad de ascender a las cumbres. Las fichas institucionales ofrecen longitudes discrepantes, entre 1.620 y 1.760 metros, y un desnivel de 20 metros. La [monografía de accesibilidad](/parque-natural/uso-publico/accesibilidad/) compara estas referencias. Son características del trazado documentado, no una certificación actual del firme o de todos sus servicios.
 
 Los caminos entre pueblos permiten comprender el mosaico de huertas, viñas, castañares y robledales. El itinerario de Los Rodales, identificado como PRCSA-16 en su folleto, relaciona las vistas sobre Miranda del Castañar y el valle del río Francia con el paisaje forestal y agrícola. Los nombres de los senderos y sus códigos deben contrastarse con la señalización vigente.
 
@@ -127,6 +127,32 @@ La elección del recorrido debe partir del tiempo disponible, la experiencia, la
 Los mapas descargados permiten consultar información cuando no existe cobertura móvil, pero no sustituyen la atención a la señalización. Conviene comunicar el itinerario a otra persona si se realiza una excursión aislada y llevar medios adecuados de orientación, agua y protección frente a las condiciones meteorológicas. En una emergencia, el teléfono general es el 112.
 
 La visita a pueblos, centros interpretativos y establecimientos locales puede complementar el recorrido natural. Distribuir el tiempo entre distintos lugares permite comprender mejor el territorio y puede favorecer una actividad económica menos concentrada. No obstante, la promoción de lugares alternativos debe considerar su sensibilidad y capacidad de acogida.
+
+## Elegir una experiencia de conocimiento
+
+| Interés principal | Enclave o equipamiento | Clave de interpretación |
+|---|---|---|
+| Geología y panorámicas | Peña de Francia | Cuarcitas, erosión diferencial y relieve invertido |
+| Bosques y memoria rural | El Casarito | Castaños veteranos, rebollos y antiguos aprovechamientos |
+| Naturaleza e historia | Las Batuecas | Valle fluvial, arte rupestre y patrimonio carmelitano |
+| Paisajes productivos | Entorno de Miranda del Castañar | Viñedos, bancales y valle del Francia |
+| Educación ambiental | Casa del Parque | Maqueta territorial, exposiciones y actividades |
+
+La tabla propone intereses, no itinerarios verificados ni una clasificación de dificultad. Es posible combinar la interpretación de un paisaje desde un mirador con una visita cultural a un pueblo sin realizar una ruta larga. Las condiciones de acceso deben comprobarse por separado.
+
+## La evolución de los equipamientos
+
+La adaptación de la senda de El Casarito anunciada en marzo de 2010 y el dossier autonómico de accesibilidad de 2012 permiten reconocer una trayectoria anterior al proyecto FEDER de 2023. Las mejoras no parten necesariamente de instalaciones nuevas: incluyen actuaciones sobre caminos, superficies y recursos interpretativos existentes.
+
+La documentación de las monografías distingue tres referencias económicas: 550.000 euros para el proyecto conjunto de uso público con Arribes del Duero; 278.435,19 euros anunciados para mejoras en el parque serrano; y 307.009,43 euros asociados a la renovación expositiva de la Casa del Parque. No deben sumarse como inversión ejecutada: corresponden a descripciones de actuaciones cuya relación contable, recepción y liquidación requieren comprobación documental.
+
+El mantenimiento resulta tan importante como la construcción. Un recorrido adaptado puede perder continuidad por daños en una pasarela, deformaciones del firme o deterioro de la señalización. La evaluación debe distinguir la existencia histórica de una instalación, su estado presente y su adecuación a las necesidades de cada visitante.
+
+## Información útil antes de salir
+
+Para una visita con movilidad reducida, interesa confirmar el recorrido completo desde el estacionamiento hasta el regreso, no solo el desnivel total. Para una excursión de montaña, conviene conocer la previsión meteorológica, la dificultad y las alternativas de retorno. Para una actividad organizada, deben comprobarse las autorizaciones y condiciones del lugar. La Casa del Parque puede orientar sobre estas cuestiones, sin sustituir a la autoridad competente.
+
+Las páginas especializadas de esta sección permiten profundizar en cada decisión. Las rutas y enclaves del Atlas complementan esa información con su patrimonio específico; ninguna descripción histórica sustituye la comprobación de las condiciones de visita.
 
 ## Seguimiento de la red de uso público
 
