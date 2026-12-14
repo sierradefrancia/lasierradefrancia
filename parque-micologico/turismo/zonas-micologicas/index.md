@@ -107,6 +107,10 @@ Monsagro permite además incorporar la dimensión geológica a una visita de nat
 
 Consulta [Pinares](/parque-micologico/habitats/pinares/) y [Bosques y hábitats micológicos](/parque-micologico/habitats/).
 
+## Senderos micológicos oficiales
+
+La red provincial presentada en 2023 incluye los itinerarios El Cabaco – Nava de Francia y Cepeda – Madroñal – Herguijuela de la Sierra. Consulta sus referencias técnicas y fuentes en [Rutas e interpretación](/parque-micologico/turismo/rutas-e-interpretacion/). No deben confundirse con la senda de los castaños centenarios ni con autorizaciones de recogida.
+
 ## Cómo combinar zonas en una escapada
 
 Para una primera visita, una jornada de interpretación en El Casarito y Nava de Francia puede combinarse con patrimonio cultural en La Alberca. Una segunda jornada puede centrarse en la Peña de Francia o en los ambientes meridionales, según meteorología y accesos.

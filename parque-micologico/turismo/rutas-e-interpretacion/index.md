@@ -17,6 +17,41 @@ Caminar por un bosque permite conocer los hongos desde una perspectiva distinta 
 
 Esta guía complementa el catálogo de [rutas de la Sierra de Francia](/rutas/). No establece nuevos senderos señalizados ni certifica que los recorridos estén abiertos o autorizados para recoger setas.
 
+## La red provincial de senderos micológicos
+
+La Diputación presentó en INTUR la promoción de esta red en noviembre de 2023, con coordinación de Micocyl. La noticia institucional del 20 de noviembre identifica seis itinerarios. La promoción publicada por PFCyL el 1 de diciembre de 2026 confirma la continuidad de su difusión.
+
+| Sendero | Ámbito de referencia |
+|---|---|
+| El Cerro – Montemayor del Río | Parque Micológico |
+| Cepeda – Madroñal – Herguijuela de la Sierra | Parque Micológico |
+| Tamames – Aldeanueva de la Sierra | Parque Micológico |
+| Villasrubias – Peñaparda | Parque Micológico |
+| El Cabaco – Nava de Francia | Parque Micológico |
+| Palacios del Arzobispo – Santiz | Ribera de Cañedo |
+
+Fuentes: [presentación de INTUR 2023](https://micocyl.es/noticias/presentacion-en-intur-de-la-red-de-senderos-micologicos-de-salamanca), [red de senderos Micocyl](https://www.micocyl.es/node/5955) y [PFCyL, diciembre de 2026](https://pfcyl.es/noticia/disfruta-este-puente-ruta-senderos-micologicos-salmantinos).
+
+### El Cabaco – Nava de Francia
+
+El portal Turismo Sierra de Francia publica 13,7 km, desnivel de 220 m, dificultad media y duración orientativa de 3 horas y 55 minutos. Describe también una opción de 2 km próxima a El Cabaco. No se ha comprobado si el desnivel publicado corresponde al ascenso acumulado ni la accesibilidad de la variante corta.
+
+El interés del itinerario reside en combinar ambientes forestales y patrimonio de los aprovechamientos históricos, incluida la minería romana y los caminos carboneros. Es una ruta distinta de la senda de los castaños centenarios de El Casarito; no se presupone conexión señalizada entre ambas.
+
+Fuente: [Paseos micológicos, Turismo Sierra de Francia](https://turismosierradefrancia.es/turismo-activo/otras-actividades-turismo-activo/paseos-micologicos/).
+
+### Cepeda – Madroñal – Herguijuela de la Sierra
+
+Salamanca Emoción describe un recorrido circular de 12,7 km. Su interpretación vincula hongos y sociedad, con especial interés en los carballares, madroñales y árboles veteranos. Los antiguos caminos de arrieros permiten relacionar el paisaje con las comunicaciones hacia Las Hurdes.
+
+Una ficha de Terranostrum publica 12,4 km, cuatro horas y 436 m de ascenso. La diferencia de longitud queda abierta hasta comparar los trazados y el folleto técnico completo. No se combinan ambas fichas como si fueran mediciones de un mismo trazado comprobado.
+
+Fuentes: [Salamanca Emoción](https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/senderismo/sendero-micologico-cepeda-madronal-herguijuela-de-la-sierra), [folleto Micocyl](https://www.micocyl.es/sites/default/files/noticias_docs/folleto_cepeda-madronal-herguijuela.pdf) y [Terranostrum](https://www.terranostrum.es/senderismo/salamanca/sierra-de-francia/madronal/sendero-micologico-cepeda-herguijuela-de-la-sierra-y-madronal).
+
+### Preparación y límites
+
+Las distancias y tiempos son referencias publicadas, no mediciones propias. Antes de caminar, consulta el folleto completo, el trazado, la meteorología y las restricciones. No se ha verificado el estado de señalización ni la accesibilidad actual. La pertenencia a la red no concede permiso de recolección.
+
 ## Qué observar durante una ruta
 
 | Elemento | Pregunta de interpretación |
