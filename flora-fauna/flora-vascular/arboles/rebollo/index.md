@@ -26,6 +26,8 @@ La especie tiene una distribución fundamentalmente ibérica, con presencia tamb
 
 ## El rebollar serrano
 
+[Los rebollares serranos](/flora-fauna/flora-vascular/arboles/rebollo/rebollares/).
+
 [Distribución y biogeografía del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/biogeografia/).
 
 La Sierra de Francia presenta fuertes contrastes de altitud, exposición y disponibilidad de agua. Los rebollares encuentran condiciones favorables en numerosos ambientes de montaña, especialmente sobre sustratos silíceos. La profundidad del suelo y la humedad disponible durante el verano condicionan su desarrollo. Dos laderas próximas pueden sostener masas con estructuras distintas debido tanto al medio físico como al manejo anterior.
