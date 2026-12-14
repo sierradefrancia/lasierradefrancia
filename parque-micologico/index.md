@@ -19,6 +19,10 @@ Los bosques serranos ofrecen un patrimonio micológico de interés científico, 
 
 Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulados, permisos y restricciones vigentes. No consumas setas sin identificación experta. Una fotografía o aplicación no certifica su comestibilidad.
 
+## Setas de la Sierra de Francia
+
+[Conocer los principales grupos de setas, sus hábitats y temporadas](/parque-micologico/setas/).
+
 ## Conocer el territorio
 
 Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
