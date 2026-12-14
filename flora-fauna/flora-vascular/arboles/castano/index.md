@@ -83,6 +83,8 @@ La presencia del castañar en nombres como Miranda del Castañar y San Martín d
 
 ## El Casarito y los castaños veteranos
 
+[Castaños centenarios y patrimonio arbóreo](/flora-fauna/flora-vascular/arboles/castano/castanos-centenarios/).
+
 El inventario documental de árboles singulares del Atlas identifica como ARB-002 el castaño del camping de El Casarito. Una propuesta parlamentaria de 2008 recogía un perímetro de 8,96 metros a 1,30 metros de altura. La medida pertenece a aquella referencia y no debe presentarse como dimensión actual.
 
 La Diputación atribuye más de trescientos años al ejemplar. Esa estimación no equivale a una datación dendrocronológica. La propuesta parlamentaria tampoco acredita por sí sola su inscripción en un catálogo vigente.
