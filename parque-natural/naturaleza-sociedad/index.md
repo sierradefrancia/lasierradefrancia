@@ -98,6 +98,36 @@ El turismo puede aportar ingresos a alojamientos, restaurantes, guías, producto
 
 La participación de agricultores, ganaderos, propietarios, vecinos y gestores permite incorporar conocimientos que no siempre aparecen en los mapas. Una decisión sobre un camino, un pasto o un monte debe distinguir los derechos existentes, las necesidades de conservación y las propuestas de mejora. La experiencia local es una fuente de información relevante, que puede complementarse con mediciones e investigación científica.
 
+## Un paisaje productivo que conecta localidades
+
+La especialización agrícola no ha aislado a los pueblos. Los cultivos, la transformación y el comercio establecen relaciones entre localidades con recursos diferentes. Las estadísticas de cerezo y guindo de 2006 reunidas por Pérez Sánchez atribuyen 203 hectáreas a Sotoserrano, 95 a Herguijuela y 73 a Madroñal. Son 371 hectáreas municipales en conjunto, no una medición de la superficie cultivada dentro del parque. La comparación con el olivar histórico y los viñedos permite reconocer distintas especializaciones sin sumar cifras de años y categorías incompatibles.
+
+En El Cabaco, el testimonio empresarial de Amado Charra permite relacionar la cría de ovejas y cabras con la elaboración de queso. En Herguijuela, el caso de Las Esposadas documentado por Fundación Cepaim en 2018 relaciona recuperación del olivar, variedades tradicionales y transformación comercial. Ambos ejemplos ilustran cómo el valor añadido puede vincularse al mantenimiento de recursos locales, aunque no permiten establecer un balance económico comarcal.
+
+La apicultura ofrece otra conexión entre actividades: la corteza del alcornoque servía para fabricar colmenas, las floraciones sostenían la producción de miel y la cera alimentaba otros circuitos comerciales. Los testimonios de Herguijuela permiten estudiar esta cadena histórica sin atribuir automáticamente a todos los pueblos las mismas técnicas.
+
+## Del reconocimiento del patrimonio a su mantenimiento
+
+La declaración de interés social de la reorganización agraria de 1977 comprendía 36 municipios. La existencia de aquella iniciativa, anterior al parque natural, ayuda a situar las dificultades económicas de las explotaciones en una trayectoria histórica más larga. No acredita por sí sola inversiones ejecutadas ni resultados.
+
+La constitución de ASAM en 1986 y la incorporación de la reserva de la biosfera a la red mundial en 2006 muestran otras formas de cooperación territorial. Las estrategias de desarrollo rural de ADRISS añaden instrumentos de financiación y organización. Cada institución tiene su ámbito y sus responsabilidades; ninguna cifra de cobertura debe confundirse con un indicador de éxito.
+
+En Monsagro, la interpretación de las huellas fósiles incorporadas a edificios vincula conocimiento geológico, patrimonio urbano y actividad turística. En La Alberca, la jornada de voluntariado del 4 de marzo de 2023 reunió, según la Fundación Patrimonio Natural, a 57 personas y permitió plantar 250 ejemplares tras el incendio de 2022. Son dos formas diferentes de movilizar conocimiento y trabajo: la primera interpreta un patrimonio existente y la segunda interviene en un proceso de recuperación. En ambos casos, la continuidad importa tanto como la actuación inicial.
+
+## Leer el paisaje desde cinco relaciones
+
+| Relación | Ejemplo territorial | Qué permite comprender |
+|---|---|---|
+| Suelo y trabajo | Bancales de Villanueva del Conde | La conservación de la tierra depende también del mantenimiento de infraestructuras. |
+| Árbol y economía | Alcornocales de Las Batuecas | El aprovechamiento de un recurso renovable necesita ciclos largos y regeneración. |
+| Pasto y producción | Ganadería del entorno de El Cabaco | La vegetación, el calendario y la transformación de productos están conectados. |
+| Conocimiento y patrimonio | Huellas fósiles de Monsagro | La interpretación puede aportar valor sin extraer el recurso. |
+| Comunidad y recuperación | Voluntariado de La Alberca | La cooperación complementa el trabajo profesional y necesita seguimiento. |
+
+Estas relaciones no constituyen una clasificación exhaustiva del territorio. Permiten comprender por qué conservar una sierra habitada requiere atender a los procesos ecológicos, a la continuidad de las actividades compatibles y a las condiciones de vida de sus habitantes.
+
+Los datos y testimonios de estos ejemplos se desarrollan con sus referencias y límites en las cinco monografías siguientes.
+
 ## Cinco perspectivas para comprender la relación
 
 - [Agricultura](/parque-natural/naturaleza-sociedad/agricultura/): cultivos, terrazas, manejo y biodiversidad.
