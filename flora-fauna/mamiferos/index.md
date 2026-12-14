@@ -29,7 +29,7 @@ El Atlas debe recuperar los listados originales antes de presentar un catálogo 
 | Grupo | Ejemplos de estudio | Funciones ecológicas |
 |---|---|---|
 | Ungulados | Cabra montés, ciervo, corzo, jabalí | Consumo vegetal, dispersión, alteración del suelo |
-| Carnívoros | Zorro, tejón, garduña, gineta, nutria | Depredación, consumo de frutos y carroña |
+| [Carnívoros](/flora-fauna/mamiferos/carnivoros/) | Zorro, tejón, garduña, gineta, nutria | Depredación, consumo de frutos y carroña |
 | Micromamíferos | Ratones, topillos, musarañas | Redes tróficas, consumo de semillas e invertebrados |
 | Murciélagos | Quirópteros forestales, cavernícolas y fisurícolas | Consumo de insectos y conexión entre hábitats |
 | Otros mamíferos | Conejo, liebre, erizo | Herbivoría, depredación de invertebrados y función de presa |
