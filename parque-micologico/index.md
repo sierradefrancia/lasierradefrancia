@@ -15,6 +15,8 @@ Los bosques serranos ofrecen un patrimonio micológico de interés científico, 
 
 ## Antes de recolectar
 
+[Permisos y normativa: guía para recoger setas](/parque-micologico/permisos/).
+
 Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulados, permisos y restricciones vigentes. No consumas setas sin identificación experta. Una fotografía o aplicación no certifica su comestibilidad.
 
 ## Conocer el territorio
