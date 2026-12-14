@@ -35,7 +35,7 @@ En El Casarito y Nava de Francia, los rebollares y castañares permiten interpre
 
 Véase [Setas de primavera](/parque-micologico/setas/setas-de-primavera/) y [Senda de los castaños centenarios](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/).
 
-## Verano: el límite del agua
+## [Verano: el límite del agua](/parque-micologico/temporadas/verano/)
 
 El verano mediterráneo puede restringir notablemente la fructificación de muchos hongos. El micelio no desaparece necesariamente cuando dejan de verse setas. Su actividad depende del ambiente subterráneo y de las relaciones con otros organismos.
 
