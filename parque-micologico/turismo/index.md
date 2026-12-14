@@ -34,7 +34,7 @@ No consumas ejemplares sin identificación experta. Una fotografía, una aplicac
 
 Consulta [Permisos y normativa](/parque-micologico/permisos/) y [Setas tóxicas y seguridad](/parque-micologico/setas/setas-toxicas-y-seguridad/).
 
-## Elegir una zona según tus intereses
+## [Elegir una zona según tus intereses](/parque-micologico/turismo/zonas-micologicas/)
 
 | Sector | Interés para la visita |
 |---|---|
