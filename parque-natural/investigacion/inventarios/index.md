@@ -71,6 +71,18 @@ Las aves migratorias requieren distinguir reproducción, invernada y paso. Un re
 
 Los inventarios públicos deben evitar divulgar localizaciones precisas de nidos, refugios y poblaciones vulnerables.
 
+## Inventarios de reptiles y ungulados: dos escalas de observación
+
+La campaña de 2018 sobre la lagartija batueca, recuperada en los estudios de 2021 y 2025, registró detecciones en 30 de 67 canchales prospectados. Los 37 restantes son unidades sin detección durante aquella campaña, no necesariamente enclaves desocupados. La proporción de detecciones, 44,8 %, no puede extrapolarse a todos los roquedos de la Sierra.
+
+La unidad de muestreo es aquí el canchal. Para comparar campañas interesa conservar la delimitación de cada unidad, el esfuerzo de búsqueda y las condiciones ambientales. La reutilización de observaciones en publicaciones posteriores no constituye un nuevo censo.
+
+La cabra montés ofrece un contraste metodológico. Las referencias históricas recuperadas en el Atlas indican 50 ejemplares en 1978, 300 en 1985 y más de 900 en una publicación de 2001. Antes de calcular tendencias es necesario comprobar si los ámbitos, fechas de observación y métodos de estimación son comparables.
+
+En ambos casos, la finalidad del inventario condiciona la interpretación: conocer la distribución de una especie no equivale a estimar su abundancia total, y estimar abundancia no equivale a medir supervivencia o éxito reproductor.
+
+Véanse [Estudios científicos](/parque-natural/investigacion/estudios-cientificos/), [Fragmentación](/parque-natural/amenazas/fragmentacion/) y [Gestión cinegética](/parque-natural/gestion/gestion-cinegetica/). Datos recuperados de esas monografías, pendientes de cotejo directo de los originales.
+
 ## Ríos y comunidades acuáticas
 
 La reserva natural fluvial del Francia, ES030RNF065, comprende 13,93 kilómetros según la ficha ministerial recuperada. La propuesta de gestión contiene información sobre organismos acuáticos y ribereños y recoge resultados de seguimiento ecológico de 2017.
