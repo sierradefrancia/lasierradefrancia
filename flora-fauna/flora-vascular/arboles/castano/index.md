@@ -61,6 +61,10 @@ La época de maduración, tamaño, facilidad de pelado y comportamiento durante 
 
 El inventario de variedades serranas debe partir de fuentes agrarias, testimonios y, cuando proceda, caracterización morfológica o genética. No se presenta aquí una lista de variedades locales sin comprobar.
 
+## Cultivo y aprovechamiento tradicional
+
+[Cultivo y aprovechamiento tradicional del castaño](/flora-fauna/flora-vascular/arboles/castano/cultivo/).
+
 ## Una economía que dejó documentos
 
 La historia del castaño puede estudiarse mediante ordenanzas, catastros, rentas y documentación de aprovechamientos. La investigación del Atlas sobre Miranda del Castañar conserva una referencia secundaria a restricciones de corta y a una posible prescripción de roble o encina para fabricar escalones. El pasaje original permanece pendiente de cotejo. No constituye todavía una disposición verificada directamente.
