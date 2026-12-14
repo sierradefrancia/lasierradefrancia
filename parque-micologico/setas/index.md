@@ -37,7 +37,7 @@ La documentación de gestión del Parque Micológico Sierras de Francia, Béjar,
 | Otros grupos | Hongos de praderas, madera, hojarasca y suelo forestal |
 | Setas tóxicas | Especies que requieren especial atención por el riesgo de confusión e intoxicación |
 
-### Boletos
+### [Boletos](/parque-micologico/setas/boletos/)
 
 La denominación popular boleto comprende hongos de diferentes géneros y especies. Entre los recursos citados en la documentación previa del parque figuran Boletus edulis, B. aereus, B. reticulatus (también conocido como B. aestivalis) y B. pinophilus. No todos los hongos con poros bajo el sombrero pertenecen a este grupo ni son comestibles.
 
