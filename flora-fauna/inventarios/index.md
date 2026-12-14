@@ -21,7 +21,7 @@ Esta sección organiza los criterios para transformar el patrimonio natural docu
 | Apartado | Función |
 |---|---|
 | [Criterios de validación](/flora-fauna/inventarios/criterios-de-validacion/) | Evaluar la identificación y la evidencia |
-| Fuentes | Recuperar publicaciones, colecciones y bases de datos |
+| [Fuentes](/flora-fauna/inventarios/fuentes/) | Recuperar publicaciones, colecciones y bases de datos |
 | Observaciones de campo | Documentar nuevos acontecimientos biológicos |
 | Registros de presencia | Organizar evidencias territoriales |
 | Taxonomía | Mantener nombres, sinonimias y revisiones |
