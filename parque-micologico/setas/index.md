@@ -55,7 +55,7 @@ Amanita caesarea es una especie de interés gastronómico vinculada a ambientes 
 
 No deben utilizarse descripciones breves ni fotografías para decidir el consumo. En particular, los ejemplares inmaduros pueden ocultar caracteres esenciales para la identificación.
 
-### Primavera y otros ambientes
+### [Setas de primavera](/parque-micologico/setas/setas-de-primavera/) y otros ambientes
 
 La micología serrana no se limita al otoño. Las lluvias primaverales y las temperaturas moderadas pueden favorecer la aparición de distintos hongos en praderas, bosques y sustratos orgánicos. Las colmenillas y los perrechicos son grupos de interés general en la micología ibérica, pero su presencia y abundancia en localidades serranas concretas requieren documentación específica.
 
