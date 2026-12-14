@@ -59,6 +59,8 @@ No deben utilizarse descripciones breves ni fotografías para decidir el consumo
 
 La micología serrana no se limita al otoño. Las lluvias primaverales y las temperaturas moderadas pueden favorecer la aparición de distintos hongos en praderas, bosques y sustratos orgánicos. Las colmenillas y los perrechicos son grupos de interés general en la micología ibérica, pero su presencia y abundancia en localidades serranas concretas requieren documentación específica.
 
+[Otras especies de interés](/parque-micologico/setas/otras-especies-de-interes/).
+
 Los hongos de madera, pequeños ascomicetos y especies sin interés culinario forman parte igualmente del patrimonio natural. Su estudio amplía la perspectiva más allá de los recursos comerciales.
 
 ## Fructificación y temporadas
