@@ -20,7 +20,7 @@ Su importancia no se limita al número de especies. Intervienen en la formación
 
 | Apartado | Contenido |
 |---|---|
-| Insectos | Polinizadores, coleópteros, mariposas y fauna forestal |
+| [Insectos](/flora-fauna/invertebrados/insectos/) | Polinizadores, coleópteros, mariposas y fauna forestal |
 | Arácnidos | Arañas, opiliones, ácaros y otros grupos |
 | Crustáceos | Fauna de aguas continentales y ambientes terrestres |
 | Moluscos | Caracoles, babosas y moluscos acuáticos |
