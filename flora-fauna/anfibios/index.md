@@ -23,7 +23,7 @@ La documentación institucional recuperada anteriormente por el Atlas recoge 13 
 | [Salamandras](/flora-fauna/anfibios/salamandras/) | Bosques húmedos, refugios terrestres y reproducción |
 | [Tritones](/flora-fauna/anfibios/tritones/) | Charcas, vegetación acuática y ciclos vitales |
 | [Ranas](/flora-fauna/anfibios/ranas/) | Cursos fluviales, humedales y diversidad ecológica |
-| Sapos | Hábitats terrestres y reproducción acuática |
+| [Sapos](/flora-fauna/anfibios/sapos/) | Hábitats terrestres y reproducción acuática |
 | Inventario | Evidencias, taxonomía y distribución |
 
 Entre las especies ibéricas de especial interés para investigar el territorio se encuentran el tritón ibérico (Lissotriton boscai), el sapo partero ibérico (Alytes cisternasii), la rana patilarga (Rana iberica) y el sapillo pintojo ibérico (Discoglossus galganoi). La revisión anterior del Atlas señaló referencias institucionales a estos taxones. Se requiere recuperar directamente las entradas originales antes de asignarles un estado de presencia validado.
