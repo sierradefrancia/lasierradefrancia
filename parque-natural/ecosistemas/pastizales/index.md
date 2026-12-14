@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Pastizales"
+title: Pastizales del Parque Natural
 parent: "Ecosistemas y hábitats"
 grand_parent: "Parque Natural"
 nav_order: 3

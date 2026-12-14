@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Bosques"
+title: Bosques del Parque Natural
 parent: "Ecosistemas y hábitats"
 grand_parent: "Parque Natural"
 nav_order: 1

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Fuentes"
+title: Fuentes de investigación del Parque Natural
 parent: "Investigación y seguimiento"
 grand_parent: "Parque Natural"
 nav_order: 5

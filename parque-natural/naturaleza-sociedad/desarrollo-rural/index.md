@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Desarrollo rural"
+title: Desarrollo rural en el Parque Natural
 parent: "Naturaleza y sociedad"
 grand_parent: "Parque Natural"
 nav_order: 4

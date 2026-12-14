@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Límites legales del parque"
+title: Límites del Parque Natural
 parent: "Territorio del parque"
 grand_parent: "Parque Natural"
 nav_order: 1

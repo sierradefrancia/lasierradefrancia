@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Buenas prácticas"
+title: Buenas prácticas de visita al Parque Natural
 parent: "Uso público"
 grand_parent: "Parque Natural"
 nav_order: 5
