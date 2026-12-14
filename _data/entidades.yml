@@ -952,3 +952,45 @@
   type: Place
   name: "Parque Micológico Sierras de Francia, Béjar, Quilamas y El Rebollar"
   url: "/parque-micologico/"
+
+# SEO008: taxones forestales; Betula y Pinus a nivel de género.
+- id: quercus-suber
+  type: Taxon
+  name: "Quercus suber"
+  url: "/flora-fauna/flora-vascular/arboles/alcornoque/"
+
+- id: alnus-glutinosa
+  type: Taxon
+  name: "Alnus glutinosa"
+  url: "/flora-fauna/flora-vascular/arboles/aliso/"
+
+- id: quercus-robur
+  type: Taxon
+  name: "Quercus robur"
+  url: "/flora-fauna/flora-vascular/arboles/carballo/"
+
+- id: quercus-ilex
+  type: Taxon
+  name: "Quercus ilex"
+  url: "/flora-fauna/flora-vascular/arboles/encina/"
+  description: "Quercus ilex en sentido amplio, según el tratamiento taxonómico de la monografía."
+
+- id: fagus-sylvatica
+  type: Taxon
+  name: "Fagus sylvatica"
+  url: "/flora-fauna/flora-vascular/arboles/haya/"
+
+- id: arbutus-unedo
+  type: Taxon
+  name: "Arbutus unedo"
+  url: "/flora-fauna/flora-vascular/arboles/madrono/"
+
+- id: betula
+  type: Taxon
+  name: "Betula"
+  url: "/flora-fauna/flora-vascular/arboles/abedul/"
+
+- id: pinus
+  type: Taxon
+  name: "Pinus"
+  url: "/flora-fauna/flora-vascular/arboles/pinos/"
