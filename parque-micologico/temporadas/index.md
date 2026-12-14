@@ -89,7 +89,9 @@ Nunca consumas ejemplares sin identificación experta. Ante sospecha de intoxica
 
 Consulta las tablas orientativas por meses, grupos de especies y hábitats.
 
-## Construir un calendario serrano propio
+## [Seguimiento de temporadas](/parque-micologico/temporadas/seguimiento-de-temporadas/)
+
+Construir un calendario serrano propio
 
 El objetivo del Atlas es reunir observaciones fechadas y validadas que permitan comparar temporadas. Cada registro debería incluir localidad, hábitat, altitud aproximada, fecha, identificación y esfuerzo de búsqueda. Las visitas sin hallazgos también aportan información.
 
