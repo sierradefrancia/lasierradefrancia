@@ -16,7 +16,7 @@ La investigación permite conocer los hongos del territorio, comprender sus rela
 
 Esta sección complementa el estudio científico de [hongos y líquenes](/flora-fauna/hongos-liquenes/) del Atlas. Su finalidad específica es conectar la documentación científica con el conocimiento territorial, la productividad y la gestión del recurso.
 
-## Patrimonio científico
+## [Historia de la investigación](/parque-micologico/investigacion/historia-de-la-investigacion/) y patrimonio científico
 
 Los antecedentes reunidos en el Atlas identifican dos líneas especialmente interesantes: los trabajos de María Bausá Alcalde relacionados con La Alberca y su entorno, y las investigaciones de Sergio Pérez Gorjón sobre hongos de fructificación macroscópica en la provincia de Salamanca.
 
