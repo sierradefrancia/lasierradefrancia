@@ -103,6 +103,8 @@ La visita responsable debe evitar dañar la corteza, introducir objetos en cavid
 
 ## Biodiversidad y sanidad forestal
 
+[Biodiversidad y suelo del castañar](/flora-fauna/flora-vascular/arboles/castano/biodiversidad-suelo/).
+
 Las cavidades, cortezas y ramas envejecidas pueden ofrecer microhábitats a hongos, líquenes, invertebrados y vertebrados. Su presencia debe documentarse mediante observaciones identificables, sin atribuir especies concretas a un árbol por la mera disponibilidad de refugios.
 
 El chancro del castaño está asociado al hongo *Cryphonectria parasitica*. La tinta se relaciona con organismos del género *Phytophthora*, que son oomicetos. También existen insectos capaces de afectar al desarrollo de brotes y frutos. La identificación de un agente requiere evidencias diagnósticas; no se atribuyen aquí daños locales a ninguna enfermedad concreta.
