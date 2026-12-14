@@ -81,4 +81,4 @@ No conviene extraer ejemplares desconocidos para consumo. Una aplicación, una f
 - [Boletín Oficial de Castilla y León](https://bocyl.jcyl.es/).
 - [Organización y gestión](/parque-micologico/el-parque/organizacion-y-gestion/).
 
-La sección se completa con cinco desarrollos especializados: cómo obtener un permiso, tipos y precios, dónde recolectar, normativa y restricciones, y buenas prácticas. Las condiciones concretas de campaña se incorporarán tras cotejar la documentación oficial. Esta página no sustituye la autorización ni la normativa vigente.
+La sección se completa con cinco desarrollos especializados: [cómo obtener un permiso](/parque-micologico/permisos/como-obtener-un-permiso/), tipos y precios, dónde recolectar, normativa y restricciones, y buenas prácticas. Las condiciones concretas de campaña se incorporarán tras cotejar la documentación oficial. Esta página no sustituye la autorización ni la normativa vigente.
