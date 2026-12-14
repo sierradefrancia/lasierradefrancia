@@ -53,7 +53,7 @@ Para planificar una visita conviene consultar información meteorológica recien
 
 Lecturas: [Boletos](/parque-micologico/setas/boletos/), [Níscalos](/parque-micologico/setas/niscalos/) y [Oronjas](/parque-micologico/setas/oronjas/).
 
-## Invierno: más allá de la cesta
+## [Invierno: más allá de la cesta](/parque-micologico/temporadas/invierno/)
 
 El frío y las heladas pueden limitar la aparición de numerosos hongos terrestres. Sin embargo, algunos cuerpos fructíferos lignícolas persisten durante periodos prolongados y otros hongos pueden fructificar en condiciones invernales favorables.
 
