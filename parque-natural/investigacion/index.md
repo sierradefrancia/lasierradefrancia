@@ -54,6 +54,14 @@ La publicación de resultados debe proteger la localización de poblaciones sens
 
 Véase [Los tejos de la Sierra de Francia](/flora-fauna/tejos/).
 
+## Zoología: distribución y evolución de las poblaciones
+
+La lagartija batueca constituye un ejemplo de investigación centrada en la distribución de una especie de montaña. Los estudios de 2021 y 2025 recuperados en el Atlas utilizan datos de una campaña de 2018 con detecciones en 30 de 67 canchales prospectados. La proporción de detecciones no equivale a una estimación de la ocupación de todos los roquedos ni demuestra conectividad genética.
+
+La cabra montés ofrece una perspectiva histórica diferente. Las referencias de Regueras Grande (1989) y Granados y colaboradores (2001) permiten estudiar la evolución de una población reintroducida. La comparación de cifras requiere recuperar los métodos censales y los ámbitos originales; no proporciona por sí sola una estimación contemporánea.
+
+Ambos ejemplos muestran que el conocimiento zoológico exige distinguir distribución, abundancia, reproducción y supervivencia. Los resultados deben divulgarse sin revelar localizaciones sensibles. Véanse [Estudios científicos](/parque-natural/investigacion/estudios-cientificos/) e [Inventarios](/parque-natural/investigacion/inventarios/), donde se recogen las referencias y sus límites.
+
 ## Ríos y seguimiento hidrológico
 
 La reserva natural fluvial del río Francia, ES030RNF065, comprende 13,93 kilómetros según la ficha ministerial recuperada. La propuesta de medidas de gestión reúne información sobre comunidades biológicas, características del cauce y presiones ambientales.
@@ -112,6 +120,18 @@ También interesa conocer la transformación de los bancales, la regeneración d
 La investigación histórica de la denominación Sierra de Francia ofrece un ejemplo complementario: la existencia de referencias medievales a Francia no resuelve por sí sola la prioridad del nombre fluvial o territorial. El estudio de documentos originales y referentes geográficos sigue siendo necesario.
 
 Véase [¿Por qué Sierra de Francia?](/investigacion/por-que-sierra-de-francia/).
+
+## Del conocimiento existente a nuevas investigaciones
+
+| Pregunta territorial | Evidencia de partida | Información necesaria |
+|---|---|---|
+| ¿Cómo han cambiado los bancales? | Fotografía aérea histórica y estudios agrarios | Imágenes locales comparables y registros de cultivo |
+| ¿Se regeneran los bosques veteranos? | Censo de tejos publicado en 2015 | Seguimiento posterior con criterios equivalentes |
+| ¿Cómo evoluciona la fauna de montaña? | Prospecciones de reptiles y referencias de ungulados | Campañas independientes y métodos comparables |
+| ¿Ha cambiado el estado de los ríos? | Seguimiento fluvial de 2017 | Series recientes de estaciones identificadas |
+| ¿Qué usos tradicionales han desaparecido? | Ordenanzas, Catastro y testimonios | Originales locales y contraste histórico |
+
+Estas preguntas enlazan las ocho líneas propuestas en [Proyectos de investigación](/parque-natural/investigacion/proyectos/). La recuperación de documentos existentes debe preceder a nuevos muestreos cuando pueda resolver la pregunta. No se presupone que los estudios estén financiados ni que exista una tendencia demostrada.
 
 ## Cómo explorar esta sección
 
