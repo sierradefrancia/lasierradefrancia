@@ -71,6 +71,8 @@ El madroño (*Arbutus unedo*), que puede alcanzar porte arbóreo, acompaña comu
 
 ## Frondosas de ambientes frescos
 
+[Monografía de los abedules de la Sierra de Francia](/flora-fauna/flora-vascular/arboles/abedul/).
+
 La descripción de la ZEC recuperada en el Atlas menciona abedulares y carballos. Los abedules (*Betula* spp.) presentan hojas simples dentadas y frutos pequeños dispersados por el viento. La determinación de la especie exige examinar caracteres diagnósticos; no se atribuye aquí un nombre específico a todas las poblaciones serranas.
 
 El carballo es un nombre tradicional asociado frecuentemente a *Quercus robur*, pero no basta para confirmar la identidad de cada árbol mencionado en documentos históricos. La comparación de hojas, pecíolos y pedúnculos fructíferos permite diferenciar robles próximos, teniendo en cuenta la variabilidad y la posible hibridación.
