@@ -119,17 +119,37 @@ Las superficies delimitadas por una denominación de origen, los recintos agríc
 
 Véase [Agricultura serrana](/parque-natural/naturaleza-sociedad/agricultura/) y [Bancales y paisajes agrarios](/historia/paisaje/bancales-y-paisajes-agrarios/).
 
+## 7. Lagartija batueca: distribución y conectividad
+
+Los trabajos de 2021 y 2025 recuperados en las monografías de conservación estudian la distribución de Iberolacerta martinezricai y su relación con los canchales de montaña. La campaña de 2018 registró detecciones en 30 de 67 canchales prospectados. La proporción observada, aproximadamente el 44,8 %, describe las unidades con detección durante aquella campaña, no la probabilidad de ocupación de todos los roquedos serranos.
+
+La comparación de modelos de hábitat y observaciones permite plantear preguntas sobre la continuidad entre núcleos. Un enclave potencialmente adecuado puede permanecer desocupado; una falta de detección puede depender del esfuerzo y de las condiciones de observación. Los modelos de desplazamiento tampoco prueban intercambio genético efectivo.
+
+Los trabajos que reutilizan la campaña de 2018 no deben contabilizarse como censos independientes. Para evaluar cambios temporales interesa repetir las prospecciones con métodos comparables y preservar la confidencialidad de las localizaciones sensibles.
+
+**Referencias recuperadas:** [estudio de 2021](https://doi.org/10.3390/su13052647) y [estudio de 2025](https://doi.org/10.30906/1026-2296-2025-32-4-273-292). Véase [Fragmentación](/parque-natural/amenazas/fragmentacion/). Pendiente cotejo directo de ambos artículos.
+
+## 8. Cabra montés: historia de una población reintroducida
+
+La bibliografía sobre Capra pyrenaica permite relacionar la historia de la reserva de caza con la recuperación de una población de ungulados. Regueras Grande recoge cifras históricas de 50 animales en 1978 y 300 en 1985; Granados y colaboradores publicaron en 2001 una referencia superior a 900 ejemplares.
+
+Estas magnitudes proceden de documentos de épocas diferentes. No constituyen una serie censal homogénea: deben recuperarse los métodos de estimación, los ámbitos territoriales y las fechas efectivas de observación. Tampoco permiten calcular la población contemporánea mediante extrapolación.
+
+La historia de las introducciones plantea preguntas sobre procedencia de los fundadores, diversidad genética, sanidad y expansión territorial. La abundancia de una población no permite deducir por sí sola su diversidad genética ni el estado de los hábitats que utiliza.
+
+**Referencias recuperadas:** [Regueras Grande, 1989, p. 314](https://dialnet.unirioja.es/descarga/articulo/6566401.pdf) y [Granados et al., Galemys 13(1), 2001](https://secem.es/sites/default/files/galemys/articles/Galemys-13-1-2001-A1-Granados.pdf). Véase [Gestión cinegética](/parque-natural/gestion/gestion-cinegetica/). Pendiente lectura íntegra de los originales.
+
 ## Cómo utilizar estas investigaciones conjuntamente
 
 Los trabajos botánicos permiten reconstruir antecedentes de distribución y diversidad; los censos forestales proporcionan información sobre estructura poblacional; los estudios agrícolas describen usos y organización productiva. Su integración ayuda a formular preguntas sobre la evolución del paisaje, pero no autoriza a combinar cifras obtenidas mediante métodos incompatibles.
 
 Una comparación entre el inventario histórico de helechos y observaciones recientes requiere revisar taxonomía, localidades y esfuerzo de prospección. Una comparación entre superficie agrícola y expansión forestal necesita cartografía de fechas compatibles. El seguimiento del tejo exige criterios censales reproducibles.
 
-La revisión bibliográfica futura debe incorporar zoología, micología, edafología, hidrología y geología con el mismo grado de detalle. La ausencia de una disciplina en esta selección no implica ausencia de investigaciones en la Sierra.
+La revisión bibliográfica futura debe ampliar la cobertura de zoología e incorporar micología, edafología, hidrología y geología con el mismo grado de detalle. La ausencia de una disciplina en esta selección no implica ausencia de investigaciones en la Sierra.
 
 ## Alcance documental
 
-Las seis líneas anteriores reúnen ocho trabajos o documentos académicos principales, contando por separado el artículo y la tesis de Marcos Laso y la comunicación y el artículo sobre tejos. No representan ocho investigaciones necesariamente independientes.
+Las ocho líneas anteriores reúnen doce trabajos o documentos académicos principales, contando por separado el artículo y la tesis de Marcos Laso y la comunicación y el artículo sobre tejos. No representan doce investigaciones necesariamente independientes.
 
 Las referencias y los datos proceden de monografías previamente incorporadas al Atlas. En esta intervención no se han vuelto a consultar los originales externos. Los resultados cuantitativos conservan su ámbito histórico; las preguntas de continuidad no se presentan como resultados demostrados.
 
