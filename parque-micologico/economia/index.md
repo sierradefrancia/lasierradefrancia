@@ -53,7 +53,7 @@ Si estos ascienden a 250 euros, quedarían 110 euros antes de otros gastos, impu
 
 Estas cantidades son exclusivamente supuestos didácticos, no cotizaciones ni rendimientos observados en la Sierra. El ejemplo muestra por qué multiplicar la producción forestal estimada por un precio minorista no proporciona una valoración económica fiable.
 
-## Turismo y diversificación
+## [Desarrollo rural](/parque-micologico/economia/desarrollo-rural/) y diversificación turística
 
 La micología puede contribuir a atraer visitantes en otoño y primavera, fuera de los periodos de mayor demanda turística de algunos establecimientos. Su efecto real sobre la ocupación requiere datos comparables de distintos años.
 
