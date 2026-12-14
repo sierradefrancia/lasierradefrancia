@@ -32,7 +32,7 @@ El Atlas debe recuperar los listados originales antes de presentar un catálogo 
 | [Carnívoros](/flora-fauna/mamiferos/carnivoros/) | Zorro, tejón, garduña, gineta, nutria | Depredación, consumo de frutos y carroña |
 | [Micromamíferos](/flora-fauna/mamiferos/micromamiferos/) | Ratones, topillos, musarañas | Redes tróficas, consumo de semillas e invertebrados |
 | [Murciélagos](/flora-fauna/mamiferos/murcielagos/) | Quirópteros forestales, cavernícolas y fisurícolas | Consumo de insectos y conexión entre hábitats |
-| Otros mamíferos | Conejo, liebre, erizo | Herbivoría, depredación de invertebrados y función de presa |
+| [Otros mamíferos](/flora-fauna/mamiferos/otros-mamiferos/) | Conejo, liebre, erizo | Herbivoría, depredación de invertebrados y función de presa |
 
 La clasificación es editorial. Los micromamíferos no constituyen un único grupo taxonómico y los murciélagos también pueden ser pequeños. El jabalí es un ungulado omnívoro; los carnívoros del orden Carnivora no se alimentan exclusivamente de carne.
 
