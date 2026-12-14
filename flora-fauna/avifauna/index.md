@@ -37,7 +37,7 @@ La distribución de las aves depende de la estructura de la vegetación, disponi
 
 | Grupo | Ejemplos ibéricos de referencia | Ambiente de estudio |
 |---|---|---|
-| Rapaces | Buitres, águilas, milanos y búhos | Bosques, roquedos y espacios abiertos |
+| [Rapaces](/flora-fauna/avifauna/rapaces/) | Buitres, águilas, milanos y búhos | Bosques, roquedos y espacios abiertos |
 | Aves forestales | Pícidos, páridos, trepadores y fringílidos | Rebollares, castañares y pinares |
 | Aves rupícolas | Aviones, vencejos, roqueros | Cortados, canchales y construcciones |
 | Aves acuáticas y ribereñas | Mirlo acuático, martín pescador, lavanderas | Ríos, arroyos y humedales |
