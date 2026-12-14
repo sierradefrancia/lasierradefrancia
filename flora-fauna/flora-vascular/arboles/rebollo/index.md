@@ -110,6 +110,8 @@ El perímetro de un árbol veterano no basta para calcular su edad mediante una 
 
 ## Conservación y futuro
 
+[Conservación del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/conservacion/).
+
 La capacidad de rebrote favorece la persistencia del rebollo tras determinadas perturbaciones, pero no garantiza su recuperación en cualquier circunstancia. La intensidad y frecuencia de los incendios, la sequía, la erosión y la presión de herbívoros pueden modificar las posibilidades de regeneración. La conservación debe atender tanto a la continuidad de las masas como a su diversidad estructural.
 
 Los árboles veteranos y la madera muerta tienen funciones ecológicas difíciles de sustituir a corto plazo. Al mismo tiempo, la gestión debe considerar el riesgo en lugares frecuentados. La conservación de un bosque no consiste en aplicar una intervención idéntica a todos sus árboles.
