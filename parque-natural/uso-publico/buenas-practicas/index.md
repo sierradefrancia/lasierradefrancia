@@ -97,7 +97,7 @@ No deben tocarse, humedecerse, calcarse ni limpiarse las pinturas para mejorar s
 
 Los fragmentos cerámicos, piedras trabajadas y otros posibles restos arqueológicos tienen valor por su contexto. Retirarlos elimina información sobre su posición y relación con otros elementos. Ante un hallazgo casual conviene no manipularlo y comunicarlo a la autoridad competente, evitando publicar su ubicación precisa.
 
-Véase [Conservación del arte rupestre](/lugares/las-batuecas/arte-rupestre/conservacion-rupestre/).
+Véase [Conservación del arte rupestre](/lugares/las-batuecas/conservacion-rupestre/).
 
 ## Recolección y especies introducidas
 
