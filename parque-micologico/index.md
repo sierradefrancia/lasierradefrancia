@@ -1,0 +1,31 @@
+---
+layout: default
+title: Parque Micológico
+nav_order: 4.5
+has_children: true
+permalink: /parque-micologico/
+last_modified_at: 2026-12-14
+editorial_status: developed
+description: "Parque Micológico de las Sierras de Francia, Béjar, Quilamas y El Rebollar: permisos, setas y turismo micológico."
+---
+
+# Parque Micológico
+
+Los bosques serranos ofrecen un patrimonio micológico de interés científico, cultural y turístico. El Parque Micológico Sierras de Francia, Béjar, Quilamas y El Rebollar es una figura de gestión diferenciada del [Parque Natural](/parque-natural/). Según los antecedentes documentales del Atlas, su declaración de 2021 comprendía unas 57.805 hectáreas en terrenos de 44 municipios; no equivale a la totalidad de esos términos municipales.
+
+## Antes de recolectar
+
+Consulta [Micocyl](https://www.micocyl.es/) para comprobar los terrenos regulados, permisos y restricciones vigentes. No consumas setas sin identificación experta. Una fotografía o aplicación no certifica su comestibilidad.
+
+## Conocer el territorio
+
+Los rebollares, castañares, pinares y bosques mediterráneos ofrecen ambientes diferentes. La fructificación depende de la meteorología, el suelo y la vegetación. Nuestra sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) explica la dimensión científica y ecológica.
+
+La visita puede combinarse con los [pueblos](/pueblos/), [rutas](/rutas/) y [gastronomía](/gastronomia/) de la Sierra. Esta sección desarrollará nueve áreas: territorio, permisos, setas, temporadas, hábitats, turismo, gastronomía, economía e investigación.
+
+## Fuentes oficiales
+
+- [Micocyl](https://www.micocyl.es/).
+- [Boletín Oficial de Castilla y León](https://bocyl.jcyl.es/).
+
+Introducción basada en antecedentes del Atlas; pendientes comprobación de cartografía, normativa consolidada y condiciones de campaña.

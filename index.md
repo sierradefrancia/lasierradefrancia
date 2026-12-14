@@ -4,7 +4,7 @@ title: La Sierra de Francia
 nav_order: 0
 description: "Descubre la Sierra de Francia, sus pueblos, la Peña de Francia, Las Batuecas, rutas, naturaleza, historia y gastronomía. Un atlas abierto y riguroso para conocer Salamanca y su entorno."
 permalink: /
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 ---
 
 # La Sierra de Francia
@@ -121,6 +121,12 @@ Estudiaremos sus valores ambientales, su historia, sus figuras de protección y 
 También explicaremos las diferencias entre la comarca geográfica, el parque natural y otros espacios protegidos, que no deben confundirse.
 
 **[Conocer el Parque Natural](/parque-natural/)**
+
+### Parque Micológico
+
+Conoce los permisos, bosques, setas y posibilidades de turismo micológico.
+
+**[Explorar el Parque Micológico](/parque-micologico/)**
 
 ### Flora, fauna y hongos
 
