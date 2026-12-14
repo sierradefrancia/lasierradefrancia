@@ -74,7 +74,7 @@ Las Batuecas ofrecen un contexto para interpretar los contrastes entre laderas e
 
 Véase [Encina](/flora-fauna/flora-vascular/arboles/encina/) y [Alcornoque](/flora-fauna/flora-vascular/arboles/alcornoque/).
 
-## Praderas y pastizales
+## [Praderas y pastizales](/parque-micologico/habitats/praderas-y-pastizales/)
 
 Los espacios herbosos albergan hongos descomponedores de restos vegetales, especies asociadas a materia orgánica del suelo y otros grupos con estrategias ecológicas diversas.
 
