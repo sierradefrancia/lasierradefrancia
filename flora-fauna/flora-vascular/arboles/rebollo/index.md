@@ -26,6 +26,8 @@ La especie tiene una distribución fundamentalmente ibérica, con presencia tamb
 
 ## El rebollar serrano
 
+[Distribución y biogeografía del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/biogeografia/).
+
 La Sierra de Francia presenta fuertes contrastes de altitud, exposición y disponibilidad de agua. Los rebollares encuentran condiciones favorables en numerosos ambientes de montaña, especialmente sobre sustratos silíceos. La profundidad del suelo y la humedad disponible durante el verano condicionan su desarrollo. Dos laderas próximas pueden sostener masas con estructuras distintas debido tanto al medio físico como al manejo anterior.
 
 El formulario histórico de la ZEC ES4150107, recuperado en el Atlas, atribuye al hábitat 9230 una cobertura del 20 % del lugar. Este código comprende robledales galaicoportugueses de *Quercus robur* y *Quercus pyrenaica*. No equivale a una medición exclusiva de rebollo ni a una estimación actual de superficie forestal. Su valor reside en mostrar la importancia reconocida de estas formaciones en la documentación histórica del espacio protegido.
