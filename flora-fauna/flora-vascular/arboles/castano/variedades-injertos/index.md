@@ -96,14 +96,14 @@ La ausencia de un dato debe registrarse como desconocida. Las fichas no deben co
 
 ## Tres denominaciones reconocidas en el entorno de El Casarito
 
-Una comunicación oral local recogida por el Atlas el 14 de diciembre de 2026 identifica tres denominaciones conocidas en el entorno: Reboldana, Mandarina e Injerta. La relación no pretende ser exhaustiva. Se trata de conocimiento territorial comunicado directamente, sin muestreo de árboles ni caracterización de frutos en esta intervención.
+Una comunicación oral local recogida por el Atlas el 14 de diciembre de 2026 identifica tres denominaciones conocidas en el entorno: Reboldana, Mondarina e Injerta. La relación no pretende ser exhaustiva. Se trata de conocimiento territorial comunicado directamente, sin muestreo de árboles ni caracterización de frutos en esta intervención.
 
-Mandarina e Injerta coinciden con las denominaciones documentadas en La Alberca y localidades próximas en el trabajo de 2006. La Reboldana aparece además en la nomenclatura recogida por el inventario nacional de 2018. La coincidencia entre fuentes de diferente naturaleza justifica investigar la continuidad del vocabulario agrícola, pero no demuestra que los materiales vegetales actuales sean idénticos a los históricos.
+Injerta coincide con la denominación documentada en La Alberca en 2006. Mondarina coincide con el inventario nacional de 2018; el trabajo de 2006 recoge Mandarina, grafía que se conserva como referencia bibliográfica, no como nombre oral local confirmado. La Reboldana aparece además en la nomenclatura recogida por el inventario nacional de 2018. La coincidencia entre fuentes de diferente naturaleza justifica investigar la continuidad del vocabulario agrícola, pero no demuestra que los materiales vegetales actuales sean idénticos a los históricos.
 
 | Nombre local comunicado | Evidencia complementaria | Cuestión abierta |
 |---|---|---|
 | Reboldana | Inventario nacional, denominaciones de frutos no injertados | ¿Categoría de origen, población o variedad reconocida localmente? |
-| Mandarina | Trabajo etnobotánico de 2006 | Relación con Mondarina y caracteres del fruto |
+| Mondarina | Inventario nacional de 2018; Mandarina en el trabajo de 2006 | Relación entre ambas grafías y caracteres del fruto |
 | Injerta | Trabajo de 2006 e inventario nacional | Identidad local y posible relación con Longal |
 
 No se publican datos personales de la fuente oral. Tampoco se asignan estos nombres a ejemplares concretos de El Casarito sin identificación adicional.
@@ -153,4 +153,4 @@ Un inventario inicial puede distinguir tres niveles: nombre comunicado, árbol i
 - [CONECT-e, manejo tradicional de Castanea sativa](https://conecte.es/index.php/es/plantas/447-castanea-sativa/manejo), referencia localizada a Martín Martín, E. (2007), Los cultivos leñosos en la Sierra de Francia (Salamanca). Agrobiodiversidad y conocimiento tradicional, trabajo de fin de máster pendiente de recuperación.
 - [Reproducción y regeneración](/flora-fauna/flora-vascular/arboles/castano/reproduccion/) y [portada monográfica](/flora-fauna/flora-vascular/arboles/castano/).
 
-Extractos y resumen recuperados de la intervención anterior. Comunicación oral local directa registrada el 14 de diciembre de 2026: Reboldana, Mandarina e Injerta, relación no exhaustiva. No se han cotejado nuevas fuentes externas en esta ampliación. No se han leído íntegramente los trabajos ni realizado análisis genéticos o entrevistas nuevas. La prioridad es recuperar el estudio serrano de 2007 y contrastar la distribución de las denominaciones por pueblos.
+Extractos y resumen recuperados de la intervención anterior. Comunicación oral local directa registrada el 14 de diciembre de 2026: Reboldana, Mondarina e Injerta, relación no exhaustiva. No se han cotejado nuevas fuentes externas en esta ampliación. No se han leído íntegramente los trabajos ni realizado análisis genéticos o entrevistas nuevas. La prioridad es recuperar el estudio serrano de 2007 y contrastar la distribución de las denominaciones por pueblos.
