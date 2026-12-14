@@ -486,7 +486,7 @@ No atribuiremos automáticamente una amenaza general a una población local sin 
 
 ---
 
-## Peces y ecosistemas fluviales
+## [Peces y ecosistemas fluviales](/flora-fauna/peces/)
 
 Los ríos y arroyos constituyen sistemas ecológicos conectados.
 
