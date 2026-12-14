@@ -114,7 +114,7 @@ La arquitectura del Atlas distingue cinco ámbitos complementarios, que se desar
 - [Hepáticas](/flora-fauna/briofitos/hepaticas/): formas foliosas y talosas.
 - [Antocerotas](/flora-fauna/briofitos/antocerotas/): biología y ambientes de establecimiento.
 - [Ecología](/flora-fauna/briofitos/ecologia/): relaciones con agua, sustratos y comunidades forestales.
-- Inventario: registros territoriales, bibliografía y criterios de identificación.
+- [Inventario](/flora-fauna/briofitos/inventario/): registros territoriales, bibliografía y criterios de identificación.
 
 ## Fuentes y conexiones territoriales
 
@@ -124,4 +124,4 @@ La arquitectura del Atlas distingue cinco ámbitos complementarios, que se desar
 - [Castaños centenarios](/flora-fauna/flora-vascular/arboles/castano/castanos-centenarios/).
 - [Flora vascular](/flora-fauna/flora-vascular/): contexto comparativo de plantas vasculares.
 
-La presente introducción combina conocimiento briológico general y antecedentes territoriales del Atlas. No se han recuperado nuevos catálogos especializados ni confirmado especies locales. Los ambientes descritos constituyen contextos de investigación, no inventarios de presencia.
+La presente introducción combina conocimiento briológico general y antecedentes territoriales del Atlas. El inventario documental recoge antecedentes especializados y confirma la comarca como ámbito de prospección; quedan pendientes las citas locales por especie. Los ambientes descritos constituyen contextos de investigación, no inventarios de presencia.
