@@ -35,7 +35,7 @@ La [micología de La Alberca](/pueblos/conjuntos-historicos/la-alberca/naturalez
 
 Las líneas son complementarias. Una lista histórica puede orientar un inventario moderno; una serie de productividad puede aportar registros de presencia, pero no sustituye un catálogo de biodiversidad.
 
-## Del documento al registro territorial
+## [Inventarios científicos](/parque-micologico/investigacion/inventarios-cientificos/): del documento al registro territorial
 
 Una publicación provincial no demuestra automáticamente la presencia de todas sus especies en la Sierra de Francia. Es necesario recuperar la localidad original, la fecha y el sustrato o hábitat, cuando estén disponibles.
 
