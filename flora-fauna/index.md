@@ -397,7 +397,7 @@ La investigación incluirá progresivamente sus características, alimentación,
 
 ---
 
-## Mamíferos
+## [Mamíferos](/flora-fauna/mamiferos/)
 
 Los mamíferos de la Sierra de Francia ocupan ambientes forestales, rocosos, fluviales y abiertos.
 
