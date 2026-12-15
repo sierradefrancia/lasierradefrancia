@@ -3,6 +3,7 @@ layout: default
 title: Patrimonio religioso serrano
 parent: Patrimonio y cultura
 permalink: /patrimonio/religioso/
+has_children: true
 last_modified_at: 2026-12-15
 description: "Iglesias, ermitas, santuarios, monasterios, arte religioso y memoria funeraria de la Sierra de Francia."
 ---
@@ -14,6 +15,10 @@ La iglesia de un pueblo, una pequeña ermita junto a un camino y un monasterio s
 Su interés no termina en los edificios. Las imágenes, retablos, campanas, libros, inscripciones, procesiones y relatos devocionales forman parte de un patrimonio cuya dimensión material e inmaterial debe estudiarse conjuntamente.
 
 La Peña de Francia y Las Batuecas constituyen dos referencias extraordinarias, pero la riqueza religiosa serrana se distribuye también por los pueblos y sus caminos. Comprenderla exige reconocer la singularidad de cada lugar y las relaciones que lo vinculan con los demás.
+
+## Profundizar en el patrimonio religioso
+
+[Iglesias de la Sierra de Francia: arquitectura e historia comparada](/patrimonio/religioso/iglesias/).
 
 ## Una geografía de espacios religiosos
 
