@@ -61,7 +61,7 @@ Cuando se estudian límites históricos, es necesario identificar además la fec
 
 ## El perímetro del parque natural
 
-El Parque Natural Las Batuecas–Sierra de Francia fue declarado mediante la Ley 8/2000, de 11 de julio, de Castilla y León. Su delimitación responde a la protección de un espacio natural determinado, no a la necesidad de establecer una definición universal de la comarca.
+El Parque Natural Las Batuecas–Sierra de Francia fue declarado mediante la [Ley 8/2000, de 11 de julio](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-15356), de Castilla y León. Su ámbito territorial fue ampliado mediante la [Ley 16/2008, de 18 de diciembre](https://www.boe.es/buscar/doc.php?id=BOE-A-2009-815), para incorporar San Martín del Castañar. Para interpretar sus límites deben considerarse ambas disposiciones y sus anexos. Su delimitación responde a la protección de un espacio natural determinado, no a la necesidad de establecer una definición universal de la comarca.
 
 Para conocer la inclusión de un terreno concreto en el parque debe consultarse el perímetro oficial y la normativa vigente. La cercanía a un lugar emblemático, la pertenencia a un municipio serrano o la aparición de un paraje en material turístico no constituyen pruebas suficientes.
 
