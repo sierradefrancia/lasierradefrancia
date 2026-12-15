@@ -14,6 +14,14 @@ description: "Identidad geográfica, comarca, límites naturales y administrativ
 
 La Sierra de Francia no se comprende adecuadamente dibujando una única frontera sobre un mapa. Es al mismo tiempo un conjunto montañoso, un espacio de relaciones humanas, una comarca reconocible por sus paisajes y una denominación utilizada por instituciones con competencias diferentes. Estas dimensiones se superponen, pero no son equivalentes. Comprenderlas permite interpretar mejor tanto la naturaleza como la historia del sur de Salamanca.
 
+## Explorar el territorio
+
+- [La comarca](/geografia/territorio/comarca/)
+- [La sierra física](/geografia/territorio/sierra-fisica/)
+- [Límites territoriales](/geografia/territorio/limites/)
+- [Escalas territoriales](/geografia/territorio/escalas-territoriales/)
+- [Territorios vecinos](/geografia/territorio/territorios-vecinos/)
+
 ## Una montaña entre la meseta y los valles meridionales
 
 La posición de la Sierra de Francia en el sector occidental del Sistema Central constituye la primera clave de su identidad. Desde el interior salmantino, el ascenso hacia las montañas introduce cambios en las pendientes, la exposición al viento, la temperatura y la organización de las aguas. Hacia el sur, los valles descienden hacia el sistema del Alagón, perteneciente a la cuenca del Tajo.
