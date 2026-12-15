@@ -67,6 +67,8 @@ El estudio de esta relación será uno de los principios fundamentales de nuestr
 
 ## Los seis conjuntos históricos
 
+[Los conjuntos históricos de la Sierra de Francia: estudio comparativo](/patrimonio/conjuntos-historicos/).
+
 La Sierra de Francia cuenta con seis localidades reconocidas como conjuntos históricos:
 
 - La Alberca.
