@@ -22,6 +22,8 @@ El patrimonio civil permite reconocer una sociedad que necesitaba administrar re
 
 [Edificios concejiles](/patrimonio/civil-defensivo/edificios-concejiles/).
 
+[Alhóndigas y pósitos](/patrimonio/civil-defensivo/alhondigas-positos/).
+
 ## El territorio y las estructuras de poder
 
 La Sierra de Francia no fue una unidad administrativa homogénea durante toda su historia. Las relaciones señoriales, eclesiásticas y concejiles variaron entre poblaciones y épocas. Por ello, la comparación de sus monumentos debe partir de la documentación territorial, no de la suposición de que todos respondían a una misma autoridad.
