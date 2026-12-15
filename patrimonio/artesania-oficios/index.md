@@ -20,6 +20,8 @@ Comprender este patrimonio exige superar la imagen de una comarca aislada y auto
 
 [Bordado popular serrano](/patrimonio/artesania-oficios/bordado/).
 
+[Joyería y orfebrería serrana](/patrimonio/artesania-oficios/joyeria/).
+
 ## Una economía de especialistas
 
 El pregón de las fiestas de Mogarraz de 2012, publicado en La Peña de Mogarraz, número 9 (2013), página 15, menciona doce carpinteros y dieciséis tejedores a mediados del siglo XVIII. Entre estos últimos identifica un especialista en alemanisco, tejido utilizado para mantelería.
