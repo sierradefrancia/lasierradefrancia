@@ -19,6 +19,8 @@ La Sierra de Francia ofrece una oportunidad especialmente interesante para compa
 
 [Entramados de madera: estructura, materiales y variantes](/patrimonio/arquitectura-tradicional/entramados/).
 
+[Materiales constructivos: piedra, madera, tierra y cal](/patrimonio/arquitectura-tradicional/materiales/).
+
 ## Una arquitectura de recursos y necesidades
 
 La combinación de piedra y madera es uno de los rasgos más reconocibles de numerosas viviendas serranas. La piedra puede formar muros de carga, basamentos y medianerías; la madera interviene en forjados, cubiertas y entramados. En estos últimos, las piezas verticales, horizontales y oblicuas componen una estructura cuyos huecos reciben materiales de relleno. No todos los elementos visibles de una fachada cumplen la misma función resistente.
