@@ -22,6 +22,8 @@ La Peña de Francia y Las Batuecas constituyen dos referencias extraordinarias, 
 
 [Ermitas y humilladeros: caminos y paisaje devocional](/patrimonio/religioso/ermitas/).
 
+[Santuarios serranos: peregrinación, devoción y territorio](/patrimonio/religioso/santuarios/).
+
 ## Una geografía de espacios religiosos
 
 La iglesia parroquial responde a las necesidades de una comunidad territorial. Una ermita puede vincularse a una advocación, un barrio, un camino o una práctica devocional. Un santuario atrae fieles por la importancia atribuida a un lugar o imagen, mientras un establecimiento conventual organiza la vida de una comunidad religiosa.
