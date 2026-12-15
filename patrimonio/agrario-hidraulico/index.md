@@ -38,6 +38,8 @@ La relación con la [geografía serrana](/geografia/) permite entender las condi
 
 [Fuentes y regadíos](/patrimonio/agrario-hidraulico/fuentes-regadios/).
 
+[Puentes y caminos históricos](/patrimonio/agrario-hidraulico/puentes/).
+
 ## Bancales: construir suelo cultivable
 
 Los bancales transforman terrenos inclinados en superficies escalonadas que permiten aprovechar mejor determinadas laderas. El muro de contención constituye una parte visible de una estructura que incluye también suelo, drenaje y accesos.
