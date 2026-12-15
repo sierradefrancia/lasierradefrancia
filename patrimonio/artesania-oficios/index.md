@@ -16,6 +16,10 @@ La artesanía serrana comprende actividades domésticas, especialidades profesio
 
 Comprender este patrimonio exige superar la imagen de una comarca aislada y autosuficiente. Los artesanos podían aprender fuera de su localidad, adquirir materiales de otras regiones y vender sus productos a clientes distantes. La identidad local no es incompatible con esa circulación.
 
+## Profundizar en la artesanía serrana
+
+[Bordado popular serrano](/patrimonio/artesania-oficios/bordado/).
+
 ## Una economía de especialistas
 
 El pregón de las fiestas de Mogarraz de 2012, publicado en La Peña de Mogarraz, número 9 (2013), página 15, menciona doce carpinteros y dieciséis tejedores a mediados del siglo XVIII. Entre estos últimos identifica un especialista en alemanisco, tejido utilizado para mantelería.
