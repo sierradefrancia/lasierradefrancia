@@ -208,6 +208,8 @@ Investigaremos estos procesos sin asumir que toda construcción antigua permanec
 
 ## Patrimonio arqueológico
 
+[Explorar el patrimonio arqueológico serrano](/patrimonio/arqueologico/).
+
 La ocupación humana de la Sierra de Francia y su entorno ha dejado testimonios correspondientes a diferentes periodos históricos.
 
 El patrimonio arqueológico permite estudiar sociedades anteriores a través de sus restos materiales y de su relación con el territorio.
