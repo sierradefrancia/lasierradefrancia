@@ -443,6 +443,8 @@ Su documentación constituye una forma de preservar memoria y conocimiento.
 
 ## Patrimonio agrario y paisaje histórico
 
+[Explorar el patrimonio agrario e hidráulico serrano](/patrimonio/agrario-hidraulico/).
+
 Los bancales, huertos, cercados, caminos, molinos, fuentes y construcciones auxiliares forman parte del patrimonio territorial.
 
 Aunque puedan parecer elementos cotidianos, ayudan a explicar cómo se organizaban las actividades productivas y cómo se aprovechaban los recursos disponibles.
