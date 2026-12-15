@@ -2,6 +2,7 @@
 layout: default
 title: Patrimonio civil y defensivo
 parent: Patrimonio y cultura
+has_children: true
 permalink: /patrimonio/civil-defensivo/
 last_modified_at: 2026-12-15
 description: "Fortificaciones, instituciones concejiles, comercio, edificios públicos y memoria del poder en la Sierra de Francia."
@@ -12,6 +13,10 @@ description: "Fortificaciones, instituciones concejiles, comercio, edificios pú
 Los castillos y las murallas son algunas de las manifestaciones más visibles de la historia política de la Sierra de Francia. Sin embargo, para comprender cómo se organizaban sus poblaciones es necesario observar también los edificios concejiles, las plazas, los establecimientos de abastecimiento, los espacios de reunión y los símbolos de autoridad.
 
 El patrimonio civil permite reconocer una sociedad que necesitaba administrar recursos, resolver conflictos, mantener comunicaciones y organizar actividades colectivas. Sus edificios no fueron únicamente escenarios de acontecimientos históricos: constituyeron instrumentos de gobierno y de convivencia.
+
+## Profundizar en el patrimonio civil y defensivo
+
+[Castillos y fortalezas](/patrimonio/civil-defensivo/castillos/).
 
 ## El territorio y las estructuras de poder
 
