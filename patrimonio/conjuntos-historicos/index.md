@@ -1,5 +1,6 @@
 ---
 layout: default
+has_children: true
 title: Conjuntos históricos serranos
 parent: Patrimonio y cultura
 permalink: /patrimonio/conjuntos-historicos/
@@ -12,6 +13,10 @@ description: "Los seis conjuntos históricos de la Sierra de Francia: protecció
 El patrimonio de un pueblo no se explica únicamente mediante una relación de monumentos. Una plaza adquiere significado por los edificios que la delimitan, las calles que desembocan en ella y las actividades que ha albergado. Una vivienda forma parte de una parcela, una manzana y una comunidad. Una muralla condiciona la relación entre el interior de una villa y el territorio que la rodea.
 
 La Sierra de Francia conserva seis conjuntos históricos que permiten explorar estas relaciones desde perspectivas diferentes: La Alberca, Miranda del Castañar, San Martín del Castañar, Mogarraz, Sequeros y Villanueva del Conde. Cada uno dispone de su propio expediente territorial en el Atlas. Esta sección ofrece una interpretación comparativa, sin sustituir esas investigaciones.
+
+## Profundizar en los conjuntos históricos
+
+[Urbanismo tradicional: parcelas, manzanas y trazados](/patrimonio/conjuntos-historicos/urbanismo/).
 
 ## Qué significa proteger un conjunto histórico
 
