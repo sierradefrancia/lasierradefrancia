@@ -270,6 +270,8 @@ Los análisis arquitectónicos y arqueológicos deben considerar las reformas y 
 
 ## Patrimonio religioso
 
+[Explorar el patrimonio religioso serrano](/patrimonio/religioso/).
+
 El patrimonio religioso posee una presencia importante en la historia y el paisaje serranos.
 
 Iglesias, ermitas, santuarios, monasterios, cruces y otros elementos testimonian diferentes expresiones de la religiosidad y de la vida comunitaria.
