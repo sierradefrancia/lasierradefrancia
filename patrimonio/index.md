@@ -200,6 +200,12 @@ Investigaremos estos procesos sin asumir que toda construcción antigua permanec
 
 ---
 
+## Patrimonio civil y defensivo
+
+[Patrimonio civil y defensivo: fortificaciones, gobierno y espacios públicos](/patrimonio/civil-defensivo/).
+
+---
+
 ## Patrimonio arqueológico
 
 La ocupación humana de la Sierra de Francia y su entorno ha dejado testimonios correspondientes a diferentes periodos históricos.
