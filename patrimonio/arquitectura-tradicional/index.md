@@ -1,5 +1,6 @@
 ---
 layout: default
+has_children: true
 title: Arquitectura tradicional serrana
 parent: Patrimonio y cultura
 permalink: /patrimonio/arquitectura-tradicional/
@@ -24,6 +25,8 @@ La Sierra de Francia ofrece una oportunidad especialmente interesante para compa
 [Balcones, corredores y solanas](/patrimonio/arquitectura-tradicional/balcones-corredores/).
 
 [Espacios productivos: cuadras, bodegas, hornos y sequeros](/patrimonio/arquitectura-tradicional/espacios-productivos/).
+
+[Tipologías locales: diversidad arquitectónica de los pueblos](/patrimonio/arquitectura-tradicional/tipologias-locales/).
 
 ## Una arquitectura de recursos y necesidades
 
