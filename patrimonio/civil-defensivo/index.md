@@ -18,6 +18,8 @@ El patrimonio civil permite reconocer una sociedad que necesitaba administrar re
 
 [Castillos y fortalezas](/patrimonio/civil-defensivo/castillos/).
 
+[Murallas y puertas](/patrimonio/civil-defensivo/murallas-puertas/).
+
 ## El territorio y las estructuras de poder
 
 La Sierra de Francia no fue una unidad administrativa homogénea durante toda su historia. Las relaciones señoriales, eclesiásticas y concejiles variaron entre poblaciones y épocas. Por ello, la comparación de sus monumentos debe partir de la documentación territorial, no de la suposición de que todos respondían a una misma autoridad.
