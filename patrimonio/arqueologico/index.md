@@ -32,6 +32,8 @@ Por ello, la arqueología del paisaje estudia conjuntos de relaciones y no solam
 
 [Poblamiento antiguo](/patrimonio/arqueologico/poblamiento-antiguo/).
 
+[Minería romana](/patrimonio/arqueologico/mineria-romana/).
+
 ## Las Batuecas: imágenes sobre la roca
 
 El [arte rupestre de Las Batuecas](/lugares/las-batuecas/arte-rupestre/) constituye uno de los grandes testimonios prehistóricos del territorio. Las representaciones esquemáticas incluyen figuras humanas, animales y signos cuya interpretación continúa siendo objeto de investigación.
