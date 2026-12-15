@@ -22,6 +22,8 @@ La Sierra de Francia conserva seis conjuntos históricos que permiten explorar e
 
 [Evolución urbana: instituciones, economía y transformación histórica](/patrimonio/conjuntos-historicos/evolucion-urbana/).
 
+[Conjuntos y entorno: pueblos, caminos y paisajes culturales](/patrimonio/conjuntos-historicos/conjuntos-y-entorno/).
+
 ## Qué significa proteger un conjunto histórico
 
 La protección de un conjunto histórico reconoce valores que trascienden los edificios individuales. La Ley 16/1985 del Patrimonio Histórico Español define esta categoría atendiendo a la agrupación de inmuebles y a la estructura física representativa de la evolución de una comunidad humana.
