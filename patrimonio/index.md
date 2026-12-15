@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 layout: default
 title: Patrimonio y cultura
 nav_order: 5
@@ -135,6 +135,8 @@ Las fichas individuales de cada localidad se desarrollarán en [Pueblos](/pueblo
 ---
 
 ## Arquitectura tradicional serrana
+
+[Explorar la arquitectura tradicional de la Sierra de Francia: vivienda, materiales y variantes locales](/patrimonio/arquitectura-tradicional/).
 
 La arquitectura tradicional es una de las expresiones más reconocibles del patrimonio cultural de la Sierra de Francia.
 
