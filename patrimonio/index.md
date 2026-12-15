@@ -318,6 +318,12 @@ Como comparación con un territorio próximo: [patrimonio religioso de Ciudad Ro
 
 ---
 
+## Artesanía y oficios tradicionales
+
+[Explorar la artesanía y los oficios tradicionales](/patrimonio/artesania-oficios/).
+
+---
+
 ## El bordado popular de la Sierra de Francia
 
 **Una de las manifestaciones más representativas del patrimonio cultural serrano.**
