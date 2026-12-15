@@ -128,7 +128,7 @@ Al norte aparecen paisajes de transición hacia el interior salmantino. Las Quil
 
 La [Hastiala](/lugares/hastiala/), con 1.735 metros según la referencia del IGN recogida en su expediente, constituye la culminación de la unidad orográfica denominada Sierra de la Peña de Francia. Esta unidad cartográfica, de unos 41 kilómetros según el estudio existente, no equivale a toda la comarca.
 
-La [Peña de Francia](/lugares/pena-de-francia/geografia-territorio/) es una de las referencias visuales y culturales más reconocibles del territorio. Su altitud natural se sitúa aproximadamente en torno a los 1.723 metros; la señal geodésica número 52700, instalada sobre la torre, registra 1.727,251 metros. Ambas cifras no describen exactamente el mismo punto.
+La [Peña de Francia](/lugares/pena-de-francia/geografia-territorio/) es una de las referencias visuales y culturales más reconocibles del territorio. La altitud de 1.723 metros figura tanto en Kindelán (1956) como en las [tablas orográficas del Atlas Nacional de España de 1994](https://www.ign.es/web/resources/docs/IGNCnig/ANE/Publicacion/03ay03b_Referencias-cartograficas-Tablas-de-datos-geograficos_1994_1ed.pdf#page=49). El expediente especializado recoge asimismo 1.727,251 metros para la señal geodésica número 52700, instalada sobre la torre. No debe identificarse esta última cifra con la cima natural; queda pendiente su cotejo topográfico moderno.
 
 Los cordales y collados organizan las comunicaciones y las divisorias. El Portillo permite interpretar la transición entre el entorno de La Alberca y Las Batuecas. El Paso de los Lobos se relaciona con los itinerarios de acceso a la Peña.
 
@@ -140,7 +140,7 @@ El descenso hacia los valles permite reconocer cambios en la vegetación, las co
 
 Las cuarcitas resistentes, las pizarras y otros materiales antiguos contribuyen a explicar las diferencias entre crestas, laderas y depresiones. También existen materiales graníticos en sectores del territorio y su entorno, cuya distribución debe interpretarse mediante cartografía geológica.
 
-La deformación de las rocas durante la historia geológica y los procesos posteriores de erosión han configurado el relieve. La Peña de Francia y los sinclinales colgados de la Hastiala y Alto del Copero ofrecen ejemplos de interés para estudiar estas relaciones.
+La deformación de las rocas durante la historia geológica y los procesos posteriores de erosión han configurado el relieve. La [ficha CI066 del IGME-CSIC](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI066), consultada el 15 de diciembre de 2026, documenta los sinclinales colgados de la Peña y de la alineación Hastiala–Alto del Copero, así como el sustrato granítico de la superficie de Nava de Francia. Su cota máxima de 1.735 metros corresponde al conjunto inventariado, no a la Peña del santuario.
 
 En [Monsagro](/pueblos/otros-pueblos/monsagro/), las [huellas fósiles incorporadas a la arquitectura](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/) conectan la historia de antiguos ambientes marinos con el patrimonio de un pueblo contemporáneo. Su [investigación paleontológica](/pueblos/otros-pueblos/monsagro/investigacion-paleontologica/) permite profundizar en el significado científico de esas evidencias.
 
@@ -152,7 +152,7 @@ La Sierra mantiene relaciones con dos grandes cuencas hidrográficas ibéricas. 
 
 Las divisorias separan las aguas superficiales, pero no coinciden necesariamente con los límites administrativos. La circulación subterránea presenta mecanismos adicionales relacionados con las fracturas y las propiedades de los materiales.
 
-El [valle de Las Batuecas](/lugares/las-batuecas/) reúne relieve encajado, vegetación, cursos de agua, arte rupestre y patrimonio monástico. Su comprensión requiere relacionar la geografía con la historia y la conservación.
+El [valle de Las Batuecas](/lugares/las-batuecas/) reúne relieve encajado, vegetación, cursos de agua, arte rupestre y patrimonio monástico. Su comprensión requiere relacionar la geografía con la historia y la conservación. El [inventario geológico CI077](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI077), consultado el 15 de diciembre de 2026, identifica específicamente este valle y lo sitúa en el municipio de La Alberca.
 
 El Meandro del Melero, formado por el Alagón en el entorno del límite provincial entre Salamanca y Cáceres, ofrece otra perspectiva del paisaje fluvial. El mirador de La Antigua se encuentra en el entorno de Riomalo de Abajo, en Las Hurdes. Su relación geográfica con la Sierra justifica su estudio sin confundir su pertenencia territorial.
 
