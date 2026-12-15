@@ -26,6 +26,8 @@ La Peña de Francia y Las Batuecas constituyen dos referencias extraordinarias, 
 
 [Monasterios y conventos: vida religiosa y territorio](/patrimonio/religioso/monasterios/).
 
+[Retablos e imaginería religiosa](/patrimonio/religioso/retablos-imagineria/).
+
 ## Una geografía de espacios religiosos
 
 La iglesia parroquial responde a las necesidades de una comunidad territorial. Una ermita puede vincularse a una advocación, un barrio, un camino o una práctica devocional. Un santuario atrae fieles por la importancia atribuida a un lugar o imagen, mientras un establecimiento conventual organiza la vida de una comunidad religiosa.
