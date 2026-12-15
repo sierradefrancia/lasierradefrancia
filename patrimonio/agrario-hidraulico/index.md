@@ -32,6 +32,8 @@ La relación con la [geografía serrana](/geografia/) permite entender las condi
 
 [Huertas y agricultura doméstica](/patrimonio/agrario-hidraulico/huertas/).
 
+[Bodegas y patrimonio vitivinícola](/patrimonio/agrario-hidraulico/bodegas/).
+
 ## Bancales: construir suelo cultivable
 
 Los bancales transforman terrenos inclinados en superficies escalonadas que permiten aprovechar mejor determinadas laderas. El muro de contención constituye una parte visible de una estructura que incluye también suelo, drenaje y accesos.
