@@ -1,7 +1,8 @@
 ---
 layout: default
 title: Senda de los Castaños Centenarios
-parent: Rutas y caminos
+parent: Rutas forestales
+grand_parent: Rutas y caminos
 permalink: /rutas/forestales/castanos-centenarios/
 last_modified_at: 2026-12-16
 description: "Senda adaptada de El Casarito: accesibilidad, castaños veteranos, robledal y paisaje de la Peña de Francia."
