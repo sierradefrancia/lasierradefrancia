@@ -14,7 +14,7 @@ Antes de la generalización del transporte motorizado, caminar y desplazarse con
 ## Cuatro perspectivas
 
 - [Peregrinación](/rutas/historicas/peregrinacion/): caminos hacia la Peña de Francia y significado religioso del desplazamiento.
-- Arriería y comercio: circulación de mercancías y relaciones económicas.
+- [Arriería y comercio](/rutas/historicas/arrieria/): circulación de mercancías y relaciones económicas.
 - Caminos ganaderos: movimientos de animales, aprovechamientos y vías pecuarias.
 - Conexiones entre pueblos: comunicaciones cotidianas, jurisdiccionales y culturales.
 
