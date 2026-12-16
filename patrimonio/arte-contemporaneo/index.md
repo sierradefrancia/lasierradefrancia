@@ -107,6 +107,8 @@ La procedencia resulta fundamental: una reproducción reciente de una fotografí
 
 ## Literatura: paisaje, experiencia y memoria
 
+[Literatura y representación de la Sierra](/patrimonio/arte-contemporaneo/literatura/). Viajes, memoria literaria y tradición oral.
+
 Los autores literarios han contribuido a construir las imágenes culturales de la Sierra. Para comprender su aportación conviene separar las obras de ficción, las crónicas de viaje, la poesía, la investigación etnográfica y las evocaciones autobiográficas.
 
 [Miguel de Unamuno](/personajes/miguel-de-unamuno/) ofrece una vía para examinar las relaciones intelectuales y las interpretaciones del paisaje de la Peña de Francia y el entorno de Las Batuecas y Las Hurdes. El expediente bibliográfico distingue la cronología de los viajes de la publicación de sus textos. Una descripción literaria no sustituye a una fuente geográfica o botánica.
