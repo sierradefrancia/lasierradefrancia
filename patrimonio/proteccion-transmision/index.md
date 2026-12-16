@@ -78,6 +78,8 @@ No toda ruina debe reconstruirse. En algunos casos, documentar y estabilizar los
 
 ## Museos, colecciones y centros de interpretación
 
+[Museos y centros de interpretación](/patrimonio/proteccion-transmision/museos/). Espacios culturales y claves para preparar una visita.
+
 Los museos y centros de interpretación permiten acercar al público objetos y conocimientos que no siempre son visibles en su contexto original. Su función incluye documentar, conservar e interpretar, además de exponer.
 
 Una pieza de indumentaria adquiere mayor significado cuando se conoce quién la utilizó, en qué ocasiones y cómo se elaboró. Un instrumento musical puede relacionarse con grabaciones, repertorios y testimonios de intérpretes. Una herramienta agraria permite explicar un proceso productivo completo.
