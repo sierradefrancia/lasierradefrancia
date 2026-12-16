@@ -42,6 +42,8 @@ La documentación artística y la memoria vecinal pueden complementar lo que sab
 
 ## Cuatro caminos: arte, naturaleza y experiencia
 
+[Arte en la naturaleza: historia, artistas y obras](/patrimonio/arte-contemporaneo/arte-naturaleza/). Estudio de los cuatro proyectos, sus antecedentes y conservación.
+
 La Diputación de Salamanca presenta bajo la denominación de Caminos de Arte en la Naturaleza cuatro itinerarios que relacionan las intervenciones artísticas con el medio natural y los pueblos serranos. Los caminos discurren por ámbitos forestales, agrícolas y urbanos con historias propias; no constituyen una única exposición con un paisaje homogéneo.
 
 | Camino | Localidades vinculadas | Perspectiva territorial |
