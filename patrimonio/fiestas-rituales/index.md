@@ -74,6 +74,8 @@ El patrimonio religioso incluye también las asociaciones que organizan determin
 
 ## Romerías: caminos, santuarios y convivencia
 
+[Estudio comarcal de romerías y peregrinaciones](/patrimonio/fiestas-rituales/romerias/): Peña de Francia, Ciudad Rodrigo, Majadas Viejas, El Zarzoso, Cepeda y fuentes históricas.
+
 Una romería vincula la devoción a un lugar con el desplazamiento de las personas. El camino, la llegada y la reunión en las proximidades del santuario forman parte de la experiencia. No es equivalente a una procesión urbana ni a una ruta de senderismo, aunque pueda compartir recorridos y espacios con ellas.
 
 La [Peña de Francia](/lugares/pena-de-francia/) posee una dimensión devocional que supera el entorno inmediato de la montaña. El santuario conecta la memoria de numerosos pueblos con un lugar geográficamente reconocible a gran distancia. Las tradiciones de peregrinación deben estudiarse junto con la historia de los caminos, los testimonios de visitantes y las formas de acogida que existieron en distintas épocas.
