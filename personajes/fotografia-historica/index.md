@@ -5,7 +5,7 @@ parent: Personajes históricos
 has_children: true
 description: "Autores, archivos y fotografías históricas de la Sierra de Francia: del viaje ilustrado al retrato cotidiano."
 permalink: /personajes/fotografia-historica/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # Fotografía histórica de la Sierra de Francia
@@ -60,3 +60,6 @@ Recuperación textual de FOT-F-001 a 004: 7 diciembre 2026. No se han inspeccion
 Localizar el libro de Blanco-Belmonte y las láminas de Gombáu; comprobar las atribuciones a National Geographic; recuperar catálogos de Hielscher; investigar Cándido Ansede, cuya relación concreta con la comarca requiere fuentes individualizadas; localizar archivos ambulantes y familiares con autorización. Cada futura ficha deberá registrar signatura, fecha, lugar, autor, soporte, derechos y relaciones patrimoniales. La cobertura inicial de Mogarraz no equivale a cobertura comarcal.
 
 [Personajes](/personajes/).
+
+
+[Fotografía histórica y memoria visual](/patrimonio/arte-contemporaneo/fotografia/). Perspectiva patrimonial y territorial.
