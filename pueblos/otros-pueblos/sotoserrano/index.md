@@ -32,3 +32,7 @@ Ficha introductoria de orientación territorial, sin consulta nueva de fuentes e
 ## Loa de San Ramón Nonato
 
 José Luis Puerto documenta la pieza en [El teatro popular en la provincia de Salamanca](https://www.lasalina.es/documentacion/revistadeestudios/Revista/0212-7105-480.pdf), de 2004, e identifica una edición de su texto de 2001. La [crónica de 2022](https://www.tribunasalamanca.com/noticias/303350/la-lucha-entre-el-bien-y-el-mal-en-la-loa-congrega-a-los-vecinos-de-sotoserrano) acredita una representación posterior en el ciclo patronal. Véase [la Loa y el teatro religioso popular serrano](/patrimonio/fiestas-rituales/loa/) para la comparación con las de La Alberca, Monforte y Sequeros. Las fechas concretas de próximas ediciones deben consultarse en los programas locales.
+
+## El de la Saca
+
+José Luis Puerto documenta en el glosario de [Ritos festivos](https://www.institutodelasidentidades.es/publicaciones/paginas-de-tradicion/84-87339-08-5.pdf) una figura carnavalesca local llamada el de la Saca, caracterizada por un disfraz voluminoso y su interacción con los muchachos. La descripción es breve: queda pendiente recuperar testimonios sobre su vestido, reglas y continuidad. Véase [Carnaval y mascaradas serranas](/patrimonio/fiestas-rituales/carnaval/).
