@@ -57,13 +57,21 @@ jobs:
           python3 _gestion/compactar_navegacion.py _site
           node --check _gestion/atlas-nav.js
 
-      - name: Probar interacción de navegación antes de publicar
+      # El índice y el algoritmo Lunr se conservan; se cargan al interactuar.
+      - name: Activar buscador bajo demanda
+        run: |
+          python3 _gestion/activar_busqueda.py _site
+          node --check _site/assets/js/just-the-docs.js
+          node _gestion/test_busqueda_estado.js _site
+
+      - name: Probar navegación y búsqueda antes de publicar
         run: |
           python3 -m pip install playwright==1.51.0
           if ! command -v google-chrome && ! command -v google-chrome-stable && ! command -v chromium; then
             python3 -m playwright install --with-deps chromium
           fi
           python3 _gestion/test_navegacion_browser.py _site
+          python3 _gestion/test_busqueda_browser.py _site
 
       - name: Auditoría SEO e IA (informativa)
         continue-on-error: true
@@ -79,6 +87,7 @@ jobs:
           path: |
             seo-audit.json
             navigation-performance.json
+            search-performance.json
           retention-days: 30
 
       - name: Subir archivos generados
