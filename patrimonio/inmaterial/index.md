@@ -14,7 +14,7 @@ Una plaza puede permanecer prácticamente intacta mientras cambian las maneras d
 
 La Sierra de Francia posee una memoria cultural que se expresa mediante el canto, la danza, el relato, el lenguaje, los conocimientos cotidianos y las relaciones entre generaciones. No es un conjunto inmóvil de costumbres comunes a todos sus pueblos. Cada localidad tiene una trayectoria, unos intercambios con territorios vecinos y unas experiencias familiares propias. Algunas manifestaciones siguen practicándose; otras se han transformado o sobreviven en documentos, recuerdos y grabaciones.
 
-Esta sección estudia especialmente las expresiones musicales, corporales y verbales y las formas de entretenimiento compartido. Los rituales comunitarios, los oficios y las técnicas tradicionales también son patrimonio inmaterial, aunque en el Atlas disponen de espacios propios para permitir un tratamiento más profundo.
+Esta sección estudia especialmente las expresiones musicales, corporales y verbales y las formas de entretenimiento compartido. Las [fiestas y rituales comunitarios](/patrimonio/fiestas-rituales/), los oficios y las técnicas tradicionales también son patrimonio inmaterial, aunque en el Atlas disponen de espacios propios para permitir un tratamiento más profundo.
 
 ## Qué significa conservar una tradición viva
 
