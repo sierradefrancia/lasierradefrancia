@@ -56,6 +56,8 @@ La [arquitectura tradicional](../arquitectura-tradicional/) y las [fuentes hist�
 
 ## Del documento administrativo a la obra artística
 
+La [monografía sobre Retrata2-388](/patrimonio/arte-contemporaneo/retratos-mogarraz/) incorpora el texto autoral localizado sobre la concepción pictórica en 2008 y su primera muestra en Morille en 2009, además de recuentos fechados que distinguen obras pintadas y expuestas. Este expediente conserva la investigación específica sobre el archivo fotográfico y la atribución de los testimonios visuales.
+
 El archivo de Alejandro Martín Criado de 1967 y las pinturas de Florencio Maíllo corresponden a procesos diferentes. El primero nació asociado a documentos de identidad; el segundo transforma aquellas imágenes en una intervención artística vinculada al espacio habitado.
 
 La recuperación documental anterior a la exposición, con colaboradores identificados, permite investigar también la dimensión colectiva del proyecto. Las cifras de 388 pinturas en 2012 y más de 700 en 2018 son referencias fechadas, no un inventario vigente. El [artículo sobre la conservación de los rostros](../articulos/la-mujer-que-guardo-los-rostros/) complementa las biografías centrales sin duplicarlas.
