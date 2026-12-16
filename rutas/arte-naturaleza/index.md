@@ -51,6 +51,8 @@ La visita puede complementarse con el [patrimonio de La Alberca](/pueblos/conjun
 
 ## Asentadero–Bosque de los Espejos: cambiar la mirada
 
+[Consultar la ficha del Asentadero–Bosque de los Espejos](/rutas/arte-naturaleza/bosque-espejos/): tres pueblos, arte y paisaje agrario.
+
 Sequeros, Las Casas del Conde y San Martín del Castañar comparten un proyecto que invita a observar el paisaje desde perspectivas inesperadas. Las formas, reflejos y objetos introducidos en el entorno pueden modificar la percepción de un camino.
 
 El interés del itinerario se extiende a las relaciones entre las localidades. Caminar permite experimentar las diferencias de relieve y la continuidad de un territorio que no se comprende plenamente visitando cada pueblo de manera aislada.
