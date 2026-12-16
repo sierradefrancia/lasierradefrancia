@@ -42,6 +42,8 @@ La documentación de bienes arqueológicos requiere especial prudencia. La difus
 
 ## Conservar la arquitectura habitada
 
+[Conservación del patrimonio serrano](/patrimonio/proteccion-transmision/conservacion/). Materiales, riesgos y conservación preventiva.
+
 Los conjuntos históricos son espacios donde viven personas. Sus edificios deben responder a necesidades contemporáneas de seguridad, accesibilidad, confort y mantenimiento. La conservación no puede reducirse a mantener una imagen exterior mientras se pierden las condiciones que permiten habitar el pueblo.
 
 La arquitectura tradicional serrana combina materiales y soluciones constructivas adaptadas a diferentes circunstancias. Los entramados de madera, los muros de piedra, los rellenos y revestimientos necesitan diagnósticos específicos. Una solución apropiada para un edificio puede resultar incompatible con otro.
