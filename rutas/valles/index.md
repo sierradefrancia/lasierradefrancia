@@ -14,7 +14,7 @@ El agua ofrece una manera de descubrir la Sierra que complementa las visitas a l
 ## Tres territorios fluviales
 
 - [Las Batuecas](/rutas/valles/batuecas/): garganta, bosque, patrimonio rupestre y paisaje monástico.
-- El río Francia: relación entre los pueblos, los caminos y los aprovechamientos hidráulicos. Cobertura específica en preparación.
+- [El río Francia](/rutas/valles/rio-francia/): relación entre los pueblos, los caminos y los aprovechamientos hidráulicos.
 - El Alagón: eje fluvial de escala territorial, con paisajes y experiencias que requieren fichas diferenciadas.
 
 El [Camino del Agua](/rutas/arte-naturaleza/camino-del-agua/) ofrece una experiencia complementaria ya desarrollada en el Atlas. Su recorrido no debe confundirse con un itinerario continuo por todo el río Francia.
