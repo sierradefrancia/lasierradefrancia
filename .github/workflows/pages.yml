@@ -49,6 +49,22 @@ jobs:
           bundle exec jekyll build \
             --baseurl "${{ steps.pages.outputs.base_path }}"
 
+      # Mantiene navegación contextual estática y carga el resto bajo demanda.
+      # Si cambia la estructura del tema o falla una prueba, no se publica.
+      - name: Compactar menú de navegación
+        run: |
+          python3 -m unittest discover -s _gestion -p 'test_compactar_navegacion.py'
+          python3 _gestion/compactar_navegacion.py _site
+          node --check _gestion/atlas-nav.js
+
+      - name: Probar interacción de navegación antes de publicar
+        run: |
+          python3 -m pip install playwright==1.51.0
+          if ! command -v google-chrome && ! command -v google-chrome-stable && ! command -v chromium; then
+            python3 -m playwright install --with-deps chromium
+          fi
+          python3 _gestion/test_navegacion_browser.py _site
+
       - name: Auditoría SEO e IA (informativa)
         continue-on-error: true
         run: |
@@ -60,7 +76,9 @@ jobs:
         continue-on-error: true
         with:
           name: seo-audit-${{ github.run_attempt }}
-          path: seo-audit.json
+          path: |
+            seo-audit.json
+            navigation-performance.json
           retention-days: 30
 
       - name: Subir archivos generados
