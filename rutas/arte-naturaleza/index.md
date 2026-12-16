@@ -63,6 +63,8 @@ La existencia de tres poblaciones vinculadas no implica que cualquier conexión 
 
 ## Camino de los Prodigios: arte y paisaje habitado
 
+[Consultar la ficha del Camino de los Prodigios](/rutas/arte-naturaleza/camino-prodigios/): circuito completo, variante corta y recomendaciones sobre el calor.
+
 Miranda del Castañar y Villanueva del Conde permiten acercarse a dos formas diferentes de organización urbana. Entre ambas localidades, el proyecto artístico propone descubrir elementos inesperados en un paisaje transformado por el trabajo humano.
 
 Los caminos rurales, los cultivos y la vegetación forman parte de esa experiencia. El visitante puede observar cómo cambia la relación entre las obras y el entorno según la estación y la luz.
