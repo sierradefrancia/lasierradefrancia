@@ -19,6 +19,8 @@ La Peña constituye una referencia visual y cultural de la comarca. Su santuario
 
 ## Elegir una experiencia
 
+[Travesías de montaña](/rutas/montana/travesias/): comparación de recorridos lineales, esfuerzo y organización del regreso.
+
 Una visita panorámica permite observar el territorio sin realizar una ascensión completa. Una marcha de montaña requiere valorar el desnivel acumulado, la exposición, el firme, la orientación y la duración. Una travesía lineal exige además resolver el regreso antes de comenzar.
 
 La distancia horizontal no describe por sí sola el esfuerzo. Los ascensos repetidos, los descensos pronunciados y el terreno irregular pueden aumentar la exigencia. Las condiciones del grupo deben prevalecer sobre el deseo de alcanzar una cumbre.
