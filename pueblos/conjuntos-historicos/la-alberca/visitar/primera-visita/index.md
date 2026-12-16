@@ -13,6 +13,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/visitar/primera-visita/
 
 Si acabas de llegar, nuestra propuesta es sencilla: empieza por la Plaza Mayor. No porque tengas que seguir un itinerario obligatorio, sino porque es un buen lugar para orientarte y comenzar a entender el pueblo.
 
+Para plantear una visita posterior desde otra perspectiva, consulta [Volver a un lugar que creías conocer](/pueblos/conjuntos-historicos/la-alberca/articulos/volver-a-la-alberca/).
+
 ## Un primer paseo
 
 Acércate a los soportales y mira cómo se encuentran las columnas, la madera y la piedra. Observa el crucero y la fuente. Después, busca la iglesia de Nuestra Señora de la Asunción y su entorno, donde encontrarás referencias al marrano de San Antón y a las Ánimas.

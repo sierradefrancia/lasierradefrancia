@@ -77,6 +77,8 @@ Los repertorios de difuntos muestran que el número de golpes podía comunicar s
 
 La grabación ATO 101 de 1984 vincula La Alberca con el músico Víctor Pavón de Miranda. El registro de [fuentes sonoras](/pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/fuentes-sonoras/) permite integrar esa relación sin duplicar el archivo. La matraca de 2019 representa recuperación de una práctica mediante un instrumento nuevo, no conservación física del ejemplar desmontado en 1979.
 
+La dimensión comunitaria de los sonidos se explora en el artículo divulgativo [Cuando el pueblo escuchaba](/pueblos/conjuntos-historicos/la-alberca/articulos/cuando-el-pueblo-escuchaba/).
+
 *Síntesis del corpus documental existente; sin nuevo cotejo externo en esta ampliación.*
 
 ## El sonido como documento social

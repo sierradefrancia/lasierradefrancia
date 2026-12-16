@@ -13,6 +13,10 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/visitar/estaciones/
 
 El mismo paseo puede parecer otro cuando cambian la luz, las hojas y el aire.
 
+Como lectura para adaptar una visita a la lluvia, véase [La Alberca bajo la lluvia](/pueblos/conjuntos-historicos/la-alberca/articulos/un-pueblo-cuando-llueve/).
+
+Para una perspectiva interpretativa de una visita otoñal, consulta [Regresar cuando cambian las hojas](/pueblos/conjuntos-historicos/la-alberca/articulos/regresar-en-otono/).
+
 ## Primavera
 Si te apetece caminar, combina las calles con una salida al bosque. La lluvia puede dejar el firme húmedo: adapta el recorrido.
 ## Verano

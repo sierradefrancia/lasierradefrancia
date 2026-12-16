@@ -11,6 +11,8 @@ last_modified_at: 2026-12-07
 
 En el entorno forestal de La Alberca, la laguna y la ermita de San Marcos forman un conjunto de interés natural y cultural. El robledal y los caminos tradicionales permiten estudiar conjuntamente agua, bosque y memoria rural.
 
+El artículo divulgativo sobre la intervención y la conservación del lugar es [La laguna que también necesita cuidados](/pueblos/conjuntos-historicos/la-alberca/articulos/el-agua-que-necesita-cuidados/).
+
 ## Hidrología y conservación
 
 El BOE de 30 de junio de 2025 publica la solicitud O-0165/2025 del Servicio Territorial de Medio Ambiente de Salamanca para reconstruir el dique y ampliar el aliviadero. Identifica la parcela 193 del polígono 5 y coordenadas ETRS89 UTM 30 X 238400 Y 4488000, correspondientes a la actuación, no necesariamente al centro del humedal. El anuncio no acredita autorización ni ejecución. La infraestructura de retención tampoco determina por sí sola el origen de la laguna.

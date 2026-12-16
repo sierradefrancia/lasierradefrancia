@@ -20,6 +20,8 @@ El estudio retrospectivo publicado por Cáritas, p. 27 impresa, sitúa campañas
 
 La reseña de Raoul Blanchard de 1928 acredita la recepción contemporánea del libro y su edición de 1927. El catálogo del Centro de Documentación también fecha la obra en 1927, aunque el texto recuperado de la portada digital indica 1937; queda pendiente la inspección visual. No inferir una reedición.
 
+Los registros bibliográficos y el estado de consulta se reúnen en el [repertorio de obras y recepción de Legendre](/personajes/mauricio-legendre/obras/).
+
 ## Casa de Velázquez y contexto político
 
 La cronología oficial de la institución distingue la dirección de Pierre Paris (1928–1931), François Dumas (1932–1940) y Legendre (1940–1955). Esta secuencia precisa la descripción ambigua de cargos del registro PARES. La institución regresó a Madrid en 1940 tras la destrucción de su edificio en 1936; la sede reconstruida se ocupó en 1959, después de la muerte de Legendre.

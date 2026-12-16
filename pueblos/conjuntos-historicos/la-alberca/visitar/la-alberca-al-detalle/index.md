@@ -13,6 +13,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/visitar/la-alberca-al-detall
 
 Quizás ya hayas estado aquí. Quizás hayas fotografiado la Plaza Mayor y recorrido sus calles. Te proponemos volver a mirar.
 
+Como propuesta de observación del entramado y los balcones, consulta [El día que aprendimos a mirar hacia arriba](/pueblos/conjuntos-historicos/la-alberca/articulos/mirar-hacia-arriba/).
+
 ## Las casas
 
 Busca diferencias entre entramados, balcones y plantas superiores. No todas las viviendas responden a una misma época ni a una misma solución constructiva. Observa desde el espacio público y respeta la intimidad de quienes viven en ellas.
@@ -22,6 +24,8 @@ Busca diferencias entre entramados, balcones y plantas superiores. No todas las 
 ## Las piedras que cuentan historias
 
 Detente ante un dintel. Una fecha o un símbolo puede despertar preguntas, pero no siempre permite identificar al constructor, la antigüedad de toda la casa o la procedencia de una familia.
+
+Como propuesta para continuar investigando después de la visita, puede leerse [Una pregunta para llevarse a casa](/pueblos/conjuntos-historicos/la-alberca/articulos/una-pregunta-para-llevarse/).
 
 Mira también el crucero de la Plaza Mayor. Su historia contiene interrogantes que nuestra investigación mantiene abiertos.
 

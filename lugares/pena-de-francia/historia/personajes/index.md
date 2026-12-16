@@ -12,6 +12,8 @@ permalink: /lugares/pena-de-francia/historia/personajes/
 
 Registro inicial de personas vinculadas a la montaña y su santuario, construido a partir de los estudios existentes. Los identificadores PEF-PER son locales y no sustituyen al registro global de entidades. No se atribuyen biografías completas a partir de menciones aisladas.
 
+El estado desigual de las evidencias y otras líneas biográficas se conservan en el [inventario documental de personajes](/personajes/inventario/).
+
 | ID | Persona | Relación documentada o transmitida | Límite |
 |---|---|---|---|
 | PEF-PER-001 | [Simón Vela](/personajes/simon-vela/) | Tradición del hallazgo; poder de julio de 1434 citado por Prieto Sayagués | Origen, nombre anterior y viajes no demostrados por el poder. |

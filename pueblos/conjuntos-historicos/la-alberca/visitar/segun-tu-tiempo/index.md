@@ -17,6 +17,8 @@ No hay una duración correcta para visitar La Alberca. Estas propuestas son orie
 
 Dedica tu visita al casco histórico: Plaza Mayor, calles próximas y exterior de la iglesia si tu ritmo lo permite. No intentes añadir una excursión en coche. Si algo llama tu atención, detente.
 
+Para una visita breve centrada en observar, consulta la lectura divulgativa [Una hora que no necesita ser una carrera](/pueblos/conjuntos-historicos/la-alberca/articulos/una-hora-sin-prisa/).
+
 ## Si tienes dos o tres horas
 
 Añade un paseo más libre por las calles, una pausa y tiempo para observar los detalles de las casas. Si encuentras un espacio cultural abierto, puedes elegir visitarlo en lugar de ampliar el recorrido.

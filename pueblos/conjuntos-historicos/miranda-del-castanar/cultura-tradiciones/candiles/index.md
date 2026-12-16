@@ -21,7 +21,7 @@ El día siguiente reúne prácticas religiosas y festivas. El paleo, acompañado
 
 La subasta de las ofrendas descrita por el municipio relaciona devoción y sostenimiento económico de la celebración. Las cuentas de culto y fiestas permitirían conocer qué bienes se ofrecían y cómo se destinaban los ingresos. No disponemos de series históricas de cantidades.
 
-El reconocimiento turístico y la documentación de Rosa Gómez pertenecen a la historia reciente de la fiesta. Véase [memoria visual](../memoria-visual/). Las fechas tradicionales aquí recogidas no sustituyen un programa anual confirmado.
+El reconocimiento turístico y la documentación de [Rosa Gómez](/personajes/rosa-gomez/) pertenecen a la historia reciente de la fiesta. Véase [memoria visual](../memoria-visual/). Las fechas tradicionales aquí recogidas no sustituyen un programa anual confirmado.
 
 ## Registro documental anterior
 

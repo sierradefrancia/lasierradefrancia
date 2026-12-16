@@ -32,4 +32,6 @@ El inventario debe distinguir cada fuente, su emplazamiento, inscripción, mater
 
 La [memoria visual](../../memoria-visual/) recoge referencias a fotografías de Fuente Arriba atribuidas a Kurt Hielscher en 1922 y Alain Huetz de Lemps en 1957. La comparación de originales podría ayudar a reconocer cambios en el entorno y la fábrica. Las imágenes no permiten determinar por sí solas la procedencia del agua.
 
+La memoria y transformación de una fuente se exploran en el artículo [La fuente que recuerda un pintor](/pueblos/conjuntos-historicos/mogarraz/articulos/la-fuente-que-recuerda-un-pintor/).
+
 La [fuente del Humilladero](../humilladero/) presenta además una posible reutilización de una pieza litúrgica. La historia del abastecimiento y la potabilidad actual son cuestiones distintas; no se garantiza esta última.

@@ -14,7 +14,7 @@ Pequeño municipio del sector de las Quilamas.
 
 ## Historia y patrimonio
 
-Su relación con La Bastida y el paisaje montañoso constituye una línea de investigación territorial, sin presumir dependencia histórica. La cronología de los edificios, los documentos jurisdiccionales y las tradiciones se incorporarán cuando se contrasten fuentes específicas.
+Su relación con [La Bastida](/pueblos/otros-pueblos/la-bastida/) y el paisaje montañoso constituye una línea de investigación territorial, sin presumir dependencia histórica. La cronología de los edificios, los documentos jurisdiccionales y las tradiciones se incorporarán cuando se contrasten fuentes específicas.
 
 ## Paisaje y visita
 

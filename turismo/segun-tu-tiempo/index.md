@@ -12,6 +12,8 @@ permalink: /turismo/segun-tu-tiempo/
 
 No hay una única forma de organizar una estancia. Elige jornadas según tus intereses, alojamiento, meteorología y capacidad para caminar. Los programas siguientes son propuestas editoriales, no itinerarios cronometrados.
 
+La guía local para ajustar la visita a su duración es [Mogarraz según tu tiempo](/pueblos/conjuntos-historicos/mogarraz/visitar/segun-tu-tiempo/).
+
 ## Un día
 
 Elige una experiencia principal: un conjunto histórico y una comida tranquila, una ruta de arte y naturaleza, o una excursión a la Peña de Francia. Si prefieres combinar destinos, reserva tiempo para los desplazamientos y evita sumar una ruta larga a varias visitas urbanas.
@@ -40,6 +42,8 @@ Si tienes tres días y prefieres los pueblos a la montaña, sustituye una excurs
 ## Alternativas al programa
 
 No es necesario empezar por La Alberca ni seguir el orden de la tabla. Para una estancia centrada en arte y naturaleza, combina Camino del Agua, Camino de las Raíces, Camino de los Prodigios y Asentadero–Bosque de los Espejos en jornadas independientes. Para una estancia cultural, dedica más tiempo a los conjuntos históricos y sus museos cuando estén abiertos. Consulta [rutas](/rutas/), [pueblos](/pueblos/) y [lugares](/lugares/).
+
+Si eliges La Alberca como punto de partida, la guía local reúne ideas de [excursiones desde La Alberca](/pueblos/conjuntos-historicos/la-alberca/visitar/excursiones/).
 
 Con más de una semana, considera [zonas cercanas](/zonas-cercanas/) o jornadas de descanso. No se han comprobado tiempos de carretera, aperturas ni estado de los caminos.
 

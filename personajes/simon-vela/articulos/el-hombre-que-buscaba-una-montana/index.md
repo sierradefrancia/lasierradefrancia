@@ -26,6 +26,8 @@ Pero hace casi seis siglos ocurrió algo que transformó profundamente su signif
 
 En la primavera de 1434, según la tradición que ha llegado hasta nosotros, un hombre llamado Simón encontró en aquella montaña una imagen de la Virgen María.
 
+La lectura histórico-literaria complementaria, con ambientes evocados y no reconstruidos documentalmente, es [La montaña que lo esperaba](/personajes/simon-vela/articulos/la-montana-que-lo-esperaba/).
+
 El descubrimiento dio origen a uno de los grandes centros de devoción mariana del occidente peninsular.
 
 La imagen atrajo peregrinos. La noticia alcanzó a las autoridades del reino. Se levantaron construcciones religiosas. Los dominicos se establecieron en la montaña. El culto cruzó fronteras y océanos.

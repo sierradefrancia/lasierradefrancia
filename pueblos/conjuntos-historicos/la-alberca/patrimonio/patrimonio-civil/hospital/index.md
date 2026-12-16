@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/
 
 El Ayuntamiento identifica la antigua institución hospitalaria con la actual biblioteca municipal [1]. Su historia relaciona la asistencia a personas necesitadas, las peregrinaciones y la propiedad territorial en Las Hurdes. Deben distinguirse la continuidad institucional, la cronología del inmueble y su reutilización contemporánea.
 
+Como comparación del patrimonio asistencial serrano, consulta el expediente del [hospital de peregrinos de Herguijuela](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/hospital-peregrinos/).
+
 ## Origen y función
 
 La interpretación municipal vincula el origen del hospital con el desarrollo del santuario de la Peña de Francia tras el hallazgo tradicionalmente fechado en 1434. No proporciona una escritura fundacional ni una fecha exacta de establecimiento. El hospital atendía a personas pobres y enfermas; su financiación incluía rentas agrarias atribuidas a donaciones de autoridades eclesiásticas, señoriales y regias [1].

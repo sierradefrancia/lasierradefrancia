@@ -12,6 +12,8 @@ last_modified_at: 2026-12-07
 
 Registro histórico de noviembre de 2026, reproducido en sus apartados analíticos para preservar sus identificadores y razonamientos. Los estados expresan la evaluación original, no una certificación nueva. Véase el [repertorio de fuentes](/personajes/simon-vela/fuentes/) y las [monografías](/personajes/simon-vela/).
 
+La evaluación histórica preservada y sus límites se consultan en las [conclusiones provisionales](/personajes/simon-vela/investigacion/conclusiones/).
+
 ## H-001. Simón pudo ejercer un papel fundador más amplio que el atribuido habitualmente
 
 **Estado:** abierta  

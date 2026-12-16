@@ -14,6 +14,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/patrimonio/arquitectura-trad
 
 La vivienda tradicional se estudia como relación entre parcela, estructura, actividades domésticas, economía y memoria. Los trabajos de Fuentes Hernández, Egido Rodríguez y Fortes García permiten organizar una investigación transversal sin convertir la apariencia de las fachadas en criterio de antigüedad.
 
+La aportación bibliográfica al estudio de la vivienda se examina en la ficha de [Lorenzo González Iglesias](/personajes/lorenzo-gonzalez-iglesias/).
+
 ## Estudios
 
 - [Trama urbana y vivienda](./trama-y-vivienda/).

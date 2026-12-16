@@ -13,6 +13,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/moza-de-
 
 La ficha municipal describe una práctica vespertina diaria protagonizada por una mujer que cumple una promesa, acompañada por otras mujeres. La esquila y las pausas en esquinas estructuran la llamada comunitaria a la oración.
 
+Una lectura divulgativa sobre la práctica y su memoria nocturna es [Cuando cae la noche y suena la esquila](/pueblos/conjuntos-historicos/la-alberca/articulos/cuando-cae-la-noche/).
+
 ## Fórmulas y significado
 
 La versión municipal contiene dos peticiones: por las almas del purgatorio y por quienes se encuentran en pecado mortal, con padrenuestro y avemaría en ambos casos y tres toques de esquila entre ellas. Se trata de una versión publicada, no de una transcripción propia ni prueba de invariabilidad histórica.

@@ -13,7 +13,7 @@ permalink: /pueblos/conjuntos-historicos/miranda-del-castanar/cultura-tradicione
 
 ## Dos formas de documentación fotográfica
 
-Las fotografías atribuidas a Otto Wunderlich ofrecen una referencia para investigar el caserío anterior a la declaración patrimonial de 1973. Los intervalos de datación transmitidos por la publicación de 2019 no permiten asignar un año exacto a cada imagen. Localizar las fichas originales y reconocer las calles será necesario para establecer comparaciones fiables.
+Las fotografías atribuidas a [Otto Wunderlich](/personajes/otto-wunderlich/) ofrecen una referencia para investigar el caserío anterior a la declaración patrimonial de 1973. Los intervalos de datación transmitidos por la publicación de 2019 no permiten asignar un año exacto a cada imagen. Localizar las fichas originales y reconocer las calles será necesario para establecer comparaciones fiables.
 
 Los elementos que interesa observar incluyen entramados, vuelos, pavimentos y modificaciones de fachadas, en relación con la [arquitectura tradicional](../../patrimonio/arquitectura-tradicional/). Una comparación con fotografías actuales deberá reproducir, cuando sea posible, el punto de vista y distinguir cambios de perspectiva de cambios materiales.
 

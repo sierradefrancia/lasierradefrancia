@@ -14,4 +14,6 @@ El [acuerdo BIC de las eras](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025
 
 Según la [memoria municipal](https://monsagro.es/algo-de-historia/), la fiesta del Cristo de la Exaltación se celebra el 14 de septiembre. Recuerda también quintos, gaita y tamboril, carnaval con cencerros, hornazo del Domingo de Albillo y contratación anual de criados por San Pedro. Distinguir memoria de prácticas vigentes. El [portal comarcal](https://turismosierradefrancia.es/nuestros-pueblos/monsagro/) identifica un museo etnográfico con utensilios domésticos y agrícolas; horarios, colección e inventario pendientes.
 
+La colección de cultura material se recoge en la ficha del [Museo etnográfico de Monsagro](/pueblos/otros-pueblos/monsagro/museo-etnografico/).
+
 [Volver a Monsagro](/pueblos/otros-pueblos/monsagro/)

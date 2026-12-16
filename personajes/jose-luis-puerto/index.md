@@ -12,9 +12,13 @@ last_modified_at: 2026-12-16
 
 José Luis Puerto ocupa un lugar destacado entre los autores contemporáneos cuya obra permite conocer el patrimonio de La Alberca. Su producción literaria y etnográfica constituye una línea de investigación propia del atlas.
 
+La relación entre investigación lingüística y memoria se aborda en el artículo [José Luis Puerto: salvar una palabra](/pueblos/conjuntos-historicos/la-alberca/articulos/puerto-y-la-memoria/).
+
 ## La recuperación de la memoria albercana
 
 La investigación de Puerto reúne patrimonio material, memoria colectiva y tradición. La presentación institucional de su libro *La Alberca. Memoria y patrimonio (1). Lo sagrado* (2022) identifica aportaciones documentales sobre el retablo y dorado del Cristo del Sudor, el órgano parroquial y la procedencia de alhajas de plata.
+
+La dimensión del habla local y su memoria se presenta en el artículo divulgativo [Las palabras que guardaban el mundo](/pueblos/conjuntos-historicos/la-alberca/articulos/las-palabras-que-guardaban-el-mundo/).
 
 Su conferencia sobre la cofradía del Cristo del Sudor, recogida por Rosa Gómez el 17 de mayo de 2015, constituye otra referencia para conocer la historia devocional y comunitaria del pueblo.
 

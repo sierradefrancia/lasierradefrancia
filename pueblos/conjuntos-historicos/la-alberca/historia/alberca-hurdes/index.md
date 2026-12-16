@@ -23,6 +23,8 @@ La relación no puede explicarse únicamente como una cuestión de límites muni
 
 Intervinieron derechos concejiles, contratos de aprovechamiento, jurisdicciones superpuestas, rentas y decisiones de tribunales.
 
+La dimensión histórica del pleito apícola se presenta en el artículo divulgativo [Las colmenas que llegaron a los tribunales](/pueblos/conjuntos-historicos/la-alberca/articulos/las-colmenas-que-llegaron-a-los-tribunales/).
+
 Su estudio permite conocer una parte fundamental de la historia de La Alberca y, al mismo tiempo, comprender mejor las dificultades históricas de las comunidades hurdanas.
 
 ---

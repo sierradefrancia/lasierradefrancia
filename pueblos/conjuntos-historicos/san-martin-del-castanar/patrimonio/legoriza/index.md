@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/san-martin-del-castanar/patrimonio/lego
 
 Las estructuras domésticas y funerarias descritas en el catálogo de 2006 permiten plantear una investigación del asentamiento más amplia que la identificación de una actividad económica. La mampostería granítica, la cerámica, las escorias y las pizarras mencionadas por las referencias disponibles pertenecen a categorías de evidencia distintas.
 
+La lectura divulgativa sobre las pizarras y sus límites interpretativos es [Una aldea escrita en piedra](/pueblos/conjuntos-historicos/san-martin-del-castanar/articulos/una-aldea-escrita-en-piedra/).
+
 La presencia de escorias puede orientar el estudio de procesos metalúrgicos, pero determinar qué operaciones se realizaban requiere caracterización de los residuos y de sus contextos. Las pizarras numéricas tampoco pueden identificarse automáticamente como registros de producción minera. Su interpretación exige examinar signos, asociaciones estratigráficas y paralelos.
 
 ## Cronología y comparación

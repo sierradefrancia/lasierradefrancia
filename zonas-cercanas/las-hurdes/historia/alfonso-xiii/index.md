@@ -11,7 +11,7 @@ last_modified_at: 2026-12-12
 
 # El viaje de Alfonso XIII a Las Hurdes (1922)
 
-En 1922 Alfonso XIII visitó Las Hurdes, tras trabajos médicos que habían puesto de manifiesto graves problemas sanitarios y sociales. Gregorio Marañón, José Goyanes y Enrique Bardají figuran entre los médicos vinculados a los antecedentes del viaje.
+En 1922 Alfonso XIII visitó Las Hurdes, tras trabajos médicos que habían puesto de manifiesto graves problemas sanitarios y sociales. [Gregorio Marañón](/personajes/gregorio-maranon/), José Goyanes y Enrique Bardají figuran entre los médicos vinculados a los antecedentes del viaje.
 
 ## Una mirada histórica
 

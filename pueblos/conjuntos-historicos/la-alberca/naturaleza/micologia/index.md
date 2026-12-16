@@ -17,6 +17,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/naturaleza/micologia/
 
 María Bausá Alcalde, [Hongos microscópicos de los alrededores de La Alberca (Salamanca)](https://dialnet.unirioja.es/descarga/articulo/2969727.pdf), introducción, documenta una expedición patrocinada por el Jardín Botánico de Madrid al entorno albercano, Peña de Francia, Batuecas y Las Mestas. La autora señala unas cien especies, diez primeras citas españolas y quince propuestas de especies nuevas. Propone además el género Dendroseptoria. Estas son afirmaciones históricas de la autora, no novedades taxonómicas validadas actualmente. Pendiente confirmar fecha bibliográfica, transcribir localidades y matrices por registro y contrastar nombres aceptados. No atribuir al municipio todos los materiales de la expedición.
 
+La investigación de María Bausá Alcalde y los hongos microscópicos inspira el artículo divulgativo [La mujer que buscaba un mundo invisible](/pueblos/conjuntos-historicos/la-alberca/articulos/un-mundo-invisible/).
+
 ## Investigación doctoral
 
 Sergio Pérez Gorjón (2008), [Contribución al estudio taxonómico, corológico y ecológico de los hongos Aphyllophorales s.l. y Gasterales s.l.](https://hdl.handle.net/10366/20470), Universidad de Salamanca, defendida el 12 de mayo de 2008. El [registro académico complementario](https://ekoizpen-zientifikoa.ehu.eus/documentos/5e4e71f32999524eaa94b2bd) identifica a José Sánchez Sánchez como director.

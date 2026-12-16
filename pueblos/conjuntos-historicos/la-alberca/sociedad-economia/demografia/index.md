@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/sociedad-economia/demografia
 
 La cifra oficial municipal a 1 de enero de 2025 es 1.034 habitantes; el Censo Anual de Población de esa fecha contabiliza 1.035. No deben combinarse denominadores entre series.
 
+La diferencia entre las cifras demográficas y las experiencias de la comunidad se plantea en [Un pueblo no es un censo](/pueblos/conjuntos-historicos/la-alberca/articulos/un-pueblo-no-es-un-censo/).
+
 | Edad (Censo 2025) | Personas | Porcentaje |
 |---|---:|---:|
 | Menores de 16 | 106 | 10,2 % |

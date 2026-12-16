@@ -14,7 +14,7 @@ Expediente PEF-PAT-025. Investigación documental abierta. Se han consultado ext
 
 La Casa Baja constituye el contrapunto residencial del santuario de altura. TERPAT la identifica como residencia invernal de los frailes. Su función permite entender la organización de la comunidad en dos emplazamientos, sin convertir ambos en un solo edificio ni presumir idéntica protección legal.
 
-José Fernández Arenas, en el estudio consultado (p. 170), relaciona el patio y los restos de la escalera con las formas constructivas de Martín de Santiago y con obras de mediados del siglo XVI. Se trata de una atribución estilística, no de un contrato de obra localizado. El pasaje señala asimismo una capilla del santuario fechada en 1545; no permite identificarla inequívocamente sin revisar el estudio completo.
+José Fernández Arenas, en el estudio consultado (p. 170), relaciona el patio y los restos de la escalera con las formas constructivas de [Martín de Santiago](/personajes/martin-de-santiago/) y con obras de mediados del siglo XVI. Se trata de una atribución estilística, no de un contrato de obra localizado. El pasaje señala asimismo una capilla del santuario fechada en 1545; no permite identificarla inequívocamente sin revisar el estudio completo.
 
 La ficha institucional desaconseja visitar la Casa Baja por su ubicación privada y deterioro. No se facilitan instrucciones de acceso.
 

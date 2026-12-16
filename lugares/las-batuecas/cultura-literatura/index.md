@@ -13,6 +13,8 @@ permalink: /lugares/las-batuecas/cultura-literatura/
 
 Lope de Vega, Tomás González de Manuel y Feijoo ofrecen perspectivas diferentes sobre el valle. Las tradiciones de aislamiento deben contrastarse con la ocupación documentada. Buñuel añade una dimensión cinematográfica y patrimonial.
 
+Como complemento divulgativo a las monografías, pueden consultarse los [artículos de Las Batuecas](/lugares/las-batuecas/articulos/).
+
 ## El valle real y el valle imaginado
 
 La imagen de Las Batuecas como territorio aislado tiene una historia propia. Debe estudiarse como fenómeno cultural, no como descripción literal de su población. Los documentos de aprovechamientos y jurisdicciones proporcionan un contraste necesario.

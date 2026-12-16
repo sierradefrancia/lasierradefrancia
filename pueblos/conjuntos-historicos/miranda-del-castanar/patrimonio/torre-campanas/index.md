@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/miranda-del-castanar/patrimonio/torre-c
 
 La disposición exenta de la torre es un rasgo significativo de la organización urbana. Su fecha de conclusión, 1612 según la ficha municipal, debe distinguirse de las fechas de fundición y sustitución de las campanas. La [iglesia parroquial](../iglesia/) posee su propia secuencia constructiva.
 
+El valor comunitario de las campanas se explora en el artículo divulgativo [Cuando hablaban las campanas](/pueblos/conjuntos-historicos/miranda-del-castanar/articulos/cuando-hablaban-las-campanas/).
+
 La financiación atribuida a los vecinos plantea una cuestión sobre la participación comunitaria en las obras. Para determinar si existieron repartimientos, aportaciones voluntarias o fondos concejiles se necesitan cuentas y acuerdos originales.
 
 ## El sonido como servicio colectivo

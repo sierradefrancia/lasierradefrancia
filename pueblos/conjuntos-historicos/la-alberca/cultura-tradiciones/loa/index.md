@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/loa/
 
 En el informe de 2022, José Luis Puerto distingue esta pieza mariana asuncionista del auto sacramental en sentido estricto, centrado en el misterio eucarístico. La denominación popular de loa se mantiene. Véase [la comparación comarcal de las loas](/patrimonio/fiestas-rituales/loa/), que relaciona esta obra con Majadas Viejas, Sotoserrano, Monforte y Sequeros sin igualar sus cronologías.
 
+Para una lectura divulgativa complementaria, consulta [La Loa: cuando la fe se convierte en teatro](/pueblos/conjuntos-historicos/la-alberca/articulos/cuando-la-fe-se-convierte-en-teatro/).
+
 ## Cronología y protección
 
 El Acuerdo 10/2022 de 13 de enero declaró la manifestación BIC inmaterial (BOE 23, 27 enero, pp. 11126–11129). La incoación de 15 marzo 2021 fue publicada en el BOE de 17 enero 2022, pp. 4499–4502. Los informes favorables de USAL y Centro de Estudios Salmantinos llevan fechas 12 y 15 octubre 2021.

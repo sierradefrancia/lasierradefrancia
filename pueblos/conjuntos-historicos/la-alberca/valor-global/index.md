@@ -13,6 +13,8 @@ description: "Una interpretación integrada del patrimonio, la comunidad y el te
 
 La Alberca reúne algo más difícil de conservar que una colección de monumentos: las relaciones entre un pueblo, sus recursos, sus instituciones y las personas que han transmitido su cultura. Su arquitectura es la expresión más visible de ese sistema, pero no su explicación completa.
 
+El futuro del patrimonio habitado se plantea como reflexión en [La Alberca que recibirán las próximas generaciones](/pueblos/conjuntos-historicos/la-alberca/articulos/la-alberca-del-manana/).
+
 Esta lectura integrada propone entender esas relaciones. No establece una clasificación de pueblos ni atribuye a La Alberca cualidades exclusivas que no hayamos comparado con otros lugares.
 
 ## La escala del pueblo y la escala del territorio

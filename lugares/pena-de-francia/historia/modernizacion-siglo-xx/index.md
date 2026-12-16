@@ -16,7 +16,7 @@ El santuario recuperado tras el retorno dominicano de 1900 necesitaba infraestru
 
 AHDOPE B-C-SAL-b-14/1-4 conserva notas sobre el deslinde del 6 de octubre de 1905 aprobado por Real Orden de 3 de mayo de 1906. La descripción atribuye 17 de 400 hectáreas al santuario para descanso de peregrinos. No se ha leído la Real Orden ni delimitado esas superficies; no equivalen a una afirmación sobre propiedad vigente.
 
-El documento 4 de B-C-SAL-b-14/3-4 es una copia del proyecto de camino vecinal El Cabaco–Monsagro, fechado el 28 de febrero de 1921, firmado por Ricardo López Molero y acompañado de plano. Su presencia en el archivo del santuario no prueba que el trazado alcanzara la cumbre ni que se ejecutase. Constituye una referencia transversal para investigar los accesos comarcales.
+El documento 4 de B-C-SAL-b-14/3-4 es una copia del proyecto de camino vecinal El Cabaco–Monsagro, fechado el 28 de febrero de 1921, firmado por [Ricardo López Molero](/personajes/ricardo-lopez-molero/) y acompañado de plano. Su presencia en el archivo del santuario no prueba que el trazado alcanzara la cumbre ni que se ejecutase. Constituye una referencia transversal para investigar los accesos comarcales.
 
 ## Recuperación institucional y material
 

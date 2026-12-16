@@ -19,6 +19,8 @@ La comparación de la trama de La Alberca con otras localidades puede completars
 
 Preguntas: ¿qué parcelario precede a las fachadas actuales?, ¿qué solares se fusionaron?, ¿qué vuelos son originales? No se atribuye un origen medieval a una parcela por su irregularidad.
 
+Sobre la interpretación cautelosa de la imagen histórica, véase el ensayo divulgativo [Las fotografías que hacen preguntas](/pueblos/conjuntos-historicos/la-alberca/articulos/fotografias-que-hacen-preguntas/).
+
 ## Referencias
 
 Véase el [registro bibliográfico del bloque](/pueblos/conjuntos-historicos/la-alberca/patrimonio/arquitectura-tradicional/). Consulta parcial de las fuentes, 24-11-2026; investigación abierta.

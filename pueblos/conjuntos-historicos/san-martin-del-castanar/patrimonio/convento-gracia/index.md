@@ -48,6 +48,8 @@ La [autoridad PARES 6087](https://pares.cultura.gob.es/ParesBusquedas20/catalogo
 
 El [estudio de Javier Herrera-Vicente, Cuadernos Medievales 36 (2024), pp. 43–57](https://fh.mdp.edu.ar/revistas/index.php/cm/article/view/7808/8154) relaciona la iglesia con la fundación episcopal, construcción hacia 1435 y consagración el 1-8-1437, siguiendo cronistas. Describe la intervención de Juan de Castilla en la capilla mayor, una ayuda de Isabel la Católica de 200.000 maravedíes para coro y tejado y una bóveda de 1718. Son atribuciones del estudio, no lectura propia de las escrituras originales.
 
+La ficha del investigador y su aportación al estudio del convento se recogen en [Javier Herrera-Vicente](/personajes/javier-herrera-vicente/).
+
 ## Archivos identificados
 
 - [AHN, fondo ES.28079.AHN/3.1.3.16.33](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1676301): descripción de fondo con fecha de formación 1826, un legajo y dos libros. No se han leído las unidades.

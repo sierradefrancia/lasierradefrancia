@@ -12,6 +12,8 @@ last_modified_at: 2026-12-07
 
 El Ayuntamiento sitúa el reconocimiento como villa en 1551 y la potestad judicial de sus alcaldes en 1562. Son referencias secundarias pendientes de cotejo con los instrumentos originales. El estudio [Señorío episcopal civitatense de la Villa de Monsagro](https://revistas.upsa.es/index.php/derechocanonico/article/download/708/875/2918) ofrece una vía específica de investigación jurídica. Su descripción decimonónica remite a Madoz: viviendas con espacio inferior para ganado, cultivos y actividad de curtidos.
 
+Los bienes construidos y sus límites documentales se reúnen en [patrimonio histórico de Monsagro](/pueblos/otros-pueblos/monsagro/patrimonio/).
+
 ## El llano de San Andrés
 La [reseña municipal](https://monsagro.es/algo-de-historia/) menciona un litigio prolongado con los dominicos de la Peña por este terreno, resuelto según dicha reseña a favor de los frailes. Recuperar expediente, fechas, partes y fallo; no confundirlo con el pleito del Pizarral de Ciudad Rodrigo. [Patronazgo de la Peña](/lugares/pena-de-francia/historia/fundacion-patronazgo/).
 

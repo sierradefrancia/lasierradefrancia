@@ -20,6 +20,8 @@ La autonomía municipal y judicial de aquella época debe distinguirse de la cap
 
 En 1756 Sequeros aparece en la documentación histórica como una población que consiguió emanciparse de la jurisdicción de Miranda del Castañar. La importancia del episodio reside en el cambio de autoridad sobre los asuntos locales, no en una supuesta fundación del pueblo en esa fecha. Las [Casas del Concejo](../../patrimonio/concejo/) tienen antecedentes anteriores, según el expediente patrimonial.
 
+El proceso jurisdiccional se expone de manera divulgativa en [1756: cuando Sequeros dejó de depender de Miranda](/pueblos/conjuntos-historicos/sequeros/articulos/1756/).
+
 El relato publicado por la Real Academia de la Historia en 1883 ofrece una pista excepcional: sus autores dicen haber conocido un expediente conservado en la localidad. Entre el acontecimiento y la publicación transcurrieron 127 años. Por ello interesa tanto lo que narra el texto como la posibilidad de recuperar el documento que sirvió de base.
 
 ## El coste de la emancipación

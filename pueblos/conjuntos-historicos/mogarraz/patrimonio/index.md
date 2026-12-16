@@ -29,6 +29,8 @@ permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/
 
 Antonio Cea Gutiérrez menciona una plaqueta de marfil atribuida al siglo XI en su pregón de 2011, publicado en [La Peña de Mogarraz de 2012](https://mogarraz.es/_mgz_pdf/mogarraz_2012.pdf). El expediente específico recoge una identificación museística propuesta; su procedencia completa sigue pendiente de cotejo. Extracto localizado el 24-11-2026.
 
+Como complemento para observar los bienes durante una visita, consulta [Mogarraz al detalle](/pueblos/conjuntos-historicos/mogarraz/visitar/al-detalle/).
+
 ## Iglesia y torre
 
 El expediente parlamentario de 2005 atribuye al maestro cantero Miguel del Peral la torre exenta, con obras entre febrero de 1684 y febrero de 1687. La revista local de 2009 también menciona el inicio en 1684. Debe comprobarse su posible dependencia de una fuente común y localizar contratos de obra.

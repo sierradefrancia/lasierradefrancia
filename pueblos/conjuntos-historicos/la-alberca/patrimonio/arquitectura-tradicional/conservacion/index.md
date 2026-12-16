@@ -19,6 +19,8 @@ La evaluación de cada edificio distinguirá fachada, estructura, distribución 
 
 El expediente urbanístico 22-206 aprobado en 2025 es una prioridad documental. [Publicación oficial](https://bocyl.jcyl.es/boletines/2025/02/12/pdf/BOCYL-D-12022025-22.pdf). Los anexos y fichas completas permanecen pendientes; véase [Conjunto histórico](/pueblos/conjuntos-historicos/la-alberca/conjunto-historico/). El registro de protección no se sustituye por una valoración estética.
 
+El equilibrio entre conservación y vida cotidiana se plantea en el ensayo [Proteger un pueblo habitado](/pueblos/conjuntos-historicos/la-alberca/articulos/proteger-un-pueblo-habitado/).
+
 ## Referencias
 
 Véase el [registro bibliográfico del bloque](/pueblos/conjuntos-historicos/la-alberca/patrimonio/arquitectura-tradicional/). Consulta parcial de las fuentes, 24-11-2026; investigación abierta.

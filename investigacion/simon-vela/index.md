@@ -15,6 +15,8 @@ permalink: /investigacion/simon-vela/
 
 Durante siglos, el nombre de Simón Vela ha permanecido unido a una de las montañas más conocidas de Salamanca.
 
+Como lectura divulgativa complementaria, diferenciada de los expedientes de investigación, se ofrecen los [artículos sobre Simón Vela](/personajes/simon-vela/articulos/).
+
 La tradición lo presenta como el hombre que encontró la imagen de Nuestra Señora de la Peña de Francia en 1434, después de una búsqueda extraordinaria.
 
 Su historia ha sido contada en libros, sermones, canciones y relatos populares.
@@ -174,6 +176,8 @@ La tradición ha transmitido explicaciones sobre su procedencia, pero debemos av
 
 La investigación documental y la investigación de la memoria popular pueden ofrecer respuestas diferentes.
 
+Los criterios generales de tratamiento de evidencias y dudas se explican en el [método de investigación del Atlas](/investigacion/metodo/).
+
 Un autor tardío puede presentar una procedencia concreta sin indicar de dónde obtuvo esa información.
 
 Una variante del nombre puede plantear problemas de identificación.
@@ -181,6 +185,8 @@ Una variante del nombre puede plantear problemas de identificación.
 Y una explicación repetida durante siglos puede depender de un testimonio anterior todavía no examinado.
 
 Por eso no queremos aceptar ni rechazar anticipadamente el origen francés de Simón.
+
+La identificación biográfica y sus problemas documentales se examinan en la monografía sobre los [orígenes franceses de Simón Vela](/personajes/simon-vela/origenes-franceses/).
 
 Queremos investigarlo.
 

@@ -21,6 +21,8 @@ La diferencia entre 1620 y 1630 en las referencias debe resolverse mediante lect
 
 Los estudios secundarios registrados mencionan disposiciones sobre castaños, madera, viñedo, caminos y puentes. Estas referencias ofrecen una perspectiva territorial: las ordenanzas regulaban actividades que no se limitaban al interior de la muralla.
 
+Una lectura divulgativa de la dimensión territorial de las ordenanzas es [La villa escrita: gobernar más allá de las murallas](/pueblos/conjuntos-historicos/miranda-del-castanar/articulos/la-villa-escrita/).
+
 La investigación deberá identificar el texto de cada disposición, sus destinatarios, excepciones y sanciones. No procede reconstruir los 189 artículos mencionados por un estudio a partir de referencias parciales.
 
 ## La villa y los lugares de su tierra

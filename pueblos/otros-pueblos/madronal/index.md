@@ -16,6 +16,8 @@ Localidad del sector meridional de la Sierra de Francia.
 
 El paisaje de frutales y la arquitectura popular ofrecen un punto de partida para estudiar la economía agraria y la memoria local. La cronología de los edificios, los documentos jurisdiccionales y las tradiciones se incorporarán cuando se contrasten fuentes específicas.
 
+Para ampliar la lectura de poblaciones serranas meridionales, consulta la ficha de [Pinedas](/pueblos/otros-pueblos/pinedas/).
+
 ## Paisaje y visita
 
 El recorrido por el núcleo y su entorno debe respetar las propiedades y los usos locales. Los itinerarios, servicios y condiciones de acceso requieren comprobación antes de recomendar recorridos concretos.

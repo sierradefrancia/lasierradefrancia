@@ -17,6 +17,8 @@ Registro: ALB-PAT-012.
 
 El estudio El culto a las Ánimas Benditas como manifestación de religiosidad popular en La Alberca, publicado en Mixticismos, p. 89, transmite una anotación del vicario Juan de los Hoyos Gómez fechada el 15 de noviembre de 1824 sobre una inhumación colectiva de huesos procedentes del osario. Según los ancianos consultados entonces, habían transcurrido unos 45 años desde la anterior. La ceremonia incluyó repiques durante un día y misas. La fecha anterior es una estimación retrospectiva, no un acta recuperada. Queda pendiente el libro original de difuntos.
 
+La memoria comunitaria de los difuntos se explora en el ensayo [Un lugar para recordar a quienes ya no están](/pueblos/conjuntos-historicos/la-alberca/articulos/un-lugar-para-recordar/).
+
 El mismo estudio describe tres hornacinas y una escalera granítica: la central destinada a luces devocionales y las laterales a restos craneales. MonumentalNet identifica el conjunto en el encuentro de la torre con la capilla del Rosario. Se mantiene un único registro del osario hasta comprobar la delimitación material.
 
 ## Cruces y paisaje

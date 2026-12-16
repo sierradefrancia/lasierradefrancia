@@ -12,6 +12,8 @@ last_modified_at: 2026-12-07
 
 Municipio del ámbito oriental serrano y de las Quilamas.
 
+Para comparar poblaciones del sector oriental serrano, consulta la ficha de [El Tornadizo](/pueblos/otros-pueblos/el-tornadizo/).
+
 ## Historia y patrimonio
 
 Estudiar los caminos de montaña, la arquitectura y los aprovechamientos forestales y apícolas. La cronología de los edificios, los documentos jurisdiccionales y las tradiciones se incorporarán cuando se contrasten fuentes específicas.

@@ -16,6 +16,8 @@ El proyecto, conocido inicialmente como *Retrata2-388*, tiene una historia que c
 
 La obra forma parte de la experiencia de visitar [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/). Conocer su génesis permite descubrir una realidad más profunda que su popular denominación de pueblo de las caras.
 
+El proyecto artístico puede entenderse dentro de la lectura global del pueblo en [Mogarraz en su conjunto](/pueblos/conjuntos-historicos/mogarraz/valor-global/).
+
 ## 1967: un archivo de identificación
 
 En el otoño de 1967, [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) fotografió a vecinos de Mogarraz para la obtención de documentos de identidad. El artículo publicado por Florencio Maíllo en la revista local en 2010 identifica un conjunto de 388 retratos y precisa que una primera selección de 43 se había difundido el año anterior.

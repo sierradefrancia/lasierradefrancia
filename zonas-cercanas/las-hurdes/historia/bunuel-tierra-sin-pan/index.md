@@ -11,7 +11,7 @@ last_modified_at: 2026-12-12
 
 # Luis Buñuel y Las Hurdes: Tierra sin pan
 
-Luis Buñuel rodó *Las Hurdes / Tierra sin pan* en 1933, con financiación de Ramón Acín y colaboración del fotógrafo Eli Lotar y del escritor Pierre Unik, entre otros. El estudio de Maurice Legendre fue un antecedente intelectual importante.
+[Luis Buñuel](/personajes/luis-bunuel/) rodó *Las Hurdes / Tierra sin pan* en 1933, con financiación de Ramón Acín y colaboración del fotógrafo Eli Lotar y del escritor Pierre Unik, entre otros. El estudio de Maurice Legendre fue un antecedente intelectual importante.
 
 ## Cine y realidad histórica
 

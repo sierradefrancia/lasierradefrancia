@@ -33,6 +33,8 @@ La diferencia importa.
 
 No es lo mismo conocer el nombre de un paraje que poder situar un monumento dentro de él. Su orientación, su proximidad a los caminos y su relación con otros elementos del paisaje podrían ayudarnos a comprender por qué se levantó allí.
 
+La evolución de este elemento puede descubrirse también en el artículo divulgativo [La cruz que no siempre estuvo allí](/pueblos/conjuntos-historicos/la-alberca/articulos/la-cruz-que-no-siempre-estuvo-alli/).
+
 Los cruceros formaron parte del paisaje religioso de numerosos pueblos. Podían señalar lugares de devoción, acompañar caminos o participar en determinadas prácticas comunitarias.
 
 Sin embargo, estas funciones generales no demuestran cuál tuvo originalmente la cruz de La Alberca.

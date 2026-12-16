@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 ## Una primera jornada
 Comenzar por el [museo de los Mares Antiguos](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/) si está abierto; reservar aproximadamente una hora según el portal autonómico. Continuar por la [ruta fósil](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/), desde calle El Portillo según el Ayuntamiento. Añadir la parroquia, las [eras](/pueblos/otros-pueblos/monsagro/eras/) y, según disponibilidad, el museo etnográfico o jardín botánico. Para una jornada más larga elegir un paseo fluvial adecuado. No se han medido tiempos de desplazamiento desde El Casarito ni accesibilidad. Confirmar horarios antes de salir.
 
+La información sobre la colección vegetal y las cautelas de inventario se amplía en [jardín botánico de Monsagro](/pueblos/otros-pueblos/monsagro/jardin-botanico/).
+
 ## Fuentes
 - [Ayuntamiento de Monsagro, turismo](https://monsagro.es/category/turismo/).
 - [Portal comarcal](https://turismosierradefrancia.es/nuestros-pueblos/monsagro/).

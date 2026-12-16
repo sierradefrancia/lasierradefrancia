@@ -72,7 +72,7 @@ La iglesia anterior constituye, por tanto, una de las grandes cuestiones abierta
 
 ## La reconstrucción del siglo XVIII
 
-La iglesia que hoy conocemos está vinculada al arquitecto Manuel de Larra Churriguera, integrante de una familia fundamental para comprender la arquitectura salmantina del siglo XVIII.
+La iglesia que hoy conocemos está vinculada al arquitecto [Manuel de Larra Churriguera](/personajes/manuel-de-larra-churriguera/), integrante de una familia fundamental para comprender la arquitectura salmantina del siglo XVIII.
 
 La descripción municipal sitúa la construcción del templo actual hacia 1730.
 

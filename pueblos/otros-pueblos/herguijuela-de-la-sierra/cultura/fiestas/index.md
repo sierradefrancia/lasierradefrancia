@@ -18,6 +18,8 @@ La celebración del 3 de febrero está recogida en la ficha municipal de la Dipu
 
 Las cintas de San Blas se relacionan tradicionalmente con la protección de la garganta. Su bendición y distribución forman parte de una devoción extendida por numerosas localidades salmantinas. En Herguijuela, la participación de los mayordomos añade una dimensión de responsabilidad comunitaria: junto a los actos religiosos aparece la atención a quienes participan en la fiesta.
 
+La dimensión arquitectónica del templo parroquial se estudia en su expediente de la [iglesia de la Asunción](/pueblos/otros-pueblos/herguijuela-de-la-sierra/patrimonio/iglesia-asuncion/).
+
 El convite tiene también interés gastronómico. Las migas, preparadas a partir del pan, pertenecen a una cocina de aprovechamiento muy extendida en el mundo rural. El caldo y las migas constituyen aquí una comida colectiva asociada al calendario invernal. La fuente no proporciona una receta local ni permite determinar si se mantiene exactamente la misma preparación en todas las ediciones.
 
 ### Una tradición compartida con otros pueblos serranos

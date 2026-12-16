@@ -21,7 +21,7 @@ En el territorio serrano conviven ambientes muy diferentes. Las zonas de transic
 
 La descripción de la IBA Peña de Francia de SEO/BirdLife identifica el ganado vacuno y lanar entre los usos del territorio. Su ámbito de 565,63 kilómetros cuadrados es mayor que el del parque natural y no coincide necesariamente con él. La ficha acredita la relevancia de estos aprovechamientos a escala territorial, no su distribución por fincas.
 
-La guía de paseos de ADRISS describe Aldeanueva de la Sierra como una transición entre la dehesa y la montaña, con ganado bovino, ovino y caprino en el entorno del pueblo. Esta observación divulgativa ayuda a comprender la continuidad del paisaje ganadero hacia las Quilamas, sin constituir un censo.
+La guía de paseos de ADRISS describe [Aldeanueva de la Sierra](/pueblos/otros-pueblos/aldeanueva-de-la-sierra/) como una transición entre la dehesa y la montaña, con ganado bovino, ovino y caprino en el entorno del pueblo. Esta observación divulgativa ayuda a comprender la continuidad del paisaje ganadero hacia las Quilamas, sin constituir un censo.
 
 La ficha de la Reserva de la Biosfera de las Sierras de Béjar y Francia del MITECO reconoce la ganadería porcina, ovina y caprina entre las actividades tradicionales, junto con la agricultura y la apicultura. Una publicación institucional de 2010–2011 añade expresamente el bovino. La reserva abarca un territorio mucho más amplio que el parque; las actividades descritas no pueden asignarse automáticamente a todos sus municipios.
 

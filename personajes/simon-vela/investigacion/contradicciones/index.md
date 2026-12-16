@@ -80,6 +80,8 @@ Pero tampoco debe omitirse.
 
 Las investigaciones consultadas mencionan fechas de septiembre y noviembre de 1436.
 
+Las interpretaciones propuestas, sin convertirlas en hechos demostrados, se reúnen en las [hipótesis de investigación](/personajes/simon-vela/investigacion/hipotesis/).
+
 ### Posibilidades
 
 1. Documentos distintos.

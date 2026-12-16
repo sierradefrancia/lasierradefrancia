@@ -38,3 +38,6 @@ En una visita breve, la separación entre iglesia y torre y los retratos ofrecen
 - **Jornada completa:** combina la visita urbana con una comida y una caminata si el grupo dispone de preparación y luz suficiente. Si deseas visitar varios interiores, considera separar el senderismo en otra jornada.
 
 Estos intervalos son propuestas editoriales, no tiempos medidos. No presuponen un punto de aparcamiento ni un itinerario señalizado. Mogarraz puede combinarse con La Alberca o Miranda del Castañar, pero dedicarle tiempo propio permite descubrir su identidad sin reducirlo a una parada fotográfica.
+
+
+Antes de organizar el recorrido, conviene consultar la [información práctica de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/visitar/informacion-practica/).

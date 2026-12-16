@@ -14,6 +14,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/naturaleza/inventario/
 
 Registro de referencias del atlas, no inventario de biodiversidad confirmada. Los identificadores ALB-NAT son registros locales de investigación, no identificadores taxonómicos globales. Se conserva la identidad de entidades supramunicipales y se enlaza con el [inventario geográfico](../../geografia-territorio/inventario/).
 
+La importancia de identificar los árboles veteranos sin atribuirles edades no verificadas se explora en [Los árboles que no caben en una generación](/pueblos/conjuntos-historicos/la-alberca/articulos/los-arboles-y-el-tiempo/).
+
 ## Estado de evidencia
 
 Todos los registros tienen estado provisional: se ha cotejado su procedencia interna en GitHub, no las fuentes externas originales en esta consolidación. A = referencia administrativa o institucional atribuida; B = referencia científica atribuida; D = referencia divulgativa o periodística; C = candidato de ámbito comarcal. Estas letras clasifican la procedencia, no certifican veracidad. La verificación externa requiere documento accesible, pasaje exacto, fecha, ámbito y, cuando proceda, registro biológico individual. Las afirmaciones de consulta de los artículos previos no se consideran evidencia independiente de acceso a las fuentes.

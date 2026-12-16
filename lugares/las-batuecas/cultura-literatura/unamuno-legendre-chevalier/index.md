@@ -12,6 +12,8 @@ permalink: /lugares/las-batuecas/cultura-literatura/unamuno-legendre-chevalier/
 
 El viaje de 1913 permite estudiar Las Batuecas en una red intelectual y territorial que incluye La Alberca, Las Hurdes y la Peña de Francia. No todos los testimonios de aquella expedición fueron escritos en el momento del viaje.
 
+Las referencias de edición y localización de los textos se reúnen en [obras y testimonios serranos de Unamuno](/personajes/miguel-de-unamuno/obras/).
+
 ## Preparación y cronología
 
 Una carta de Legendre a Unamuno fechada en París el 25 de julio de 1913, reproducida en [El viaje, Archivo de la Diputación de Cáceres](https://archivo.dip-caceres.es/wp-content/uploads/2024/01/03-031-032-011-El_viaje.pdf), anuncia su encuentro en Béjar, la Fonda de España, el recurso al guía Ignacio y dos mulas, y la intención de terminar en la Peña. Es un proyecto de itinerario, no una prueba de su realización exacta.

@@ -56,6 +56,8 @@ La hipótesis de que una tradición territorial influyera en la biografía poste
 
 El poder del 3 de julio de 1434, identificado por Juan A. Prieto Sayagués, constituye una vía concreta para investigar al personaje histórico. La fórmula transmitida lo vincula a la administración del culto. El original y sus copias deben cotejarse para averiguar si contienen datos personales adicionales, como residencia, procedencia o relaciones con testigos. No sabemos todavía si aportarán información sobre Francia.
 
+La comparación de tradiciones y testimonios discrepantes se desarrolla en [contradicciones documentales](/personajes/simon-vela/investigacion/contradicciones/).
+
 [Estudio de Prieto, p. 111, nota 18](https://addi.ehu.es/bitstream/handle/10810/73086/UHMPD259882.pdf?sequence=1#page=111) · [Expediente histórico](/personajes/simon-vela/historia/) · [Administración](/personajes/simon-vela/administracion/).
 
 ## Líneas abiertas

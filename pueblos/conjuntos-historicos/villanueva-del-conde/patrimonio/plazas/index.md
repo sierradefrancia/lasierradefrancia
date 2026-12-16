@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/villanueva-del-conde/patrimonio/plazas/
 
 La Plaza del Obispo y la Plaza de las Eras muestran una dimensión del pueblo distinta de las huertitas interiores. Mientras estas últimas se relacionan con parcelas domésticas, las plazas organizan funciones colectivas y permiten observar cómo el caserío se abre hacia espacios de reunión.
 
+Los usos festivos de estos espacios se contextualizan en [cultura y tradiciones de Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/cultura-tradiciones/).
+
 La documentación patrimonial sitúa ambas en la plataforma septentrional del núcleo y distingue los soportales de la Plaza del Obispo. Estos espacios cubiertos forman parte de la relación entre fachadas y circulación pública. Su historia concreta requiere estudiar los edificios que los delimitan.
 
 ## La Plaza de las Eras

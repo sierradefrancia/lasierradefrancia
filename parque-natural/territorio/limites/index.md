@@ -42,7 +42,7 @@ La separación provincial con Cáceres tiene relevancia jurídica, pero no defin
 
 Los procesos de dispersión de organismos, los incendios y la circulación del agua pueden afectar a terrenos situados a ambos lados de la frontera. La conservación de estos procesos requiere considerar una escala superior a la del parque, sin extender automáticamente su régimen jurídico a los territorios vecinos.
 
-La inclusión de una línea municipal en el perímetro tampoco significa que todos los municipios mencionados por el anexo formen parte del espacio protegido. Serradilla del Llano, Lagunilla, Valdelageve, Colmenar de Montemayor, Garcibuey y Cereceda de la Sierra aparecen como referencias de delimitación, pero no en la relación de quince municipios del artículo 3 y la ampliación.
+La inclusión de una línea municipal en el perímetro tampoco significa que todos los municipios mencionados por el anexo formen parte del espacio protegido. Serradilla del Llano, Lagunilla, Valdelageve, Colmenar de Montemayor, Garcibuey y [Cereceda de la Sierra](/pueblos/otros-pueblos/cereceda-de-la-sierra/) aparecen como referencias de delimitación, pero no en la relación de quince municipios del artículo 3 y la ampliación.
 
 ### Los ríos como límite y como conexión
 

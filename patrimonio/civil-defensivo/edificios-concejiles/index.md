@@ -40,6 +40,8 @@ El valor de estas ordenanzas reside también en mostrar que el patrimonio docume
 
 El registro ALB-PAT-002 identifica el edificio consistorial en Plaza Mayor, 11, frente a la Casa Ducal. La [monografía de la Plaza Mayor](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/plaza-mayor/) reúne sus referencias arquitectónicas y documentales.
 
+El conjunto de bienes civiles de este pueblo se reúne en su expediente de [patrimonio civil de La Alberca](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/).
+
 La inscripción ALB-PAT-003 contiene la fecha 1774 en un medallón de una columna central del soportal, según MonumentalNet. Es una evidencia localizada en un componente del edificio, no una datación completa de la construcción.
 
 La columna pudo pertenecer a una fase de obra, una reforma o una actuación conmemorativa. La identificación de esa fase exige estudiar su relación con las restantes columnas, las vigas, los muros y los documentos municipales.

@@ -100,6 +100,8 @@ Luciano Fernández Gómez utiliza 1289.
 
 La discrepancia exige examinar el documento transmitido y comprobar la conversión de la era hispánica.
 
+La discrepancia cronológica de las dehesas de Jurde y Batuecas se explica de forma divulgativa en [El año que no cuadraba](/pueblos/conjuntos-historicos/la-alberca/articulos/el-ano-que-no-cuadraba/).
+
 **Fuente:** Fernández Gómez (1984).
 
 ### El traslado de 1313

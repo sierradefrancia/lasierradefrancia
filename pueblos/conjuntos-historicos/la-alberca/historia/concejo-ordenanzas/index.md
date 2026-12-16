@@ -33,7 +33,9 @@ Para conocer su aplicación efectiva debemos contrastarla con pleitos, acuerdos 
 
 El 17 de septiembre de 1515 se proclamaron públicamente las ordenanzas de La Alberca ante los vecinos reunidos bajo el pórtico de la iglesia.
 
-La fecha y las circunstancias de la proclamación aparecen en la edición publicada por Gabrielle Berrogain en 1930.
+La proclamación de las ordenanzas se presenta de forma divulgativa en [Un día de septiembre de 1515](/pueblos/conjuntos-historicos/la-alberca/articulos/un-dia-de-septiembre-de-1515/).
+
+La fecha y las circunstancias de la proclamación aparecen en la edición publicada por [Gabrielle Berrogain](/personajes/gabrielle-berrogain/) en 1930.
 
 El documento no fue redactado íntegramente aquel día.
 

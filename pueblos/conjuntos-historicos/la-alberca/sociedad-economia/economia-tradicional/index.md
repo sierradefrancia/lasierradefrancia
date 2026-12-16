@@ -45,6 +45,8 @@ Referencias transmitidas por Puerto; originales no cotejados en esta fase. Miña
 
 Monsalvo Antón documenta la protección de los castañares de El Endrinal en 1461 y 1464 (p. 126, nota 73). El bosque constituía un recurso productivo además de un elemento del paisaje. Las ordenanzas regulaban el acceso a recursos y los conflictos entre usos.
 
+La relación histórica entre aprovechamientos y monte se explora en el artículo [El bosque que también construyeron nuestros antepasados](/pueblos/conjuntos-historicos/la-alberca/articulos/el-bosque-que-heredamos/).
+
 Un estudio catastral de 2023 asigna un 97 % de superficie a monte, pastos y terrenos naturalmente improductivos en la unidad histórica de La Alberca. No equivale a cobertura arbórea ni a la superficie del municipio actual. Los totales de colmenas y ganado que ofrece para el conjunto estudiado no pueden atribuirse únicamente a La Alberca.
 
 ## Apicultura y complementariedad territorial

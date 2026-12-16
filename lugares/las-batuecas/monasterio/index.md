@@ -19,7 +19,7 @@ El término desierto expresa una forma de retiro religioso, no la ausencia de ve
 
 ### Fundación y derechos territoriales
 
-La iniciativa carmelitana de finales del siglo XVI se vincula a Tomás de Jesús, Alonso de la Madre de Dios y Blas de San Alberto. Las licencias episcopales, las concesiones ducales y la primera celebración litúrgica son acontecimientos distintos. Las fechas transmitidas por la historiografía no deben fusionarse en una única fecha fundacional sin explicar qué representa cada una.
+La iniciativa carmelitana de finales del siglo XVI se vincula a [Tomás de Jesús](/personajes/tomas-de-jesus/), Alonso de la Madre de Dios y Blas de San Alberto. Las licencias episcopales, las concesiones ducales y la primera celebración litúrgica son acontecimientos distintos. Las fechas transmitidas por la historiografía no deben fusionarse en una única fecha fundacional sin explicar qué representa cada una.
 
 El litigio de 1601 con La Alberca muestra que el establecimiento religioso se insertó en un territorio con derechos previos. La fundación no demuestra que el valle estuviera deshabitado o careciera de aprovechamientos anteriores. Véase [historia territorial](/lugares/las-batuecas/historia/).
 

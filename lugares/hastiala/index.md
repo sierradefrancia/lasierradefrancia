@@ -19,6 +19,8 @@ La alineación Hastiala–Alto del Copero forma parte del conjunto de relieves s
 
 La documentación de una actividad universitaria de septiembre de 2024 describe una travesía desde el Paso de los Lobos hacia Monsagro por la Hastiala, con pedreras y sectores sin señalizar. No constituye una certificación de sendero homologado ni de transitabilidad actual. No confundirla con la etapa del GR-10. La visita requiere preparación de montaña y comprobación de meteorología, restricciones y recorrido; no se ofrece aquí un itinerario validado.
 
+La perspectiva del valle y el asentamiento se desarrolla en [geografía y paisaje de Monsagro](/pueblos/otros-pueblos/monsagro/geografia/).
+
 ## Relaciones
 
 - [Paso de los Lobos](/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/)

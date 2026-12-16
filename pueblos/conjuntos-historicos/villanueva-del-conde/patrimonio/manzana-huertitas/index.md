@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/villanueva-del-conde/patrimonio/manzana
 
 Desde las calles exteriores, la continuidad de las viviendas puede ocultar una de las características más interesantes del pueblo: el espacio de cultivo situado detrás de ellas. Las huertitas no son una plaza central ni un jardín público. Son parcelas relacionadas históricamente con las casas, separadas por pequeños muros y comunicadas mediante pasos.
 
+La relación entre plano urbano y parcelas cultivadas se explica también en [Un pueblo construido alrededor de sus huertas](/pueblos/conjuntos-historicos/villanueva-del-conde/articulos/huertas/).
+
 El expediente patrimonial vincula la formación de este perímetro a los caminos hacia Miranda del Castañar. La ficha arquitectónica de Grupo Tierra atribuye su cierre completo al siglo XVIII, aunque queda pendiente identificar los estudios en los que se apoya. Esta cronología no debe confundirse con la fecha de fundación del pueblo ni con su [emancipación jurisdiccional](../../historia/).
 
 ## Las callejinas

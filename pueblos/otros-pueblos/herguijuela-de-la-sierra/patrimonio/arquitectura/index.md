@@ -19,7 +19,7 @@ Luis Serrano-Piedecasas Fernández (p. 486) interpreta la población como un ase
 
 El portal Sierras de Salamanca propone una torre defensiva del XIV. Ambas son atribuciones, no resultados de una excavación fechada. No debe esperarse encontrar una fortaleza completa: el interés reside en reconocer las formas heredadas en el caserío habitado.
 
-El mismo trabajo compara el trazado lineal de Garcibuey, el recinto oval de Molinillo y las estructuras de Villanueva del Conde y La Alberca. Las semejanzas permiten estudiar las respuestas urbanas a la topografía y a los caminos, sin asumir que todos los recintos tuvieron idéntica función.
+El mismo trabajo compara el trazado lineal de Garcibuey, el recinto oval de [Molinillo](/pueblos/otros-pueblos/molinillo/) y las estructuras de Villanueva del Conde y La Alberca. Las semejanzas permiten estudiar las respuestas urbanas a la topografía y a los caminos, sin asumir que todos los recintos tuvieron idéntica función.
 
 ## Viviendas y espacios comunes
 

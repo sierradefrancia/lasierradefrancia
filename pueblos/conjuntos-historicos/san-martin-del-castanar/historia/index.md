@@ -24,6 +24,8 @@ La fundación del [convento de Gracia](../patrimonio/convento-gracia/) durante e
 
 El [condado de Miranda](/pueblos/conjuntos-historicos/miranda-del-castanar/historia/condado/) ofrece un contraste entre señorío nobiliario y episcopal. Las emancipaciones atribuidas a Sequeros y Villanueva en el XVIII no deben equipararse a la solicitud de San Martín de 1574: esta última, según el registro disponible, no prosperó.
 
+La relación entre instituciones históricas, paisaje y patrimonio se sintetiza en [San Martín en su conjunto](/pueblos/conjuntos-historicos/san-martin-del-castanar/valor-global/).
+
 ## Registro documental anterior
 
 Las afirmaciones de consulta del registro previo quedan pendientes de cotejo reproducible en esta revisión editorial.

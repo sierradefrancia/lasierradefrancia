@@ -42,6 +42,8 @@ Consulta: 24-11-2026. Pendiente contrastar distribución sectorial, estacionalid
 
 Entre 2023 y 2024 la renta disponible media declarada aumentó 1.927 euros (10,4 % nominal), mientras la bruta aumentó 2.532 euros (11,6 %). El número de declaraciones pasó de 494 a 495. La estabilidad aproximada del número de declaraciones no demuestra que se trate de las mismas personas ni permite atribuir el incremento a una actividad concreta.
 
+Las actividades económicas más allá de la visita se explican de forma divulgativa en [La Alberca que trabaja mientras la visitamos](/pueblos/conjuntos-historicos/la-alberca/articulos/mas-alla-del-turismo/).
+
 La comparación con la [estructura sectorial](../turismo-economia/) requiere datos compatibles por periodo y ámbito. Para estudiar bienestar material de residentes conviene incorporar el Atlas de Distribución de Renta de los Hogares del INE, sin mezclar sus unidades con las declaraciones tributarias.
 
 *Cálculos y síntesis del corpus existente; sin nuevo cotejo externo.*

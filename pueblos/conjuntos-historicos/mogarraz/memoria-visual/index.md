@@ -13,7 +13,7 @@ permalink: /pueblos/conjuntos-historicos/mogarraz/memoria-visual/
 
 ## Antes de 1967
 
-Una publicación de Salamanca RTV Al Día del 24 de septiembre de 2018 atribuye dos fotografías de 1918 a Jules Gervais-Courtellemont y otra de 1925 a Ruth Matilda Anderson. Identifica la plaza del Solano y la calle de la Fuente de la Pila en las primeras. Son referencias para localizar los originales, comprobar fechas y estudiar las transformaciones del paisaje urbano.
+Una publicación de Salamanca RTV Al Día del 24 de septiembre de 2018 atribuye dos fotografías de 1918 a [Jules Gervais-Courtellemont](/personajes/jules-gervais-courtellemont/) y otra de 1925 a Ruth Matilda Anderson. Identifica la plaza del Solano y la calle de la Fuente de la Pila en las primeras. Son referencias para localizar los originales, comprobar fechas y estudiar las transformaciones del paisaje urbano.
 
 ## Un archivo convertido en arte
 

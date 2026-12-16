@@ -18,7 +18,7 @@ La historia visual serrana no comienza con los retratos de identidad de 1967. Lo
 
 Florencio Maíllo, en su estudio de 2009 (FOT-F-001), relaciona a Venancio Gombáu con las ilustraciones atribuidas a 1908 para *Por la España desconocida*, de Marcos Rafael Blanco-Belmonte. El subtítulo del libro vincula La Alberca, Las Hurdes, Batuecas y Peña de Francia. Esta pista permite buscar una serie territorial, no solo fotografías aisladas. Queda pendiente localizar la edición, sus láminas y los créditos individuales.
 
-La misma investigación menciona a Kurt Hielscher y a Ruth Matilda Anderson. Para esta última señala también Sequeros y Villanueva del Conde, además de Mogarraz y La Alberca. Estas menciones amplían el ámbito de búsqueda de su [monografía](/personajes/ruth-matilda-anderson/), pero no constituyen todavía un catálogo de negativos.
+La misma investigación menciona a [Kurt Hielscher](/personajes/kurt-hielscher/) y a Ruth Matilda Anderson. Para esta última señala también Sequeros y Villanueva del Conde, además de Mogarraz y La Alberca. Estas menciones amplían el ámbito de búsqueda de su [monografía](/personajes/ruth-matilda-anderson/), pero no constituyen todavía un catálogo de negativos.
 
 ## Inventario inicial de referencias visuales
 

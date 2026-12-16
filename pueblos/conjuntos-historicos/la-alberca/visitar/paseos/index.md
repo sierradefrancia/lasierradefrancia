@@ -13,6 +13,8 @@ permalink: /pueblos/conjuntos-historicos/la-alberca/visitar/paseos/
 
 Hay días en los que no apetece llevar una mochila ni seguir una ruta. Solo salir, respirar y caminar un rato. La Alberca también es para esos días.
 
+Para adaptar el paseo a una visita familiar, consulta la guía [La Alberca con niños](/pueblos/conjuntos-historicos/la-alberca/visitar/con-ninos/).
+
 ## Un paseo entre casas
 Empieza en la Plaza Mayor, acércate a la iglesia y deja que las calles próximas te inviten a cambiar de dirección. Regresa por donde te resulte más cómodo. Busca los soportales, las fuentes y los balcones; no hace falta completar un circuito.
 
@@ -23,6 +25,8 @@ Las ermitas de [San Blas](../../patrimonio/patrimonio-religioso/san-blas/) y [Sa
 Pregunta por los accesos al Camino de las Raíces y considera caminar solo un tramo de ida y vuelta si está permitido y señalizado. No necesitas completar la circular. Acuerda un punto de regreso antes de salir, especialmente si vas con niños o dispones de poca luz.
 
 Estas son propuestas de paseo, no circuitos medidos. No hemos comprobado todavía distancias, pendientes ni continuidad de aceras. Si buscas una caminata más larga, consulta [Senderismo](../senderismo/).
+
+Como reflexión para descubrir el patrimonio fuera del caserío, puede leerse [El pueblo que no termina en sus casas](/pueblos/conjuntos-historicos/la-alberca/articulos/el-pueblo-que-no-termina-en-sus-casas/).
 
 [Volver a Visitar La Alberca](../)
 
