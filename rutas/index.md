@@ -381,6 +381,8 @@ Cada recorrido podrá convertirse así en una forma de interpretar el territorio
 
 ## Rutas de montaña
 
+[Explorar las rutas de montaña](/rutas/montana/).
+
 La Peña de Francia y otras elevaciones de la comarca ofrecen recorridos de especial interés paisajístico y geográfico.
 
 Las rutas de montaña requieren una atención particular a las condiciones meteorológicas, los desniveles, la orientación y la seguridad.
