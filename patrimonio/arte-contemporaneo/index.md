@@ -26,6 +26,8 @@ Estas relaciones no convierten automáticamente toda intervención en patrimonio
 
 ## Mogarraz: el retrato como memoria pública
 
+[Los retratos de Mogarraz: estudio de Retrata2-388](/patrimonio/arte-contemporaneo/retratos-mogarraz/). Génesis pictórica, emplazamiento, evolución y recepción artística.
+
 Los retratos de [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/) constituyen uno de los ejemplos más representativos de la relación entre creación contemporánea y memoria colectiva de la Sierra.
 
 El punto de partida fue el trabajo fotográfico de [Alejandro Martín Criado](/personajes/alejandro-martin-criado/) en 1967: imágenes producidas para la identificación personal de los vecinos. El [expediente de memoria visual de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/memoria-visual/) permite recuperar el contexto de aquellas fotografías, las colaboraciones necesarias para su documentación y las publicaciones a través de las cuales comenzaron a difundirse.
