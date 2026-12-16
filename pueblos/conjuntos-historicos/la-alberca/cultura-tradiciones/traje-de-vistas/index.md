@@ -5,7 +5,7 @@ title: Traje de Vistas
 parent: Cultura y tradiciones
 grand_parent: La Alberca
 nav_order: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 permalink: /pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/traje-de-vistas/
 ---
 
@@ -35,7 +35,7 @@ Consulta documental: 24-11-2026. Investigación abierta.
 
 ## Ámbito territorial
 
-Este estudio se limita al conjunto albercano y sus usos documentados. La comparación de indumentaria, joyería y bordado entre pueblos corresponde a [Patrimonio y cultura de la Sierra de Francia](/patrimonio/). No se presupone exclusividad de las técnicas o motivos.
+Este estudio se limita al conjunto albercano y sus usos documentados. La comparación de indumentaria, joyería y bordado entre pueblos se desarrolla en la [monografía temática del Traje de Vistas](/patrimonio/indumentaria/traje-de-vistas/), que incorpora inventarios, comparación con el Museo Sorolla, contexto matrimonial y diferencias con Mogarraz. No se presupone exclusividad de las técnicas o motivos.
 
 ## El conjunto y sus usos
 
