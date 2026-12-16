@@ -4,7 +4,7 @@ title: "Cultura y tradiciones de Mogarraz"
 parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 description: "Religiosidad popular, cofradías e indumentaria de Mogarraz."
 permalink: /pueblos/conjuntos-historicos/mogarraz/cultura-tradiciones/
 has_children: true
@@ -51,3 +51,7 @@ El ofertorio permite estudiar la utilización ceremonial de prendas y joyas, mie
 Las fotografías de procesiones atribuidas a Ruth Matilda Anderson en 1925 ofrecen una vía para comparar prácticas festivas con testimonios posteriores. Su localización y derechos se investigan en [memoria visual](../memoria-visual/).
 
 **Alcance documental:** ampliación basada en las referencias ya registradas, pendientes de cotejo reproducible.
+
+## Juegos tradicionales y memoria infantil
+
+Fabio García Heras Hernández recogió testimonios de vecinos sobre la china, el todo y el tango en la revista local de 2017. Estos juegos muestran el interés del vocabulario, los objetos recreativos y las formas de convivencia recordadas por generaciones anteriores. Véase el [estudio comarcal de juegos tradicionales](/patrimonio/inmaterial/juegos/) y la [publicación original, p. 35](https://mogarraz.es/_mgz_pdf/mogarraz_2017.pdf#page=35). Su descripción no constituye un inventario exhaustivo de juegos vigentes.
