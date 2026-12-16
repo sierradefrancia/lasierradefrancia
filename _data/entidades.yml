@@ -1000,3 +1000,77 @@
   type: Taxon
   name: "Amanita caesarea"
   url: "/parque-micologico/setas/oronjas/"
+
+# SEO009: entidades geográficas, museos y patrimonio material con ficha propia.
+# Los espacios de límites compartidos o solapados no reciben parent_url.
+- id: paso-de-los-lobos
+  type: Landform
+  name: "Paso de los Lobos"
+  url: "/lugares/pena-de-francia/geografia-territorio/paso-de-los-lobos/"
+  description: "Collado y enclave territorial de la Sierra de Francia; la monografía distingue el collado, el mirador y el afloramiento geológico."
+
+- id: reserva-biosfera-sierras-bejar-francia
+  type: Place
+  name: "Reserva de la Biosfera de las Sierras de Béjar y Francia"
+  url: "/parque-natural/figuras-proteccion/reserva-de-la-biosfera/"
+  description: "Figura territorial de la UNESCO diferenciada del parque natural."
+
+- id: meandro-del-melero
+  type: Landform
+  name: "Meandro del Melero"
+  url: "/zonas-cercanas/las-hurdes/lugares-de-interes/meandro-del-melero/"
+  description: "Meandro del río Alagón en un espacio de transición entre Salamanca y Cáceres."
+
+- id: rebollosa
+  type: Place
+  name: "Rebollosa"
+  url: "/pueblos/otros-pueblos/herguijuela-de-la-sierra/rebollosa/"
+  parent_url: "/pueblos/otros-pueblos/herguijuela-de-la-sierra/"
+
+- id: casa-parque-la-alberca
+  type: Place
+  name: "Casa del Parque Las Batuecas–Sierra de Francia"
+  url: "/parque-natural/uso-publico/casa-del-parque/"
+  parent_url: "/pueblos/conjuntos-historicos/la-alberca/"
+
+- id: casa-artesanias-mogarraz
+  type: Museum
+  name: "Casa de las Artesanías de Mogarraz"
+  url: "/pueblos/conjuntos-historicos/mogarraz/patrimonio/casa-artesanias/"
+  parent_url: "/pueblos/conjuntos-historicos/mogarraz/"
+
+- id: museo-etnografico-monsagro
+  type: Museum
+  name: "Museo etnográfico de Monsagro"
+  url: "/pueblos/otros-pueblos/monsagro/museo-etnografico/"
+  parent_url: "/pueblos/otros-pueblos/monsagro/"
+
+- id: humilladero-cristo-batallas-sequeros
+  type: Place
+  name: "Humilladero del Cristo de las Batallas de Sequeros"
+  url: "/pueblos/conjuntos-historicos/sequeros/patrimonio/humilladero/"
+  parent_url: "/pueblos/conjuntos-historicos/sequeros/"
+
+- id: casas-concejo-sequeros
+  type: Place
+  name: "Conjunto de las Casas del Concejo y torre de Sequeros"
+  url: "/pueblos/conjuntos-historicos/sequeros/patrimonio/concejo/"
+  parent_url: "/pueblos/conjuntos-historicos/sequeros/"
+
+- id: ermita-san-marcos-la-alberca
+  type: Place
+  name: "Ruinas de la ermita de San Marcos de La Alberca"
+  url: "/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-religioso/san-marcos/"
+  parent_url: "/pueblos/conjuntos-historicos/la-alberca/"
+
+- id: crucero-barrio-nuevo-la-alberca
+  type: Place
+  name: "Crucero del Barrio Nuevo de La Alberca"
+  url: "/pueblos/conjuntos-historicos/la-alberca/patrimonio/elementos-patrimoniales/crucero-barrio-nuevo/"
+  parent_url: "/pueblos/conjuntos-historicos/la-alberca/"
+
+- id: crucero-san-antonio-la-alberca
+  type: Place
+  name: "Crucero de San Antonio de La Alberca"
+  url: "/pueblos/conjuntos-historicos/la-alberca/patrimonio/elementos-patrimoniales/crucero-san-antonio/"
+  parent_url: "/pueblos/conjuntos-historicos/la-alberca/"

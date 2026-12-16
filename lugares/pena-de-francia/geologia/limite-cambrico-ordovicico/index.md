@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "El límite Cámbrico-Ordovícico en la Sierra de Francia"
-parent: Geología
+parent: "Geología de la Peña de Francia"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
 description: "Investigación del límite Cámbrico-Ordovícico en la Sierra de Francia: conglomerados, ambientes sedimentarios y revisión estratigráfica."

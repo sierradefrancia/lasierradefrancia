@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Manantiales"
-parent: "Hidrografía"
+parent: "Hidrografía serrana: ríos y cuencas"
 grand_parent: "Geografía y paisaje"
 nav_order: 4
 has_children: false

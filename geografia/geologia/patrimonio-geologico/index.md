@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Patrimonio geológico"
-parent: "Geología"
+parent: "Geología serrana: rocas y relieve"
 grand_parent: "Geografía y paisaje"
 nav_order: 4
 has_children: false

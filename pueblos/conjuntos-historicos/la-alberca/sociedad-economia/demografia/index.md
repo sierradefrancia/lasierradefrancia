@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Demografía"
+title: "Demografía de La Alberca"
 parent: Sociedad y economía
 grand_parent: La Alberca
 nav_order: 1

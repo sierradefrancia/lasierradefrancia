@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Tectónica"
-parent: "Geología"
+parent: "Geología serrana: rocas y relieve"
 grand_parent: "Geografía y paisaje"
 nav_order: 3
 has_children: false

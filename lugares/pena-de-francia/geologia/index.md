@@ -1,7 +1,7 @@
 ---
 last_modified_at: 2026-12-07
 layout: default
-title: Geología
+title: "Geología de la Peña de Francia"
 parent: Peña de Francia
 grand_parent: Lugares de interés
 nav_order: 3

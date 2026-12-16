@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Arroyos"
-parent: "Hidrografía"
+parent: "Hidrografía serrana: ríos y cuencas"
 grand_parent: "Geografía y paisaje"
 nav_order: 3
 has_children: false

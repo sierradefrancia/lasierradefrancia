@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Puentes y caminos históricos
+title: "Puentes y caminos del patrimonio serrano"
 parent: Patrimonio agrario e hidráulico
 grand_parent: Patrimonio y cultura
 permalink: /patrimonio/agrario-hidraulico/puentes/

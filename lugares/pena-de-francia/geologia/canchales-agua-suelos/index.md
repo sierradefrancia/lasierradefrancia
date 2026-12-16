@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Canchales, manantiales y suelos de la Peña de Francia
-parent: Geología
+parent: "Geología de la Peña de Francia"
 grand_parent: Peña de Francia
 last_modified_at: 2026-11-25
 description: "Canchales cuarcíticos, surgencias y suelos de la Peña de Francia: evidencias geológicas, hidrogeológicas y relaciones ecológicas."

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Monasterios y conventos
+title: "Patrimonio de monasterios y conventos"
 parent: Patrimonio religioso serrano
 grand_parent: Patrimonio y cultura
 permalink: /patrimonio/religioso/monasterios/

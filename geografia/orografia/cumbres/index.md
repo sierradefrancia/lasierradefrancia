@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Cumbres"
+title: "Cumbres y orografía serrana"
 parent: "Orografía"
 grand_parent: "Geografía y paisaje"
 nav_order: 1

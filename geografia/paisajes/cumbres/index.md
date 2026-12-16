@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Cumbres"
+title: "Paisajes de cumbres"
 parent: "Unidades de paisaje"
 grand_parent: "Geografía y paisaje"
 nav_order: 1

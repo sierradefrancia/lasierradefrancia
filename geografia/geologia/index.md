@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Geología"
+title: "Geología serrana: rocas y relieve"
 parent: "Geografía y paisaje"
 nav_order: 2
 has_children: true

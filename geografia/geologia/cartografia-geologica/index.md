@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Cartografía geológica"
-parent: "Geología"
+parent: "Geología serrana: rocas y relieve"
 grand_parent: "Geografía y paisaje"
 nav_order: 5
 has_children: false

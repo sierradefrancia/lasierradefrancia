@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Monasterios y conventos"
+title: "Historia de los monasterios y conventos"
 parent: "Historia religiosa"
 grand_parent: "Historia de la Sierra de Francia"
 nav_order: 3

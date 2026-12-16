@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Puentes y caminos históricos
+title: "Puentes y caminos históricos de La Alberca"
 parent: Patrimonio civil
 grand_parent: Patrimonio
 nav_order: 6

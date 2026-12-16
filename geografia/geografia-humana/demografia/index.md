@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Demografía"
+title: "Demografía y población de la Sierra"
 parent: "Geografía humana"
 grand_parent: "Geografía y paisaje"
 nav_order: 2
