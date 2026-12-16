@@ -471,6 +471,8 @@ El estudio del patrimonio agrario conectará esta sección con Geografía y pais
 
 ## Arte contemporáneo y paisaje
 
+[Arte contemporáneo y representación de la Sierra de Francia](/patrimonio/arte-contemporaneo/): retratos de Mogarraz, caminos artísticos, escultura, pintura, fotografía, literatura y creación actual.
+
 La Sierra de Francia también ha desarrollado iniciativas culturales contemporáneas que dialogan con su patrimonio y su entorno natural.
 
 Entre ellas destacan los Caminos de Arte en la Naturaleza:
