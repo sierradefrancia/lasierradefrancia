@@ -197,6 +197,8 @@ Evitaremos utilizar expresiones como "apto para todos" sin comprobar las caracte
 
 ### Senda de los Castaños Centenarios de El Casarito
 
+[Consultar la ficha completa de la senda adaptada](/rutas/forestales/castanos-centenarios/): pendientes, firme, descansos, patrimonio forestal y estacionalidad.
+
 **El Casarito, Nava de Francia.**
 
 La Senda de los Castaños Centenarios es uno de los recorridos más interesantes del entorno de El Casarito.
