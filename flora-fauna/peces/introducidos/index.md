@@ -57,6 +57,8 @@ Los embalses modifican la velocidad de corriente, profundidad y régimen térmic
 
 En el sistema del Alagón interesa estudiar la relación entre tramos fluviales y aguas embalsadas, incluida la influencia de las infraestructuras situadas fuera del Parque Natural. El río Francia y los cursos de Las Batuecas requieren análisis a escala de tramo. La presencia de una especie introducida aguas abajo no acredita su llegada a todas las cabeceras.
 
+La gestión de las invasiones biológicas en el espacio protegido, sin equiparar especie introducida con invasora, se aborda en [especies invasoras en el Parque Natural](/parque-natural/amenazas/especies-invasoras/).
+
 La restauración de la conectividad debe valorar tanto los beneficios para las poblaciones nativas como el posible acceso de especies introducidas a refugios previamente aislados. No existe una solución universal aplicable a todas las barreras.
 
 ## Pequeñas aguas y anfibios

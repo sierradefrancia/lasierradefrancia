@@ -208,6 +208,8 @@ La evolución de estos ambientes está estrechamente relacionada con los cambios
 
 La flora del territorio comprende árboles, arbustos, plantas herbáceas, helechos, musgos y otros grupos vegetales.
 
+Para profundizar en un árbol característico de los bosques serranos, consulta la [monografía del roble rebollo (Quercus pyrenaica)](/flora-fauna/flora-vascular/arboles/rebollo/).
+
 Su distribución depende de las condiciones ambientales y de la historia del paisaje.
 
 La investigación botánica permitirá documentar especies, comunidades, adaptaciones y relaciones ecológicas.

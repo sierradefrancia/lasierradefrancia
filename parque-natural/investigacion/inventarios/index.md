@@ -17,6 +17,8 @@ Conocer la biodiversidad de la Sierra de Francia requiere algo más que reunir n
 
 El Parque Natural reúne ambientes forestales, roquedos, cursos de agua, pastizales y paisajes agrarios. Cada uno exige métodos de observación diferentes. Un censo de árboles, un muestreo de peces y un catálogo de líquenes no pueden interpretarse mediante los mismos indicadores.
 
+La relación entre inventario biológico y protección se amplía en [especies protegidas del Parque Natural](/parque-natural/conservacion/especies-protegidas/).
+
 Esta página reúne antecedentes documentales y explica cómo utilizar los inventarios ambientales. Los registros taxonómicos individuales se desarrollan en [Flora y fauna](/flora-fauna/), mientras que aquí interesa su relación con el conocimiento y la gestión del espacio protegido.
 
 ## Un inventario histórico de hábitats

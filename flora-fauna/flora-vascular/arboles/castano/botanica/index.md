@@ -14,6 +14,8 @@ description: "Identificación, órganos vegetativos y reproductores, arquitectur
 
 El castaño europeo es una fagácea caducifolia cuya identidad puede reconocerse mediante la combinación de hojas, yemas, flores y frutos. Su aspecto general, en cambio, depende considerablemente de la edad, el ambiente y el manejo. Esta distinción resulta especialmente importante en la Sierra de Francia, donde conviven árboles de fruto, ejemplares veteranos y masas forestales.
 
+La historia geográfica del taxón se amplía en [origen y distribución del castaño](/flora-fauna/flora-vascular/arboles/castano/origen-distribucion/).
+
 ## Identidad taxonómica
 
 El nombre científico es *Castanea sativa* Mill. La abreviatura Mill. corresponde al botánico Philip Miller, autor del nombre. El género *Castanea* pertenece a la familia Fagaceae, dentro del orden Fagales. Comparte familia con *Quercus* y *Fagus*, aunque constituye un género diferente.

@@ -15,6 +15,8 @@ description: "Rutas de interpretación micológica en la Sierra de Francia: cast
 
 Caminar por un bosque permite conocer los hongos desde una perspectiva distinta de la recolección. Las raíces, la hojarasca, los troncos y las cavidades de los árboles forman parte de un sistema vivo que puede interpretarse durante todo el año.
 
+La perspectiva económica del aprovechamiento micológico se desarrolla en [micología y desarrollo rural](/parque-micologico/economia/desarrollo-rural/).
+
 Esta guía complementa el catálogo de [rutas de la Sierra de Francia](/rutas/). No establece nuevos senderos señalizados ni certifica que los recorridos estén abiertos o autorizados para recoger setas.
 
 ## La red provincial de senderos micológicos

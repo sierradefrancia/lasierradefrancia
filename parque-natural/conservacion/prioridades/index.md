@@ -38,6 +38,8 @@ La conservación de los refugios rocosos y de la permeabilidad del terreno inter
 
 La integridad de las pedreras también importa para la flora de fisuras y los suelos discontinuos. Evitar la alteración innecesaria de bloques y respetar las restricciones de acceso contribuye a conservar estos ambientes. No se divulgan localizaciones sensibles. Véanse [Roquedos y canchales](/parque-natural/ecosistemas/roquedos/) y [Lagartija batueca](/lugares/pena-de-francia/naturaleza/lagartija-batueca/).
 
+El marco de planificación y gestión en el que se integran estas prioridades se desarrolla en la sección de [gestión del Parque Natural](/parque-natural/gestion/).
+
 ### Conservar la heterogeneidad de la montaña
 
 En la Peña de Francia y las sierras próximas, la alternancia de crestas, canchales, matorrales y pequeños ambientes húmedos genera condiciones contrastadas. La protección de una especie rupícola no consiste únicamente en conservar la superficie total de roca. Importan la disposición de los bloques, las fisuras, la vegetación circundante y las posibilidades de desplazamiento.

@@ -25,6 +25,8 @@ La descripción arquitectónica consultada procede de una copia digital de ident
 
 La edición de Gabrielle Berrogain de las ordenanzas de La Alberca y sus términos, publicada en el Anuario de Historia del Derecho Español en 1930, utiliza un traslado de 1668, no el manuscrito original. La publicación de las ordenanzas tuvo lugar el 17 de septiembre de 1515 bajo el pórtico de la iglesia parroquial. El texto distingue disposiciones antiguas y otras recientes. La copia indica además que el original se custodiaba en el archivo concejil situado en la iglesia.
 
+Para una comparación territorial de la arquitectura del gobierno local, consulta los [edificios concejiles serranos](/patrimonio/civil-defensivo/edificios-concejiles/).
+
 Esto documenta una organización concejil anterior a 1774 y una relación histórica entre gobierno local y espacio religioso. No acredita que la casa consistorial actual existiera en 1515.
 
 Las ordenanzas abarcaban La Alberca y su socampana dentro de la jurisdicción de Granadilla, con relaciones históricas con Las Hurdes y Las Batuecas. El estudio jurídico de la potestad de ordenanza de los concejos castellanos utiliza La Alberca como ejemplo de una aldea con capacidad normativa propia. No debe equipararse esa capacidad a la autonomía municipal contemporánea.

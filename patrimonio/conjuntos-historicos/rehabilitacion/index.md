@@ -12,6 +12,8 @@ description: "Conservación de los pueblos históricos serranos, rehabilitación
 
 Conservar un pueblo histórico no significa impedir que cambie. Las viviendas necesitan mantenimiento, las familias requieren servicios adecuados y los edificios públicos deben responder a necesidades contemporáneas. El desafío consiste en compatibilizar estas transformaciones con la conservación de los testimonios materiales y las relaciones espaciales que explican la historia del lugar.
 
+Para distinguir la intervención urbana de los criterios aplicables a otros bienes culturales, consulta [restauración y rehabilitación del patrimonio](/patrimonio/proteccion-transmision/restauracion/).
+
 En la Sierra de Francia, esta cuestión afecta tanto a las casas de entramado como a los edificios de piedra, las plazas, las murallas y los espacios agrícolas integrados en los núcleos. Cada elemento requiere una lectura específica.
 
 ## Conservar algo más que la imagen

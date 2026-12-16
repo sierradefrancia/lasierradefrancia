@@ -20,6 +20,8 @@ La arqueología del poblamiento intenta comprender dónde vivían las comunidade
 
 El [arte rupestre de Las Batuecas](/patrimonio/arqueologico/arte-rupestre/) acredita la utilización de superficies rocosas por comunidades prehistóricas. La elección de los abrigos constituye una evidencia de actividad humana, pero no identifica automáticamente viviendas permanentes.
 
+La lectura cronológica de las evidencias más antiguas se desarrolla en [primeras ocupaciones humanas](/historia/prehistoria/primeras-ocupaciones-humanas/).
+
 La cronología propuesta para el ciclo esquemático incluye diferentes fases desde el Neolítico, con interpretaciones posteriores para determinados motivos. No se dispone de una fecha individual para cada representación.
 
 Las pinturas no permiten calcular la población del valle. Tampoco indican cuánto tiempo permanecieron allí sus autores o si residían habitualmente en otros lugares.

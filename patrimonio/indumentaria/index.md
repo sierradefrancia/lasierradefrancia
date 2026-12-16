@@ -12,6 +12,8 @@ description: "Los trajes tradicionales de la Sierra de Francia: indumentaria fem
 
 El vestido tradicional de la Sierra de Francia permite conocer aspectos de la historia que no siempre quedan reflejados en los monumentos. Las prendas hablan de la economía familiar, de los conocimientos textiles, de la manera de celebrar acontecimientos y de las relaciones entre diferentes generaciones.
 
+La perspectiva de la vida cotidiana y los usos sociales se desarrolla en [historia de la indumentaria y la alimentación](/historia/sociedad-economia/indumentaria-y-alimentacion/).
+
 El Traje de Vistas de La Alberca es uno de sus ejemplos más reconocibles, pero la indumentaria serrana no se limita a ese conjunto ceremonial. Existían otras formas de vestir, adaptadas a ocasiones festivas, situaciones de luto, actividades cotidianas y necesidades estacionales. Mogarraz conserva su propia tradición nupcial; San Esteban de la Sierra y Valero aportan otras referencias que permiten ampliar el estudio comarcal.
 
 ## Comprender el traje tradicional

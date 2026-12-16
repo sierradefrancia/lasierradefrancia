@@ -49,6 +49,8 @@ Queremos ayudarte a elegir experiencias que realmente merezcan la pena para ti.
 
 Las guías locales complementan esta visión comarcal: consulta cada una para organizar el recorrido por el pueblo, y vuelve al itinerario regional para combinar destinos.
 
+Quien quiera comprender la transformación histórica de la actividad turística puede consultar [nacimiento y evolución del turismo serrano](/historia/siglos-xx-xxi/nacimiento-y-evolucion-del-turismo/).
+
 ## ¿Qué te gustaría hacer en la Sierra de Francia?
 
 Para descubrir el patrimonio geológico, consulta la [guía de visita de Monsagro](/pueblos/otros-pueblos/monsagro/visitar/) y su [Museo de los Mares Antiguos](/pueblos/otros-pueblos/monsagro/museo-mares-antiguos/). Para conocer el paisaje forestal y su relación con la historia dominicana, explora [El Maíllo](/pueblos/otros-pueblos/el-maillo/). Consulta las condiciones de visita en las fichas correspondientes.

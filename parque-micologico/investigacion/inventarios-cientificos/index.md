@@ -72,6 +72,8 @@ Los datos desconocidos deben permanecer desconocidos. No se deben completar fech
 
 Una referencia pendiente identifica una pista documental todavía no comprobada. Una cita cotejada acredita que la fuente contiene el registro transcrito. Una determinación revisada incorpora una evaluación taxonómica especializada. Una observación contemporánea validada documenta un evento reciente con evidencia suficiente.
 
+Las referencias de consulta se reúnen en [bibliografía y fuentes micológicas](/parque-micologico/investigacion/bibliografia-y-fuentes/).
+
 Estos estados no constituyen una escala automática de certeza: una cita histórica bien documentada puede ser más sólida que una fotografía reciente ambigua. Tampoco una revisión nomenclatural confirma por sí sola la identidad de un ejemplar.
 
 ## Diversidad y sesgos de muestreo

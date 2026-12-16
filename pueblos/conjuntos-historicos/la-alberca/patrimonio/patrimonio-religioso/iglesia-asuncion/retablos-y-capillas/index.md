@@ -33,6 +33,8 @@ La fuente [1] sitúa su construcción a finales del XVIII por iniciativa de Anto
 
 La imagen y la cofradía cuentan con [monografía propia](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-religioso/iglesia-asuncion/cristo-del-sudor/). El Archivo Histórico Dominicano identifica su retablo por la denominación de los Espejos [6]. No debe confundirse con el del Rosario, que también incorpora espejos.
 
+El estudio comparativo de este tipo de bienes litúrgicos se desarrolla en [retablos e imaginería serranos](/patrimonio/religioso/retablos-imagineria/).
+
 La presentación de Lo sagrado de José Luis Puerto (2022) [7] anuncia documentos sobre el retablo y dorado del Cristo. Una reseña académica de 2024 [8] señala el estudio de las imágenes del retablo mayor. No se han consultado los capítulos íntegros; no se asignan autorías ni fechas concretas.
 
 ## Fuentes

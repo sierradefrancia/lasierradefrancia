@@ -108,6 +108,8 @@ El [Humilladero de Villanueva](/pueblos/conjuntos-historicos/villanueva-del-cond
 
 El expediente oficial atribuye sus antecedentes a comienzos del XVII, mientras la información municipal propone mediados del siglo. Esta última menciona una reforma de cabecera durante el XVIII vinculada a documentación de la cofradía de la Veracruz.
 
+La dimensión institucional e histórica de estos espacios se desarrolla en [parroquias, ermitas y cofradías](/historia/religion/parroquias-ermitas-y-cofradias/).
+
 Los libros de cofradía podrían permitir conocer encargos, gastos, reparaciones y organización de celebraciones. El retablo dorado atribuido al XVIII constituye otra entidad cuyo estudio debe distinguir estructura, imágenes y policromía. No se ha demostrado que su ejecución coincidiera con la reforma de la cabecera.
 
 ## Miranda y San Martín: accesos y protección territorial

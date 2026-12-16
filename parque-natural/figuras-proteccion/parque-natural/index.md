@@ -79,6 +79,8 @@ La regulación depende del lugar y de la actividad. La inclusión de un núcleo 
 
 La propiedad de un terreno, su clasificación urbanística y su régimen ambiental son dimensiones diferentes. Un monte público puede contener zonas con distintos grados de protección; una parcela privada puede estar sometida a condiciones ambientales. La declaración no permite deducir por sí sola la titularidad de una finca.
 
+El proceso histórico anterior a la declaración se documenta en [antecedentes de la protección](/parque-natural/historia-proteccion/antecedentes/).
+
 En los castañares de fruto y bancales serranos, la continuidad de determinados usos puede contribuir a mantener estructuras y variedades agrícolas. En otros ambientes, como pequeñas comunidades húmedas o roquedos sensibles, una intervención puede resultar perjudicial. La compatibilidad no se decide exclusivamente por el carácter tradicional de una actividad, sino también por su localización, intensidad y efectos.
 
 El núcleo del Casarito, el entorno del santuario de la Peña y el recinto monástico de Las Batuecas ilustran la diversidad de situaciones contempladas en la ordenación histórica. Las referencias a estos enclaves se desarrollan en la monografía de zonificación. No permiten extender automáticamente una clasificación a terrenos vecinos.

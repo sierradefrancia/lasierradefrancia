@@ -57,6 +57,8 @@ Las ordenanzas albercanas de 1515 muestran la importancia histórica de los cast
 
 Las ventas concejiles vinculadas a la Guerra de la Independencia, como las referidas en Sequeros, deben estudiarse separadamente de las operaciones realizadas al amparo de la ley de 1855. Una parcela podía cambiar de titular por motivos muy distintos a lo largo del siglo.
 
+El contexto bélico de las ventas concejiles, distinto de las desamortizaciones, se desarrolla en la monografía sobre la [Guerra de la Independencia en la Sierra](/historia/siglo-xix/guerra-de-la-independencia/).
+
 Para conocer el efecto social de la desamortización serrana no basta enumerar compradores. Es necesario determinar quién utilizaba las tierras antes de la venta, qué recursos obtenía, si se conservaron servidumbres y cómo cambiaron las rentas municipales. No disponemos todavía de una serie comarcal de fincas adjudicadas, superficies o precios que permita cuantificar ese efecto.
 
 ## Fuentes y lecturas

@@ -42,6 +42,8 @@ Humilladero serrano del acceso occidental, con pórtico de columnas jónicas y c
 
 El inventario territorial de santuarios (tabla Salamanca, n.º 10) menciona asimismo una capilla del Cristo de los Humillados. Su identidad, ubicación y posible relación con otros edificios quedan pendientes; no se presume desaparecida. [Fuente](https://etnoesfera.es/pdf/sagrados/Santuarios-ermitas-y-humilladeros2023.pdf).
 
+La lectura comparativa de los edificios devocionales dispersos se desarrolla en [ermitas serranas](/patrimonio/religioso/ermitas/).
+
 ---
 
 *Esta sección se amplía conforme avanza la investigación documental del patrimonio religioso de La Alberca.*

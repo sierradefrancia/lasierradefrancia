@@ -73,6 +73,8 @@ En los bancales serranos, el abandono puede modificar tanto la cubierta vegetal 
 
 No resulta adecuado considerar toda recolonización forestal como una mejora ambiental ni toda pérdida de cultivo como un deterioro ecológico. Los paisajes abiertos y los mosaicos agrícolas también pueden sostener comunidades biológicas y valores culturales.
 
+Para estudiar la respuesta de las comunidades vivas a estas transformaciones, consulta la [dinámica de las comunidades biológicas](/flora-fauna/comunidades/dinamica-de-comunidades/).
+
 Villanueva del Conde constituye un ámbito relevante para investigar estas relaciones. Su declaración de conjunto histórico de 2016 incorpora terrenos agrícolas próximos al arroyo de Chepetel. La evolución de esas superficies puede estudiarse mediante imágenes históricas y observaciones de campo.
 
 No se han cuantificado aquí cambios de cobertura ni superficies abandonadas. Véanse [Paisajes agrarios](/geografia/paisajes/paisajes-agrarios/) y [Cambios de uso](/geografia/usos-suelo/cambios-de-uso/).

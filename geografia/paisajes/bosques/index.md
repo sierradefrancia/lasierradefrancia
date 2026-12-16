@@ -35,6 +35,8 @@ Para interpretar un bosque concreto conviene distinguir entre su composición bo
 
 El rebollo o melojo, *Quercus pyrenaica*, constituye una referencia fundamental de los paisajes forestales de la Sierra. Su relación frecuente con sustratos silíceos y condiciones mediterráneas de montaña permite conectar la vegetación con la geología y la edafología.
 
+Para distinguir este taxón de otros robles, consulta la monografía del [carballo (Quercus robur)](/flora-fauna/flora-vascular/arboles/carballo/).
+
 La forma de sus hojas, la estructura de sus copas y la transformación estacional del follaje contribuyen a definir la experiencia visual de los rebollares. La marcescencia, es decir, la permanencia temporal de hojas secas en las ramas, puede resultar especialmente perceptible en determinados ejemplares y fases de desarrollo.
 
 La regeneración vegetativa mediante brotes de raíz y cepa influye en la estructura de algunas masas. Los aprovechamientos históricos de leña y las cortas pueden haber favorecido configuraciones con numerosos tallos. La interpretación de estas formas requiere conocer las prácticas locales y no deducir automáticamente su origen a partir del aspecto actual.

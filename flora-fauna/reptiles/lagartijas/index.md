@@ -92,6 +92,8 @@ Estas especies se incluyen como referencias comparativas, no como registros serr
 
 La diversidad de pequeños lacértidos permite estudiar los contrastes entre bosques, matorrales, cultivos y ambientes rocosos. Las observaciones de El Casarito, Nava de Francia y los valles meridionales deberán incorporarse al inventario únicamente cuando exista evidencia suficiente.
 
+La revisión de grupos y registros territoriales se recoge en el [inventario de reptiles](/flora-fauna/reptiles/inventario/).
+
 ## Bibliografía y evidencias
 
 - Carbonero, J., García Díaz, P., Ávila, C., Arribas, O. y Lizana, M. (2016). Distribution, habitat characterization and conservation status of Iberolacerta martinezricai. Herpetozoa 28(3/4), 149–165. [Registro universitario y resumen](https://abdn.elsevierpure.com/en/publications/distribution-habitat-characterization-and-conservation-status-of-/).

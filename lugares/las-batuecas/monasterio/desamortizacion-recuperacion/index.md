@@ -20,6 +20,8 @@ El cierre gubernativo de 1836 no significó la desaparición inmediata de todos 
 
 La memoria ministerial permite reconstruir una cadena provisional de transmisiones. Los datos proceden de una fuente técnica secundaria; deben cotejarse con títulos de propiedad, expedientes de subasta y protocolos notariales.
 
+Para contextualizar los cambios de propiedad y uso, consulta [desamortizaciones del siglo XIX](/historia/siglo-xix/desamortizaciones/).
+
 | Fecha | Operación referida | Importe nominal |
 |---|---|---:|
 | 1842 | Subasta a favor de José Safont y Lluch | 12.000 reales |

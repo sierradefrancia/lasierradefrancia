@@ -20,6 +20,8 @@ La arqueología medieval estudia estas transformaciones mediante los restos mate
 
 La Legoriza y las pizarras inscritas de Mogarraz ofrecen referencias para investigar las comunidades rurales anteriores a la consolidación de los concejos medievales. El estudio del [poblamiento antiguo](/patrimonio/arqueologico/poblamiento-antiguo/) reúne sus principales problemas cronológicos.
 
+Para contextualizar la transición histórica anterior a los conjuntos medievales, consulta [Antigüedad tardía y mundo visigodo](/historia/antiguedad/antiguedad-tardia-y-mundo-visigodo/).
+
 La propuesta de datación de La Legoriza en los siglos VII–VIII o posterior, recogida en un estudio comparativo de cerámicas publicado en Zephyrus, muestra que los límites entre periodos históricos no siempre coinciden con los cambios observados en la cultura material.
 
 No se ha demostrado una continuidad directa entre ese asentamiento y el núcleo actual de San Martín del Castañar. La investigación debe considerar posibles desplazamientos, cambios en las actividades productivas y reorganizaciones de la ocupación territorial.

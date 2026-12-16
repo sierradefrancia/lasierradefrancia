@@ -42,6 +42,8 @@ El visitante puede contribuir a la preservación evitando tocar, humedecer, frot
 
 El inventario de abrigos no constituye una autorización de acceso. Deben respetarse los recorridos habilitados y las restricciones vigentes. Este estudio no sustituye las indicaciones oficiales de conservación y visita.
 
+El marco general para interpretar estas actuaciones se explica en [métodos y conservación arqueológica](/patrimonio/arqueologico/metodos-conservacion/).
+
 ## Fuentes y límites
 
 - [IGME, ficha CI077](https://info.igme.es/ielig/LIGInfo.aspx?codigo=CI077): referencia documental a daños antrópicos, cotejada anteriormente.

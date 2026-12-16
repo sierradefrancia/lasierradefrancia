@@ -15,6 +15,8 @@ Serrano Pascual (2016, p. 49) relaciona el relieve serrano con parcelas pequeña
 
 La relación entre casa, calle y plaza debe estudiar medianerías, vuelos, accesos y orientación. Los soportales de la Plaza Mayor se investigan en su [monografía](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/plaza-mayor/) sin extender su tipología a todas las calles.
 
+La comparación de la trama de La Alberca con otras localidades puede completarse con el estudio del [urbanismo de los conjuntos históricos](/patrimonio/conjuntos-historicos/urbanismo/).
+
 Preguntas: ¿qué parcelario precede a las fachadas actuales?, ¿qué solares se fusionaron?, ¿qué vuelos son originales? No se atribuye un origen medieval a una parcela por su irregularidad.
 
 ## Referencias

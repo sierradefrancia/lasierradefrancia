@@ -71,6 +71,8 @@ El ganado vacuno puede aprovechar superficies herbáceas y otros recursos vegeta
 
 Estas descripciones son generales y no constituyen un inventario de las especies ganaderas presentes actualmente en cada municipio serrano.
 
+Para comprender los elementos materiales ligados al pastoreo, consulta las [construcciones ganaderas tradicionales](/patrimonio/agrario-hidraulico/construcciones-ganaderas/).
+
 La extensividad no significa ausencia de manejo. La vigilancia, la atención sanitaria, el suministro de agua, los cerramientos y la planificación de los desplazamientos requieren trabajo e inversión. En determinados periodos puede ser necesario complementar la alimentación obtenida en el terreno.
 
 La adaptación de un sistema ganadero debe evaluarse considerando el bienestar animal, la productividad del pasto y las condiciones ambientales.

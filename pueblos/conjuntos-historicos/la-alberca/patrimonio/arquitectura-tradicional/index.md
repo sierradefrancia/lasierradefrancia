@@ -24,6 +24,8 @@ La vivienda tradicional se estudia como relación entre parcela, estructura, act
 
 El alcance local se distingue de las comparaciones comarcales. Los edificios civiles y religiosos conservan su registro principal. Los componentes de viviendas particulares solo recibirán identificador cuando puedan individualizarse.
 
+Para comparar la arquitectura albercana con la de otros pueblos serranos, consulta las [tipologías arquitectónicas locales](/patrimonio/arquitectura-tradicional/tipologias-locales/).
+
 Véanse también [Plaza Mayor](/pueblos/conjuntos-historicos/la-alberca/patrimonio/patrimonio-civil/plaza-mayor/) y [Conjunto histórico](/pueblos/conjuntos-historicos/la-alberca/conjunto-historico/).
 
 ## Fuentes y alcance

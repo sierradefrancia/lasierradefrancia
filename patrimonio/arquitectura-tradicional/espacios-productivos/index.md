@@ -38,6 +38,8 @@ La desaparición de la ganadería del interior doméstico ha permitido transform
 
 La bodega representa otra dimensión de la economía doméstica. Su estudio debe distinguir entre los lugares destinados a elaborar productos, los utilizados para conservarlos y aquellos cuyo nombre ha permanecido después de cambiar su función.
 
+La relación entre vivienda, producción y conservación de alimentos se amplía en el estudio de las [bodegas tradicionales](/patrimonio/agrario-hidraulico/bodegas/).
+
 En Sequeros, la documentación oficial menciona bodegas dentro de la organización vertical de las viviendas. El expediente de Mogarraz recoge igualmente su presencia como parte del patrimonio arquitectónico local.
 
 La relación con la viticultura serrana constituye una línea de investigación relevante. El cultivo de la vid, el transporte de la cosecha, su transformación y el almacenamiento forman una cadena de actividades que puede distribuirse entre edificios y parcelas diferentes. La existencia de una bodega no demuestra que en ella se realizara todo el proceso ni que sus habitantes cultivaran viñas propias.

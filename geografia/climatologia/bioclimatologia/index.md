@@ -65,6 +65,8 @@ En los ambientes forestales de El Casarito, la coexistencia de robles y castaño
 
 La conservación de los castañares requiere considerar la sanidad vegetal, el estado del suelo y los usos históricos. No resulta adecuado atribuir el deterioro de un ejemplar exclusivamente a cambios climáticos sin examinar otros factores.
 
+Los retos de conservación asociados a la evolución del clima se desarrollan en [cambio climático en el Parque Natural](/parque-natural/amenazas/cambio-climatico/).
+
 ## Encinares, alcornocales y ambientes mediterráneos
 
 Las especies de hoja persistente presentan estrategias que les permiten mantener actividad fisiológica durante periodos favorables de diferentes estaciones. Muchas poseen hojas resistentes que limitan determinadas pérdidas de agua.

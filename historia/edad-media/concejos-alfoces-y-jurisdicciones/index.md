@@ -67,6 +67,8 @@ La emancipación no fundaba una población nueva: transformaba la autoridad que 
 
 Los municipios, partidos judiciales y límites provinciales actuales no reproducen exactamente las antiguas tierras señoriales. La relación medieval entre La Alberca y Granadilla atraviesa hoy una frontera autonómica; las relaciones entre Miranda y las aldeas de su tierra sobreviven en la historia compartida de municipios independientes.
 
+La perspectiva sobre los límites y contactos históricos se desarrolla en [fronteras y relaciones territoriales medievales](/historia/edad-media/fronteras-y-relaciones-territoriales/).
+
 Comprender esta geografía permite leer los castillos, casas concejiles, archivos y caminos como partes de un mismo paisaje histórico.
 
 ## Para conocer más

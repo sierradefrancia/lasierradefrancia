@@ -15,6 +15,8 @@ permalink: /pueblos/conjuntos-historicos/villanueva-del-conde/patrimonio/bancale
 
 La declaración de conjunto histórico incorpora terrenos agrícolas próximos al arroyo de Chepetel. Esta delimitación es significativa porque reconoce la relación entre el núcleo edificado y las laderas transformadas mediante terrazas de cultivo.
 
+La relación del conjunto edificado con el paisaje circundante se estudia comparativamente en [conjuntos históricos y su entorno](/patrimonio/conjuntos-historicos/conjuntos-y-entorno/).
+
 Los bancales permiten aprovechar pendientes mediante superficies escalonadas y muros de contención. Su construcción y mantenimiento requieren conocimientos sobre la estabilidad del terreno y la circulación del agua. No disponemos todavía de fechas individualizadas para los muros conservados.
 
 ## Del interior al exterior

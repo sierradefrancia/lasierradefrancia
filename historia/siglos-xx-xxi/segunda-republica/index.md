@@ -15,6 +15,8 @@ last_modified_at: 2026-12-13
 
 Entre abril de 1931 y julio de 1936, la Sierra participó en las transformaciones políticas, educativas y sociales de la Segunda República. La documentación sobre la comarca permite acercarse especialmente a la difusión de la cultura y a las nuevas oportunidades educativas, sin reducir la historia de estos años a una única interpretación política.
 
+La continuidad cronológica se desarrolla en [Guerra Civil y posguerra en la Sierra](/historia/siglos-xx-xxi/guerra-civil-y-posguerra/).
+
 ## El cambio de régimen y la representación política
 
 Las elecciones municipales de abril de 1931 precedieron a la proclamación de la República el día 14. La Constitución de diciembre introdujo un nuevo marco de derechos y representación, incluido el sufragio femenino, ejercido en unas elecciones generales por primera vez en noviembre de 1933.

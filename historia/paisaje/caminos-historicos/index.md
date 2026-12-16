@@ -19,6 +19,8 @@ Los caminos de la Sierra de Francia comunicaban pueblos, huertas, montes, mercad
 
 La divisoria entre las cuencas del Duero y del Tajo separa vertientes con pendientes y condiciones de circulación diferentes. Los collados ofrecen pasos entre valles, mientras los ríos pueden constituir obstáculos que requieren vados o puentes. El piedemonte septentrional facilita conexiones con las tierras de Salamanca y Ciudad Rodrigo; el Alagón articula buena parte del sector meridional.
 
+La perspectiva sobre las comunicaciones en época antigua se desarrolla en [comunicaciones y asentamientos antiguos](/historia/antiguedad/comunicaciones-y-asentamientos/).
+
 La existencia de un corredor natural no acredita su utilización en una época determinada. Los caminos podían desplazarse por cambios de propiedad, deterioro de puentes, nuevas necesidades productivas o construcción de otras vías.
 
 ## San Martín del Castañar: puente y calzada

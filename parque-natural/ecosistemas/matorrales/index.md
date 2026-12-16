@@ -15,6 +15,8 @@ description: "Matorrales de la Sierra de Francia: comunidades, suelos, hábitats
 
 El matorral serrano comprende comunidades de arbustos muy distintas entre sí. En las alturas de la Peña de Francia, el viento, las heladas y la escasez de suelo limitan el desarrollo de árboles. En los valles cálidos, la sequía estival selecciona plantas con otras adaptaciones. Entre ambos extremos aparecen brezales y formaciones mixtas que pueden ocupar claros forestales, antiguos terrenos agrícolas o enclaves naturalmente abiertos.
 
+La perspectiva botánica de estas formaciones se amplía en los [arbustos de la Sierra de Francia](/flora-fauna/flora-vascular/arbustos/).
+
 ## Una transición biogeográfica
 
 La descripción institucional del espacio protegido sitúa las comunidades de piornos en las elevaciones cuarcíticas, los brezales en ambientes relativamente frescos y los jarales en sectores más térmicos. Esta distribución general no establece fronteras altitudinales rígidas: la orientación, el suelo y la historia de los usos pueden producir comunidades distintas a una misma altura.

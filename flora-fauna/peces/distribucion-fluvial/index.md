@@ -119,7 +119,7 @@ Los pequeños cursos de agua, fuentes y prados húmedos del entorno constituyen 
 
 La investigación local deberá empezar por identificar el drenaje de cada curso y su continuidad estacional. No se asigna a todas las aguas de Nava de Francia una misma subcuenca por el mero hecho de pertenecer al mismo municipio.
 
-La cartografía oficial, las observaciones repetidas y la documentación de aprovechamientos tradicionales permitirán distinguir cabeceras, manantiales, charcas y cauces conectados. El valor de un enclave no depende de que pueda incorporarse a un inventario de peces.
+La cartografía oficial, las observaciones repetidas y la documentación de aprovechamientos tradicionales permitirán distinguir cabeceras, manantiales, charcas y cauces conectados. El valor de un enclave no depende de que pueda incorporarse a un [inventario de peces](/flora-fauna/peces/inventario/).
 
 ## Protocolo territorial de investigación
 

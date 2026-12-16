@@ -51,6 +51,8 @@ Los castaños veteranos de El Casarito permiten interpretar la coexistencia de r
 
 La cabra montés y otros ungulados consumen recursos vegetales cuya disponibilidad varía con la estación y el hábitat. Su actividad puede modificar la regeneración de árboles y arbustos mediante ramoneo, pisoteo y dispersión de semillas.
 
+También puede completarse la lectura con la monografía sobre [otros mamíferos](/flora-fauna/mamiferos/otros-mamiferos/).
+
 La intensidad de estos efectos depende de la densidad de animales, distribución espacial y capacidad de recuperación de las plantas. La presencia de ungulados no demuestra por sí sola sobrepastoreo. Para evaluar el impacto conviene comparar parcelas, registrar daños y considerar otros consumidores y aprovechamientos ganaderos.
 
 El jabalí representa una estrategia omnívora. Puede consumir frutos, raíces e invertebrados y alterar el suelo durante la búsqueda de alimento. Sus efectos pueden variar entre ambientes forestales y parcelas agrícolas.
@@ -76,6 +78,8 @@ La ganadería extensiva y la fauna silvestre pueden contribuir a la disponibilid
 En los ríos Francia, Batuecas y Alagón, las redes alimentarias pueden sostenerse mediante producción acuática y aportes de materia orgánica procedente de la vegetación terrestre.
 
 Las algas y otros productores acuáticos aportan recursos a determinados invertebrados. Las hojas sumergidas son colonizadas por microorganismos y pueden ser fragmentadas por consumidores especializados. Los peces aprovechan recursos diversos según su especie y fase vital.
+
+Para ampliar la diversidad de organismos que intervienen en las redes ecológicas, véase [otros invertebrados](/flora-fauna/invertebrados/otros-invertebrados/).
 
 Una secuencia interpretativa conecta hojarasca ribereña, microorganismos, larvas acuáticas y peces insectívoros. Otra enlaza insectos emergentes del agua con murciélagos, aves y arañas terrestres. El intercambio es bidireccional y muestra por qué la conservación del cauce no puede separarse completamente de sus márgenes.
 

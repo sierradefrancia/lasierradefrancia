@@ -15,6 +15,8 @@ last_modified_at: 2026-12-12
 
 La transición entre las comunidades de la prehistoria reciente y las sociedades de la Edad del Hierro no fue un acontecimiento simultáneo en todos los territorios. Las denominaciones arqueológicas permiten ordenar conjuntos materiales, pero no implican que una innovación tecnológica sustituyera inmediatamente las anteriores. En la Sierra de Francia disponemos de testimonios pictóricos y, en su sector oriental, de investigaciones sobre asentamientos que permiten plantear preguntas más concretas.
 
+La cuestión de la identificación cultural y el poblamiento anterior a Roma se amplía en [vetones y poblamiento prerromano](/historia/prehistoria/vetones-y-poblamiento-prerromano/).
+
 ## Castil de Cabras: el problema de la cronología
 
 Óscar López Jiménez estudió el asentamiento de Castil de Cabras, en San Miguel de Valero, en el marco de una revisión radiocarbónica publicada en Trabajos de Prehistoria, 60(2), 2003. El enclave ocupa una pequeña plataforma elevada en el valle de Quilamas, con una superficie habitable estimada inferior a 500 metros cuadrados. Su escala invita a distinguir estos pequeños núcleos de los grandes poblados fortificados del occidente meseteño.

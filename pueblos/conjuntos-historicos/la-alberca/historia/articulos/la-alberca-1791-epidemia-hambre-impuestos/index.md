@@ -356,6 +356,8 @@ No podemos convertir expresiones como «muchas casas» o «gran número» en cif
 
 Tampoco sería correcto calcular un porcentaje de mortalidad sin conocer la población anterior y posterior a la crisis mediante fuentes comparables.
 
+Para situar este episodio en el contexto histórico de la comarca, consulta [población, crisis y epidemias en la Edad Moderna](/historia/edad-moderna/poblacion-crisis-y-epidemias/).
+
 Para avanzar sería necesario estudiar los libros de defunciones de la parroquia y, si existen, padrones o recuentos próximos a aquellos años.
 
 Un análisis demográfico podría permitir comprobar si se produjo un incremento extraordinario de enterramientos y durante qué meses o años.

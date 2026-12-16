@@ -15,6 +15,8 @@ description: "Salamandra común: diversidad ibérica, ecología forestal, reprod
 
 La salamandra común es un anfibio cuya vida adulta transcurre principalmente en tierra. Su dependencia de ambientes húmedos y, en numerosas poblaciones, de medios acuáticos para el desarrollo larvario permite interpretar el bosque como un sistema conectado con fuentes y arroyos. Esta monografía presenta su ecología ibérica y las preguntas de investigación aplicables al territorio serrano; no aporta una nueva cita local.
 
+Para situar las salamandras en el conjunto de registros de anfibios del territorio, consulta el [inventario de anfibios](/flora-fauna/anfibios/inventario/).
+
 ## Identidad y diversidad
 
 Salamandra salamandra (Linnaeus, 1758) pertenece a la familia Salamandridae. Conserva la cola durante la vida adulta, a diferencia de los anuros. Su coloración negra con manchas amarillas, de extensión y disposición variables, constituye uno de sus caracteres más conocidos.

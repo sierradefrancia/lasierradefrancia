@@ -41,4 +41,6 @@ Este estudio se limita al conjunto albercano y sus usos documentados. La compara
 
 El registro MT-064676-85 identifica un conjunto concreto. La distinción entre salida de la iglesia y variante interior con serenero permite estudiar cambios de indumentaria dentro del ritual nupcial. Los usos en [Corpus](../corpus/) y [Diagosto](../diagosto/) corresponden a otros contextos. Los registros notariales de cruces de Santo Toribio entre 1670 y 1824, estudiados en [bienes litúrgicos](../../patrimonio/patrimonio-religioso/iglesia-asuncion/orfebreria-y-bienes-liturgicos/), aportan evidencia de circulación doméstica de objetos devocionales sin demostrar que pertenecieran al conjunto museístico.
 
+Para contextualizar el traje albercano en la diversidad comarcal, consulta las [variantes locales de la indumentaria](/patrimonio/indumentaria/variantes-locales/).
+
 *Síntesis de referencias existentes; sin nuevo cotejo externo.*

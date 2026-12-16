@@ -6,6 +6,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, urljoin, unquote
 import xml.etree.ElementTree as ET
+from red_editorial import main_links, summarize as summarize_editorial
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 origin = "https://lasierradefrancia.es"
@@ -15,6 +16,7 @@ descriptions = {}
 canonicals = {}
 inventory = []
 incoming = {}
+main_outgoing = {}
 sitemap_urls = set()
 image_references = {}
 noindex_urls = set()
@@ -92,7 +94,11 @@ for f in pages:
     rel = f.relative_to(root).as_posix()
     url = origin + "/" + (rel[:-10] if rel.endswith("index.html") else rel)
     p = Page()
-    p.feed(f.read_text(encoding="utf-8"))
+    raw_html = f.read_text(encoding="utf-8")
+    p.feed(raw_html)
+    editorial_links = main_links(raw_html, url)
+    if editorial_links is not None:
+        main_outgoing[unquote(urlsplit(url).path)] = editorial_links
     html_anchors[rel] = p.anchors
     if rel != "404.html" and len(p.canonicals) != 1:
         issues.append(f"{rel}: canonical count {len(p.canonicals)}")
@@ -324,9 +330,13 @@ for target, source in structural.items():
         issues.append(f"Structural exposure {source}: {', '.join(failures)}")
 print(f"STRUCTURAL contract: {len(structural)} pages; rendered/exclusion failures: {structural_failures}; search index present: {search_path.is_file()}")
 
+editorial_graph = summarize_editorial(main_outgoing, sitemap_urls)
+print(f"EDITORIAL graph: {editorial_graph['scope_pages']} pages; {editorial_graph['edges']} links; {editorial_graph['cross_section_edges']} transversal")
+print(f"EDITORIAL reachability: {len(editorial_graph['zero_incoming'])} zero incoming; {len(editorial_graph['single_incoming'])} single incoming; {len(editorial_graph['unreachable'])} unreachable; {len(editorial_graph['missing_main_in_scope'])} without main")
+print(f"EDITORIAL click depth: {editorial_graph['depth_histogram']}")
 print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
     print(issue)
-Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "fragment_checks": {"checked": len(fragment_links), "missing": missing_fragments}, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
+Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "fragment_checks": {"checked": len(fragment_links), "missing": missing_fragments}, "editorial_graph": editorial_graph, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
 sys.exit(bool(issues))

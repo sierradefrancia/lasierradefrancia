@@ -21,6 +21,8 @@ Comprender esta organización permite interpretar cuestiones tan diferentes como
 
 El municipio constituye una unidad básica de la administración local española. Su término comprende un espacio delimitado que puede incorporar uno o varios núcleos de población, montes, terrenos agrícolas y otros lugares.
 
+Los antecedentes históricos de las demarcaciones contemporáneas se amplían en [reorganización administrativa del siglo XIX](/historia/siglo-xix/reorganizacion-administrativa/).
+
 La comarca, por el contrario, puede expresar una identidad territorial sin constituir una administración local propia. El nombre Sierra de Francia se utiliza en contextos geográficos, culturales, turísticos e institucionales que no necesariamente comparten una delimitación idéntica.
 
 La provincia de Salamanca y la comunidad autónoma de Castilla y León proporcionan otros marcos administrativos. Sus competencias y relaciones con los municipios deben distinguirse de las correspondientes a las entidades de cooperación local.
@@ -101,6 +103,8 @@ Los estudios de [comunicaciones](/geografia/geografia-humana/comunicaciones/) y 
 ## El parque natural y la organización ambiental
 
 El Parque Natural de Las Batuecas–Sierra de Francia constituye una figura de protección cuyo ámbito responde a valores ambientales y objetivos de gestión específicos.
+
+La relación específica con la figura de protección se detalla en [municipios del Parque Natural](/parque-natural/territorio/municipios/).
 
 Su delimitación no equivale a la comarca histórica ni al conjunto de los municipios relacionados con ella. Un término municipal puede incorporar terrenos situados dentro y fuera de un espacio protegido.
 

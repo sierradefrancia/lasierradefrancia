@@ -77,6 +77,8 @@ La [geografía de Sequeros](/pueblos/conjuntos-historicos/sequeros/geografia-ter
 
 Los conjuntos históricos de La Alberca, Mogarraz y San Martín del Castañar ofrecen perspectivas complementarias sobre el poblamiento serrano. Sus viviendas, calles y plazas conservan testimonios de actividades domésticas, económicas y comunitarias.
 
+Para pasar de la distribución territorial de los asentamientos a la transformación de su tejido urbano, consulta la [evolución urbana de los conjuntos históricos](/patrimonio/conjuntos-historicos/evolucion-urbana/).
+
 La arquitectura tradicional permite investigar la distribución de espacios de residencia, almacenamiento y trabajo. Sin embargo, la apariencia exterior de una vivienda no permite reconstruir automáticamente su organización interna ni sus usos históricos.
 
 La Alberca mantiene relaciones territoriales con Las Batuecas que superan la escala del núcleo construido. Los aprovechamientos históricos del valle y los desplazamientos por el entorno del Portillo permiten estudiar la complementariedad entre ambientes de distinta altitud.

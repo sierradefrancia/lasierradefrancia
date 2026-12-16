@@ -15,6 +15,8 @@ description: "Riesgos naturales de la Sierra de Francia: incendios, crecidas, se
 
 El relieve montañoso, la diversidad de la vegetación y la distribución de los asentamientos condicionan la exposición de la Sierra de Francia a diferentes procesos naturales. Los incendios forestales, las crecidas fluviales, las sequías y los movimientos de ladera pueden afectar a personas, infraestructuras, actividades económicas y ecosistemas.
 
+La dimensión de conservación del espacio protegido se amplía en [amenazas para el Parque Natural](/parque-natural/amenazas/).
+
 El estudio de estos fenómenos no pretende presentar la montaña como un espacio inherentemente peligroso. Su finalidad es comprender los procesos, reconocer las condiciones de exposición y facilitar una relación responsable con el territorio. La prevención requiere información específica, actualizada y proporcionada a cada situación.
 
 ## Peligrosidad, exposición y vulnerabilidad

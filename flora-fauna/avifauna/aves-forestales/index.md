@@ -15,6 +15,8 @@ description: "Aves forestales serranas, árboles veteranos, cavidades, alimentac
 
 Los bosques serranos no son una superficie uniforme. La edad de los árboles, la composición de especies, el sotobosque, la madera muerta y la distribución de claros determinan la disponibilidad de recursos para las aves. Un castañar tradicional y un rebollar joven pueden ofrecer oportunidades muy diferentes incluso cuando ambos mantienen una cubierta arbórea continua.
 
+La diversidad de la avifauna se completa con la monografía dedicada a [otros grupos de aves](/flora-fauna/avifauna/otros-grupos-de-aves/).
+
 ## Diversidad funcional
 
 | Especie ibérica de referencia | Nombre científico | Recurso característico |

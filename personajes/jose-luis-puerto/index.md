@@ -37,6 +37,8 @@ En 2016 la Diputación de Salamanca publicó su recopilación de 160 romances y 
 
 La recopilación representa una referencia prioritaria para identificar los testimonios de cada pueblo y conservar la atribución a sus narradores. No se ha consultado íntegramente el libro. Véanse [Romancero tradicional](/patrimonio/inmaterial/romances/) y [Tradición y memoria oral](/patrimonio/inmaterial/tradicion-oral/).
 
+La perspectiva temática que relaciona distintas voces literarias se desarrolla en [literatura y representación de la Sierra](/patrimonio/arte-contemporaneo/literatura/).
+
 Fuentes: [catálogo IDES](https://www.institutodelasidentidades.es/book-digital/publicaciones_IDES/), [estudio de 2017](https://revistaselectronicas.ujaen.es/index.php/blo/article/view/3379) y [presentación del libro, 2017](https://salamancartvaldia.es/noticia/2017-10-31-jose-luis-puerto-presenta-su-libro-de-160-romances-y-cantares-de-la-sierra-de-francia-128390).
 
 ## Relaciones con el atlas

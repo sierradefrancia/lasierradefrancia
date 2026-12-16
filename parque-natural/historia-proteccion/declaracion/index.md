@@ -51,6 +51,8 @@ La [avifauna serrana](/flora-fauna/avifauna/) y la [historia de la cabra montés
 
 La descripción del lince en el preámbulo debe conservarse como testimonio del conocimiento institucional de 2000. El formulario europeo posterior menciona campañas de búsqueda sin confirmación. Ambas referencias tienen naturaleza distinta: una exposición legislativa sintetiza motivos de protección; una campaña de campo documenta resultados de observación bajo determinadas condiciones.
 
+Las referencias documentales del proceso se reúnen en [documentación de la protección](/parque-natural/historia-proteccion/documentacion/).
+
 La ausencia de detección no permite por sí sola fechar una desaparición local. Tampoco una mención legislativa permite determinar el número de animales existentes en el momento de la declaración. La recuperación de informes técnicos originales sería necesaria para reconstruir esa trayectoria.
 
 El caso de la cabra montés ofrece un contraste: existen referencias cuantitativas a traslados y efectivos históricos, aunque no constituyen una serie homogénea. La [recuperación de fauna de Las Batuecas](/lugares/las-batuecas/recuperacion-fauna/) reúne estas evidencias.

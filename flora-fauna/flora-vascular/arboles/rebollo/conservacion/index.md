@@ -48,6 +48,8 @@ La intensidad del daño, la frecuencia de los incendios y el estado previo del �
 
 El incendio de 2022 en el entorno de la Sierra de Francia constituye un antecedente territorial relevante. La documentación del Atlas sobre regeneración conserva esta línea de investigación, pero no incluye parcelas que permitan atribuir tasas de supervivencia o recuperación específicas al rebollo.
 
+Las líneas y preguntas pendientes se desarrollan en [investigación del rebollo](/flora-fauna/flora-vascular/arboles/rebollo/investigacion/).
+
 Después de un incendio conviene distinguir recuperación de cobertura, supervivencia de sistemas radicales, establecimiento por semilla y recuperación de funciones ecológicas. Los árboles veteranos perdidos y sus microhábitats pueden necesitar periodos mucho más largos para ser reemplazados que la cubierta foliar.
 
 La protección del suelo frente a la erosión y la evaluación de la regeneración natural son cuestiones centrales de la restauración. No debe suponerse que toda superficie quemada necesita plantación ni que toda superficie con rebrotes ha completado su recuperación.

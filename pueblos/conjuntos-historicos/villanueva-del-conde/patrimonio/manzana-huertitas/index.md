@@ -31,6 +31,8 @@ La apariencia cerrada ha favorecido una interpretación defensiva. Sin embargo, 
 
 Las huertitas interiores y los [bancales exteriores](../bancales/) permiten leer conjuntamente el espacio doméstico y el territorio. En el interior, la proximidad a la vivienda facilita las labores cotidianas; en las laderas, los muros de contención hacen posible aprovechar terrenos inclinados. Su conservación exige atender tanto a las estructuras como a los usos que les dieron sentido.
 
+La perspectiva comparativa comarcal se desarrolla en la monografía de las [huertas serranas](/patrimonio/agrario-hidraulico/huertas/).
+
 La [arquitectura doméstica](../arquitectura/) completa esta lectura: la casa tradicional integraba espacios de residencia, almacenamiento y trabajo. Para conocer la evolución concreta de la manzana será necesario contrastar cartografía histórica, parcelas catastrales y documentación de propiedad.
 
 ## Referencias y control documental

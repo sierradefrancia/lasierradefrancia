@@ -15,6 +15,8 @@ description: "Criterios de validación de registros biológicos, evidencias y re
 
 La fiabilidad de un inventario depende de la posibilidad de comprobar sus afirmaciones. Validar un registro no significa únicamente aceptar un nombre científico: exige evaluar la identidad del organismo, su procedencia territorial, la fecha y la relación entre la evidencia disponible y la conclusión publicada.
 
+La identificación y nomenclatura empleadas se desarrollan en la monografía de [taxonomía de los inventarios](/flora-fauna/inventarios/taxonomia/).
+
 Estos criterios desarrollan el canon epistemológico del Atlas para los inventarios naturales. Constituyen una metodología editorial, no una certificación externa ni una sustitución de los protocolos especializados de cada disciplina.
 
 ## Dimensiones de validación

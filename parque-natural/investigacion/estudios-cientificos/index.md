@@ -147,6 +147,8 @@ Una comparación entre el inventario histórico de helechos y observaciones reci
 
 La revisión bibliográfica futura debe ampliar la cobertura de zoología e incorporar micología, edafología, hidrología y geología con el mismo grado de detalle. La ausencia de una disciplina en esta selección no implica ausencia de investigaciones en la Sierra.
 
+La perspectiva de líneas y proyectos se complementa en [proyectos de investigación](/parque-natural/investigacion/proyectos/).
+
 ## Alcance documental
 
 Las ocho líneas anteriores reúnen doce trabajos o documentos académicos principales, contando por separado el artículo y la tesis de Marcos Laso y la comunicación y el artículo sobre tejos. No representan doce investigaciones necesariamente independientes.

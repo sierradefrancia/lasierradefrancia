@@ -19,6 +19,8 @@ Una publicación de Salamanca RTV Al Día del 24 de septiembre de 2018 atribuye 
 
 La transformación del archivo de identificación en pintura de exposición pública pertenece a la historia de la creación contemporánea. Su comparación con otros proyectos, como los senderos artísticos y las manifestaciones de memoria territorial, se desarrolla en [Arte contemporáneo y representación](/patrimonio/arte-contemporaneo/), sin duplicar la documentación local.
 
+La relación entre el patrimonio visual y su transmisión se amplía en [memoria y transmisión intergeneracional](/patrimonio/proteccion-transmision/memoria/).
+
 La noticia vincula las fotografías para documentos de identidad de Alejandro Martín Criado (1967) con la obra de Florencio Maíllo. En 2019 la prensa describió un catálogo de Identidades retratadas que reunía el archivo inicial y ampliaciones. La cifra inicial de 388 no equivale al total actual de piezas expuestas.
 
 ## Fuentes y derechos

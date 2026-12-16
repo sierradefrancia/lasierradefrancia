@@ -15,6 +15,8 @@ last_modified_at: 2026-12-13
 
 La protección del patrimonio serrano durante el siglo XX amplió progresivamente su atención desde los monumentos individuales hacia los tejidos urbanos y los paisajes. Esta evolución puede seguirse en los documentos de declaración de los seis conjuntos históricos de la comarca. Cada expediente expresa una forma de reconocer el valor de los lugares y de intervenir sobre su futuro.
 
+Las herramientas y desafíos de la conservación actual se desarrollan en [protección y transmisión del patrimonio](/patrimonio/proteccion-transmision/).
+
 ## La Alberca: una declaración temprana
 
 El decreto de 6 de septiembre de 1940, publicado el día 18, declaró Monumento Histórico-Artístico el pueblo de La Alberca. Incluía el casco y un extrarradio de quinientos metros. La iniciativa municipal y el interés de artistas aparecen en el propio decreto, que recoge el informe favorable de la Real Academia de Bellas Artes de San Fernando.

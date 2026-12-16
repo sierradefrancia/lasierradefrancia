@@ -55,6 +55,8 @@ El frío intenso y las heladas pueden limitar su distribución. En la Sierra de 
 
 La caracterización territorial de LIFE Cipríber, recuperada en el Atlas, distingue los melojares del valle del Francia de las formaciones mediterráneas del Batuecas. En este último identifica encinares, alcornocales, madroños y repoblaciones de pino resinero.
 
+Para ampliar la relación entre estas formaciones forestales y la diversidad de hongos, consulta [encinares y alcornocales como hábitats micológicos](/parque-micologico/habitats/encinares-y-alcornocales/).
+
 La diferencia entre ambos valles permite comprender que el Parque Natural no es un bosque uniforme. Las comunidades responden a exposición, humedad, temperatura, sustrato y aprovechamientos históricos. En el fondo del Batuecas, la aliseda constituye otra formación vinculada al cauce; no debe confundirse con el alcornocal de las laderas.
 
 El formulario histórico de la ZEC ES4150107 atribuye un 2 % al hábitat 9330, alcornocales de *Quercus suber*. Aplicado a las 31.801,9 hectáreas de referencia histórica, equivale aproximadamente a 636 hectáreas. Es una reconstrucción aritmética de datos redondeados, no una medición actual ni un censo de alcornoques.

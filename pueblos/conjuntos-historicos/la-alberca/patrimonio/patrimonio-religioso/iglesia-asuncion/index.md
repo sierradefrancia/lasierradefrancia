@@ -124,6 +124,8 @@ La historia de un edificio no siempre termina el día en que comienza a utilizar
 
 La iglesia presenta una planta de cruz latina y una organización interior de notable amplitud.
 
+Para relacionar este templo con la arquitectura parroquial comarcal, consulta las [iglesias de la Sierra de Francia](/patrimonio/religioso/iglesias/).
+
 Sus naves, pilares, arcos y bóvedas expresan una arquitectura monumental que, pese a la pertenencia de su autor al entorno de los Churriguera, no depende exclusivamente de una decoración exuberante.
 
 La descripción municipal destaca precisamente la sencillez y monumentalidad del conjunto.

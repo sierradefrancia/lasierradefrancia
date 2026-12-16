@@ -23,6 +23,8 @@ La propuesta de los siglos VII–VIII o posteriores recogida en Zephyrus debe di
 
 La comparación con El Cuquero y las [pizarras de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/historia/pizarras-visigodas/) constituye una vía para estudiar comunidades rurales de la Antigüedad tardía. No demuestra una red de intercambio concreta. El [inventario arqueológico de San Martín](../arqueologia/) mantiene separada esta investigación de la formación del núcleo medieval actual.
 
+El análisis comparativo de testimonios arqueológicos se amplía en [La Legoriza y las pizarras de Mogarraz](/historia/antiguedad/la-legoriza-y-las-pizarras-de-mogarraz/).
+
 ## Registro documental anterior
 
 Las afirmaciones de consulta del registro previo quedan pendientes de cotejo reproducible en esta revisión editorial.

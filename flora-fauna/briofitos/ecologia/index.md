@@ -15,6 +15,8 @@ description: "Ecología de los briófitos serranos: agua, suelo, carbono, bosque
 
 La distribución de musgos, hepáticas y antocerotas responde a condiciones ambientales que pueden cambiar en pocos centímetros. Una corteza orientada al norte, una grieta de cuarcita o una rama caída ofrecen ambientes distintos incluso cuando comparten el mismo clima regional. Estudiar los briófitos permite comprender esa heterogeneidad y sus consecuencias para el funcionamiento de los ecosistemas.
 
+Los criterios de documentación de su presencia se explican en el [inventario de briófitos](/flora-fauna/briofitos/inventario/).
+
 ## El microclima como unidad ecológica
 
 La temperatura del aire medida en una estación meteorológica no equivale a la temperatura de una colonia sobre roca o corteza. La radiación solar, el viento, la evaporación y el contacto con el sustrato modifican el balance energético de las superficies.

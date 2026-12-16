@@ -15,6 +15,8 @@ description: "Historia documental del Teatro del Liceo, hoy Teatro León Felipe,
 
 La existencia de un teatro decimonónico en Sequeros permite investigar la relación entre la cabecera judicial, sus profesionales y el asociacionismo cultural. La guía provincial atribuye a ese ambiente funcionarial parte del impulso escénico; no demuestra por sí sola la participación de cada funcionario.
 
+El contexto comparativo de la vida cultural y sus espacios se amplía en [teatros históricos de la Sierra](/patrimonio/civil-defensivo/teatros/).
+
 ## Una cronología todavía abierta
 
 | Año | Testimonio publicado |
