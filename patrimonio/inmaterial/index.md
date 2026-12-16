@@ -54,6 +54,8 @@ El vestido contribuye a la dimensión visual de muchas celebraciones, pero no to
 
 ## Cuentos, leyendas y memoria oral
 
+[Explorar las leyendas serranas: lugares, relatos devocionales, cuevas y memoria histórica](/patrimonio/inmaterial/leyendas/).
+
 [Estudio de la tradición y memoria oral: narradores, cuentos, testimonios familiares y archivos](/patrimonio/inmaterial/tradicion-oral/).
 
 La narración oral no consiste únicamente en conservar argumentos. Cuenta también cómo se organiza un relato, qué gestos suscita, cuáles son sus fórmulas, quién lo cuenta, en qué momento y ante qué público. El mismo episodio puede convertirse en un cuento humorístico, una advertencia, una explicación del paisaje o una memoria familiar según las circunstancias.
