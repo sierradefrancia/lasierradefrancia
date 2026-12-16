@@ -16,6 +16,8 @@ La protección jurídica es una herramienta importante, pero no agota el valor d
 
 ## El reconocimiento jurídico y sus límites
 
+[Bienes de Interés Cultural de la Sierra de Francia](/patrimonio/proteccion-transmision/bic/). Categorías, declaraciones y alcance jurídico.
+
 La declaración de Bien de Interés Cultural identifica bienes sujetos a un régimen específico de protección. La naturaleza de ese régimen depende de la categoría, la legislación aplicable y el expediente concreto. Una declaración relativa a un conjunto histórico no debe interpretarse como si todos sus edificios hubieran sido declarados monumentos individualmente.
 
 La Alberca constituye una referencia central para estudiar la evolución de la protección de los conjuntos históricos serranos desde 1940. Mogarraz, Miranda del Castañar, San Martín del Castañar, Sequeros y Villanueva del Conde ofrecen otros contextos para comparar la relación entre reconocimiento patrimonial, urbanismo y vida cotidiana.
