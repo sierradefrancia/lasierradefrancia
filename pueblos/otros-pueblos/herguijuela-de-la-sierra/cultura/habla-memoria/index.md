@@ -5,7 +5,7 @@ parent: Cultura y tradiciones de Herguijuela
 grand_parent: Herguijuela de la Sierra
 description: "Toponimia, vocabulario tradicional y memoria oral de Herguijuela de la Sierra como fuentes de conocimiento de la identidad local."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/habla-memoria/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Habla y memoria oral de Herguijuela
@@ -52,6 +52,14 @@ En julio de 2018 se presentó en El Plantel la exposición Herguijuela de la Sie
 Los nombres de fuentes, caminos, parajes y antiguas instalaciones productivas constituyen una vía de investigación territorial. La comparación entre formas orales y cartográficas puede revelar variantes de un topónimo, pero no autoriza a identificarlas automáticamente como equivalentes.
 
 El vocabulario de la apicultura, la agricultura y los aprovechamientos forestales ofrece otra vía para relacionar habla y economía. Una reseña especializada de 2015 de la monografía de Martín Martín recoge el término *viros* para los clavos de madera que fijaban las uniones de las colmenas de corcho. Los *corchos* eran recipientes cilíndricos fabricados con ese material y podían transportarse sobre animales de carga para desplazar las abejas entre zonas de floración. Este vocabulario permite relacionar la lengua con la tecnología de la apicultura tradicional. La atribución procede de una reseña secundaria; queda pendiente cotejar el pasaje original del libro.
+
+## La Cueva de la Mora en la tradición oral
+
+El estudio de Ramón Grande del Brío sobre la Quilama, publicado en 1982, identifica otra Cueva de la Mora en la Sierra de Castillo, en Herguijuela de la Sierra. El investigador recoge un relato de una mujer encantada relacionada con la cavidad y el gesto de tender ropa; lo compara con una tradición de Garcibuey y otros relatos peninsulares. También menciona la memoria de riquezas asociadas a estas cuevas.
+
+La fuente constituye evidencia etnográfica de un relato local, no de tesoros, pasadizos ni acontecimientos históricos demostrados. La comparación con el [patrimonio oral de Garcibuey](/pueblos/otros-pueblos/garcibuey/) y las [leyendas serranas](/patrimonio/inmaterial/leyendas/) permite estudiar motivos comunes sin perder las diferencias locales.
+
+Fuente: Ramón Grande del Brío (1982), [La cueva de la Quilama](https://www.funjdiaz.net/folklore/07ficha.php?ID=120&NUM=13), Revista de Folklore, 13.
 
 ## Consultar el patrimonio oral
 
