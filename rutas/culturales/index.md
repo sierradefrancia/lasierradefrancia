@@ -15,7 +15,7 @@ La Sierra de Francia permite combinar la observación del paisaje con la histori
 
 - [Conjuntos históricos](/rutas/culturales/conjuntos-historicos/): arquitectura, urbanismo y memoria.
 - [Patrimonio religioso](/rutas/culturales/religioso/): santuarios, iglesias y tradiciones.
-- Arqueología: testimonios materiales de sociedades anteriores.
+- [Arqueología](/rutas/culturales/arqueologia/): testimonios materiales de sociedades anteriores.
 - Minería histórica: recursos minerales y transformación del territorio.
 - Geología y paleontología: rocas, relieve y huellas de la vida antigua.
 
