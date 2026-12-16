@@ -18,7 +18,7 @@ Los valles de los ríos Hurdano, Malvellido, Ladrillar, Esperabán y Los Ángele
 
 ## Dimensión y límites
 
-La comarca actual abarca 499,37 km². ADIC-Hurdes reúne seis municipios y señala 5.606 habitantes a 1 de enero de 2025. El territorio limita con Salamanca, Sierra de Gata y los valles del Ambroz y Alagón. La delimitación histórica no coincide necesariamente con la administrativa contemporánea.
+La comarca actual abarca 499,37 km². ADIC-Hurdes reúne seis municipios y señala 5.606 habitantes a 1 de enero de 2025. El territorio limita con Salamanca, [Sierra de Gata](/zonas-cercanas/sierra-de-gata/) y los valles del Ambroz y Alagón. La delimitación histórica no coincide necesariamente con la administrativa contemporánea.
 
 ## Una red de valles
 

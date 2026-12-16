@@ -55,6 +55,8 @@ En las puertas exteriores de Santo António se encuentra el Centro de Estudos de
 
 Reserva media jornada para las calles, las puertas y un museo. Si deseas conocer también el CEAMA y comer en la villa, dedica más tiempo. El municipio anuncia recorridos guiados de una hora por el casco histórico y de dos horas y media con ambos centros, destinados a grupos desde diez personas y previa concertación. Para visitas individuales, consulta directamente las opciones.
 
+Para ampliar la visita por el territorio portugués con una perspectiva arqueológica, puede consultarse la ficha sobre el [valle del Côa y su relación con el Patrimonio Mundial](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/coa-y-patrimonio-mundial/).
+
 ## Información práctica
 
 Portugal continental tiene una hora menos que la España peninsular. El museo publica cierre los lunes y determinados festivos. Consulta los horarios antes de salir, especialmente si combinas Almeida con el Fuerte de la Concepción.

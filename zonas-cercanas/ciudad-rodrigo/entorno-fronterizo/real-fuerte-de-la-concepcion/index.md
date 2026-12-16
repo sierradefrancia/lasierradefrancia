@@ -10,7 +10,7 @@ last_modified_at: 2026-12-11
 
 # Real Fuerte de la Concepción
 
-En Aldea del Obispo, la fortaleza responde a la historia de la frontera portuguesa. La Diputación fecha el inicio de la primera obra el 8 de diciembre de 1663; la página histórica municipal contiene una contradicción interna (1666 y finalización en 1664). El catálogo arqueológico municipal confirma 1663. La reconstrucción comenzó en 1736 y el ayuntamiento sitúa su inauguración en 1776. En 1810 sufrió una demolición parcial durante la Guerra de la Independencia.
+En Aldea del Obispo, la fortaleza responde a la historia de la [frontera portuguesa](/zonas-cercanas/ciudad-rodrigo/historia/frontera-portuguesa/). La Diputación fecha el inicio de la primera obra el 8 de diciembre de 1663; la página histórica municipal contiene una contradicción interna (1666 y finalización en 1664). El catálogo arqueológico municipal confirma 1663. La reconstrucción comenzó en 1736 y el ayuntamiento sitúa su inauguración en 1776. En 1810 sufrió una demolición parcial durante la Guerra de la Independencia.
 
 ## Dos etapas de una fortificación fronteriza
 

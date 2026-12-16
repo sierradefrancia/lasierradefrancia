@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 
 El inventario estatal describe la conexión fluvial entre las ZEC Quilamas y Las Batuecas-Sierra de Francia mediante el Alagón. La descripción municipal destaca la continuidad forestal hacia el Campo Charro. Es un nexo ecológico documentado, distinto de las relaciones históricas todavía por investigar. Para una excursión elegir localidades y paseos autorizados, comprobar accesos y respetar restricciones.
 
+La continuidad física entre territorios se amplía en la ficha sobre [geografía y naturaleza de las Quilamas](/zonas-cercanas/quilamas/geografia/).
+
 ## Referencias
 
 - <https://iepnb.gob.es/areas-tematicas/espacios-protegidos?f%5B0%5D=espacios%3A395&f%5B1%5D=espacios%3A398&f%5B2%5D=espacios%3A403&f%5B3%5D=espacios%3A410&page=4>

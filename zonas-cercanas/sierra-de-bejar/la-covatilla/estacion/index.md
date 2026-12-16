@@ -13,6 +13,8 @@ last_modified_at: 2026-12-12
 
 La Diputación fecha su apertura en 2001. Junta y Diputación coinciden en cotas de 1995 y 2369 metros, pero publican respectivamente 20,5 km balizados y más de 26 km de pistas. No son necesariamente magnitudes equivalentes ni actuales. Consultar parte oficial antes de viajar; no inferir apertura ni disponibilidad de servicios.
 
+Para otras formas de conocer el entorno de montaña, consúltese la ficha práctica sobre [alta montaña y senderismo en La Covatilla](/zonas-cercanas/sierra-de-bejar/la-covatilla/alta-montana/).
+
 ## De la afición local a la estación
 
 La práctica organizada del esquí precedió en décadas a la infraestructura turística. El capítulo *Sociedad y política en Béjar*, nota 80, remite a la investigación de José Enrique Rodríguez Martín publicada en 2001: en 1932 la Sociedad Española de Alpinismo Sierra de Béjar abrió un refugio en La Covatilla. Tras la interrupción de la Guerra Civil se retomó la actividad en los años cuarenta. En los setenta el Grupo Bejarano de Montaña impulsó un telecuerda y el acceso desde La Hoya, cuya pista se inauguró en octubre de 1977. Es una reconstrucción historiográfica; queda pendiente localizar los documentos originales de las asociaciones.

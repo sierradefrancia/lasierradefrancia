@@ -78,6 +78,8 @@ Los trabajos de repoblación iniciados en 1941 encontraron resistencia municipal
 
 El estudio de Bermejo Pinar y del Pozo Barrón describe daños extensos por incendios desde 1965 hasta el episodio de 2003. También señala una mayor diversidad de especies en actuaciones posteriores a las transferencias autonómicas de 1984, incluyendo frondosas. Son datos históricos, no un diagnóstico de la superficie forestal actual.
 
+Los procesos contemporáneos de alteración y recuperación del paisaje se desarrollan en la ficha de [incendios forestales y restauración ambiental](/zonas-cercanas/las-hurdes/naturaleza/incendios-restauracion/).
+
 La recuperación de parcelas agrícolas y la gestión del monte pueden contribuir a un paisaje menos homogéneo. Sus efectos sobre el fuego, la biodiversidad y el suelo dependen de las condiciones locales y de la continuidad del mantenimiento.
 
 ### Restauración forestal contemporánea

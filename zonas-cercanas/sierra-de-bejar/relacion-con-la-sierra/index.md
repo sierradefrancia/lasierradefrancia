@@ -13,6 +13,8 @@ last_modified_at: 2026-12-12
 
 Dos territorios del Sistema Central con identidades propias. Su proximidad permite complementar la visita a la Sierra de Francia con patrimonio urbano, industrial, etnográfico y de alta montaña.
 
+La perspectiva regional hacia el sur de las montañas puede ampliarse con la ficha del [Valle del Jerte](/zonas-cercanas/valle-del-jerte/).
+
 ## Relaciones y preguntas históricas
 
 La historia del señorío y ducado de Béjar ofrece una línea de investigación sobre jurisdicciones, comunicaciones y relaciones económicas. El abastecimiento de lana a las manufacturas bejaranas desde localidades serranas es una pregunta abierta, no una relación acreditada aquí.

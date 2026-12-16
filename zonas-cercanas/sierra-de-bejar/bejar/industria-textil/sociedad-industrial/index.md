@@ -13,6 +13,8 @@ last_modified_at: 2026-12-12
 
 La industrialización transformó las relaciones laborales y la vida cotidiana. La tesis de Enrique Romero Pamo (2021), cuyo resumen está disponible en la Universidad de Salamanca, propone estudiar conjuntamente la evolución empresarial, técnica y social entre 1800 y 1939. El patrimonio humano no puede reducirse a la historia de los fabricantes.
 
+La memoria de la actividad fabril y su recuperación patrimonial se amplían en la ficha sobre la [crisis industrial y el Museo Textil](/zonas-cercanas/sierra-de-bejar/bejar/industria-textil/crisis-y-museo/).
+
 ## Asociacionismo y cultura
 
 Las actas del congreso sobre la revolución de 1868 (2020, p. 31) sitúan en 1846 la Sociedad de Socorros Mutuos de los Tejedores y en 1852 la Escuela Industrial. El Casino Obrero nació en 1881 según el estudio Educación y sociedad en Béjar (p. 427), que recoge su refundación en 1915 por dificultades económicas. El capítulo Política y sociedad durante el siglo XIX ofrece 1882 para el Círculo Obrero: queda pendiente distinguir constitución, apertura y denominación.

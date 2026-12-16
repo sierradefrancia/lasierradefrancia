@@ -30,6 +30,8 @@ El Decreto 747/1975, de 6 de marzo, publicado en el BOE del 10 de abril, declara
 
 La memoria informativa de las normas urbanísticas (p. 5) describe un núcleo compacto y alargado de norte a sur, articulado por vías longitudinales que siguen la inclinación del terreno y conexiones transversales. Las manzanas presentan contornos diversos y las parcelas suelen ser reducidas, con profundidad proporcionada a su fachada. Esta organización condiciona la accesibilidad y la relación entre viviendas y espacios públicos.
 
+El contexto de la evolución del asentamiento se desarrolla en el expediente sobre [historia y formación territorial de Candelario](/zonas-cercanas/sierra-de-bejar/candelario/historia/).
+
 El estudio Arquitectura popular en Candelario, disponible en la Biblioteca Virtual Miguel de Cervantes, interpreta la continuidad visual de las cubiertas como una característica compartida con otras poblaciones serranas. Compara la estrechez de las calles con Miranda del Castañar, considerando tanto el aprovechamiento del suelo como el abrigo climático. Es una interpretación arquitectónica, no prueba de una filiación constructiva directa.
 
 Las diferencias de altura se resuelven mediante rampas, escalones y estructuras de contención. El acceso a la parroquia ejemplifica la adaptación de un espacio colectivo al desnivel. El patrimonio urbano comprende asimismo pavimentos, fuentes, poyos y cerramientos de huertas.

@@ -27,6 +27,8 @@ La documentación autonómica identifica ES4150101 (Candelario, antiguo LIC) y E
 
 Una referencia heredada al formulario ZEPA, pendiente de cotejo reproducible, destaca los ambientes húmedos de alta montaña, los abedulares y las comunidades vinculadas a la nieve. La cifra histórica de parejas de cernícalo primilla queda pendiente de verificación y no se reproduce aquí. El documento identifica presión turística en alta montaña e incendios como riesgos de conservación.
 
+El estudio de los hábitats protegidos se complementa con la ficha de [fauna y biodiversidad de montaña](/zonas-cercanas/sierra-de-bejar/naturaleza/fauna/).
+
 ## Otras figuras y relaciones
 
 La [reserva fluvial Barquillo y Candelario](/zonas-cercanas/sierra-de-bejar/geografia/hidrologia/) y los [lugares de interés geológico](/zonas-cercanas/sierra-de-bejar/geografia/circos-y-lagunas/) se estudian en sus monografías respectivas. El Parque Regional de Gredos corresponde a otro ámbito territorial; no se extiende su denominación a toda la sierra bejarana.

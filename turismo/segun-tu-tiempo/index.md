@@ -47,4 +47,6 @@ Si eliges La Alberca como punto de partida, la guía local reúne ideas de [excu
 
 Con más de una semana, considera [zonas cercanas](/zonas-cercanas/) o jornadas de descanso. No se han comprobado tiempos de carretera, aperturas ni estado de los caminos.
 
+Para ampliar la estancia más allá de la Sierra, puede consultarse la ficha territorial de [Salamanca](/zonas-cercanas/salamanca/).
+
 [Volver a Turismo](/turismo/).

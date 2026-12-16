@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 
 La descripción municipal del espacio incluye Valero, San Miguel de Valero, Linares de Riofrío, La Bastida, [Cilleros de la Bastida](/pueblos/otros-pueblos/cilleros-de-la-bastida/), La Rinconada, Navarredonda, San Esteban, Escurial y Santibáñez de la Sierra. Es un ámbito de referencia, no una delimitación comarcal exclusiva. Priorizar Valero, Linares y San Miguel; enlazar las fichas serranas existentes sin duplicarlas.
 
+El contexto de los testimonios territoriales se recoge en el expediente de [historia y patrimonio de las Quilamas](/zonas-cercanas/quilamas/historia/).
+
 ## Referencias
 
 - <https://aytosanesteban.es/turismo/donde-ir/en-la-reserva/espacio-natural-quilamas/>

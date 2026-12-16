@@ -16,7 +16,7 @@ La fiesta se celebra antes del Miércoles de Ceniza. En 2026 el ciclo principal 
 
 ## Qué hacer sin participar en festejos taurinos
 
-Conocer la plaza transformada por los tablaos, disfrutar de las charangas y disfraces, asistir a actividades culturales y recorrer los puestos comerciales son formas de vivir la fiesta. El programa de 2026 incluyó concursos, música y actividades posteriores al ciclo principal. El Ayuntamiento anunció alrededor de 195 puestos ambulantes distribuidos en La Glorieta, Buen Alcalde y plaza del Conde para aquella edición.
+Conocer la plaza transformada por los [tablaos](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tablaos/), disfrutar de las charangas y disfraces, asistir a actividades culturales y recorrer los puestos comerciales son formas de vivir la fiesta. El programa de 2026 incluyó concursos, música y actividades posteriores al ciclo principal. El Ayuntamiento anunció alrededor de 195 puestos ambulantes distribuidos en La Glorieta, Buen Alcalde y plaza del Conde para aquella edición.
 
 ## Preparar la jornada
 

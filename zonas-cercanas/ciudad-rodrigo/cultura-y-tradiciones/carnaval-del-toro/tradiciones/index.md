@@ -26,6 +26,8 @@ Las coplas, rondallas y charangas acompañan las celebraciones. El Carnaval Cult
 
 El reglamento municipal publicado en 2017 recuerda que durante el franquismo se mantuvo la celebración bajo el nombre de Fiestas Tradicionales. La propuesta municipal de modificación de 2025 sitúa el origen del Toro del Antruejo actual en 2011, por iniciativa popular. También distingue la concesión excepcional de una jornada adicional de Cenizos, recuperada en 2022, de las celebraciones simbólicas de despedida. En 2026 se programaron un pasacalles de Cenizos y el Domingo de Piñata.
 
+El contexto de evolución de las celebraciones se desarrolla en la [historia del Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/historia/).
+
 ## Fuentes
 
 - [Reglamento municipal, BOP de 17-1-2017, p. 6](https://www.ciudadrodrigo.es/ayuntamiento/wp-content/uploads/2017/03/reglamento-municipal-regulador-del-carnaval-del-toro.pdf#page=6).

@@ -13,11 +13,15 @@ last_modified_at: 2026-12-11
 
 El patrimonio nobiliario, las instituciones religiosas, los mercados y los oficios permiten reconstruir la sociedad urbana. El pleito de Pizarral y las relaciones con la Peña de Francia aportan líneas documentales concretas. Los linajes se estudiarán mediante fuentes y no solo a partir de escudos o denominaciones de edificios.
 
+Para distinguir la documentación de la tradición genealógica, puede consultarse la ficha sobre [el Cid y la tradición mirobrigense](/zonas-cercanas/ciudad-rodrigo/historia/edad-media/tradicion-cidiana/).
+
 ## Una ciudad de mercados y oficios
 
 En 1475 los Reyes Católicos concedieron el mercado franco semanal. El privilegio tenía condiciones y excepciones fiscales: no equivalía a una exención universal. José Luis Martín Rodríguez estudió su concesión en 1995. Las disposiciones sobre el mercado también originaron conflictos entre la ciudad y su Tierra, como la protesta de 1494 recogida en la Revista de Historia Jerónimo Zurita (p. 308).
 
 Hoy el mercado semanal se celebra los martes en la plaza del Buen Alcalde. En agosto, el Martes Chico ocupa el arrabal de San Francisco y el Martes Mayor el recinto histórico. Conviene consultar el calendario municipal de cada edición.
+
+Las transformaciones de los siglos más recientes se abordan en la ficha de [Ciudad Rodrigo contemporánea](/zonas-cercanas/ciudad-rodrigo/historia/edad-contemporanea/).
 
 ## Artesanos y economía doméstica
 

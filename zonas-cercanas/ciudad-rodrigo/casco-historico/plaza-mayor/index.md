@@ -24,6 +24,8 @@ La plaza estuvo vinculada al mercado y a los escribanos. Antes del edificio cons
 
 Durante el [Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/) cambia temporalmente su configuración. Es importante distinguir las instalaciones festivas de la arquitectura permanente.
 
+Si se prepara una visita durante la celebración, puede consultarse la [guía para visitar el Carnaval del Toro](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/visitar/).
+
 ## Comenzar la visita
 
 La oficina municipal de turismo se encuentra en el número 27. Desde la plaza se puede continuar hacia la catedral, el castillo o los palacios. Consultar la agenda municipal para conocer posibles restricciones durante celebraciones.

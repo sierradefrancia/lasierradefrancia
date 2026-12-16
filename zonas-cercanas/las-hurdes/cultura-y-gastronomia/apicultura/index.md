@@ -43,6 +43,8 @@ La publicación etnográfica *Las Hurdes: visión interior* describe antiguos co
 
 La feria APITHUR relaciona la apicultura con el turismo, la arquitectura rural y la cultura de la comarca. En la Sierra de Francia siguen comercializándose mieles de castaño, brezo, cantueso y otras floraciones, como muestra el catálogo del productor albercano Reina Sierra de Francia. Los tipos de miel dependen de la flora disponible y de las condiciones de cada campaña.
 
+Una comparación regional de los aprovechamientos apícolas se ofrece en la ficha de [apicultura y economía rural de las Quilamas](/zonas-cercanas/quilamas/apicultura/).
+
 Para conocer este patrimonio pueden consultarse los recursos de Ovejuela y Las Mestas, además de la feria apícola. La apertura de centros y las fechas de actividades requieren comprobación antes de la visita. No entrar en recintos privados ni acercarse a colmenas activas sin autorización.
 
 ## Fuentes

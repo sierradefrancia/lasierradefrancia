@@ -45,6 +45,8 @@ Las denominaciones no garantizan recetas idénticas entre localidades. El estudi
 
 El aceite, las aceitunas, las cerezas, las castañas y los productos apícolas conectan la cocina con el aprovechamiento de bancales, huertas y montes. La guía rural de REDEX identifica el aceite Gata-Hurdes con la variedad manzanilla cacereña. La delimitación y el pliego vigente de la denominación requieren consulta específica antes de atribuir certificación a productores concretos.
 
+Los aprovechamientos y el patrimonio productivo del aceite se abordan en la ficha sobre [olivar, aceite y almazaras](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/olivar/).
+
 La relación entre la alimentación y el territorio puede ampliarse mediante la [apicultura](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/apicultura/), la [historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/) y la [arquitectura tradicional](/zonas-cercanas/las-hurdes/patrimonio/arquitectura-tradicional/).
 
 ## Gastronomía contemporánea e identidad

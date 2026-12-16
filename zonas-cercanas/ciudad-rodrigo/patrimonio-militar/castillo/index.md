@@ -19,6 +19,10 @@ El castillo es uno de los monumentos que mejor identifican Ciudad Rodrigo. Su em
 
 La guía municipal atribuye su construcción a Enrique II de Trastámara en el siglo XIV, después del conflicto dinástico con Pedro I. La fortaleza constituye un testimonio del poder regio y de la evolución de la ciudad medieval.
 
+Para ampliar el contexto político de Enrique II, consúltese la ficha sobre los [conflictos dinásticos y los Trastámara](/zonas-cercanas/ciudad-rodrigo/historia/trastamara/).
+
+El contexto urbano y político del castillo se desarrolla en el expediente sobre [Ciudad Rodrigo medieval](/zonas-cercanas/ciudad-rodrigo/historia/edad-media/).
+
 ## Qué observar
 
 La torre del homenaje destaca sobre el recinto por sus volúmenes cuadrados superpuestos. Desde el entorno exterior pueden apreciarse las diferencias de altura, los remates de los muros y la relación del edificio con el relieve. El castillo no debe interpretarse como una construcción aislada del resto de la ciudad: forma parte de su paisaje histórico.

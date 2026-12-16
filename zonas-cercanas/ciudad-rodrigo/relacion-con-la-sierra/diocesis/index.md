@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 
 La historia institucional de la diócesis mirobrigense muestra una geografía eclesiástica distinta de las actuales provincias y comarcas. Sus límites medievales con Salamanca y Coria y su antigua extensión hacia Portugal permiten comprender relaciones regionales que no se ajustan a fronteras actuales.
 
+La sede episcopal dispone de un expediente sobre la [historia y construcción de la catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/historia/).
+
 ## La reorganización de 1958
 
 Según la diócesis, el reajuste de julio de 1958 incorporó parroquias como Tamames y Aldeanueva de la Sierra, además del monasterio de Porta Coeli de El Zarzoso; el arciprestazgo de Sierra de Gata pasó a Coria-Cáceres. El santuario de la Peña no quedó incorporado a Ciudad Rodrigo. La homilía diocesana de 2015 lo sitúa en la diócesis salmantina desde ese reajuste.

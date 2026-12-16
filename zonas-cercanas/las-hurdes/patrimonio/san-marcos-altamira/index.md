@@ -27,7 +27,7 @@ La misma tesis recoge la hipótesis de Escobar Prieto (1907) acerca de un antece
 
 ## Relaciones con Coria y Salamanca
 
-Matías Marcos señala la relación del convento con los prelados de Coria, que disponían de residencia estival en Santa Cruz de Paniagua. La comunidad pertenecía a la misma provincia franciscana que Los Ángeles. La proximidad al castillo de Palombeiro y los conflictos señoriales de finales del XV permiten estudiar también el vínculo de la villa con Sancti Spíritus de Salamanca.
+Matías Marcos señala la relación del convento con los prelados de Coria, que disponían de residencia estival en Santa Cruz de Paniagua. La comunidad pertenecía a la misma provincia franciscana que Los Ángeles. La proximidad al [castillo de Palombeiro](/zonas-cercanas/las-hurdes/patrimonio/castillo-palombeiro/) y los conflictos señoriales de finales del XV permiten estudiar también el vínculo de la villa con Sancti Spíritus de Salamanca.
 
 La Revista de Folklore, número 440, analiza la participación franciscana en la transmisión de la leyenda antijudía de la Cruz Bendita. Esta interpretación historiográfica debe distinguirse de la devoción contemporánea y de la documentación sobre la existencia del convento.
 

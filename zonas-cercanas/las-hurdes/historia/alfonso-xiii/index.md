@@ -13,6 +13,8 @@ last_modified_at: 2026-12-12
 
 En 1922 Alfonso XIII visitó Las Hurdes, tras trabajos médicos que habían puesto de manifiesto graves problemas sanitarios y sociales. [Gregorio Marañón](/personajes/gregorio-maranon/), José Goyanes y Enrique Bardají figuran entre los médicos vinculados a los antecedentes del viaje.
 
+Para entender el trasfondo anterior al viaje de 1922, consúltese la ficha sobre [Las Hurdes en el siglo XIX](/zonas-cercanas/las-hurdes/historia/siglo-xix/).
+
 ## Una mirada histórica
 
 La visita generó atención periodística y un importante patrimonio fotográfico y cinematográfico. Armando Pou realizó una película conocida como *Las Hurdes, país de leyenda*. El viaje debe entenderse en su contexto, sin reducir la historia hurdana a la pobreza ni atribuir a un único acontecimiento toda su transformación posterior.

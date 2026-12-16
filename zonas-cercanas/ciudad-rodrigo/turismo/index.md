@@ -14,9 +14,13 @@ last_modified_at: 2026-12-11
 
 Ciudad Rodrigo se disfruta caminando. El casco histórico permite combinar plazas, arquitectura religiosa, palacios y defensas militares sin convertir la jornada en una sucesión de desplazamientos en coche. Fuera de las murallas, el Águeda ofrece paseos y espacios de descanso.
 
+Para complementar el itinerario monumental, conviene consultar la sección de [cultura y tradiciones de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/).
+
 ## Cómo organizar un día en Ciudad Rodrigo
 
 **Por la mañana.** Comienza en la [Plaza Mayor](/zonas-cercanas/ciudad-rodrigo/casco-historico/plaza-mayor/), donde puedes recoger un plano en la oficina de turismo. Observa las galerías del Ayuntamiento y continúa hacia la [catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/). Reserva tiempo para el coro, las portadas y el claustro si están incluidos en la visita disponible.
+
+Para ampliar el recorrido religioso, consulta las fichas de las [iglesias históricas de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/iglesias/).
 
 **A mediodía.** Regresa al centro y aprovecha para probar el farinato con huevos, una de las especialidades locales. Consulta nuestra [guía gastronómica](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/gastronomia/).
 
@@ -27,6 +31,8 @@ Ciudad Rodrigo se disfruta caminando. El casco histórico permite combinar plaza
 ## Si dispones de dos días
 
 Dedica una jornada a la ciudad y otra a Siega Verde, o a las fortificaciones de Aldea del Obispo y Almeida. La visita arqueológica requiere consultar previamente las reservas. En Portugal continental los relojes marcan una hora menos que en España peninsular.
+
+Para preparar específicamente la excursión al yacimiento, consulta la [guía para visitar Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/visitar/).
 
 - [Siega Verde: arte paleolítico y visita](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/)
 - [Real Fuerte de la Concepción](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/real-fuerte-de-la-concepcion/)

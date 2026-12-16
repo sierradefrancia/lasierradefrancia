@@ -25,6 +25,8 @@ La documentación didáctica de la Junta sitúa la delimitación territorial res
 
 La delimitación de la tierra bejarana respecto a Ávila en 1209, bajo Alfonso VIII, constituye un punto de partida documental para estudiar la organización medieval del territorio. No debe confundirse la fecha de delimitación con la primera ocupación humana del lugar. El material didáctico de la Junta de Castilla y León sobre El Bosque distingue esta etapa de realengo de la posterior incorporación al patrimonio señorial de los Zúñiga.
 
+La tradición festiva, diferenciada del relato histórico documentado, se recoge en la ficha sobre los [Hombres de Musgo y las tradiciones de Béjar](/zonas-cercanas/sierra-de-bejar/bejar/tradiciones/).
+
 La permuta de Béjar por Frías en 1396, entre Enrique III y Diego López de Zúñiga, transformó el marco jurisdiccional. El Archivo Histórico de la Nobleza conserva, bajo la signatura OSUNA,C.213,D.54-55, documentación relativa al intercambio y al reconocimiento del nuevo señor por el concejo. La descripción del documento 54 identifica una copia autorizada del homenaje fechada el 27 de julio de 1397.
 
 Existe una discrepancia interna en la descripción archivística: el documento 55 menciona 1376 para la permuta atribuida a Enrique III, mientras que la ficha de autoridad del ducado la sitúa en 1396. Se conserva la advertencia y no se corrige silenciosamente la fecha del catálogo. La comprobación de las imágenes y traslados queda pendiente.

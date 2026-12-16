@@ -22,6 +22,8 @@ Los testimonios de la Edad del Hierro y la romanización no permiten reconstruir
 
 El castillo asociado a Enrique II y los palacios renacentistas muestran dos dimensiones de la historia urbana: el poder regio y el de los linajes locales. La cercanía de Portugal explica parte de la evolución de sus defensas, pero la ciudad fue también un centro religioso, mercantil y cultural.
 
+La memoria genealógica local, que exige distinguir tradición y documentación, se examina en la ficha sobre [el Cid y la tradición mirobrigense](/zonas-cercanas/ciudad-rodrigo/historia/edad-media/tradicion-cidiana/).
+
 ## De las guerras a la conservación monumental
 
 Las fortificaciones modernas y las huellas de la Guerra de la Independencia permiten comprender las transformaciones del paisaje urbano. La declaración de conjunto histórico en marzo de 1944, recogida por el plano turístico municipal, reconoce el valor de ese patrimonio.

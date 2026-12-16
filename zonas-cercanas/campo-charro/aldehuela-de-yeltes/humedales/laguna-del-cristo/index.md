@@ -14,6 +14,8 @@ last_modified_at: 2026-12-07
 
 Código de humedal 415009. Plataforma elevada de la margen derecha del Yeltes, aproximadamente 870 m según el estudio de 2010. El modelo descarta origen artificial, compatible con modificaciones posteriores. pH medio histórico 9,61.
 
+Para conocer la tradición devocional asociada a este entorno, véase la ficha de la [ermita del Cristo de la Laguna](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/ermita-cristo-laguna/).
+
 ## Hábitats y conservación
 
 La ficha ministerial recoge los hábitats 3150 y 3170. Los campos LIC, ZEPA y Ramsar están vacíos en dicha ficha histórica: no constituyen una comprobación jurídica actual. La Diputación incluye el humedal entre las zonas húmedas de interés especial. Pendientes cotejo de decretos autonómicos, límites y régimen de protección vigente.

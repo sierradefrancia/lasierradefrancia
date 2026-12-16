@@ -21,7 +21,7 @@ Los conflictos dinásticos del XIV muestran que las fidelidades políticas no co
 
 ## La transformación de las fortificaciones
 
-Después de la Guerra de Sucesión, las defensas mirobrigenses se adaptaron a las exigencias de la artillería moderna. Los baluartes y fosos que hoy rodean el recinto permiten distinguir esa etapa de la cerca medieval. La influencia del sistema asociado a Vauban no implica que el ingeniero francés diseñara personalmente estas obras.
+Después de la [Guerra de Sucesión](/zonas-cercanas/ciudad-rodrigo/historia/guerra-de-sucesion/), las defensas mirobrigenses se adaptaron a las exigencias de la artillería moderna. Los baluartes y fosos que hoy rodean el recinto permiten distinguir esa etapa de la cerca medieval. La influencia del sistema asociado a Vauban no implica que el ingeniero francés diseñara personalmente estas obras.
 
 ## Tres destinos para comprender la Raya
 

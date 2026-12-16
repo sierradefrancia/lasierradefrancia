@@ -12,6 +12,8 @@ last_modified_at: 2026-12-11
 
 Las figuras de Siega Verde se distribuyen sobre superficies rocosas del valle del Águeda. Para reconocerlas importa tanto el contorno como la incidencia de la luz sobre los surcos. Los caballos, bóvidos y cérvidos constituyen motivos destacados.
 
+La relación entre el soporte rocoso y su preservación se amplía en la ficha sobre [paisaje, geología y conservación de Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/paisaje-y-conservacion/).
+
 ## Animales de otro paisaje
 
 La identificación de uros y renos permite acercarse a ambientes muy diferentes de los actuales. Algunas interpretaciones zoológicas son discutidas: la atribución de determinadas figuras a rinocerontes lanudos o megaceros no posee el mismo grado de consenso que otras identificaciones. No todas las siluetas permiten reconocer inequívocamente una especie.

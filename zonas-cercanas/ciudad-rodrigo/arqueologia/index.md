@@ -22,11 +22,15 @@ A la entrada por la carretera de Salamanca se levanta el monumento que identific
 
 La guía municipal sitúa su hallazgo en 1557. Tras permanecer junto al Ayuntamiento hasta 1899, pasaron en 1923 al Campo de Toledo y en 1973 a su emplazamiento actual. La inscripción reproducida en el monumento debe distinguirse de los testimonios epigráficos antiguos.
 
+El marco histórico de estos testimonios arqueológicos se desarrolla en la ficha de [Antigüedad y poblamiento de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/antiguedad/).
+
 Busca también las tres columnas en el escudo municipal: es una manera de descubrir cómo la ciudad ha incorporado su pasado a su identidad.
 
 ## Mucho antes de Roma
 
 El arte paleolítico de [Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/) permite ampliar la visita arqueológica al valle del Águeda. Sus grabados son muy anteriores a los verracos y a las columnas romanas; no representan una única cultura.
+
+La trayectoria de investigación de este yacimiento se desarrolla en la ficha sobre el [descubrimiento e investigación de Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/descubrimiento/).
 
 ## Fuentes
 

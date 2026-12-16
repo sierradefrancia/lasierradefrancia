@@ -74,7 +74,7 @@ El documento repite el área del Charco de los Mozos. Se ha contado una sola vez
 
 El proyecto incluye además una actuación relativa al Meandro del Melero. Su descripción distingue el meandro situado en Sotoserrano del mirador existente. Esta distinción geográfica es importante: observar un enclave desde otro territorio no significa que ambos lugares pertenezcan al mismo municipio o espacio protegido.
 
-El presupuesto de 550.000 euros corresponde al proyecto conjunto de Las Batuecas–Sierra de Francia y Arribes del Duero. No debe atribuirse íntegramente al parque serrano. La publicación del proyecto tampoco acredita la terminación de todas las obras ni el estado actual de cada equipamiento.
+El presupuesto de 550.000 euros corresponde al proyecto conjunto de Las Batuecas–Sierra de Francia y [Arribes del Duero](/zonas-cercanas/arribes-del-duero/). No debe atribuirse íntegramente al parque serrano. La publicación del proyecto tampoco acredita la terminación de todas las obras ni el estado actual de cada equipamiento.
 
 ## Miradores: comprender el territorio desde un punto
 

@@ -23,6 +23,8 @@ María José Vega Ramos, en su trabajo sobre la apropiación de los cuentos popu
 
 Félix Barroso Gutiérrez describe al tamborilero como participante destacado en celebraciones familiares, religiosas y comunitarias. Su actividad puede coexistir con otros oficios y con la transmisión de narraciones y repertorios tradicionales. La movilidad de los músicos permite estudiar relaciones culturales entre localidades sin presumir que todos los repertorios tienen un origen común.
 
+Los contextos colectivos de transmisión de la cultura se desarrollan en la ficha de [fiestas y tradiciones populares de Las Hurdes](/zonas-cercanas/las-hurdes/cultura-y-gastronomia/fiestas/).
+
 ## Repertorios musicales y celebraciones documentadas
 
 Los estudios de Félix Barroso Gutiérrez publicados en 1991 y 1992 permiten localizar manifestaciones concretas, evitando reducir el folclore hurdano a una descripción genérica. En Casares de Las Hurdes documenta la salida procesional del Cristo el 14 de septiembre, acompañada por gaita, tamboril y castañuelas de olivo. Identifica a Baldomero Roncero, Luis Guerrero y Fausto Martín Vicente como músicos vinculados a la localidad. Son referencias históricas, no un programa festivo vigente.

@@ -26,6 +26,8 @@ El Calvario de Juan de Juni se realizó para la capilla de los Águila. Su conse
 
 Acércate a San Francisco como parte de un paseo fuera del núcleo monumental. La ruta municipal conecta su memoria con otros templos y comunidades de la ciudad. Consulta los espacios accesibles y no entres en recintos cerrados.
 
+El contexto de la implantación conventual se recoge en el expediente de [conventos y vida religiosa en Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/conventos/).
+
 ## Fuentes
 
 [Arquitectura religiosa municipal](https://turismo.ciudadrodrigo.es/arquitectura-religiosa/). Descripción municipal consultada el 11-12-2026; no se han cotejado documentos originales ni horarios de apertura.

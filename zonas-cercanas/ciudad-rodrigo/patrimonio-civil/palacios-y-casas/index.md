@@ -34,6 +34,8 @@ El gótico y el Renacimiento pueden coexistir en un mismo inmueble. Para reconoc
 
 La heráldica inclinada no demuestra por sí misma una filiación ilegítima. La guía municipal distingue esa leyenda de la explicación estilística vinculada a la moda europea. Véase [Heráldica mirobrigense](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/).
 
+Para profundizar en esta cautela interpretativa, consúltese la ficha sobre [escudos inclinados y tradición de bastardía](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/escudos-inclinados/).
+
 ## Inventario y denominaciones
 
 La guía municipal incluye también Cueto Caraveo y Maldonado de Chaves. Se dejan como referencias adicionales pendientes de correspondencia con el plano, sin asignar identificadores duplicados. Distingue asimismo la Casa de las Cuatro Calles de otro edificio denominado Casa de los Miranda: no se fusionan ambos registros.

@@ -22,6 +22,8 @@ El estudio de Juan Tomás Muñoz Garzón publicado en el Libro del Carnaval de 2
 
 La fiesta se comprende mejor observando la relación entre el espacio público, las agrupaciones vecinales y la administración municipal. La Plaza Mayor sirve durante el resto del año como centro cívico y comercial; durante el Carnaval adquiere una configuración singular. En 2023 se reconoció jurídicamente el valor inmaterial de ese saber constructivo.
 
+La dimensión cultural contemporánea se aborda en la ficha de [peñas, música y tradiciones](/zonas-cercanas/ciudad-rodrigo/cultura-y-tradiciones/carnaval-del-toro/tradiciones/).
+
 ## Fuentes
 
 - [Declaración BIC, BOE-A-2023-17068](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-17068), anexo I.

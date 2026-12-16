@@ -14,4 +14,6 @@ La [Diputación](https://www.lasalina.es/Aplicaciones/GestorInter.jsp?codMunicip
 
 El Yeltes conecta el paisaje de dehesas con una red fluvial de mayor escala. La [ZEC ES4150064](https://iepnb.gob.es/areas-tematicas/espacios-protegidos/ES4150064_LIC_ZEC/riberas-de-los-r%C3%ADos-huebra-yeltes-uces-y-afluentes) comprende tramos del Yeltes, Maíllo y otros cursos, con estiajes mediterráneos. No se presupone que todo el término o los humedales estén dentro de sus límites.
 
+Entre las zonas húmedas del término, puede consultarse la ficha de la [charca de la Cervera](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/charca-de-la-cervera/).
+
 [Volver a Aldehuela de Yeltes](/zonas-cercanas/campo-charro/aldehuela-de-yeltes/).

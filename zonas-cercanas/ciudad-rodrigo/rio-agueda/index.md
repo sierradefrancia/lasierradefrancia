@@ -12,6 +12,8 @@ last_modified_at: 2026-12-11
 
 Al pie de la ciudad amurallada, el Águeda ofrece un paisaje de huertas, arbolado y espacios de recreo. Es una buena manera de completar una visita monumental sin abandonar Ciudad Rodrigo.
 
+El encuadre territorial del río se amplía en la ficha de [geografía y territorio de Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/geografia/).
+
 ## La Pesquera
 
 La presa que alimentaba la fábrica harinera de La Concha dio origen a este espacio recreativo. Las alamedas proporcionan sombra junto al río. Los establecimientos de temporada permiten completar el paseo con una parada para comer o tomar algo, según su apertura.

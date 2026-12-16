@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 
 Selección inicial de localizaciones del folleto municipal, no catálogo de piezas individuales. Identificadores CR-HER-L provisionales para localizaciones, separados de CR-PAT. No se han inspeccionado las piedras.
 
+Los límites de la interpretación genealógica se examinan expresamente en la ficha sobre [escudos inclinados y tradición de bastardía](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/heraldica/escudos-inclinados/).
+
 | ID | Localización | Dirección según folleto |
 |---|---|---|
 | CR-HER-L-001 | Casa de la Cultura | Plaza del Conde 2 |
@@ -24,7 +26,7 @@ Selección inicial de localizaciones del folleto municipal, no catálogo de piez
 | CR-HER-L-007 | Casa de Enríquez de Soria | Madrid 11 |
 | CR-HER-L-008 | Palacio de Ávila y Tiedra | Plaza del Conde 3 |
 | CR-HER-L-009 | Palacio de Alba de Yeltes | Plaza del Conde 1 |
-| CR-HER-L-010 | Casa de los Vázquez | San Juan 17 |
+| CR-HER-L-010 | [Casa de los Vázquez](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/casa-de-los-vazquez/) | San Juan 17 |
 | CR-HER-L-011 | Casa de los Miranda | Plaza de San Salvador 11 |
 | CR-HER-L-012 | Palacio Episcopal | Diez Taravilla 15 |
 

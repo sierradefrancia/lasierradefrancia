@@ -14,6 +14,8 @@ last_modified_at: 2026-12-11
 
 Ciudad Rodrigo ocupa una posición de transición entre las montañas del Sistema Central, las dehesas del oeste salmantino y la frontera portuguesa. El Águeda enlaza estos paisajes con la cuenca del Duero.
 
+El contraste con los paisajes de dehesa de la provincia se desarrolla en la ficha del [Campo Charro](/zonas-cercanas/campo-charro/).
+
 ## El emplazamiento urbano
 
 La memoria urbanística sitúa el casco antiguo a 653 m y el río a unos 620 m. Este desnivel ayuda a comprender la posición defensiva del recinto y el contraste entre el paseo monumental y las alamedas de [La Pesquera](/zonas-cercanas/ciudad-rodrigo/rio-agueda/). La Diputación asigna al municipio 658 m de altitud de referencia y unos 240 km² de superficie; las cotas corresponden a referencias distintas.

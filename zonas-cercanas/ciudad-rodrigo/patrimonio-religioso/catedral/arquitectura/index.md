@@ -23,5 +23,9 @@ Primera ampliación con fuentes institucionales; monografía abierta.
 
 El proyecto tardorrománico se reconoce en la planta cruciforme y la cabecera de tres ábsides. Las portadas de Amayuelas, Cadenas y Perdón permiten estudiar diferentes campañas escultóricas. La torre dieciochesca de Sagarbinaga conserva huellas de los conflictos napoleónicos. Las fuentes institucionales difieren en el año final de su construcción (1770/1772); queda pendiente cotejar contratos.
 
+La lectura del edificio se complementa con el estudio de las [capillas y el patrimonio artístico de la catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/patrimonio-artistico/).
+
+Este recorrido arquitectónico puede completarse con la ficha del [claustro de la catedral](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/catedral/claustro/).
+
 - [Historia arquitectónica](https://catedralciudadrodrigo.com/historia/)
 - [Turismo municipal](https://turismo.ciudadrodrigo.es/arquitectura-religiosa/)

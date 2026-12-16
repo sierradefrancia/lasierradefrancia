@@ -17,7 +17,7 @@ La formación de los pueblos serranos no fue un acontecimiento simultáneo ni un
 
 ## La reorganización de la frontera leonesa
 
-José María Monsalvo Antón, en su estudio sobre organización concejil (extracto p. 4), sitúa la intervención de Alfonso IX en el alto Tormes y el alto Alagón dentro de una estrategia territorial. Tras la separación de León y Castilla en 1157, la defensa de los espacios meridionales tenía también una dimensión intercristiana. El fortalecimiento de los concejos serranos no puede explicarse únicamente por la expansión hacia territorios musulmanes.
+José María Monsalvo Antón, en su estudio sobre organización concejil (extracto p. 4), sitúa la intervención de Alfonso IX en el [alto Tormes](/zonas-cercanas/alto-tormes/) y el alto Alagón dentro de una estrategia territorial. Tras la separación de León y Castilla en 1157, la defensa de los espacios meridionales tenía también una dimensión intercristiana. El fortalecimiento de los concejos serranos no puede explicarse únicamente por la expansión hacia territorios musulmanes.
 
 La creación de villas cabecera con territorios dependientes permitía articular la administración de espacios rurales. El modelo no era idéntico al de los grandes concejos de Salamanca o Ciudad Rodrigo: las dimensiones de los alfoces serranos y su capacidad política eran menores. La documentación permite investigar cómo se organizaron los derechos sobre recursos y asentamientos, sin deducir automáticamente el origen de cada familia.
 

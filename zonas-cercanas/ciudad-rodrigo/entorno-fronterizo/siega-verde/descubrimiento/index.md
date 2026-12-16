@@ -16,6 +16,8 @@ El 17 de octubre de 1988 se reconoció el primer grabado paleolítico de Siega V
 
 La campaña de 1983–1989 combinaba revisión bibliográfica, encuestas orales y prospección del terreno. Los grabados portugueses de Mazouco, conocidos desde 1981, constituían un precedente para buscar arte paleolítico al aire libre en el oeste salmantino. No fue, por tanto, un descubrimiento desligado de una investigación territorial.
 
+El repertorio de figuras y sus problemas de datación se examinan en la ficha de [grabados, fauna y cronología de Siega Verde](/zonas-cercanas/ciudad-rodrigo/entorno-fronterizo/siega-verde/grabados/).
+
 ## Los primeros estudios
 
 En junio de 1989 se comunicó el hallazgo a la comunidad científica. Los trabajos iniciales registraron 17 paneles con 39 representaciones. La difusión pública en 1991 estuvo acompañada de daños en algunos grabados. Posteriormente, equipos de la Universidad de Alcalá, dirigidos por Rodrigo de Balbín y Javier Alcolea, ampliaron las investigaciones.

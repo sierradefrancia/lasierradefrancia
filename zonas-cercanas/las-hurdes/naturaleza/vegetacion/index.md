@@ -13,6 +13,8 @@ description: "Vegetación de Las Hurdes: robledales, encinares, castañares, pin
 
 El paisaje vegetal hurdano combina comunidades naturales, masas forestales plantadas y terrenos agrícolas. La altitud, la orientación, la humedad del suelo y los aprovechamientos históricos contribuyen a explicar su distribución. La ficha ministerial de la ZEC ES4320011 describe un intervalo altitudinal de 386 a 1624 metros dentro del espacio protegido, no necesariamente de toda la comarca.
 
+El marco ambiental de la vegetación se amplía en la ficha de [clima y microclimas de Las Hurdes](/zonas-cercanas/las-hurdes/naturaleza/clima/).
+
 ## Comunidades de montaña y bosques
 
 Los matorrales de altura y los pastizales silíceos representan ambientes diferentes de los bosques de las laderas. Los encinares, robledales y castañares forman parte del mosaico descrito por el inventario ministerial. Las plantaciones de pinos ocupan asimismo una superficie importante. Su evolución se estudia en [Historia forestal](/zonas-cercanas/las-hurdes/naturaleza/historia-forestal/).

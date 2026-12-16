@@ -17,6 +17,8 @@ La hermandad mirobrigense organiza una peregrinación al santuario. La edición 
 
 El último fin de semana de junio, Ciudad Rodrigo despide a los romeros que acompañan la imagen de la Virgen hacia la montaña. La peregrinación reúne caminantes, caballistas y carruajes; el camino es también un espacio de encuentro entre generaciones.
 
+La dimensión territorial de las peregrinaciones se amplía en el expediente sobre [caminos, peregrinaciones y territorio](/zonas-cercanas/ciudad-rodrigo/relacion-con-la-sierra/caminos/).
+
 La salida tiene un significado especial. En 2026, ante el convento de la Sagrada Familia, la bendición episcopal y los cantos marianos precedieron a la colocación de la imagen en su carreta. La jornada principal fue el domingo, con la celebración religiosa en el santuario, y el regreso estaba previsto para el lunes.
 
 La crónica diocesana de 2023 recoge además la entrega de la vara al alcalde de carretas en el Árbol Gordo, un gesto que muestra la dimensión comunitaria de la celebración. El testimonio de Eugenio Bernal, miembro de la hermandad, publicado por la diócesis en 2026, recuerda que la tradición peregrina es anterior a la organización actual.

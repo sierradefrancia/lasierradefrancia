@@ -25,9 +25,9 @@ Inventario inicial basado en la fotografía de un plano turístico. Se conserva 
 | 8 | CR-PAT-008 | Palacio de los Águila | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
 | 9 | CR-PAT-009 | Verraco | [arqueologia](/zonas-cercanas/ciudad-rodrigo/arqueologia/) |
 | 10 | CR-PAT-010 | Castillo de Enrique II de Trastámara | [patrimonio-militar](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/) |
-| 11 | CR-PAT-011 | Casa de la Cadena | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
+| 11 | CR-PAT-011 | [Casa de la Cadena](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/casa-de-la-cadena/) | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
 | 12 | CR-PAT-012 | Palacio Episcopal | [patrimonio-religioso](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/) |
-| 13 | CR-PAT-013 | Casa de la Marquesa de Cartago | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
+| 13 | CR-PAT-013 | [Casa de la Marquesa de Cartago](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/palacios-y-casas/marquesa-de-cartago/) | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
 | 14 | CR-PAT-014 | Casa de los Miranda | [patrimonio-civil](/zonas-cercanas/ciudad-rodrigo/patrimonio-civil/) |
 | 15 | CR-PAT-015 | Catedral | [patrimonio-religioso](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/) |
 | 16 | CR-PAT-016 | Iglesia del Sagrario/Cerralbo | [patrimonio-religioso](/zonas-cercanas/ciudad-rodrigo/patrimonio-religioso/) |

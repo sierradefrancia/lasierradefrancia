@@ -15,6 +15,8 @@ last_modified_at: 2026-12-11
 
 Las puertas permiten comprender la muralla desde una perspectiva diferente. No solo separaban el interior del exterior: comunicaban viviendas, mercados, caminos y espacios de trabajo. Recorrerlas ayuda a descubrir una ciudad que ha cambiado con el paso de los siglos.
 
+La relación de los accesos con las sucesivas defensas se amplía en la ficha de [murallas y evolución defensiva](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/murallas/).
+
 ## Las seis puertas conservadas
 
 | Puerta | Sector del recinto | Qué observar |

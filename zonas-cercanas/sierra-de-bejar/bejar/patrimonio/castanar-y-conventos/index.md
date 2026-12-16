@@ -23,7 +23,7 @@ El estudio sobre historia y arte del santuario publicado en Gibraleón Cultural 
 
 ## Un espacio festivo compartido
 
-El santuario y la plaza de toros forman parte de un mismo paisaje histórico. El expediente de incoación de 1997 relaciona un festejo de 1667 con la financiación de obras del santuario; Cascón Matas ofrece una fecha aproximada de 1669 para la plaza de madera. No necesariamente se refieren a un mismo acontecimiento. El decreto de declaración monumental de 1998 fecha la plaza de fábrica entre 1711 y 1714. Conde Moreno y Conde Moreno remiten al acta de la cofradía del 12 de septiembre de 1711, que documenta la autorización ducal y la construcción de una plaza junto a la ermita. Su estudio también identifica la coordinación festiva con Fuente Santa, en Medinilla. La relación entre devociones comarcales merece investigación propia.
+El santuario y la [plaza de toros](/zonas-cercanas/sierra-de-bejar/bejar/patrimonio/plaza-de-toros/) forman parte de un mismo paisaje histórico. El expediente de incoación de 1997 relaciona un festejo de 1667 con la financiación de obras del santuario; Cascón Matas ofrece una fecha aproximada de 1669 para la plaza de madera. No necesariamente se refieren a un mismo acontecimiento. El decreto de declaración monumental de 1998 fecha la plaza de fábrica entre 1711 y 1714. Conde Moreno y Conde Moreno remiten al acta de la cofradía del 12 de septiembre de 1711, que documenta la autorización ducal y la construcción de una plaza junto a la ermita. Su estudio también identifica la coordinación festiva con Fuente Santa, en Medinilla. La relación entre devociones comarcales merece investigación propia.
 
 ## Los conventos urbanos
 

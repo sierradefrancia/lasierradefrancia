@@ -23,6 +23,8 @@ La plaza de Herrasti reúne monumentos conmemorativos y el mausoleo de Julián S
 
 El Ayuntamiento propone una ruta histórica de unas dos horas y media. Es una oportunidad para conocer el paisaje urbano y la memoria del conflicto.
 
+La huella patrimonial y memorial de la historia militar se aborda en el expediente de [historia y memoria del recinto fortificado](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/memoria-historica/).
+
 ## Fuentes
 
 - [Biblioteca Virtual de Defensa: Pérez de Herrasti, Relación histórica, Madrid, 1814](https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta/registro.do?id=48148).

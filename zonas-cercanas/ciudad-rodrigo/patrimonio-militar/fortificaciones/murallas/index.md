@@ -23,4 +23,6 @@ Primera ampliación institucional; investigación abierta.
 
 La oficina municipal distingue la cerca de la segunda mitad del XII, asociada a Fernando II, y las reformas modernas. Tras el conflicto portugués de 1641 se añadió un recinto exterior posteriormente sustituido por defensas abaluartadas. La adaptación del XVIII modificó el perfil de la cerca medieval.
 
+Para distinguir la cerca medieval de las reformas modernas, véase la ficha sobre los [baluartes y defensas exteriores](/zonas-cercanas/ciudad-rodrigo/patrimonio-militar/fortificaciones/baluartes/).
+
 [Fuente municipal](https://turismo.ciudadrodrigo.es/arquitectura-militar/)

@@ -13,6 +13,8 @@ last_modified_at: 2026-12-07
 
 Relacionar las fases defensivas con los conflictos fronterizos y los asedios napoleónicos, sin confundir daños históricos y restauraciones posteriores.
 
+El contexto de los conflictos napoleónicos se amplía en la ficha sobre la [Guerra de la Independencia en Ciudad Rodrigo](/zonas-cercanas/ciudad-rodrigo/historia/guerra-de-la-independencia/).
+
 ## Estado documental
 
 Primera ampliación institucional; investigación abierta.
