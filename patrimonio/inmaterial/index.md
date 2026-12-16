@@ -28,6 +28,8 @@ El reconocimiento institucional y el valor cultural son cuestiones relacionadas,
 
 ## Música: el territorio escuchado
 
+[Estudio de la música tradicional serrana: gaita y tamboril, repertorios, intérpretes y archivos sonoros](/patrimonio/inmaterial/musica/).
+
 La música permite conocer momentos de la vida colectiva que apenas aparecen en otros documentos. Una melodía asociada a una ceremonia, una canción relacionada con la ronda o un canto recordado al hablar de una boda sitúan la experiencia sonora en un entorno social concreto. Su estudio requiere atender a la letra, el ritmo, el instrumento, las personas y las circunstancias de interpretación.
 
 La gaita y el tamboril constituyen una referencia reconocible de la tradición musical serrana. La denominación de gaita puede designar aquí una flauta de tres agujeros y no debe confundirse automáticamente con los instrumentos de odre de otros territorios. Tampoco basta la presencia de estos instrumentos para determinar la procedencia de una melodía: existen repertorios y técnicas compartidos con otras zonas del occidente peninsular.
