@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-16
 layout: default
 title: Cultura y tradiciones de la Peña de Francia
 parent: Peña de Francia
@@ -127,6 +127,8 @@ No sería correcto atribuirles tradiciones idénticas sin documentación especí
 
 ## Las romerías de la Peña de Francia
 
+[Estudio comarcal de romerías y peregrinaciones](/patrimonio/fiestas-rituales/romerias/): relaciones con Ciudad Rodrigo, otras romerías serranas y fuentes documentales.
+
 Las romerías constituyen una de las expresiones más visibles de la cultura religiosa de la montaña.
 
 Reúnen desplazamiento, celebración, encuentro comunitario y memoria colectiva.
@@ -139,7 +141,7 @@ Esta referencia permite documentar una celebración concreta.
 
 Sin embargo, no debe confundirse con todas las festividades religiosas relacionadas con la advocación.
 
-Las fechas y programas pueden variar entre años.
+Las fechas y programas pueden variar entre años. Una [crónica del 26 de junio de 2026](https://www.tribunasalamanca.com/noticias/450031/la-romeria-de-la-pena-de-francia-vuelve-a-echarse-al-camino-desde-ciudad-rodrigo) documenta la XXXII edición de la romería organizada por la Hermandad desde Ciudad Rodrigo. La [peregrinación parroquial del 13 de septiembre de 2026](https://noticiasciudadrodrigo.com/2026/09/13/peregrinacion-a-la-pena-de-francia-desde-la-iglesia-parroquial-de-san-andres/) constituye otra convocatoria distinta.
 
 ### Las celebraciones de septiembre
 
@@ -526,6 +528,10 @@ No debe interpretarse como un programa vigente de celebraciones.
 ---
 
 ## Investigaciones que merecen desarrollarse
+
+### Libros de peregrinos y visitantes
+
+El [catálogo del Archivo Histórico Dominicano](https://archivo.dominicoshispania.org/index.php/peregrinacion) permite identificar el Álbum en honor de Nuestra Señora (1861–1928), los libros de peregrinos de 1929–1934, 1935–1940 y 1940–1952, así como el Libro de Oro (1947–1955), signaturas B-C-PEÑ-a-6-1 a 6-5. El último incluye firmas asociadas a los desplazamientos de la imagen. Se han identificado las descripciones archivísticas, no consultado los originales. Queda abierta la investigación de procedencias, formas de participación y cronología, sin estimar cifras de visitantes a partir del catálogo.
 
 ### La feria de septiembre y El Casarito
 
