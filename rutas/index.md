@@ -56,6 +56,8 @@ Queremos ayudar a comprender lo que encontramos durante el camino.
 
 ## Caminos de Arte en la Naturaleza
 
+[Arte en la naturaleza: historia, artistas y obras](/patrimonio/arte-contemporaneo/arte-naturaleza/). Estudio de los cuatro proyectos, sus antecedentes y conservación.
+
 El [estudio de arte contemporáneo y representación](/patrimonio/arte-contemporaneo/) sitúa estas intervenciones en su marco cultural y diferencia el estudio de las obras del conocimiento práctico de sus recorridos. La identificación artística de una pieza no acredita su estado actual ni las condiciones de acceso al sendero.
 
 **Una de las propuestas culturales y paisajísticas más singulares de la Sierra de Francia.**
