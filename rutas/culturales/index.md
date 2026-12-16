@@ -4,7 +4,7 @@ title: Rutas culturales y patrimoniales
 parent: Rutas y caminos
 has_children: true
 permalink: /rutas/culturales/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rutas culturales y patrimoniales
@@ -17,9 +17,9 @@ La Sierra de Francia permite combinar la observación del paisaje con la histori
 - [Patrimonio religioso](/rutas/culturales/religioso/): santuarios, iglesias y tradiciones.
 - [Arqueología](/rutas/culturales/arqueologia/): testimonios materiales de sociedades anteriores.
 - [Minería histórica](/rutas/culturales/mineria/): recursos minerales y transformación del territorio.
-- Geología y paleontología: rocas, relieve y huellas de la vida antigua.
+- [Geología y paleontología](/rutas/culturales/geologia/): rocas, relieve y huellas de la vida antigua.
 
-Cada perspectiva remitirá a los expedientes de Patrimonio y Lugares y a las fichas de recorridos existentes. No se duplicarán datos técnicos.
+Cada perspectiva remite a los expedientes de Patrimonio y Lugares y a las fichas de recorridos existentes. Las fichas técnicas conservan su ubicación de referencia.
 
 ## Elegir una experiencia
 
