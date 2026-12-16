@@ -40,3 +40,7 @@ El recorrido por el núcleo y su entorno debe respetar las propiedades y los uso
 ## Fuentes y continuidad
 
 Base introductoria territorial ampliada con documentación etnográfica contrastada el 16-12-2026. El [directorio del Atlas](/pueblos/otros-pueblos/) y los expedientes enlazados sirven como punto de partida; quedan pendientes documentación municipal, cartografía y bibliografía específica.
+
+## El Perrero de San Silvestre
+
+La [descripción municipal](https://www.navadefrancia.es/fiestas/) sitúa la mascarada el 31 de diciembre y recoge el recorrido del Perrero y sus acompañantes por el pueblo, con elementos sonoros y aportaciones vecinales. El estudio de Puerto (1993) permite contrastar su memoria histórica. Véase [Carnaval y mascaradas tradicionales](/patrimonio/fiestas-rituales/carnaval/): el Perrero pertenece al ciclo de San Silvestre, no al carnaval precuaresmal.
