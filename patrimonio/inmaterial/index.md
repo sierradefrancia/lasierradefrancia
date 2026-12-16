@@ -90,6 +90,8 @@ Los nombres de herramientas y actividades se relacionan directamente con [artesa
 
 ## Juegos y sociabilidad
 
+[Estudio de los juegos y entretenimientos tradicionales serranos: la china, el todo, el tango, retahílas y espacios de juego](/patrimonio/inmaterial/juegos/).
+
 El patrimonio lúdico comprende las formas de jugar, aprender y compartir tiempo. Los espacios disponibles, las edades de los participantes, la época del año y los materiales a mano condicionaban los juegos. Un juego infantil practicado en una calle compartía el territorio físico con los espacios de trabajo y tránsito de los adultos, pero obedecía a otras reglas.
 
 Conocer los juegos tradicionales exige recuperar detalles concretos: nombres, modo de iniciar la partida, reglas, objetos, expresiones verbales y variantes locales. Los espacios de reunión, las plazas y los lugares donde se desarrollaban actividades recreativas también son fuentes de información. Ni la existencia de un espacio abierto ni la presencia de un objeto en una fotografía acreditan por sí solas una determinada modalidad de juego.
@@ -124,7 +126,7 @@ Consultar los catálogos tampoco significa disponer de derechos para redistribui
 
 El visitante puede acercarse al patrimonio inmaterial interesándose por los contextos donde se desarrollaron estas expresiones. Una plaza, una iglesia, un camino o una vivienda cobran otra dimensión cuando se conocen las funciones que tuvieron en una celebración o en la vida cotidiana. En actividades públicas conviene informarse sobre los horarios, respetar el espacio de quienes participan y solicitar permiso antes de registrar situaciones privadas.
 
-La investigación seguirá incorporando estudios diferenciados sobre música, danza, narraciones, leyendas, romances, vocabulario y juegos. Cada ámbito se vinculará con los pueblos y las personas documentados, de manera que la visión comarcal y las particularidades locales puedan enriquecerse mutuamente.
+Los estudios diferenciados sobre música, danza, narraciones, leyendas, romances, vocabulario y juegos constituyen la primera cobertura comarcal de esta sección, abierta a nuevas investigaciones documentales y locales. Cada ámbito se vinculará con los pueblos y las personas documentados, de manera que la visión comarcal y las particularidades locales puedan enriquecerse mutuamente.
 
 ## Fuentes y lecturas
 
