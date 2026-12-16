@@ -258,6 +258,18 @@ Estas observaciones se identificarán como conocimiento directo, diferenciándol
 
 ---
 
+#### Disfrutar del bosque adaptando la visita
+
+La Senda de los Castaños Centenarios de El Casarito tiene un carácter adaptado que merece especial atención. Su interés no reside en superar una distancia o alcanzar una cumbre, sino en acercarse a un bosque de gran valor natural y cultural. La adaptación facilita el disfrute de personas con diferentes capacidades, aunque no constituye una garantía de accesibilidad universal en cualquier circunstancia.
+
+Antes de organizar la visita conviene consultar al gestor sobre el firme, las pendientes, la anchura útil, los lugares de descanso y la conexión entre el aparcamiento y el sendero. La humedad, las hojas caídas y el deterioro de las instalaciones pueden modificar las condiciones de tránsito. No disponemos todavía de una inspección reciente que permita certificar estas características.
+
+Los castaños veteranos permiten comprender la relación entre el aprovechamiento tradicional del monte y la conservación de la biodiversidad. Las cavidades, las cortezas rugosas y las ramas de diferentes edades ofrecen estructuras que pueden utilizar numerosos organismos. El tamaño de un árbol no permite determinar por sí solo su edad. Conviene contemplar los ejemplares sin trepar sobre ellos, introducir objetos en sus cavidades ni compactar innecesariamente el terreno próximo a sus raíces.
+
+La primavera permite observar la renovación del follaje; el verano, disfrutar de la sombra cuando las temperaturas son favorables; el otoño, apreciar los cambios de color y la fructificación; y el invierno, contemplar la arquitectura de los troncos y las ramas. Las condiciones meteorológicas y el estado del firme deben prevalecer sobre estas orientaciones generales.
+
+Una visita pausada, con descansos y tiempo para observar, puede ser una experiencia completa por sí misma. El Casarito permite además relacionar el bosque con el conocimiento del [Parque Natural](/parque-natural/) y continuar descubriendo otros paisajes serranos en futuras jornadas.
+
 ## Rutas desde El Casarito
 
 **El Casarito es nuestro punto de partida para descubrir la Sierra de Francia.**
