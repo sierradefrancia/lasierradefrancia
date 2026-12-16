@@ -31,6 +31,8 @@ El estudio de la indumentaria complementa el de la [artesanía y los oficios](/p
 
 ## La Alberca: el Traje de Vistas
 
+[Explorar la monografía del Traje de Vistas: historia, inventarios, joyería y comparación ceremonial](/patrimonio/indumentaria/traje-de-vistas/).
+
 El Museo del Traje conserva un conjunto identificado con el número MT-064676-85. Su ficha describe una camisa de ornamento negro, un jubón con cierre de cordón, dos manteos superpuestos y prendas exteriores que ayudan a destacar la joyería. El adorno de la cabeza completa la composición.
 
 El inventario publicado por Juan Antonio Rodríguez Menéndez en abril de 2004 permite identificar algunas piezas por separado: MT64677 corresponde al mandil, MT64678 a la faltriquera, MT64682 al jubón y MT64685 a la toca. Este grado de detalle es importante para distinguir el conjunto museístico de otros trajes conservados por familias albercanas.
