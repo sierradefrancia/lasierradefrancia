@@ -110,6 +110,8 @@ La memoria oral requiere criterios semejantes. Un recuerdo constituye un testimo
 
 ## Educación patrimonial y visitantes
 
+[Educación patrimonial](/patrimonio/proteccion-transmision/educacion/). Aprender a interpretar el territorio antes, durante y después de la visita.
+
 La educación patrimonial permite transformar una visita en una experiencia de conocimiento. No exige que todas las personas se conviertan en especialistas. Puede comenzar con preguntas sencillas: por qué una calle sigue una determinada pendiente, cómo se construyó una casa o qué función cumplía una fuente.
 
 La interpretación debe explicar relaciones, no limitarse a enumerar monumentos. En La Alberca, la arquitectura, la indumentaria y las celebraciones permiten comprender diferentes dimensiones de una misma comunidad. En Miranda, la configuración urbana y el patrimonio defensivo ofrecen otras perspectivas. En los pueblos sin reconocimiento monumental equivalente, los paisajes productivos y las tradiciones pueden proporcionar experiencias igualmente significativas.
