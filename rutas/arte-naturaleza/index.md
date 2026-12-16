@@ -39,6 +39,8 @@ El agua también invita a estudiar los aprovechamientos tradicionales. El [patri
 
 ## Camino de las Raíces: bosque y memoria
 
+[Consultar la ficha del Camino de las Raíces](/rutas/arte-naturaleza/camino-de-las-raices/): datos técnicos, laguna, bosque y disfrute estacional.
+
 En el entorno de La Alberca, la relación entre los espacios forestales y la memoria comunitaria permite descubrir una Sierra diferente de la que se contempla desde la plaza del pueblo.
 
 Majadas Viejas y San Marcos aportan referencias históricas anteriores al proyecto artístico. Los lugares de devoción, los caminos y los aprovechamientos del monte ayudan a interpretar las intervenciones contemporáneas.
