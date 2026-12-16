@@ -494,6 +494,8 @@ Las fichas de los recorridos se desarrollarán en [Rutas y caminos](/rutas/).
 
 ## Protección del patrimonio cultural
 
+[Protección y transmisión del patrimonio](/patrimonio/proteccion-transmision/): protección jurídica, inventarios, conservación, restauración, museos, educación y memoria.
+
 El reconocimiento y la conservación del patrimonio se articulan mediante diferentes instrumentos jurídicos y administrativos.
 
 ### Bienes de Interés Cultural
