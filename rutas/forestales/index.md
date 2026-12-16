@@ -13,6 +13,8 @@ Caminar por un bosque serrano permite descubrir un territorio que no se explica 
 
 ## El Casarito: una puerta al bosque
 
+[El Casarito y sus caminos forestales](/rutas/forestales/el-casarito/): guía territorial para elegir una experiencia y comprender el bosque.
+
 La [Senda de los Castaños Centenarios](/rutas/forestales/castanos-centenarios/) constituye una primera experiencia especialmente interesante por su carácter adaptado. Permite combinar la contemplación de árboles veteranos, el robledal y las perspectivas de la Peña de Francia sin plantear una excursión de gran longitud. Su ficha reúne los datos técnicos y las precauciones relativas a la accesibilidad.
 
 El Casarito se encuentra en un entorno donde los caminos forestales tienen también funciones distintas del senderismo. Algunos sirven para acceder a propiedades o realizar labores de gestión. La existencia de una pista no acredita por sí sola el derecho de paso ni su continuidad como itinerario turístico.
