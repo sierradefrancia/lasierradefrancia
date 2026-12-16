@@ -61,13 +61,15 @@ El estudio del Museo del Traje de 2004 distingue el nombre de las dádivas en Mo
 
 El testimonio de 2016 sobre Pilar Magadán y las labranderas de Mogarraz documenta, de forma retrospectiva, los trabajos de especialistas vinculadas a la recuperación de prendas de ceremonia durante los años setenta del siglo XX. Alfonsa Herrero Maíllo y Francisca Becerro, esta última de La Alberca, aparecen relacionadas en esa labor. Conchita Criado Criado y Juanita Criado Puerto son recordadas por intervenciones relativas a la camisa galana y la mantita, respectivamente.
 
-La mantita representa una línea especialmente interesante de comparación. Cristina Zurdo Serrano recoge en su trabajo de 2024 una diferencia en la disposición de prendas y adornos de la espalda entre los conjuntos nupciales de Mogarraz y La Alberca. Esta información procede, según la propia autora, de una entrevista etnográfica y merece confrontarse con los objetos.
+La mantita representa una línea especialmente interesante de comparación. Cristina Zurdo Serrano recoge en su trabajo del número 15 (2024), publicado en 2025, una diferencia en la disposición de prendas y adornos de la espalda entre los conjuntos nupciales de Mogarraz y La Alberca. Esta información procede, según la propia autora, de una entrevista etnográfica y merece confrontarse con los objetos.
 
 El [expediente de las labranderas](/pueblos/conjuntos-historicos/mogarraz/articulos/las-labranderas/) conserva las referencias biográficas y documentales. No se debe confundir la fecha de recuperación de una prenda con la antigüedad de su diseño ni con el momento de fabricación de un ejemplar conservado.
 
 ## Indumentaria femenina: ocasiones, generaciones y usos
 
-La investigación de Cristina Zurdo Serrano publicada en la Revista Euroamericana de Antropología en 2024 aporta una descripción de formas de vestir vinculadas al contexto albercano. Distingue los zagalejos y sayas de color, relacionados con niñas y jóvenes, el manteo de tonalidades más sobrias y las prendas de luto, como las correspondientes al llamado ventioseno. Recoge asimismo referencias a peinados conocidos como picaporte y rodete.
+[Explorar la indumentaria femenina serrana: sayas, zagalejos, manteos, ventiosenos, tocados y ropa cotidiana](/patrimonio/indumentaria/indumentaria-femenina/).
+
+La investigación de Cristina Zurdo Serrano publicada en 2025 en el número 15 (2024) de la Revista Euroamericana de Antropología aporta una descripción de formas de vestir vinculadas al contexto albercano. Distingue los zagalejos y sayas de color, relacionados con niñas y jóvenes, el manteo de tonalidades más sobrias y las prendas de luto, como las correspondientes al llamado ventioseno. Recoge asimismo referencias a peinados conocidos como picaporte y rodete.
 
 Esta clasificación ayuda a superar una visión de la indumentaria femenina centrada exclusivamente en los grandes trajes de ceremonia. La vestimenta podía cambiar durante la vida de una persona y responder a circunstancias familiares, religiosas o comunitarias.
 
@@ -127,7 +129,7 @@ Para quien visita la Sierra, las fiestas albercanas ofrecen ocasiones histórica
 - [Museo del Traje, Juan Antonio Rodríguez Menéndez, Modelo del mes, abril de 2004](https://www.cultura.gob.es/mtraje/dam/jcr%3Adeb24508-57c4-44f3-b677-033daffec587/04-2004-pieza.pdf).
 - [Museo Sorolla, Traje de vistas de La Alberca](https://www.cultura.gob.es/msorolla/colecciones/colecciones-del-museo/textil-y-joyeria/traje-alberca.html).
 - [CSIC, La belleza de las joyas serranas y candelarias, capítulo 3](https://biblioteca.cchs.csic.es/JoyasSerranas/TextosJoyas.php?capitulo=Cap%C3%ADtulo+3&posicion=Posici%C3%B3n+7).
-- [Cristina Zurdo Serrano, Voces de la tierra: la identidad rural salmantina en la fotografía del siglo XX](https://revistas.usal.es/cuatro/index.php/2387-1555/article/download/32163/30408/122280), Revista Euroamericana de Antropología, 15, 2024, pp. 33–55; especialmente pp. 46–48.
+- [Cristina Zurdo Serrano, Voces de la tierra: la identidad rural salmantina en la fotografía del siglo XX](https://revistas.usal.es/cuatro/index.php/2387-1555/article/download/32163/30408/122280), Revista Euroamericana de Antropología, 15 (2024), publicada en 2025, pp. 33–55; especialmente pp. 46–48.
 - [Instituto de las Identidades, Oro en paño. Indumentaria tradicional de Salamanca](https://www.institutodelasidentidades.es/oro-en-pano-indumentaria-tradicional-de-salamanca/), 2026.
 - [Testimonio sobre Pilar Magadán, 2016](https://salamancartvaldia.es/noticia/2016-03-04-fallece-pilar-magadan-referente-del-folklore-salmantino-191532?rc=4).
 
