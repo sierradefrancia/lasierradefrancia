@@ -5,11 +5,15 @@ title: La Loa de la Asunción
 parent: Cultura y tradiciones
 grand_parent: La Alberca
 nav_order: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 permalink: /pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/loa/
 ---
 
 # La Loa de la Asunción
+
+## Género y contexto serrano
+
+En el informe de 2022, José Luis Puerto distingue esta pieza mariana asuncionista del auto sacramental en sentido estricto, centrado en el misterio eucarístico. La denominación popular de loa se mantiene. Véase [la comparación comarcal de las loas](/patrimonio/fiestas-rituales/loa/), que relaciona esta obra con Majadas Viejas, Sotoserrano, Monforte y Sequeros sin igualar sus cronologías.
 
 ## Cronología y protección
 
