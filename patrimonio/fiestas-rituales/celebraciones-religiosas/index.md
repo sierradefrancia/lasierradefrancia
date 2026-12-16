@@ -38,6 +38,8 @@ Sin embargo, la descripción catalográfica no constituye una transcripción de 
 
 En [Sequeros](/pueblos/conjuntos-historicos/sequeros/cultura-tradiciones/) la información local describe la ornamentación de altares y el aroma del tomillo en las calles durante el Corpus. Esta referencia ofrece otro enfoque para investigar la integración de la vegetación y el espacio doméstico en la ceremonia.
 
+En [Herguijuela de la Sierra](/pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/fiestas/) la documentación histórica aporta una perspectiva adicional. Puerto (2004) recoge una noticia de finales del siglo XVI o comienzos del XVII sobre una cofradía sacramental que organizaba comedias con periodicidad bienal. La vinculación con el Corpus es la interpretación del investigador; no se conocen todavía los argumentos de las obras ni se acredita continuidad hasta el presente.
+
 La comparación permite relacionar estas prácticas con la [artesanía y los oficios](/patrimonio/artesania-oficios/), los repertorios musicales y las formas de utilización de la arquitectura. No permite suponer que los altares, textiles o elementos vegetales sean los mismos en ambos pueblos.
 
 ## Los ofertorios: ofrecer ante la comunidad
@@ -77,6 +79,8 @@ En [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/cultura-tradiciones/) las c
 Estos objetos pueden poseer una particular importancia para quienes los reciben o custodian. Una gargantilla bendecida debe estudiarse atendiendo a su forma, denominación, contexto y función devocional, no equipararse automáticamente con todas las piezas de joyería utilizadas en la comarca.
 
 En [Nava de Francia](/pueblos/otros-pueblos/nava-de-francia/) la información municipal destaca la misa y la procesión acompañada por el tamborilero. La comparación con Mogarraz ayuda a reconocer similitudes y diferencias sin deducir una procedencia común para cada detalle.
+
+José Luis Rodríguez Plasencia, en su estudio de 2021, recoge variantes serranas especialmente interesantes: las cintas y el convite de caldo y migas en Herguijuela, la distribución de gargantillas durante el ofertorio de El Maíllo y las composiciones rituales en verso de Santibáñez de la Sierra. Estas referencias amplían el repertorio sin reducir la fiesta a una única forma de celebración.
 
 El análisis cultural de las prácticas relacionadas con la protección religiosa frente a enfermedades debe distinguir las creencias expresadas por sus protagonistas de las comprobaciones médicas. La bendición de un objeto pertenece al ámbito religioso; no constituye prueba de una eficacia sanitaria.
 
@@ -136,6 +140,7 @@ Las responsabilidades de los participantes también pueden cambiar con el tamañ
 
 - Puerto, José Luis. [Ritos festivos](https://www.institutodelasidentidades.es/publicaciones/paginas-de-tradicion/84-87339-08-5.pdf). Instituto de las Identidades.
 - Puerto, José Luis (2004). [El teatro popular en la provincia de Salamanca](https://www.lasalina.es/documentacion/revistadeestudios/60-99-384.pdf). *Salamanca, Revista de Estudios*, 51, pp. 67–91.
+- Rodríguez Plasencia, José Luis (2021). [San Blas Gargantero en España](https://funjdiaz.net/folklore/07ficha.php?ID=4672&NUM=467). *Revista de Folklore*, 467.
 - Puerto, José Luis (2023). [Tabúes de tipo religioso en el sur salmantino](https://www.funjdiaz.net/folklore/07ficha.php?ID=50111&NUM=501). *Revista de Folklore*, 501.
 - Fundación Joaquín Díaz, [ATO 103: Corpus de La Alberca](https://funjdiaz.net/fonoteca-listado.php?id=104&qry=la) y [ATO 102](https://funjdiaz.net/fonoteca-listado.php?id=103&qry=la), grabaciones de 1984. Descripciones catalográficas consultadas, audios pendientes de análisis.
 - Diputación de Salamanca, [ofertorios y romerías](https://turismo.lasalina.es/es/que-hacer/turismo-religioso/ofertorios-y-romerias).
