@@ -113,6 +113,8 @@ Reunir estos registros ayuda a estudiar tanto la historia del traje como la imag
 
 ## Más allá de los dos grandes centros
 
+[Explorar las variantes locales de la indumentaria: comparación entre pueblos, testimonios, inventarios y conjuntos conservados](/patrimonio/indumentaria/variantes-locales/).
+
 La exposición Oro en paño, organizada por el Instituto de las Identidades de la Diputación de Salamanca entre marzo y mayo de 2026, reunió treinta conjuntos festivos de la provincia. Incluyó prendas de La Alberca, Mogarraz, San Esteban de la Sierra y Valero. La institución presentó el catálogo correspondiente el 28 de mayo.
 
 Es una referencia útil para ampliar la cobertura territorial, especialmente hacia localidades con menor presencia en la documentación previa del Atlas. No demuestra por sí sola cuántos tipos de traje conserva cada localidad ni que todos sean comparables. La identificación de las piezas y las imágenes del catálogo será necesaria para desarrollar las variantes locales con mayor precisión.
