@@ -25,6 +25,8 @@ La distancia horizontal no describe por sí sola el esfuerzo. Los ascensos repet
 
 ## Cordales y grandes recorridos
 
+[GR 10 en la Sierra de Francia](/rutas/montana/gr10/): tres tramos documentados entre Mogarraz y Monsagro.
+
 El GR 10 y los caminos de los cordales constituyen líneas de investigación para ampliar el catálogo. Cada etapa deberá documentarse por separado, con sus extremos, geometría, desnivel, fuentes y condiciones de retorno. La existencia de una línea en un mapa no acredita su transitabilidad actual.
 
 ## Meteorología y estaciones
