@@ -71,3 +71,6 @@ La [monografía de Ruth Matilda Anderson](/personajes/ruth-matilda-anderson/) in
 ## Perspectiva comarcal
 
 El [expediente de fotografía histórica](/personajes/fotografia-historica/) reúne referencias individualizadas y recupera las líneas de fotógrafos ambulantes y archivos familiares descritas por Maíllo en 2009.
+
+
+[Fotografía histórica y memoria visual](/patrimonio/arte-contemporaneo/fotografia/). Perspectiva patrimonial y territorial.
