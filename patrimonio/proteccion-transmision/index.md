@@ -28,6 +28,8 @@ La protección también alcanza manifestaciones inmateriales. La Loa de La Alber
 
 ## Inventariar antes de intervenir
 
+[Inventarios patrimoniales](/patrimonio/proteccion-transmision/inventarios/). Identificación, evidencias, relaciones y actualización documental.
+
 Un inventario permite saber qué existe, dónde se encuentra y qué información está disponible. Debe distinguir entre la identificación de un elemento, su valoración cultural, su estado de conservación y su situación jurídica.
 
 En una casa serrana, por ejemplo, conviene diferenciar la estructura, los cerramientos, los espacios productivos, las carpinterías y las transformaciones posteriores. Una fotografía de fachada no permite conocer por sí sola el estado de la estructura interior. Tampoco una descripción histórica demuestra que todos los componentes originales permanezcan conservados.
