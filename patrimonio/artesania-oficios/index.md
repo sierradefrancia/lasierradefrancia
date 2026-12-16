@@ -28,6 +28,8 @@ Comprender este patrimonio exige superar la imagen de una comarca aislada y auto
 
 [Cantería y trabajo de la piedra](/patrimonio/artesania-oficios/canteria/).
 
+[Oficios forestales](/patrimonio/artesania-oficios/oficios-forestales/).
+
 ## Una economía de especialistas
 
 El pregón de las fiestas de Mogarraz de 2012, publicado en La Peña de Mogarraz, número 9 (2013), página 15, menciona doce carpinteros y dieciséis tejedores a mediados del siglo XVIII. Entre estos últimos identifica un especialista en alemanisco, tejido utilizado para mantelería.
