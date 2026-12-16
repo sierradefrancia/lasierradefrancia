@@ -42,6 +42,8 @@ Para empezar a explorar este patrimonio pueden consultarse las [fuentes sonoras 
 
 ## Danzas: movimiento, espacio y comunidad
 
+[Estudio de las danzas tradicionales: picao, paleo, ramo y variantes locales](/patrimonio/inmaterial/danzas/).
+
 La danza incorpora al sonido una dimensión corporal que una grabación exclusivamente musical no puede conservar. Importan la disposición de quienes bailan, sus desplazamientos, el papel del músico, la relación con los espectadores, el momento ceremonial y los objetos que intervienen. Un nombre común no garantiza que las coreografías de distintos pueblos sean idénticas.
 
 Garrido Palacios recoge en Miranda referencias al picao serrano, a la charrada y a otras expresiones que los testimonios relacionaban con el entramado festivo local. También identifica el cordón ligado al Ramo y recuerda el paleo. Son indicios de una diversidad que conviene estudiar mediante fuentes situadas, no un listado exhaustivo de danzas conservadas hoy.
