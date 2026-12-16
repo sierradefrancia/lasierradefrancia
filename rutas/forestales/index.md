@@ -29,6 +29,8 @@ En primavera interesa observar el desarrollo del follaje y las diferencias entre
 
 ## El bosque como patrimonio cultural
 
+[Rebollares y caminos del bosque serrano](/rutas/forestales/rebollares/): claves para interpretar los robles, la historia forestal y las estaciones.
+
 Los castaños y rebollos recuerdan que los paisajes forestales tienen historia. El aprovechamiento de frutos, madera y otros recursos ha contribuido a configurar el territorio. Las formas actuales de los árboles y la presencia de muros pueden sugerir antiguos usos, aunque no permiten fecharlos sin documentación.
 
 La observación de árboles veteranos exige respetar sus raíces, cortezas y cavidades. No todos los árboles grandes tienen la misma edad ni todos los árboles huecos están muertos. La madera en descomposición cumple funciones ecológicas y no debe retirarse del bosque para mejorar su apariencia.
