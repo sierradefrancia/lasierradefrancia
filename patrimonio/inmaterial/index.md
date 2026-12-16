@@ -54,6 +54,8 @@ El vestido contribuye a la dimensión visual de muchas celebraciones, pero no to
 
 ## Cuentos, leyendas y memoria oral
 
+[Estudio de la tradición y memoria oral: narradores, cuentos, testimonios familiares y archivos](/patrimonio/inmaterial/tradicion-oral/).
+
 La narración oral no consiste únicamente en conservar argumentos. Cuenta también cómo se organiza un relato, qué gestos suscita, cuáles son sus fórmulas, quién lo cuenta, en qué momento y ante qué público. El mismo episodio puede convertirse en un cuento humorístico, una advertencia, una explicación del paisaje o una memoria familiar según las circunstancias.
 
 Una narradora especialmente interesante es [Adela Núñez Maíllo](/personajes/adela-nunez-maillo/), de Mogarraz. El estudio de uno de sus cuentos, registrado en una entrevista de 1989, permite compararlo con un episodio de *La Lozana Andaluza*. La semejanza entre motivos narrativos separados por siglos es significativa para la investigación de la circulación cultural, pero no demuestra que esa versión concreta se transmitiera de manera continua desde el siglo XVI, ni que su origen sea exclusivamente mogarreño.
