@@ -6,7 +6,7 @@ parent: Sequeros
 grand_parent: Conjuntos históricos
 nav_order: 4
 has_children: true
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 permalink: /pueblos/conjuntos-historicos/sequeros/cultura-tradiciones/
 ---
 
@@ -42,3 +42,7 @@ La guía provincial (página PDF 3) refiere actividad teatral desde finales del 
 
 - [La Moza Santa](./moza-santa/)
 - [León Felipe y Sequeros](./leon-felipe/)
+
+## La Loa del Robledo
+
+José Luis Puerto y Antonio Sánchez Bares publicaron en 1990 una [loa perdida de Sequeros](https://www.funjdiaz.net/folklore/07ficha.php?ID=1176&NUM=117), dedicada a la Asunción bajo la advocación del Robledo. Su texto menciona al pastor de Cilleros y también la comedia *Estrella de Sequeros*, vinculada a la profetisa Juana. La publicación acredita la conservación del texto de la loa, no la continuidad de su puesta en escena ni la recuperación de la comedia. Véase [teatro religioso popular serrano](/patrimonio/fiestas-rituales/loa/).
