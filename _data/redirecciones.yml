@@ -1,0 +1,8 @@
+# Alias históricos públicos conservados para enlaces antiguos.
+# Las URLs canónicas son los destinos, no los alias.
+- source: /zonas-cercanas/las-hurdes/relacion-con-la-sierra/territorio-imaginado/
+  target: /articulos/territorio-imaginado/
+  reason: Artículo trasladado a su sección editorial.
+- source: /zonas-cercanas/sierra-de-bejar/geografia/lagunas-y-circos/
+  target: /zonas-cercanas/sierra-de-bejar/geografia/circos-y-lagunas/
+  reason: Ruta histórica alternativa de la monografía geográfica.
