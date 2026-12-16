@@ -73,6 +73,8 @@ Las fichas oficiales son un primer recurso para identificar los proyectos, no in
 
 ## La escultura y los espacios de memoria
 
+[Escultura y espacios de memoria](/patrimonio/arte-contemporaneo/escultura/). Estudio comparativo de monumentos y creación pública.
+
 La escultura en el espacio público no tiene una única función. Puede conmemorar a una persona, interpretar un aspecto del paisaje, transformar la percepción de un lugar o establecer una relación simbólica con una historia colectiva.
 
 Un busto dedicado a un intelectual, por ejemplo, pertenece a una tradición conmemorativa distinta de una intervención artística en un sendero. La memoria de [Mauricio Legendre](/personajes/mauricio-legendre/), investigador estrechamente vinculado al territorio, proporciona una línea de estudio de los homenajes públicos y de las relaciones culturales que distintas generaciones han considerado dignas de recordar.
