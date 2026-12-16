@@ -68,6 +68,8 @@ La memoria oral también conserva noticias sobre actividades económicas, transf
 
 ## Romances y poesía transmitida
 
+[Explorar el romancero tradicional serrano: corpus, versiones, cantores y fuentes sonoras](/patrimonio/inmaterial/romances/).
+
 Los romances ofrecen una perspectiva particular sobre la circulación de historias entre localidades. Una versión puede incorporar personajes, fórmulas o referencias familiares para quien la recita, incluso cuando el argumento pertenece a un repertorio ampliamente difundido. La poesía oral no debe confundirse con una descripción exacta de la historia local.
 
 Para interpretar estos materiales interesa registrar el título asignado por el recopilador, el comienzo de la composición, sus variantes, el lugar y la fecha de recogida, el nombre del informante cuando su publicación resulte apropiada y la referencia a la fuente original. Si existe melodía, deberá distinguirse entre el texto transcrito y una interpretación sonora. También conviene diferenciar los versos tradicionales de las composiciones de autor difundidas posteriormente por transmisión oral.
