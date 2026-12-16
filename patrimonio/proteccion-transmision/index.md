@@ -102,6 +102,8 @@ Los estudios de José Luis Puerto sobre tradición oral y patrimonio albercano m
 
 ## Memoria familiar y archivos locales
 
+[Memoria y transmisión intergeneracional](/patrimonio/proteccion-transmision/memoria/). Testimonios, archivos familiares, conocimientos y continuidad cultural.
+
 Las fotografías, cartas, cuadernos y documentos conservados en domicilios particulares pueden completar lagunas de los archivos institucionales. Su recuperación debe realizarse con consentimiento y sin presuponer que la cesión para estudio autoriza la publicación.
 
 La [fotografía histórica y memoria visual](/patrimonio/arte-contemporaneo/fotografia/) desarrolla criterios para registrar procedencias, fechas, identificaciones y derechos. El caso de Mogarraz muestra cómo un archivo puede adquirir nuevos significados culturales sin perder su origen documental.
