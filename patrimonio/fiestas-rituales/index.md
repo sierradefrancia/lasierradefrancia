@@ -84,7 +84,7 @@ Las romerías pueden ofrecer una excelente vía para interpretar el paisaje cult
 
 Los estudios de José Luis Puerto dedicados a las fiestas de invierno ayudan a recuperar manifestaciones menos visibles que las celebraciones patronales del verano. En 1993 publicó un trabajo específico sobre San Silvestre y el Perrero en Nava de Francia, junto con otras celebraciones de la estación.
 
-Su investigación resulta especialmente útil porque sitúa la costumbre en el contexto de la localidad y de los testimonios sobre la vida comunitaria. La página municipal de [Nava de Francia](/pueblos/otros-pueblos/nava-de-francia/) constituye otra referencia para conocer la identidad territorial en la que se inscribe la tradición.
+Su investigación resulta especialmente útil porque sitúa la costumbre en el contexto de la localidad y de los testimonios sobre la vida comunitaria. El [expediente de Nava de Francia](/pueblos/otros-pueblos/nava-de-francia/) proporciona el contexto territorial en el que se inscribe la tradición.
 
 Las fiestas de quintos, grupos de mozos y otras formas de organización por etapas vitales permiten investigar cómo la sociedad rural distribuía responsabilidades y reconocía el paso de ciertas edades. La desaparición del servicio militar obligatorio o la modificación de las estructuras demográficas ha transformado algunas de estas formas de participación. Cada cambio, sin embargo, requiere documentarse localmente.
 
