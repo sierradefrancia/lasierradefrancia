@@ -95,6 +95,8 @@ Esta perspectiva histórica no debe eclipsar la pintura desarrollada en el terri
 
 ## Fotografía: documento, mirada y creación
 
+[Fotografía histórica y memoria visual](/patrimonio/arte-contemporaneo/fotografia/). Perspectiva patrimonial y territorial.
+
 La [fotografía histórica de la Sierra](/personajes/fotografia-historica/) dispone de una línea de investigación propia. Viajeros, fotógrafos profesionales, investigadores y habitantes del territorio produjeron imágenes de muy diversa naturaleza. Compararlas ayuda a reconocer la evolución de las calles, los usos de la indumentaria y las transformaciones del paisaje.
 
 Las fotografías atribuidas a Jules Gervais-Courtellemont, Kurt Hielscher y Ruth Matilda Anderson permiten estudiar diferentes aproximaciones a la cultura serrana en las primeras décadas del siglo XX. Los fondos profesionales y familiares amplían esa mirada mediante documentos producidos por las propias comunidades.
