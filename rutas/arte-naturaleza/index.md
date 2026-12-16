@@ -27,6 +27,8 @@ Los cuatro proyectos se concibieron como recorridos circulares. Esta descripció
 
 ## Camino del Agua: escuchar el paisaje
 
+[Consultar la ficha del Camino del Agua](/rutas/arte-naturaleza/camino-del-agua/): datos técnicos, mapa de referencia y disfrute estacional.
+
 El entorno de Mogarraz y Monforte permite acercarse a la relación entre el agua y los paisajes serranos. Los cauces, las zonas de vegetación más húmeda y las parcelas cultivadas ofrecen claves para comprender cómo se organiza el territorio.
 
 Las intervenciones artísticas introducen ocasiones para detenerse. Siete sillas para pensar, de Manuel Pérez de Arrilucea, proporciona una sugerencia especialmente apropiada: caminar no tiene por qué consistir en avanzar continuamente.
