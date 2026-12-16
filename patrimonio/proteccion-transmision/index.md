@@ -56,6 +56,8 @@ La [arquitectura tradicional](/patrimonio/arquitectura-tradicional/) ofrece el c
 
 ## Restaurar sin borrar la historia
 
+[Restauración y rehabilitación del patrimonio](/patrimonio/proteccion-transmision/restauracion/). Criterios de intervención, compatibilidad y documentación.
+
 Un edificio histórico no pertenece necesariamente a una única época. Puede conservar ampliaciones, reparaciones, cambios de uso y elementos incorporados en momentos diferentes. La restauración requiere valorar esas capas antes de decidir cuáles deben conservarse o modificarse.
 
 La búsqueda de una apariencia supuestamente original puede provocar la eliminación de testimonios posteriores que también poseen valor histórico. Por ello resulta fundamental documentar el estado previo, las fuentes utilizadas y las decisiones adoptadas.
