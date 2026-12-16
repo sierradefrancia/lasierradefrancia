@@ -3,7 +3,7 @@ layout: default
 title: "Historia de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Villa, señorío episcopal y litigios con la Peña de Francia."
+description: "Historia de Monsagro: villazgo, jurisdicción episcopal de Ciudad Rodrigo, litigios y referencias documentales sobre la vida de la villa."
 permalink: /pueblos/otros-pueblos/monsagro/historia/
 last_modified_at: 2026-12-07
 ---

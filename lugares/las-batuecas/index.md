@@ -5,7 +5,7 @@ title: Las Batuecas
 parent: Lugares de interés
 nav_order: 2
 has_children: true
-description: "Conoce el valle de Las Batuecas, en la Sierra de Francia: paisaje, río, arte rupestre, monasterio carmelita, biodiversidad, historia y consejos para visitarlo."
+description: "El valle de Las Batuecas en Salamanca: geografía, naturaleza, arte rupestre, historia y monasterio carmelita. Conoce su paisaje y patrimonio."
 permalink: /lugares/las-batuecas/
 ---
 

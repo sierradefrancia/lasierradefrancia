@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 4
 last_modified_at: 2026-12-16
-description: "Religiosidad popular, cofradías e indumentaria de Mogarraz."
+description: "Tradiciones de Mogarraz: ofertorio, cofradías históricas, religiosidad popular, joyería e indumentaria serrana."
 permalink: /pueblos/conjuntos-historicos/mogarraz/cultura-tradiciones/
 has_children: true
 ---

@@ -7,7 +7,7 @@ has_children: true
 permalink: /flora-fauna/hongos-liquenes/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Patrimonio fúngico y liquénico serrano: bosques, simbiosis, investigación y aprovechamiento micológico."
+description: "Hongos y líquenes de la Sierra de Francia: funciones ecológicas, micorrizas, descomposición, sustratos y patrimonio científico de los bosques."
 ---
 
 # Hongos y líquenes de la Sierra de Francia

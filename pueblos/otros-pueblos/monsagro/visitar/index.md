@@ -3,7 +3,7 @@ layout: default
 title: "Visitar Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Propuesta de visita al pueblo, fósiles, museos y eras."
+description: "Qué ver en Monsagro en un día: museo de los Mares Antiguos, ruta de huellas fósiles, eras, parroquia y opciones de paseo por el Agadón."
 permalink: /pueblos/otros-pueblos/monsagro/visitar/
 last_modified_at: 2026-12-07
 ---

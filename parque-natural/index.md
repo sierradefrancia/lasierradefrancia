@@ -4,7 +4,7 @@ layout: default
 title: Parque Natural
 nav_order: 4
 has_children: true
-description: "Conocer el Parque Natural Las Batuecas–Sierra de Francia: territorio, geografía, ecosistemas, biodiversidad, historia, patrimonio, conservación y figuras de protección."
+description: "Conoce el Parque Natural Las Batuecas–Sierra de Francia: territorio protegido, ecosistemas, planificación, conservación y uso público."
 permalink: /parque-natural/
 ---
 

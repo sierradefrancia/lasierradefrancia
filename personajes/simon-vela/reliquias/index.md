@@ -3,7 +3,7 @@ layout: default
 title: "Reliquias y memoria funeraria"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Reliquias y memoria funeraria en la investigación sobre Simón Vela."
+description: "Reliquias y memoria funeraria de Simón Vela: tradiciones sobre su muerte y conservación de su memoria en la Peña de Francia y Sequeros."
 permalink: /personajes/simon-vela/reliquias/
 last_modified_at: 2026-12-07
 ---

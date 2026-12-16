@@ -4,7 +4,7 @@ layout: default
 title: Flora y fauna
 nav_order: 7
 has_children: true
-description: "Biodiversidad de la Sierra de Francia: flora, fauna, hongos, bosques, ecosistemas, especies singulares, árboles centenarios y conservación de la naturaleza."
+description: "Biodiversidad de la Sierra de Francia: especies, inventarios, flora, fauna, hongos, líquenes, ecosistemas y criterios de conservación."
 permalink: /flora-fauna/
 ---
 

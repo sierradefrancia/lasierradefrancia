@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Planificación"
+title: "Planificación del Parque Natural"
 parent: "Gestión del territorio"
 grand_parent: "Parque Natural"
 nav_order: 1
@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/gestion/planificacion/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "PORN, PRUG, cronología de ordenación y revisión del Parque Natural."
+description: "Historia y función del PORN y PRUG en Las Batuecas–Sierra de Francia: instrumentos de ordenación, cronología y revisión de la planificación."
 ---
 
 # Planificación y ordenación del Parque Natural

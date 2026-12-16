@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Claustro"
+title: "Claustro de la catedral de Ciudad Rodrigo"
 parent: "Catedral de Santa María"
 grand_parent: "Patrimonio religioso de Ciudad Rodrigo"
 nav_order: 3

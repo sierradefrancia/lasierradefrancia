@@ -4,7 +4,7 @@ title: La Sierra según tu tiempo
 parent: Turismo
 nav_order: 1
 last_modified_at: 2026-11-24
-description: "Propuestas flexibles para descubrir la Sierra de Francia en uno, tres, cinco o siete días."
+description: "Organiza tu estancia en la Sierra de Francia en uno, tres, cinco o siete días: propuestas flexibles por pueblos, naturaleza, rutas e intereses."
 permalink: /turismo/segun-tu-tiempo/
 ---
 

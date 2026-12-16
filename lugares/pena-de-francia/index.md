@@ -5,7 +5,7 @@ title: Peña de Francia
 parent: Lugares de interés
 nav_order: 1
 has_children: true
-description: "Conoce la Peña de Francia, en Salamanca: su singular geología, santuario dominico, historia, lagartija batueca, clima, tradiciones, miradores y rutas."
+description: "Conoce la Peña de Francia, montaña de Salamanca: santuario dominico, historia, geología cuarcítica, biodiversidad y panorámicas de la Sierra."
 permalink: /lugares/pena-de-francia/
 ---
 

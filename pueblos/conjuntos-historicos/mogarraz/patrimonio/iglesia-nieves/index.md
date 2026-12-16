@@ -5,7 +5,7 @@ parent: Patrimonio de Mogarraz
 grand_parent: Mogarraz
 nav_order: 1
 last_modified_at: 2026-11-24
-description: "Fases constructivas y bienes de la parroquia mogarreña."
+description: "Iglesia de Nuestra Señora de las Nieves de Mogarraz: fases constructivas, cabecera, crucero, ampliaciones y bienes parroquiales."
 permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/iglesia-nieves/
 ---
 

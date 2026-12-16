@@ -1,11 +1,11 @@
 ---
 last_modified_at: 2026-11-25
 layout: default
-title: Visitar
+title: "Visitar la Peña de Francia"
 parent: Peña de Francia
 grand_parent: Lugares de interés
 nav_order: 8
-description: "Guía para visitar la Peña de Francia: carretera SA-203, Paso de los Lobos, santuario, miradores, reloj de sol, patrimonio, rutas GR 10 y PR-SA y recomendaciones prácticas."
+description: "Cómo subir a la Peña de Francia: acceso por SA-203, Paso de los Lobos, santuario, miradores, senderos y consejos para preparar la visita."
 permalink: /lugares/pena-de-francia/visitar/
 ---
 

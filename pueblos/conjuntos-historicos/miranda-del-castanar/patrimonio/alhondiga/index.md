@@ -1,7 +1,7 @@
 ---
 description: "La alhóndiga de Miranda del Castañar: patrimonio civil y memoria de la organización económica de la villa."
 layout: default
-title: "Alhóndiga"
+title: "Alhóndiga de Miranda del Castañar"
 parent: "Patrimonio de Miranda del Castañar"
 grand_parent: "Miranda del Castañar"
 nav_order: 5

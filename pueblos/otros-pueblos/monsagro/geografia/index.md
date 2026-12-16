@@ -3,7 +3,7 @@ layout: default
 title: "Geografía y paisaje de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Valle del Agadón, La Hastiala y paisaje de montaña."
+description: "Geografía de Monsagro: valle del Agadón, ladera de La Hastiala, cuarcitas, canchales, bancales y paisaje de montaña."
 permalink: /pueblos/otros-pueblos/monsagro/geografia/
 last_modified_at: 2026-12-07
 ---

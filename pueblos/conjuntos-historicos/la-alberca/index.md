@@ -6,7 +6,7 @@ grand_parent: Pueblos
 nav_order: 1
 has_children: true
 last_modified_at: 2026-11-24
-description: "Descubre La Alberca, Salamanca: qué ver, historia, arquitectura tradicional, patrimonio, fiestas, gastronomía, naturaleza y rutas. Una guía para visitar y conocer el pueblo."
+description: "Conoce La Alberca, Salamanca: conjunto histórico, arquitectura serrana, historia, patrimonio, tradiciones, memoria oral y entorno natural."
 permalink: /pueblos/conjuntos-historicos/la-alberca/
 ---
 

@@ -2,7 +2,7 @@
 layout: default
 title: La Sierra de Francia
 nav_order: 0
-description: "Descubre la Sierra de Francia, sus pueblos, la Peña de Francia, Las Batuecas, rutas, naturaleza, historia y gastronomía. Un atlas abierto y riguroso para conocer Salamanca y su entorno."
+description: "Conoce la Sierra de Francia en Salamanca: pueblos históricos, Peña de Francia, Las Batuecas, rutas, naturaleza y patrimonio. Atlas abierto del territorio."
 permalink: /
 last_modified_at: 2026-12-14
 ---

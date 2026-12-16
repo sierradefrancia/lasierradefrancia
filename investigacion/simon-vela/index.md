@@ -5,7 +5,7 @@ title: "¿Quién fue realmente Simón Vela?"
 parent: Investigación
 nav_order: 2
 nav_exclude: false
-description: "Investigación histórica sobre Simón Vela, su identidad, los documentos de 1434, la tradición de la Virgen de la Peña de Francia y la transmisión de su memoria."
+description: "¿Quién fue realmente Simón Vela? Investigación abierta sobre su identidad, referencias archivísticas de 1434 y formación de la tradición de la Peña."
 permalink: /investigacion/simon-vela/
 ---
 

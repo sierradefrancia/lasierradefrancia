@@ -3,7 +3,7 @@ layout: default
 title: "Tradición oral y romances"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Tradición oral y romances en la investigación sobre Simón Vela."
+description: "Romances y tradición oral sobre Simón Vela: Cancionero Salmantino, testimonios serranos y comparación de variantes de la memoria popular."
 permalink: /personajes/simon-vela/tradicion-oral/
 last_modified_at: 2026-12-07
 ---

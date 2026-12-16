@@ -4,7 +4,7 @@ title: "Qué ver y hacer en Las Batuecas en un día"
 parent: "Visitar Las Batuecas"
 grand_parent: Las Batuecas
 last_modified_at: 2026-11-24
-description: "Disfruta de un día en Las Batuecas: río, pozas naturales, baño, senderismo, pinturas rupestres y monasterio."
+description: "Organiza un día en Las Batuecas: llegada, paseo junto al río, pinturas rupestres, exterior del monasterio y tarde en las pozas según condiciones."
 permalink: /lugares/las-batuecas/guia-visita/
 ---
 

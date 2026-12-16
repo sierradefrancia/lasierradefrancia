@@ -3,7 +3,7 @@ layout: default
 title: "Simón Vela"
 parent: "Personajes históricos"
 has_children: true
-description: "Investigación histórica y memoria popular de Simón Vela."
+description: "Simón Vela: monografía con biografía, referencias documentales, hallazgo tradicional de 1434, romances, reliquias y difusión de la devoción."
 permalink: /personajes/simon-vela/
 last_modified_at: 2026-12-07
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "Jardín botánico de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Árboles y arbustos del entorno serrano."
+description: "Jardín botánico de Monsagro: árboles y arbustos del entorno serrano, interpretación de la flora de los valles del Agadón y Las Batuecas."
 permalink: /pueblos/otros-pueblos/monsagro/jardin-botanico/
 last_modified_at: 2026-12-07
 ---

@@ -4,7 +4,7 @@ layout: default
 title: Gastronomía
 nav_order: 6
 has_children: true
-description: "Gastronomía de la Sierra de Francia: limón serrano, patatas meneás, hornazo, vinos de la DOP Sierra de Salamanca, aceite de oliva, castañas, miel, productos locales y recetas tradicionales."
+description: "Gastronomía serrana: limón serrano, patatas meneás, hornazo, vinos de Sierra de Salamanca, aceite, miel, castañas y cultura de la mesa."
 permalink: /gastronomia/
 ---
 

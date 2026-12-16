@@ -3,7 +3,7 @@ layout: default
 title: "Etnografía y tradiciones de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Trilla, fiestas, oficios y memoria de la vida rural."
+description: "Etnografía de Monsagro: trilla, centeno, apicultura, curtidos, fiestas, gaita y tamboril. Testimonios de la vida rural del valle del Agadón."
 permalink: /pueblos/otros-pueblos/monsagro/etnografia/
 last_modified_at: 2026-12-07
 ---

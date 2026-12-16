@@ -4,7 +4,7 @@ layout: default
 title: Turismo
 nav_order: 10
 has_children: true
-description: "Descubre qué hacer en la Sierra de Francia: senderismo, pueblos bonitos, gastronomía, micología, naturaleza, escapadas, vacaciones tranquilas y lugares frescos en verano."
+description: "Qué hacer en la Sierra de Francia: elige pueblos, rutas, excursiones y experiencias según tus intereses y días de estancia. Prepara tu viaje a Salamanca."
 permalink: /turismo/
 ---
 

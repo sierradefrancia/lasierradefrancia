@@ -5,7 +5,7 @@ parent: Naturaleza de Mogarraz
 grand_parent: Mogarraz
 nav_order: 1
 last_modified_at: 2026-11-24
-description: "El Camino del Agua y las relaciones paisajísticas entre Mogarraz y Monforte."
+description: "Paisaje de Mogarraz y Monforte de la Sierra: Camino del Agua, valle del Milanos, pasos fluviales e intervenciones de arte en la naturaleza."
 permalink: /pueblos/conjuntos-historicos/mogarraz/paisaje-y-caminos/
 ---
 

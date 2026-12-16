@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/territorio/zonificacion/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Categorías de ordenación, usos y revisión de los planes del parque."
+description: "Zonificación del Parque Natural Las Batuecas–Sierra de Francia: uso general, compatible, limitado y reserva según el plan de ordenación de 1998."
 ---
 
 # Zonificación del Parque Natural

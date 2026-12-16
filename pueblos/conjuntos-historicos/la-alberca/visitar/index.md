@@ -6,7 +6,7 @@ grand_parent: Conjuntos históricos
 nav_order: 8
 has_children: true
 last_modified_at: 2026-11-24
-description: "Qué ver y hacer en La Alberca, Salamanca: Plaza Mayor, calles históricas, tradiciones, gastronomía, Camino de las Raíces, Las Batuecas y Peña de Francia."
+description: "Qué ver y hacer en La Alberca: organiza tu visita por tiempo, paseos, gastronomía, rutas, planes con niños y excursiones a la Peña y Las Batuecas."
 permalink: /pueblos/conjuntos-historicos/la-alberca/visitar/
 ---
 

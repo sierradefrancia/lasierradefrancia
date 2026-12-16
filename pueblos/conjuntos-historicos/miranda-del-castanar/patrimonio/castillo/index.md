@@ -1,7 +1,7 @@
 ---
 description: "El castillo de Miranda del Castañar: fortificación, historia condal y relación con el recinto urbano."
 layout: default
-title: "Castillo"
+title: "Castillo de Miranda del Castañar"
 parent: Patrimonio de Miranda del Castañar
 grand_parent: Miranda del Castañar
 nav_order: 1

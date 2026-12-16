@@ -5,7 +5,7 @@ title: Investigación
 nav_order: 15
 nav_exclude: false
 has_children: true
-description: "Investigación profunda de la Sierra de Francia: historia, naturaleza, patrimonio y conexiones territoriales. Monográficos sobre el origen del nombre Sierra de Francia y la identidad histórica de Simón Vela."
+description: "Investigaciones abiertas sobre la Sierra de Francia: origen del nombre, identidad de Simón Vela, fuentes documentales y metodología de contraste."
 permalink: /investigacion/
 ---
 

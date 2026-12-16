@@ -5,7 +5,7 @@ parent: Patrimonio de Mogarraz
 grand_parent: Mogarraz
 nav_order: 2
 last_modified_at: 2026-11-24
-description: "Cronología, autoría y posibles funciones de la torre exenta."
+description: "Torre campanario de Mogarraz: cronología atribuida al siglo XVII, Miguel del Peral y posibles funciones de la torre separada de la iglesia."
 permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/torre/
 ---
 

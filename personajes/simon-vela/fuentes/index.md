@@ -3,7 +3,7 @@ layout: default
 title: "Crónicas y fuentes documentales"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Crónicas y fuentes documentales en la investigación sobre Simón Vela."
+description: "Fuentes sobre Simón Vela: referencias archivísticas, crónicas de Tetilla, estudios académicos y repertorios de la devoción de la Peña de Francia."
 permalink: /personajes/simon-vela/fuentes/
 last_modified_at: 2026-12-07
 ---

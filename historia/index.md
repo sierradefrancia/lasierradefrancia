@@ -4,7 +4,7 @@ layout: default
 title: Historia de la Sierra de Francia
 nav_order: 9
 has_children: true
-description: "Historia de la Sierra de Francia: prehistoria, arte rupestre de Las Batuecas, minería romana, repoblación medieval, señoríos, pueblos, tradiciones y transformaciones contemporáneas."
+description: "Historia de la Sierra de Francia desde la prehistoria y el arte rupestre hasta la repoblación, los señoríos y las transformaciones contemporáneas."
 permalink: /historia/
 ---
 

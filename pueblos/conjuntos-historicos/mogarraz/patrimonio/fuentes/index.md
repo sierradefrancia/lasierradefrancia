@@ -5,7 +5,7 @@ parent: Patrimonio de Mogarraz
 grand_parent: Mogarraz
 nav_order: 4
 last_modified_at: 2026-11-24
-description: "Fuentes históricas, inscripciones y abastecimiento."
+description: "Fuentes históricas de Mogarraz: Arriba, Cabolaldea, caños, inscripciones y abastecimiento. Referencias y cuestiones pendientes de comprobación."
 permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/fuentes/
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Museo etnográfico de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Cultura tradicional y patrimonio cinegético."
+description: "Museo etnográfico de Monsagro: colección de objetos tradicionales, fotografías y patrimonio cinegético en una vivienda de la Plaza Mayor."
 permalink: /pueblos/otros-pueblos/monsagro/museo-etnografico/
 last_modified_at: 2026-12-07
 ---

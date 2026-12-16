@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 1
 last_modified_at: 2026-11-24
-description: "Jurisdicción histórica y cuestiones abiertas sobre el poblamiento de Mogarraz."
+description: "Historia de Mogarraz: jurisdicción del condado de Miranda, villazgo atribuido a 1671 y preguntas documentales sobre el poblamiento."
 permalink: /pueblos/conjuntos-historicos/mogarraz/historia/
 has_children: true
 ---

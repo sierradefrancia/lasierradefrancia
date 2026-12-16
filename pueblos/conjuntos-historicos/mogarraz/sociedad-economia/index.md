@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 7
 last_modified_at: 2026-11-24
-description: "Arriería, propiedad y economía histórica de la villa."
+description: "Sociedad y economía de Mogarraz: arrieros del siglo XVIII, propiedad, comercio y preguntas de investigación sobre la vida económica de la villa."
 permalink: /pueblos/conjuntos-historicos/mogarraz/sociedad-economia/
 has_children: true
 ---

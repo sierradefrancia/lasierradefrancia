@@ -5,7 +5,7 @@ parent: Visitar Mogarraz
 grand_parent: Mogarraz
 nav_order: 3
 last_modified_at: 2026-11-24
-description: "Caminar desde Mogarraz: propuestas de visita y conocimiento del pueblo."
+description: "Senderismo desde Mogarraz: Camino del Agua hacia Monforte de la Sierra, paisaje, arte y recomendaciones para planificar la caminata."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/senderismo/
 ---
 

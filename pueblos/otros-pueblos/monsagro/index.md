@@ -6,7 +6,7 @@ parent: Otros pueblos
 grand_parent: Pueblos
 last_modified_at: 2026-12-07
 permalink: /pueblos/otros-pueblos/monsagro/
-description: "Monsagro, patrimonio paleontológico, arquitectura popular y Museo de los Mares Antiguos."
+description: "Conoce Monsagro, en el valle del Agadón: huellas fósiles, patrimonio etnológico de las eras, historia, cultura rural, museos y naturaleza."
 ---
 
 # Monsagro

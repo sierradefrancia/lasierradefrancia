@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 2
 last_modified_at: 2026-11-24
-description: "Declaración de 1998, delimitación y lectura histórica del parcelario."
+description: "Conjunto histórico de Mogarraz: declaración de 1998, delimitación del bien y lectura del parcelario como indicio de una antigua cerca."
 permalink: /pueblos/conjuntos-historicos/mogarraz/conjunto-historico/
 ---
 

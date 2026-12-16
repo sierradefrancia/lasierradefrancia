@@ -3,7 +3,7 @@ layout: default
 title: "El hallazgo de 1434"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "El hallazgo de 1434 en la investigación sobre Simón Vela."
+description: "El hallazgo tradicional de la Virgen de la Peña de Francia en 1434: versiones de la búsqueda de Simón Vela y su transmisión en los pueblos serranos."
 permalink: /personajes/simon-vela/hallazgo/
 last_modified_at: 2026-12-07
 ---

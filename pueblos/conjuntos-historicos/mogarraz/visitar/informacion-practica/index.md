@@ -5,7 +5,7 @@ parent: Visitar Mogarraz
 grand_parent: Mogarraz
 nav_order: 4
 last_modified_at: 2026-11-24
-description: "Preparar tu visita a Mogarraz: propuestas de visita y conocimiento del pueblo."
+description: "Prepara tu visita a Mogarraz: dónde confirmar horarios, accesos, aparcamiento y condiciones para recorrer las calles con niños o movilidad reducida."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/informacion-practica/
 ---
 

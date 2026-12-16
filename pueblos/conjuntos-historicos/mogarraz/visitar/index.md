@@ -6,7 +6,7 @@ grand_parent: Conjuntos históricos
 nav_order: 8
 has_children: true
 last_modified_at: 2026-12-16
-description: "Visitar Mogarraz: propuestas de visita y conocimiento del pueblo."
+description: "Qué ver en Mogarraz: elige un paseo por los retratos, la arquitectura, los oficios y las fuentes; prepara tu visita o una salida al Camino del Agua."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/
 ---
 

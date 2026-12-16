@@ -6,7 +6,7 @@ has_children: true
 permalink: /parque-micologico/
 last_modified_at: 2026-12-14
 editorial_status: developed
-description: "Parque Micológico de las Sierras de Francia, Béjar, Quilamas y El Rebollar: permisos, setas y turismo micológico."
+description: "Parque Micológico de las Sierras de Francia, Béjar, Quilamas y El Rebollar: permisos de recolección, temporadas, hábitats y turismo responsable."
 ---
 
 # Parque Micológico

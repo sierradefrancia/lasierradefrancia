@@ -3,7 +3,7 @@ layout: default
 title: "Proyección internacional"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Proyección internacional en la investigación sobre Simón Vela."
+description: "Difusión de la devoción a la Peña de Francia y memoria de Simón Vela en Portugal, Filipinas y Brasil: testimonios y preguntas documentales."
 permalink: /personajes/simon-vela/proyeccion-internacional/
 last_modified_at: 2026-12-07
 ---

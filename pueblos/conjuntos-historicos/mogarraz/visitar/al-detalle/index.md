@@ -5,7 +5,7 @@ parent: Visitar Mogarraz
 grand_parent: Mogarraz
 nav_order: 2
 last_modified_at: 2026-11-24
-description: "Mogarraz al detalle: propuestas de visita y conocimiento del pueblo."
+description: "Mira Mogarraz al detalle: retratos, fachadas de entramado, iglesia y torre, Humilladero, cruz y fuente. Una lectura pausada del patrimonio."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/al-detalle/
 ---
 

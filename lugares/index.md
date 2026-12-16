@@ -4,7 +4,7 @@ layout: default
 title: Lugares de interés
 nav_order: 2
 has_children: true
-description: "Lugares de interés de la Sierra de Francia: Peña de Francia, valle de Las Batuecas, El Casarito y enclaves naturales, históricos y paisajísticos del territorio."
+description: "Descubre los enclaves de la Sierra de Francia: Peña de Francia, Las Batuecas, El Casarito y otros lugares de interés natural, histórico y paisajístico."
 permalink: /lugares/
 ---
 

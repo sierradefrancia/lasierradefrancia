@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 6
 last_modified_at: 2026-11-24
-description: "Paisaje forestal, cultivos y relaciones ecológicas del municipio."
+description: "Naturaleza de Mogarraz: robles, castaños, madroños, cultivos y arroyos vinculados al río Francia. Paisaje forestal y agrario."
 permalink: /pueblos/conjuntos-historicos/mogarraz/naturaleza/
 has_children: true
 ---

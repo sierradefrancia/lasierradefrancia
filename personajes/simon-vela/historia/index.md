@@ -3,7 +3,7 @@ layout: default
 title: "Identidad y biografía histórica"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Identidad y biografía histórica en la investigación sobre Simón Vela."
+description: "Biografía histórica de Simón Vela: el poder de 1434, su actividad administrativa y las incertidumbres sobre nacimiento, identidad y muerte."
 permalink: /personajes/simon-vela/historia/
 last_modified_at: 2026-12-07
 ---

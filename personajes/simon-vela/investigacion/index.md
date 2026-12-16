@@ -3,7 +3,7 @@ layout: default
 title: "Contradicciones e investigaciones abiertas"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Contradicciones e investigaciones abiertas en la investigación sobre Simón Vela."
+description: "Contradicciones y preguntas pendientes sobre Simón Vela: identidad, cronología, transmisión de relatos y documentación por contrastar."
 permalink: /personajes/simon-vela/investigacion/
 has_children: true
 last_modified_at: 2026-12-07

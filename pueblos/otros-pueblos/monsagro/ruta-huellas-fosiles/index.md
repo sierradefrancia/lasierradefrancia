@@ -3,7 +3,7 @@ layout: default
 title: "Ruta de las Huellas Fósiles de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Recorrido urbano interpretativo por las piedras fósiles de Monsagro."
+description: "Ruta de las Huellas Fósiles de Monsagro: paseo urbano por cuarcitas con rastros de organismos marinos, paneles interpretativos y mirador del Agadón."
 permalink: /pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/
 last_modified_at: 2026-12-07
 ---

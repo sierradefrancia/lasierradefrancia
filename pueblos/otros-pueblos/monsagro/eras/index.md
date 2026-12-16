@@ -3,7 +3,7 @@ layout: default
 title: "Las Eras de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Conjunto etnológico de eras circulares empedradas declarado BIC en 2025."
+description: "Las eras de Monsagro: conjunto etnológico protegido en 2025, plataformas empedradas, bancales y memoria de la trilla y del trabajo agrario."
 permalink: /pueblos/otros-pueblos/monsagro/eras/
 last_modified_at: 2026-12-07
 ---

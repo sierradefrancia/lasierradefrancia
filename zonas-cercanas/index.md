@@ -4,7 +4,7 @@ layout: default
 title: Zonas cercanas
 nav_order: 11
 has_children: true
-description: "Descubre los territorios próximos a la Sierra de Francia: Las Hurdes, Ciudad Rodrigo, Sierra de Béjar, Sierra de las Quilamas, Sierra de Gata y otros destinos para excursiones."
+description: "Excursiones y conexiones de la Sierra de Francia con Las Hurdes, Ciudad Rodrigo, Béjar, Candelario, Quilamas, Sierra de Gata y otros territorios."
 permalink: /zonas-cercanas/
 ---
 

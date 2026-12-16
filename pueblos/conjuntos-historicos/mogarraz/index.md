@@ -6,7 +6,7 @@ grand_parent: Pueblos
 nav_order: 3
 has_children: true
 last_modified_at: 2026-11-24
-description: "Descubre Mogarraz, en la Sierra de Francia: conjunto histórico, retratos de Florencio Maíllo, arquitectura tradicional, patrimonio, historia, naturaleza y consejos para visitarlo."
+description: "Conoce Mogarraz, Salamanca: conjunto histórico, retratos de Florencio Maíllo, memoria fotográfica, arquitectura, artesanía, historia y paisaje."
 permalink: /pueblos/conjuntos-historicos/mogarraz/
 ---
 

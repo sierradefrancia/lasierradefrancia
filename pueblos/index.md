@@ -4,7 +4,7 @@ layout: default
 title: Pueblos
 nav_order: 1
 has_children: true
-description: "Pueblos de la Sierra de Francia: historia, patrimonio, arquitectura, tradiciones, geografía y vida local. Atlas territorial de las localidades de la comarca salmantina."
+description: "Explora los pueblos de la Sierra de Francia en Salamanca: conjuntos históricos, localidades, historia, arquitectura, tradiciones y paisaje."
 permalink: /pueblos/
 ---
 

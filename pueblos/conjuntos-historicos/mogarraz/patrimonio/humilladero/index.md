@@ -5,7 +5,7 @@ parent: Patrimonio de Mogarraz
 grand_parent: Mogarraz
 nav_order: 3
 last_modified_at: 2026-11-24
-description: "Conjunto religioso y fuente reutilizada en el acceso histórico a Mogarraz."
+description: "Humilladero de Mogarraz: ermita, cruz y fuente en el acceso histórico al pueblo, con hipótesis abiertas sobre cronología y reutilización de piezas."
 permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/humilladero/
 ---
 

@@ -5,7 +5,7 @@ parent: Visitar Mogarraz
 grand_parent: Mogarraz
 nav_order: 1
 last_modified_at: 2026-11-24
-description: "Mogarraz según tu tiempo: propuestas de visita y conocimiento del pueblo."
+description: "Visitar Mogarraz en una hora, una mañana o un día: retratos, Plaza Mayor, Humilladero, fuentes y museo según el tiempo disponible."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/segun-tu-tiempo/
 ---
 

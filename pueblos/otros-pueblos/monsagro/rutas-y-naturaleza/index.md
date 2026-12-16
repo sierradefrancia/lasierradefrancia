@@ -3,7 +3,7 @@ layout: default
 title: "Rutas y naturaleza de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "El Vao, puente de la Yunta y Charco de los Mozos."
+description: "Rutas y naturaleza de Monsagro: paseo del Vao, puente de la Yunta, Charco de los Mozos y paisaje fluvial del Agadón."
 permalink: /pueblos/otros-pueblos/monsagro/rutas-y-naturaleza/
 last_modified_at: 2026-12-07
 ---

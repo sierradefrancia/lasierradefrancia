@@ -4,7 +4,7 @@ layout: default
 title: Patrimonio y cultura
 nav_order: 5
 has_children: true
-description: "Patrimonio cultural de la Sierra de Francia: conjuntos históricos, arquitectura tradicional, arte rupestre, bordado serrano, tradiciones, arqueología y patrimonio inmaterial."
+description: "Patrimonio de la Sierra de Francia: conjuntos históricos, arquitectura popular, arte rupestre, bordado, arqueología, tradiciones y cultura material."
 permalink: /patrimonio/
 ---
 

@@ -3,7 +3,7 @@ layout: default
 title: "Patrimonio histórico de Monsagro"
 parent: Monsagro
 grand_parent: Otros pueblos
-description: "Parroquia, ermita, escudos, fuentes y arquitectura popular."
+description: "Patrimonio histórico de Monsagro: parroquia de San Julián, ermita del Humilladero, escudos, fuentes y arquitectura popular."
 permalink: /pueblos/otros-pueblos/monsagro/patrimonio/
 last_modified_at: 2026-12-07
 ---

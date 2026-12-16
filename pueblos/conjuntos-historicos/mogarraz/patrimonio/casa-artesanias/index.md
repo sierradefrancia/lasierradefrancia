@@ -5,7 +5,7 @@ parent: Patrimonio de Mogarraz
 grand_parent: Mogarraz
 nav_order: 5
 last_modified_at: 2026-11-24
-description: "Museo etnográfico y transmisión de conocimientos artesanales."
+description: "Casa de las Artesanías de Mogarraz: museo etnográfico de la Plaza Mayor, joyería, zapatería, bordado e indumentaria tradicional."
 permalink: /pueblos/conjuntos-historicos/mogarraz/patrimonio/casa-artesanias/
 ---
 

@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 5
 last_modified_at: 2026-11-24
-description: "Superficie, organización administrativa y paisaje municipal."
+description: "Geografía de Mogarraz: superficie municipal, altitud, organización administrativa, paisaje serrano y relaciones territoriales."
 permalink: /pueblos/conjuntos-historicos/mogarraz/geografia-territorio/
 ---
 

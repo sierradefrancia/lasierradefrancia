@@ -3,7 +3,7 @@ layout: default
 title: "Administración y fundación"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Administración y fundación en la investigación sobre Simón Vela."
+description: "Simón Vela y la administración del santuario: poder a Juan de Bonilla, actuaciones regias y transición hacia la gestión dominicana."
 permalink: /personajes/simon-vela/administracion/
 last_modified_at: 2026-12-07
 ---

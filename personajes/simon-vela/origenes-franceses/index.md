@@ -3,7 +3,7 @@ layout: default
 title: "Orígenes franceses"
 parent: "Simón Vela"
 grand_parent: Personajes históricos
-description: "Orígenes franceses en la investigación sobre Simón Vela."
+description: "¿Nació Simón Vela en París? Examina la tradición francesa, las variantes de su nombre y los problemas documentales de identificar al personaje."
 permalink: /personajes/simon-vela/origenes-franceses/
 last_modified_at: 2026-12-07
 ---

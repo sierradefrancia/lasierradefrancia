@@ -5,7 +5,7 @@ parent: Cultura y tradiciones de Mogarraz
 grand_parent: Mogarraz
 nav_order: 2
 last_modified_at: 2026-11-24
-description: "Limón serrano, bodegas y cultura alimentaria en las fiestas de Mogarraz."
+description: "Gastronomía de Mogarraz: limón serrano, expresión local de echar el limón, bodegas y cultura alimentaria vinculada a las celebraciones."
 permalink: /pueblos/conjuntos-historicos/mogarraz/gastronomia/
 ---
 

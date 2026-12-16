@@ -4,7 +4,7 @@ layout: default
 title: Rutas y caminos
 nav_order: 3
 has_children: true
-description: "Atlas de rutas de la Sierra de Francia: Caminos de Arte en la Naturaleza, Camino del Agua, Bosque de los Espejos, Camino de las Raíces, Camino de los Prodigios, Castaños Centenarios y caminos históricos."
+description: "Encuentra rutas y caminos de la Sierra de Francia: Camino del Agua, Bosque de los Espejos, Raíces, Prodigios y senderos entre pueblos y bosques."
 permalink: /rutas/
 ---
 

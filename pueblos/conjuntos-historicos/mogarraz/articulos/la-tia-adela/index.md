@@ -1,5 +1,5 @@
 ---
-description: "La Tía Adela y la memoria personal y comunitaria de Mogarraz."
+description: "La tía Adela de Mogarraz: un relato oral recogido en 1989 y sus semejanzas literarias con La Lozana Andaluza, sin afirmar una transmisión continua."
 layout: default
 title: "La tía Adela y un cuento de otros siglos"
 parent: Artículos de Mogarraz
