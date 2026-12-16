@@ -408,6 +408,8 @@ Esta distinción permitirá conservar la riqueza cultural sin confundir sus dife
 
 ## Fiestas y celebraciones
 
+[Explorar las fiestas y rituales tradicionales de la Sierra de Francia](/patrimonio/fiestas-rituales/): calendario cultural, Loa, romerías, celebraciones religiosas, carnaval y rituales comunitarios.
+
 Las fiestas tradicionales constituyen momentos importantes de expresión y transmisión cultural.
 
 En ellas pueden confluir prácticas religiosas, música, danza, indumentaria, gastronomía y formas de organización comunitaria.
