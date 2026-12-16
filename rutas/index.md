@@ -324,6 +324,8 @@ Las observaciones realizadas sobre el terreno se identificarán como tales.
 
 ## Caminos históricos
 
+[Explorar los caminos históricos](/rutas/historicas/): peregrinación, arriería, ganadería y conexiones entre pueblos.
+
 Antes de la construcción de las carreteras modernas, los caminos constituían las principales vías de comunicación entre las poblaciones.
 
 Su trazado respondía a necesidades económicas, sociales, religiosas y territoriales.
