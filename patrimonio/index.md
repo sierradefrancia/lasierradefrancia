@@ -32,6 +32,36 @@ Queremos comprender cómo surgieron, qué funciones desempeñaron, cómo se han 
 
 ---
 
+## Explora los doce ámbitos del patrimonio
+
+### Patrimonio construido
+
+- [Arquitectura tradicional](/patrimonio/arquitectura-tradicional/): Vivienda, entramados, materiales y variantes locales.
+- [Conjuntos históricos](/patrimonio/conjuntos-historicos/): Urbanismo, calles, evolución y rehabilitación.
+- [Patrimonio religioso](/patrimonio/religioso/): Templos, ermitas, santuarios, monasterios y arte religioso.
+- [Patrimonio civil y defensivo](/patrimonio/civil-defensivo/): Castillos, murallas, edificios públicos y heráldica.
+
+### Huellas territoriales
+
+- [Patrimonio arqueológico](/patrimonio/arqueologico/): Arte rupestre, poblamiento, minería y métodos de investigación.
+- [Patrimonio agrario e hidráulico](/patrimonio/agrario-hidraulico/): Bancales, huertas, bodegas, molinos y agua.
+
+### Identidad viva
+
+- [Artesanía y oficios](/patrimonio/artesania-oficios/): Bordado, joyería, textiles, madera, piedra y transmisión.
+- [Indumentaria](/patrimonio/indumentaria/): Trajes, complementos y diversidad local.
+- [Patrimonio inmaterial](/patrimonio/inmaterial/): Música, danzas, relatos, romances, habla y juegos.
+- [Fiestas y rituales](/patrimonio/fiestas-rituales/): Calendario, Loa, romerías, carnaval y rituales.
+
+### Creación y continuidad
+
+- [Arte contemporáneo](/patrimonio/arte-contemporaneo/): Retratos, caminos artísticos, escultura, pintura, fotografía y literatura.
+- [Protección y transmisión](/patrimonio/proteccion-transmision/): Protección jurídica, inventarios, conservación, museos y memoria.
+
+## De la visita al descubrimiento
+
+Si dispones de poco tiempo, elige un pueblo y una clave de lectura: la vivienda, el agua, la historia defensiva o las tradiciones. Si vuelves a la Sierra, cambia de perspectiva: compara los conjuntos históricos, recorre los paisajes agrarios o descubre la relación entre arte y naturaleza. Las monografías permiten continuar el descubrimiento después del viaje. Consulta [Rutas y caminos](/rutas/) para relacionar lugares y recorridos; comprueba siempre las condiciones de acceso.
+
 ## Explora el patrimonio por pueblos
 
 - [Patrimonio de La Alberca](/pueblos/conjuntos-historicos/la-alberca/patrimonio/)
@@ -128,9 +158,9 @@ Su estructura y su relación con el paisaje agrario constituyen aspectos especia
 
 ### Conocer cada conjunto histórico
 
-Esta sección explicará las características compartidas de los conjuntos históricos, su protección y su importancia cultural.
+Esta sección explica las características compartidas de los conjuntos históricos, su protección y su importancia cultural.
 
-Las fichas individuales de cada localidad se desarrollarán en [Pueblos](/pueblos/), donde se estudiarán con mayor profundidad su historia, arquitectura, patrimonio y evolución.
+Las fichas individuales de cada localidad se reúnen en [Pueblos](/pueblos/), donde se estudiarán con mayor profundidad su historia, arquitectura, patrimonio y evolución.
 
 **Fuente de referencia:** [Conjuntos históricos de la Sierra de Francia](https://turismosierradefrancia.es/cultura/conjuntos-historicos/).
 
@@ -356,7 +386,7 @@ También resulta importante estudiar las transformaciones de esta tradición y s
 
 ### Investigación especializada
 
-El bordado serrano merece una investigación monográfica propia que reúna historia, iconografía, técnicas, bibliografía y patrimonio material conservado.
+La [monografía del bordado serrano](/patrimonio/artesania-oficios/bordado/) reúne el contexto histórico, iconográfico, técnico y documental.
 
 **Fuente de referencia:** [Relación de Bienes de Interés Cultural de la Sierra de Francia](https://turismosierradefrancia.es/?page_id=5956).
 
@@ -600,7 +630,7 @@ Por ello, esta sección conecta con otras áreas del atlas:
 
 Cada materia tendrá su espacio principal de desarrollo.
 
-Esta página proporcionará el contexto general y conectará con las investigaciones especializadas.
+Esta página proporciona el contexto general y conectará con las investigaciones especializadas.
 
 ---
 
