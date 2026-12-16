@@ -57,8 +57,6 @@ El viaje regio de 1922 y la película de Buñuel vinculan ambas comarcas en la h
 
 - [Las Hurdes y Las Batuecas: un territorio imaginado](/articulos/territorio-imaginado/)
 
-- [Contexto del artículo sobre el territorio imaginado](/zonas-cercanas/las-hurdes/relacion-con-la-sierra/territorio-imaginado/)
-
 ## Alcance documental
 
 Síntesis editorial de las referencias reunidas en las páginas enlazadas. No constituye un nuevo cotejo de fuentes externas. Quedan pendientes la reconstrucción documental de caminos históricos, los circuitos comerciales y la comparación lingüística sistemática.

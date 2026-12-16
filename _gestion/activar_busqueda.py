@@ -1,6 +1,7 @@
 """Activa la búsqueda de Just the Docs bajo demanda en el JS compilado.
 
-Se conserva literalmente el motor Lunr y sus datos. Los anclajes del
+Se conserva literalmente el motor Lunr y sus datos. Biblioteca e índice
+se solicitan en paralelo al interactuar; el tema se carga con defer. Los anclajes del
 tema se validan antes de escribir; si cambian, se detiene la publicación.
 """
 import argparse
@@ -25,6 +26,7 @@ LAZY = """function initSearch() {
   const root = document.documentElement;
   let state = 'idle';
   let dismissed = false;
+  let libraryPromise;
 
   function hide() {
     root.classList.remove('search-active');
@@ -61,19 +63,56 @@ LAZY = """function initSearch() {
     status('No se pudo cargar el buscador. Puedes reintentarlo.', true);
     console.warn('Atlas: búsqueda bajo demanda', error);
   }
+  function loadLibrary() {
+    if (typeof lunr === 'function') return Promise.resolve();
+    if (libraryPromise) return libraryPromise;
+    libraryPromise = new Promise(function (resolve, reject) {
+      const script = document.createElement('script');
+      script.src = /* ATLAS_LIBRARY */;
+      script.async = true;
+      let done = false;
+      const timer = setTimeout(function () { finish(new Error('Tiempo de espera de Lunr agotado')); }, 60000);
+      function finish(error) {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        script.onload = script.onerror = null;
+        if (error || typeof lunr !== 'function') {
+          script.remove();
+          reject(error || new Error('Biblioteca Lunr no disponible'));
+        } else {
+          resolve();
+        }
+      }
+      script.onload = function () { finish(); };
+      script.onerror = function () { finish(new Error('No se pudo cargar Lunr')); };
+      document.head.appendChild(script);
+    }).catch(function (error) {
+      libraryPromise = undefined;
+      throw error;
+    });
+    return libraryPromise;
+  }
   function start() {
     if (state === 'loading' || state === 'ready') return;
     state = 'loading';
     input.setAttribute('aria-busy', 'true');
     status('Preparando el buscador…', false);
     const request = new XMLHttpRequest();
-    /* ATLAS_REQUEST */
-    request.timeout = 60000;
-    request.onload = function () {
-      if (!(request.status >= 200 && request.status < 400)) {
-        failed('HTTP ' + request.status);
-        return;
-      }
+    const dataPromise = new Promise(function (resolve, reject) {
+      /* ATLAS_REQUEST */
+      request.timeout = 60000;
+      request.onload = function () {
+        if (request.status >= 200 && request.status < 400) resolve();
+        else reject(new Error('HTTP ' + request.status));
+      };
+      request.onerror = function () { reject(new Error('Error de conexión')); };
+      request.ontimeout = function () { reject(new Error('Tiempo de espera agotado')); };
+      request.onabort = function () { reject(new Error('Solicitud interrumpida')); };
+      request.send();
+    });
+    // Descarga concurrente, sin bloquear la carga inicial de una página.
+    Promise.all([loadLibrary(), dataPromise]).then(function () {
       try {
 /* ATLAS_ENGINE */
       } catch (error) {
@@ -90,15 +129,11 @@ LAZY = """function initSearch() {
       results.textContent = '';
       hide();
       searchLoaded(index, docs);
-    };
-    request.onerror = function () { failed('Error de conexión'); };
-    request.ontimeout = function () { failed('Tiempo de espera agotado'); };
-    request.onabort = function () { failed('Solicitud interrumpida'); };
-    try {
-      request.send();
-    } catch (error) {
+    }, function (error) {
+      // Si falla la biblioteca, no dejar una descarga de datos abandonada.
+      if (request.readyState !== 0 && request.readyState !== 4) request.abort();
       failed(error);
-    }
+    });
   }
   function interact() {
     dismissed = false;
@@ -163,7 +198,13 @@ def patch(source):
                 "for (var i in docs)", "this.add({")
     if not all(marker in engine for marker in required):
         raise ValueError("Contrato del motor Lunr inesperado")
-    lazy = LAZY.replace("/* ATLAS_REQUEST */", request[0]).replace("/* ATLAS_ENGINE */", engine)
+    index_url = request[0].split("'")[3]
+    if not index_url.startswith("/") or index_url.startswith("//"):
+        raise ValueError("El índice de búsqueda no es un recurso local")
+    library_url = index_url.removesuffix("search-data.json") + "vendor/lunr.min.js"
+    lazy = (LAZY.replace("/* ATLAS_REQUEST */", request[0])
+            .replace("/* ATLAS_ENGINE */", engine)
+            .replace("/* ATLAS_LIBRARY */", json.dumps(library_url)))
     transformed = source[:a] + lazy + source[b:]
     # Mantener una sola generación por consulta: input + keyup no deben
     # invalidar el lote paginado cuando el valor de búsqueda no cambió.
@@ -184,11 +225,34 @@ def patch(source):
                        "  if (document.activeElement === searchInput && searchInput.value) update();\n}")
     if transformed.count(engine) != 1 or transformed.count(request[0]) != 1:
         raise ValueError("El motor original no se ha preservado una sola vez")
-    return transformed, engine
+    return transformed, engine, library_url
 
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+def html_plan(site, library_url):
+    """Verificar primero todos los HTML del tema; nunca tocar redirecciones."""
+    theme_url = library_url.removesuffix("vendor/lunr.min.js") + "just-the-docs.js"
+    library = f'<script src="{library_url}"></script>'
+    theme = f'<script src="{theme_url}"></script>'
+    deferred = f'<script src="{theme_url}" defer></script>'
+    plan = []
+    skipped = 0
+    for path in sorted(site.rglob("*.html")):
+        source = path.read_bytes()
+        tags = (source.count(library.encode()), source.count(theme.encode()))
+        if tags == (0, 0) and b'id="site-nav"' not in source:
+            skipped += 1
+            continue
+        if tags != (1, 1) or b'id="site-nav"' not in source:
+            raise ValueError(f"Scripts del tema inesperados: {path}")
+        new = source.replace(library.encode(), b"", 1).replace(theme.encode(), deferred.encode(), 1)
+        plan.append((path, new))
+    if not plan:
+        raise ValueError("No se encontraron HTML del tema")
+    return plan, skipped
 
 
 def optimize(site):
@@ -203,7 +267,9 @@ def optimize(site):
         for value in records.values()
     ):
         raise ValueError("Formato del índice de búsqueda inesperado")
-    new, engine = patch(source)
+    new, engine, library_url = patch(source)
+    library_bytes = (site / 'assets/js/vendor/lunr.min.js').read_bytes()
+    plan, skipped = html_plan(site, library_url)
     result = {
         "search_index_bytes": len(index_data),
         "search_index_gzip6_bytes": len(gzip.compress(index_data, compresslevel=6)),
@@ -215,9 +281,16 @@ def optimize(site):
         "script_after_bytes": len(new.encode("utf-8")),
         "script_before_sha256": sha(original_bytes),
         "script_after_sha256": sha(new.encode("utf-8")),
-        "policy": "initial focus/input triggers loading; same index and Lunr builder; retry on failure"
+        "library_bytes": len(library_bytes),
+        "library_gzip6_bytes": len(gzip.compress(library_bytes, compresslevel=6)),
+        "library_sha256": sha(library_bytes),
+        "html_deferred": len(plan),
+        "html_untouched": skipped,
+        "policy": "deferred theme; focus/input loads library and index concurrently; same Lunr builder; retry on failure"
     }
     script.write_bytes(new.encode("utf-8"))
+    for path, content in plan:
+        path.write_bytes(content)
     return result
 
 
@@ -229,3 +302,4 @@ if __name__ == "__main__":
     result = optimize(args.site)
     args.report.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print("SEARCH PERFORMANCE", json.dumps(result, ensure_ascii=False))
+

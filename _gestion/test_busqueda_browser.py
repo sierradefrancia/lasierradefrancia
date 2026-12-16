@@ -27,17 +27,21 @@ def main():
         requests = []
         errors = []
         pending = []
+        libraries = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.on("request", lambda r: requests.append(r.url) if "search-data.json" in r.url else None)
         page.route("**/search-data.json", lambda route: pending.append(route))
+        page.route("**/vendor/lunr.min.js", lambda route: libraries.append(route))
         page.goto(url + "/historia/edad-media/origen-del-nombre-francia/", wait_until="networkidle")
-        assert requests == [], f"Descarga prematura: {requests}"
+        assert requests == [] and libraries == [], f"Descarga prematura: {requests}, {libraries}"
+        assert page.locator('script[src$="/just-the-docs.js"]').evaluate("e => e.defer")
+        assert page.locator('script[src$="/vendor/lunr.min.js"]').count() == 0
         # Interactuar con el menú y contenido no inicia búsqueda.
         page.locator('button[data-atlas-branch="/pueblos/"]').click()
         page.wait_for_selector('#site-nav a[href="/pueblos/conjuntos-historicos/"]', state="visible")
-        assert requests == []
+        assert requests == [] and libraries == []
         search = page.locator("#search-input")
-        with page.expect_request("**/search-data.json"):
+        with page.expect_request("**/search-data.json"), page.expect_request("**/vendor/lunr.min.js"):
             search.focus()
         page.wait_for_function("document.querySelector('#search-input').getAttribute('aria-busy') === 'true'")
         search.fill("Batuecas")
@@ -46,8 +50,12 @@ def main():
         assert search.input_value() == ""
         assert not page.locator("html").evaluate("e => e.classList.contains('search-active')")
         search.fill("Batuecas")
-        assert len(requests) == 1 and len(pending) == 1
-        pending.pop().continue_()
+        assert len(requests) == 1 and len(pending) == 1 and len(libraries) == 1
+        with page.expect_response("**/search-data.json"):
+            pending.pop().continue_()
+        assert page.evaluate("typeof window.lunr") == "undefined"
+        assert page.locator("#search-results a.search-result").count() == 0
+        libraries[0].continue_()
         page.wait_for_selector('#search-results a[href="/lugares/las-batuecas/"]', state="visible")
         page.wait_for_function("document.querySelectorAll('#search-results a.search-result').length > 10")
         # No se cancela el lote de resultados por keyup de valor inalterado.
@@ -55,11 +63,11 @@ def main():
         search.press("Shift")
         page.wait_for_function(f"document.querySelectorAll('#search-results a.search-result').length > {count}")
         assert not search.get_attribute("aria-busy")
-        assert len(requests) == 1
-        print("PASS escritorio: 0 solicitudes iniciales, menú independiente, consulta temprana, Escape y lotes de resultados", flush=True)
+        assert len(requests) == 1 and len(libraries) == 1
+        print("PASS escritorio: tema diferido, 0 solicitudes iniciales de datos/biblioteca, menú independiente, consulta temprana, Escape y lotes", flush=True)
         search.fill("Mogarraz")
         page.wait_for_selector('#search-results a[href="/pueblos/conjuntos-historicos/mogarraz/"]', state="visible")
-        assert len(requests) == 1
+        assert len(requests) == 1 and len(libraries) == 1
         search.press("ArrowDown")
         active = page.locator("#search-results a.search-result.active")
         assert active.count() == 1
@@ -74,32 +82,44 @@ def main():
         mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)
         mobile.set_default_timeout(120000)
         tries = []
+        lib_tries = []
         mobile_errors = []
         mobile.on("pageerror", lambda error: mobile_errors.append(str(error)))
         mobile.route("**/search-data.json", lambda route: tries.append(route))
+        mobile.route("**/vendor/lunr.min.js", lambda route: lib_tries.append(route))
         mobile.goto(url + "/", wait_until="networkidle")
-        assert tries == []
+        assert tries == [] and lib_tries == []
         mobile.locator("#menu-button").click()
         box = mobile.locator("#search-input")
-        with mobile.expect_request("**/search-data.json"):
+        with mobile.expect_request("**/search-data.json"), mobile.expect_request("**/vendor/lunr.min.js"):
             box.focus()
         box.fill("castaño")
-        assert len(tries) == 1
-        tries[0].abort()
+        assert len(tries) == 1 and len(lib_tries) == 1
+        with mobile.expect_response("**/search-data.json"):
+            tries[0].continue_()
+        lib_tries[0].abort()
         mobile.wait_for_selector('#search-results button:has-text("Reintentar búsqueda")', state="visible")
         assert box.input_value() == "castaño"
+        with mobile.expect_request("**/search-data.json"), mobile.expect_request("**/vendor/lunr.min.js"):
+            mobile.get_by_role("button", name="Reintentar búsqueda").click()
+        assert len(tries) == 2 and len(lib_tries) == 2
+        lib_tries[1].continue_()
+        mobile.wait_for_function("typeof window.lunr === 'function'")
+        tries[1].abort()
+        mobile.wait_for_selector('#search-results button:has-text("Reintentar búsqueda")', state="visible")
         with mobile.expect_request("**/search-data.json"):
             mobile.get_by_role("button", name="Reintentar búsqueda").click()
-        assert len(tries) == 2
-        tries[1].continue_()
+        assert len(tries) == 3 and len(lib_tries) == 2
+        tries[2].continue_()
         mobile.wait_for_selector('#search-results a[href*="/arboles/castano/"]', state="visible")
         assert box.input_value() == "castaño"
         assert not box.get_attribute("aria-busy")
         assert not mobile_errors, mobile_errors
-        print("PASS móvil: 0 solicitudes iniciales, error visible, reintento y consulta con diacríticos", flush=True)
+        print("PASS móvil: 0 solicitudes iniciales, fallo de biblioteca e índice, reintentos, reutilización y diacríticos", flush=True)
         browser.close()
     server.shutdown()
 
 
 if __name__ == "__main__":
     main()
+
