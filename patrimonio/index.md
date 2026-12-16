@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 layout: default
 title: Patrimonio y cultura
 nav_order: 5
@@ -363,6 +363,8 @@ El bordado serrano merece una investigación monográfica propia que reúna hist
 ---
 
 ## Indumentaria y joyería tradicional
+
+[Explorar la indumentaria tradicional serrana: trajes, ceremonias, complementos y variantes locales](/patrimonio/indumentaria/).
 
 La indumentaria tradicional constituye otra manifestación destacada de la cultura serrana.
 
