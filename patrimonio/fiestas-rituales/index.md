@@ -38,6 +38,8 @@ Este cuadro orienta la lectura del calendario cultural. No implica que todas las
 
 ## La Alberca: Diagosto, Loa y ofertorio
 
+[Estudio comarcal de la Loa y el teatro religioso popular](/patrimonio/fiestas-rituales/loa/): La Alberca, Majadas Viejas, Sotoserrano, Monforte y Sequeros.
+
 La documentación de La Alberca permite apreciar cómo una festividad puede llegar a constituir un complejo ceremonial de extraordinario interés. El [Diagosto y Ofertorio](/pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/diagosto/) se vincula a la celebración de la Asunción, cuyo día central es el 15 de agosto. La documentación municipal describe un ciclo de varios días que incluye ceremonias religiosas, participación comunitaria y actividades festivas.
 
 El ofertorio permite observar la función que desempeñan las autoridades, los mayordomos, las familias y los danzantes. Es importante distinguir la secuencia de la ceremonia de la descripción de los objetos que intervienen. Un traje, un ramo o una joya puede conservarse y utilizarse en circunstancias diferentes, por lo que su presencia en la fiesta no explica por sí sola el significado de todos sus elementos.
