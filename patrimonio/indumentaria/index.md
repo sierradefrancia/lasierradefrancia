@@ -85,7 +85,7 @@ Queda por reconstruir de manera más amplia la indumentaria masculina de distint
 
 ## Joyería, tocados y complementos
 
-El adorno puede modificar profundamente la apariencia de un conjunto. En el caso del Traje de Vistas, los collares, medallas, relicarios y otros elementos suspendidos ocupan una parte importante de la superficie frontal del vestido. El museo albercano identifica una tradición en la que estos objetos expresan creencias religiosas y protectoras, además de tener un valor material.
+El adorno puede modificar profundamente la apariencia de un conjunto. En el caso del Traje de Vistas, los collares, medallas, relicarios y otros elementos suspendidos ocupan una parte importante de la superficie frontal del vestido. El Museo del Traje identifica una tradición en la que estos objetos expresan creencias religiosas y protectoras, además de tener un valor material.
 
 La faltriquera, los ceñidores, las cintas, el calzado y los tocados permiten observar otras funciones de la indumentaria. Un complemento puede ser práctico, ornamental y social a la vez. No debe interpretarse únicamente por el material con que fue fabricado.
 
