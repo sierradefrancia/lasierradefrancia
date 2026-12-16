@@ -5,7 +5,7 @@ title: "Cultura y tradiciones de San Martín"
 parent: "San Martín del Castañar"
 grand_parent: "Conjuntos históricos"
 nav_order: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 permalink: /pueblos/conjuntos-historicos/san-martin-del-castanar/cultura-tradiciones/
 ---
 
@@ -28,3 +28,7 @@ El Asentadero–Bosque de los Espejos introduce otra forma de intervención cult
 Jesús Palmero, Luque López, José Antonio Juárez, Pablo Amargo y Manuel Pérez de Arrilucea aparecen asociados a intervenciones del itinerario. Su inclusión no implica que sean naturales o residentes de San Martín. La relación documentada es artística y territorial.
 
 La investigación de [naturaleza](../naturaleza/) aporta el contexto paisajístico, mientras la [guía de visita](../visitar/) recoge las variantes y distancias publicadas. El itinerario es compartido con Sequeros y Las Casas del Conde: un inventario regional de las obras evitaría duplicar fichas o atribuir todas las piezas a un solo municipio.
+
+## La Osa y el Antruejo
+
+José Luis Puerto registra en [Ritos festivos](https://www.institutodelasidentidades.es/publicaciones/paginas-de-tradicion/84-87339-08-5.pdf) la denominación Antruejo para los días de carnaval y la Osa como figura enmascarada y de aspecto abultado que interactuaba con la gente. La referencia acredita la memoria local de esta mascarada, no una edición contemporánea comprobada. Véase [Carnaval y mascaradas tradicionales](/patrimonio/fiestas-rituales/carnaval/).
