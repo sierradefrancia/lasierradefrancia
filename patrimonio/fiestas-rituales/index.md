@@ -64,6 +64,8 @@ La luz que caracteriza esta procesión no permite atribuirle automáticamente un
 
 ## Celebraciones religiosas y transformación del espacio público
 
+[Estudio comarcal de celebraciones religiosas y religiosidad popular](/patrimonio/fiestas-rituales/celebraciones-religiosas/): Corpus, ofertorios, Águedas, San Blas, Semana Santa, rogativas y creencias.
+
 El [Corpus Christi de La Alberca](/pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/corpus/) constituye otro ejemplo de cómo se modifica temporalmente el espacio urbano. Los adornos textiles de las fachadas permiten relacionar la celebración con la artesanía y el patrimonio doméstico. La fonoteca de la Fundación Joaquín Díaz conserva catalogado un registro de la procesión albercana del 21 de junio de 1984, identificado como ATO 103.
 
 La existencia de ese documento proporciona un punto de comparación fechado entre memoria, sonido y práctica festiva. Los datos del catálogo no sustituyen la escucha de sus pistas ni permiten asegurar que todas las formas actuales de celebrar el Corpus coincidan con las registradas entonces.
