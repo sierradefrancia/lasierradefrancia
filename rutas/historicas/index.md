@@ -16,7 +16,7 @@ Antes de la generalización del transporte motorizado, caminar y desplazarse con
 - [Peregrinación](/rutas/historicas/peregrinacion/): caminos hacia la Peña de Francia y significado religioso del desplazamiento.
 - [Arriería y comercio](/rutas/historicas/arrieria/): circulación de mercancías y relaciones económicas.
 - [Caminos ganaderos](/rutas/historicas/ganaderos/): movimientos de animales, aprovechamientos y vías pecuarias.
-- Conexiones entre pueblos: comunicaciones cotidianas, jurisdiccionales y culturales.
+- [Conexiones entre pueblos](/rutas/historicas/entre-pueblos/): comunicaciones cotidianas, jurisdiccionales y culturales.
 
 Estas categorías pueden coincidir sobre un mismo camino. No constituyen necesariamente cuatro redes físicas independientes.
 
