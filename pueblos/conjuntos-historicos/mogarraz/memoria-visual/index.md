@@ -4,7 +4,7 @@ title: "Memoria visual de Mogarraz"
 parent: Cultura y tradiciones de Mogarraz
 grand_parent: Mogarraz
 nav_order: 1
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 description: "Fotografía histórica y retratos contemporáneos como fuentes de memoria colectiva."
 permalink: /pueblos/conjuntos-historicos/mogarraz/memoria-visual/
 ---
@@ -16,6 +16,8 @@ permalink: /pueblos/conjuntos-historicos/mogarraz/memoria-visual/
 Una publicación de Salamanca RTV Al Día del 24 de septiembre de 2018 atribuye dos fotografías de 1918 a Jules Gervais-Courtellemont y otra de 1925 a Ruth Matilda Anderson. Identifica la plaza del Solano y la calle de la Fuente de la Pila en las primeras. Son referencias para localizar los originales, comprobar fechas y estudiar las transformaciones del paisaje urbano.
 
 ## Un archivo convertido en arte
+
+La transformación del archivo de identificación en pintura de exposición pública pertenece a la historia de la creación contemporánea. Su comparación con otros proyectos, como los senderos artísticos y las manifestaciones de memoria territorial, se desarrolla en [Arte contemporáneo y representación](/patrimonio/arte-contemporaneo/), sin duplicar la documentación local.
 
 La noticia vincula las fotografías para documentos de identidad de Alejandro Martín Criado (1967) con la obra de Florencio Maíllo. En 2019 la prensa describió un catálogo de Identidades retratadas que reunía el archivo inicial y ampliaciones. La cifra inicial de 388 no equivale al total actual de piezas expuestas.
 
