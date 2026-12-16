@@ -13,6 +13,8 @@ La montaña serrana permite comprender el territorio desde sus divisorias, lader
 
 ## La Peña de Francia
 
+[La Peña de Francia a pie](/rutas/montana/pena-de-francia/): experiencias, interpretación y preparación.
+
 La Peña constituye una referencia visual y cultural de la comarca. Su santuario, su relieve y su relación con los caminos históricos justifican una guía específica de visita y ascensión. La posibilidad de acceder por carretera no significa que los senderos de montaña tengan las mismas condiciones de seguridad o accesibilidad.
 
 ## Elegir una experiencia
