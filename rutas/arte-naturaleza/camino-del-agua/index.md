@@ -87,6 +87,52 @@ Quien disponga de más tiempo puede dedicar parte del día a Mogarraz y disfruta
 
 No se recomienda improvisar variantes para acortar el recorrido. Si el grupo no puede asumir el desnivel o las condiciones del terreno, es preferible elegir un paseo diferente y disfrutar de los pueblos.
 
+## El agua como hilo conductor del territorio
+
+El interés de este recorrido no depende exclusivamente de la presencia de cascadas. El agua explica buena parte de la organización del paisaje que separa Mogarraz y Monforte. La pendiente determina hacia dónde circula, mientras que la naturaleza del suelo, la vegetación y las precipitaciones condicionan cuánto se infiltra y cuánto llega a los cauces.
+
+En las laderas, una lluvia puede tener consecuencias diferentes según el estado del terreno. La hojarasca y las raíces contribuyen a retener suelo y humedad; las superficies compactadas pueden favorecer la escorrentía. Estas relaciones generales permiten interpretar lo que se observa sin atribuir a un arroyo concreto un régimen hidrológico que no hemos medido.
+
+En las proximidades de un cauce, la humedad puede favorecer comunidades vegetales distintas de las que aparecen en las laderas mejor drenadas. El contraste entre alisos y árboles propios de terrenos menos húmedos constituye una oportunidad para reconocer esa diversidad. Conviene observar también las pequeñas plantas del suelo y las superficies cubiertas de musgo, sin arrancarlas ni pisar los márgenes para acercarse al agua.
+
+La experiencia cambia incluso dentro de una misma estación. Un periodo prolongado de lluvias moderadas y un episodio de precipitaciones torrenciales pueden producir condiciones muy distintas. El primero puede favorecer el atractivo del paisaje; el segundo puede comprometer la seguridad de los pasos. La recomendación local de disfrutar del camino cuando lleva agua debe entenderse junto a esta diferencia.
+
+## Puentes, molinos y caminos de comunicación
+
+Los nombres de los puentes que aparecen en la documentación del itinerario permiten acercarse a una dimensión histórica del recorrido. Cruzar un cauce era una necesidad cotidiana para acceder a tierras, comunicar localidades o transportar productos. Un puente constituye por ello una infraestructura territorial, además de un elemento atractivo para el visitante.
+
+El nombre del puente de los Molinos invita a investigar el aprovechamiento de la energía hidráulica. En un molino tradicional, el desnivel disponible y la conducción del agua permiten transformar su energía en movimiento mecánico. La actividad depende del caudal y de la gestión de las conducciones. No obstante, un topónimo no basta para reconstruir la ubicación, cronología o funcionamiento de un molino concreto.
+
+El patrimonio hidráulico puede incluir canales, presas, depósitos y estructuras de derivación. Algunos elementos pueden confundirse con simples muros o zanjas cuando han perdido su función original. Su identificación requiere documentación o estudio especializado. No se propone abandonar el camino para buscar restos.
+
+Los pasos sobre piedras, allí donde forman parte del recorrido documentado, ilustran otra forma de resolver el cruce de un cauce. Su utilidad depende de las condiciones del agua y de la estabilidad de las superficies. No deben utilizarse cuando el agua los cubre o cuando no ofrecen seguridad.
+
+## Entre el castañar y los cultivos
+
+La relación de especies recogida en el folleto provincial permite plantear una lectura comparada del paisaje. Castaños y robles forman parte de la dimensión forestal; cerezos y olivos remiten también al aprovechamiento agrícola. El madroño introduce otra clave para interpretar las condiciones ambientales. La coexistencia territorial de estas especies no significa que todas compartan idénticas necesidades ecológicas.
+
+El castaño posee un interés particular porque puede reunir valores productivos, culturales y naturales. Un ejemplar injertado, un árbol con señales de poda y un individuo joven nacido espontáneamente pueden representar historias diferentes. No es posible determinar la edad o variedad de un árbol únicamente por su tamaño o por una fotografía.
+
+Los bancales, cuando son visibles desde el camino, ayudan a entender cómo se han aprovechado terrenos inclinados. Retener suelo y organizar superficies de cultivo exige trabajo continuado. El abandono de una parcela puede dar paso a procesos de recolonización vegetal, de modo que un paisaje aparentemente forestal conserve huellas de su utilización agrícola anterior.
+
+La floración de los frutales y la maduración de sus productos ofrecen motivos adicionales para regresar en diferentes épocas. No se fijan fechas de floración o cosecha para este itinerario sin observaciones locales específicas. Los frutos de las parcelas privadas pertenecen a sus propietarios, aunque las ramas sean visibles desde el camino.
+
+## Dos formas de experimentar el arte de Florencio Maíllo
+
+La presencia de la Cruz de Mingo Molino en el proyecto artístico y de los retratos en las fachadas de Mogarraz permite establecer una relación particularmente interesante. Una obra situada en el paisaje rural dialoga con el relieve, la vegetación y la memoria del lugar. Una serie de retratos distribuida por el caserío transforma la percepción de las calles y hace presente la historia de una comunidad.
+
+En ambos casos, el emplazamiento forma parte de la experiencia. Contemplar una obra fuera de su contexto, mediante una fotografía, no equivale a descubrirla durante el recorrido. La distancia desde la que aparece, el tiempo dedicado a acercarse y las condiciones de luz modifican la percepción.
+
+Siete sillas para pensar ofrece otra posibilidad interpretativa: introducir una pausa en una actividad que habitualmente se mide mediante kilómetros y tiempos. No es necesario atribuir al artista una intención no documentada para apreciar esa invitación a detenerse. La interpretación personal del visitante puede convivir con la investigación sobre el significado original de la obra.
+
+## Una visita según tus intereses
+
+Quien disfrute especialmente de la naturaleza puede dedicar más atención a los cambios de humedad, la vegetación y los sonidos del recorrido. Quien tenga interés por la historia encontrará en los puentes y las relaciones entre localidades un punto de partida para estudiar las comunicaciones tradicionales. Para un visitante interesado en el arte, la combinación de las intervenciones del camino y los retratos de Mogarraz ofrece una jornada temática.
+
+Con niños, puede resultar interesante convertir las paradas en pequeñas observaciones: distinguir hojas, escuchar el agua sin acercarse a zonas peligrosas o comparar materiales de las construcciones. La propuesta no convierte el circuito en una ruta infantil certificada; su adecuación depende de la capacidad de caminar del grupo y de las condiciones del terreno.
+
+Si el tiempo disponible es insuficiente o el caudal hace desaconsejable algún paso, visitar Mogarraz y Monforte sin realizar el circuito completo sigue siendo una alternativa válida. El objetivo es conocer el territorio, no completar obligatoriamente un trazado.
+
 ## Preparación y seguridad
 
 Llevar calzado con buen agarre, agua, cartografía disponible sin conexión y ropa adecuada a la meteorología. Comprobar avisos del parque y posibles restricciones antes de salir.
