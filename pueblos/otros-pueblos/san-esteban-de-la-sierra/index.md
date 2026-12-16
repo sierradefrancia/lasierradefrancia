@@ -5,7 +5,7 @@ parent: Otros pueblos
 grand_parent: Pueblos
 description: "San Esteban de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
 permalink: /pueblos/otros-pueblos/san-esteban-de-la-sierra/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 ---
 
 # San Esteban de la Sierra
@@ -32,3 +32,7 @@ El recorrido por el núcleo y su entorno debe respetar las propiedades y los uso
 ## Fuentes y continuidad
 
 Ficha introductoria de orientación territorial, sin consulta nueva de fuentes externas. El [directorio del Atlas](/pueblos/otros-pueblos/) y los expedientes enlazados sirven como punto de partida; quedan pendientes documentación municipal, cartografía y bibliografía específica.
+
+## Santa Águeda y las mayordomías
+
+El [calendario municipal](https://aytosanesteban.es/turismo/divertirse/) identifica el 5 de febrero con Santa Águeda. Su descripción recuerda una forma de mayordomía desempeñada históricamente por matrimonios y una alborada en la víspera, con cantos en los barrios. Esta organización ofrece un interesante contraste con las Águedas de otros pueblos serranos. Véase [celebraciones religiosas y religiosidad popular](/patrimonio/fiestas-rituales/celebraciones-religiosas/).
