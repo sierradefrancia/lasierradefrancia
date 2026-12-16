@@ -3,7 +3,7 @@ layout: default
 title: "Cilleros de la Bastida"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Cilleros de la Bastida: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Cilleros de la Bastida, pequeño municipio de las Quilamas. Ficha inicial sobre su paisaje montañoso y la relación territorial con La Bastida."
 permalink: /pueblos/otros-pueblos/cilleros-de-la-bastida/
 last_modified_at: 2026-12-07
 ---

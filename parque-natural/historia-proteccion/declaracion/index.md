@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/historia-proteccion/declaracion/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Declaración del Parque Natural en 2000: contexto ambiental, cronología y fuentes legislativas originales."
+description: "Declaración de Las Batuecas–Sierra de Francia como Parque Natural en 2000: Ley 8/2000, antecedentes del PORN y cambio de denominación."
 ---
 
 # La declaración del Parque Natural en 2000

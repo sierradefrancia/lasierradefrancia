@@ -4,7 +4,7 @@ title: "Salamanca"
 parent: Zonas cercanas
 nav_order: 10
 has_children: false
-description: "Salamanca: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Salamanca: Plaza Mayor, Universidad, catedrales y patrimonio monumental, con referencias a archivos históricos de la Peña de Francia."
 permalink: /zonas-cercanas/salamanca/
 last_modified_at: 2026-12-07
 ---

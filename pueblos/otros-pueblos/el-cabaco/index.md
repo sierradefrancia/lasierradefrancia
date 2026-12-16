@@ -4,7 +4,7 @@ title: "El Cabaco"
 parent: Otros pueblos
 grand_parent: Pueblos
 has_children: true
-description: "El Cabaco: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "El Cabaco: acceso a la Peña de Francia, patrimonio minero de Las Cávenes y tradiciones de los mozos, Santa Águeda y la Emperrá."
 permalink: /pueblos/otros-pueblos/el-cabaco/
 last_modified_at: 2026-12-16
 ---

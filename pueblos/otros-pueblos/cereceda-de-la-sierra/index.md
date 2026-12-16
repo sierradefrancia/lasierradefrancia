@@ -3,7 +3,7 @@ layout: default
 title: "Cereceda de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Cereceda de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Cereceda de la Sierra: aproximación al entorno norte de la Peña de Francia y a la investigación de sus caminos, monte y arquitectura rural."
 permalink: /pueblos/otros-pueblos/cereceda-de-la-sierra/
 last_modified_at: 2026-12-07
 ---

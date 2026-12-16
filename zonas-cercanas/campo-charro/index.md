@@ -4,7 +4,7 @@ title: "Campo Charro"
 parent: Zonas cercanas
 nav_order: 8
 has_children: true
-description: "Campo Charro: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Campo Charro: paisaje salmantino de dehesas, ganadería extensiva y contrastes con las economías de montaña de la Sierra de Francia."
 permalink: /zonas-cercanas/campo-charro/
 last_modified_at: 2026-12-07
 ---

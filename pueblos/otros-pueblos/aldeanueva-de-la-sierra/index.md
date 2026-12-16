@@ -3,7 +3,7 @@ layout: default
 title: "Aldeanueva de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Aldeanueva de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Aldeanueva de la Sierra: introducción al paisaje de transición entre montañas y tierras abiertas y a su vínculo diocesano con Ciudad Rodrigo."
 permalink: /pueblos/otros-pueblos/aldeanueva-de-la-sierra/
 last_modified_at: 2026-12-07
 ---

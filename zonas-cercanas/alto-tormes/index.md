@@ -4,7 +4,7 @@ title: "Alto Tormes"
 parent: Zonas cercanas
 nav_order: 11
 has_children: false
-description: "Alto Tormes: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Alto Tormes: primera aproximación a El Barco de Ávila, castillo de Valdecorneja, puente fluvial y comparación de las economías rurales de montaña."
 permalink: /zonas-cercanas/alto-tormes/
 last_modified_at: 2026-12-07
 ---

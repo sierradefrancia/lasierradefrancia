@@ -3,7 +3,7 @@ layout: default
 title: "Navarredonda de la Rinconada"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Navarredonda de la Rinconada: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Navarredonda de la Rinconada: primera lectura de su relieve y monte en las Quilamas, con preguntas abiertas sobre sus relaciones con La Rinconada."
 permalink: /pueblos/otros-pueblos/navarredonda-de-la-rinconada/
 last_modified_at: 2026-12-07
 ---

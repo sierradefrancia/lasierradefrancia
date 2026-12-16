@@ -4,7 +4,7 @@ title: "Tierras de Granadilla"
 parent: Zonas cercanas
 nav_order: 7
 has_children: true
-description: "Tierras de Granadilla: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Tierras de Granadilla: villa amurallada, embalse de Gabriel y Galán e investigación documental de los vínculos jurisdiccionales con La Alberca."
 permalink: /zonas-cercanas/granadilla/
 last_modified_at: 2026-12-07
 ---

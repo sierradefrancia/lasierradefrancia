@@ -4,7 +4,7 @@ title: "Nava de Francia"
 parent: Otros pueblos
 grand_parent: Pueblos
 has_children: true
-description: "Nava de Francia: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Nava de Francia: El Casarito, entorno forestal de la Peña, romances vinculados al carbón vegetal y estudio etnográfico de San Silvestre y las fiestas de invierno."
 permalink: /pueblos/otros-pueblos/nava-de-francia/
 last_modified_at: 2026-12-16
 ---

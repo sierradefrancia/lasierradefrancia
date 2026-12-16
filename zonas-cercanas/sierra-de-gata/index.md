@@ -4,7 +4,7 @@ title: "Sierra de Gata"
 parent: Zonas cercanas
 nav_order: 5
 has_children: false
-description: "Sierra de Gata: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Sierra de Gata: Robledillo, Trevejo y San Martín de Trevejo, arquitectura de montaña y cultura fronteriza del occidente del Sistema Central."
 permalink: /zonas-cercanas/sierra-de-gata/
 last_modified_at: 2026-12-07
 ---

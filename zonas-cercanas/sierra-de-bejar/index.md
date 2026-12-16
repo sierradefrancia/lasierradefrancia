@@ -4,7 +4,7 @@ title: "Sierra de Béjar"
 parent: Zonas cercanas
 nav_order: 3
 has_children: true
-description: "Sierra de Béjar: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Sierra de Béjar: geología glaciar, patrimonio textil y urbano de Béjar, arquitectura de Candelario y alta montaña en La Covatilla."
 permalink: /zonas-cercanas/sierra-de-bejar/
 last_modified_at: 2026-12-12
 ---

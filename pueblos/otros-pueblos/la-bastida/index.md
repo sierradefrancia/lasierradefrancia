@@ -3,7 +3,7 @@ layout: default
 title: "La Bastida"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "La Bastida: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "La Bastida, municipio montañoso de las Quilamas. Aproximación inicial al asentamiento, el relieve y los caminos que lo relacionan con Cilleros."
 permalink: /pueblos/otros-pueblos/la-bastida/
 last_modified_at: 2026-12-07
 ---

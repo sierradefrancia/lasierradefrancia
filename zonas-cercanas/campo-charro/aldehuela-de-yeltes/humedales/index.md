@@ -4,7 +4,7 @@ title: "Humedales de Aldehuela de Yeltes"
 parent: Aldehuela de Yeltes
 grand_parent: Campo Charro
 has_children: true
-description: "Humedales de Aldehuela de Yeltes: documentación, patrimonio y líneas de investigación."
+description: "Humedales de Aldehuela de Yeltes: laguna del Cristo y charca de la Cervera, estudios de origen hidroeólico, aguas subterráneas y hábitats."
 permalink: /zonas-cercanas/campo-charro/aldehuela-de-yeltes/humedales/
 last_modified_at: 2026-12-07
 ---

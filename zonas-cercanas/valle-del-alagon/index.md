@@ -4,7 +4,7 @@ title: "Valle del Alagón"
 parent: Zonas cercanas
 nav_order: 13
 has_children: false
-description: "Valle del Alagón: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Valle del Alagón en Extremadura: Coria, paisajes fluviales y continuidad de la cuenca del Tajo desde las montañas salmantinas."
 permalink: /zonas-cercanas/valle-del-alagon/
 last_modified_at: 2026-12-07
 ---

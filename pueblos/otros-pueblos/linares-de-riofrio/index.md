@@ -3,7 +3,7 @@ layout: default
 title: "Linares de Riofrío"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Linares de Riofrío: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Linares de Riofrío: entorno forestal de La Honfría, transición hacia las tierras abiertas y documentación de la Broma de los Quintos."
 permalink: /pueblos/otros-pueblos/linares-de-riofrio/
 last_modified_at: 2026-12-16
 ---

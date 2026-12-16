@@ -3,7 +3,7 @@ layout: default
 title: "Santibáñez de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Santibáñez de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Santibáñez de la Sierra: bancales y viticultura, paleo, baile del ramo y recuperación de la danza tradicional en las fiestas de San Agustín."
 permalink: /pueblos/otros-pueblos/santibanez-de-la-sierra/
 last_modified_at: 2026-12-16
 ---

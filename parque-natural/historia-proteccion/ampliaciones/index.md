@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/historia-proteccion/ampliaciones/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Ampliación del Parque Natural en 2008: contexto ambiental, cronología y fuentes legislativas originales."
+description: "Ampliación del Parque Natural en 2008 mediante la incorporación de San Martín del Castañar: Ley 16/2008, argumentos ambientales y continuidad forestal."
 ---
 
 # La incorporación de San Martín del Castañar

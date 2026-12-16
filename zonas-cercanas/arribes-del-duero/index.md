@@ -4,7 +4,7 @@ title: "Arribes del Duero"
 parent: Zonas cercanas
 nav_order: 9
 has_children: false
-description: "Arribes del Duero: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Arribes del Duero: cañones fluviales del oeste salmantino y zamorano, miradores de Aldeadávila y Pozo de los Humos, una aproximación paisajística."
 permalink: /zonas-cercanas/arribes-del-duero/
 last_modified_at: 2026-12-07
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "La Rinconada de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "La Rinconada de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "La Rinconada de la Sierra, al norte de la comarca serrana. Punto de partida para estudiar su patrimonio rural y los aprovechamientos del monte de las Quilamas."
 permalink: /pueblos/otros-pueblos/la-rinconada-de-la-sierra/
 last_modified_at: 2026-12-07
 ---

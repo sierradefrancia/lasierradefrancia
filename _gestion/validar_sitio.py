@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, urljoin, unquote
 import xml.etree.ElementTree as ET
 from red_editorial import main_links, summarize as summarize_editorial
+from red_metadatos import summarize as summarize_metadata
 
 root = Path(sys.argv[1] if len(sys.argv) > 1 else "_site")
 origin = "https://lasierradefrancia.es"
@@ -334,9 +335,15 @@ editorial_graph = summarize_editorial(main_outgoing, sitemap_urls)
 print(f"EDITORIAL graph: {editorial_graph['scope_pages']} pages; {editorial_graph['edges']} links; {editorial_graph['cross_section_edges']} transversal")
 print(f"EDITORIAL reachability: {len(editorial_graph['zero_incoming'])} zero incoming; {len(editorial_graph['single_incoming'])} single incoming; {len(editorial_graph['unreachable'])} unreachable; {len(editorial_graph['missing_main_in_scope'])} without main")
 print(f"EDITORIAL click depth: {editorial_graph['depth_histogram']}")
+metadata_review = summarize_metadata(inventory)
+print(f"METADATA scope: {metadata_review['scope_pages']} pages; {len(metadata_review['missing_titles'])} missing titles; {len(metadata_review['missing_descriptions'])} missing descriptions")
+print(f"METADATA exact duplicates: {len(metadata_review['duplicate_titles'])} title groups; {len(metadata_review['duplicate_descriptions'])} description groups")
+print(f"METADATA review: {len(metadata_review['similar_description_pairs'])} similar description pairs; {len(metadata_review['similar_description_pages'])} pages; {len(metadata_review['short_descriptions'])} short; {len(metadata_review['long_descriptions'])} long")
+if metadata_review["home"]:
+    print(f"METADATA home: {metadata_review['home']['title_length']} title characters; {metadata_review['home']['description_length']} description characters")
 print(f"SITEMAP unique URLs: {len(sitemap_urls)}")
 print(f"HTML pages: {len(pages)}; findings: {len(set(issues))}")
 for issue in sorted(set(issues)):
     print(issue)
-Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "fragment_checks": {"checked": len(fragment_links), "missing": missing_fragments}, "editorial_graph": editorial_graph, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
+Path("seo-audit.json").write_text(json.dumps({"pages": inventory, "resources": resources, "entity_coverage": {"registered": len(registry), "matched": matched}, "fragment_checks": {"checked": len(fragment_links), "missing": missing_fragments}, "editorial_graph": editorial_graph, "metadata_review": metadata_review, "findings": sorted(set(issues))}, ensure_ascii=False, indent=2), encoding="utf-8")
 sys.exit(bool(issues))

@@ -3,7 +3,7 @@ layout: default
 title: "Historia de Aldehuela de Yeltes"
 parent: Aldehuela de Yeltes
 grand_parent: Campo Charro
-description: "Historia de Aldehuela de Yeltes: documentación, patrimonio y líneas de investigación."
+description: "Aldehuela de Yeltes en el siglo XIX según Madoz: población histórica, agricultura, ganadería, molino, pesca, carboneo y mercados."
 permalink: /zonas-cercanas/campo-charro/aldehuela-de-yeltes/historia/
 last_modified_at: 2026-12-07
 ---

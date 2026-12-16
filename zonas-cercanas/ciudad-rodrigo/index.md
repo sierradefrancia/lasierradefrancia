@@ -4,7 +4,7 @@ title: "Ciudad Rodrigo y su entorno"
 parent: Zonas cercanas
 nav_order: 2
 has_children: true
-description: "Ciudad Rodrigo y su entorno: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Ciudad Rodrigo y su entorno: murallas, catedral, castillo, palacios, Carnaval del Toro, Siega Verde y patrimonio fronterizo con Portugal."
 permalink: /zonas-cercanas/ciudad-rodrigo/
 last_modified_at: 2026-12-11
 ---

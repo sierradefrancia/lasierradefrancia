@@ -3,7 +3,7 @@ layout: default
 title: "San Esteban de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "San Esteban de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "San Esteban de la Sierra: paisaje vitícola del Alagón, lagares rupestres como línea de estudio y tradición de Santa Águeda y sus mayordomías."
 permalink: /pueblos/otros-pueblos/san-esteban-de-la-sierra/
 last_modified_at: 2026-12-16
 ---

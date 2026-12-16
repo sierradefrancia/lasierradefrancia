@@ -3,7 +3,7 @@ layout: default
 title: "Las Casas del Conde"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Las Casas del Conde: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Las Casas del Conde: paisaje de laderas y cultivos de la Sierra de Francia, con líneas abiertas sobre bancales y la relación histórica con Miranda."
 permalink: /pueblos/otros-pueblos/las-casas-del-conde/
 last_modified_at: 2026-12-07
 ---

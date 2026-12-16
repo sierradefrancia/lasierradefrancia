@@ -3,7 +3,7 @@ layout: default
 title: "Molinillo"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Molinillo: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Molinillo: ficha inicial de un pequeño municipio del este serrano y sus vínculos con los cursos de agua, los caminos y el paisaje agrario del Alagón."
 permalink: /pueblos/otros-pueblos/molinillo/
 last_modified_at: 2026-12-07
 ---

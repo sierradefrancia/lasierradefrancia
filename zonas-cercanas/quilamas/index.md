@@ -4,7 +4,7 @@ title: "Sierra de las Quilamas"
 parent: Zonas cercanas
 nav_order: 4
 has_children: true
-description: "Sierra de las Quilamas: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Sierra de las Quilamas: montañas, bosques, pueblos, apicultura y la leyenda de la reina Quilama. Expedientes sobre su relación con la Sierra de Francia."
 permalink: /zonas-cercanas/quilamas/
 last_modified_at: 2026-12-07
 ---

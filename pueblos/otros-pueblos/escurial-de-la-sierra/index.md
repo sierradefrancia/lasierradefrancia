@@ -3,7 +3,7 @@ layout: default
 title: "Escurial de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Escurial de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Escurial de la Sierra: ficha introductoria del ámbito septentrional de las Quilamas y preguntas sobre poblamiento, ganadería y monte."
 permalink: /pueblos/otros-pueblos/escurial-de-la-sierra/
 last_modified_at: 2026-12-07
 ---

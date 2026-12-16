@@ -3,7 +3,7 @@ layout: default
 title: "Garcibuey"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Garcibuey: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Garcibuey: paisaje de viñas y bancales de la Sierra de Francia y tradición oral de la Cueva de la Mora recogida por Ramón Grande del Brío."
 permalink: /pueblos/otros-pueblos/garcibuey/
 last_modified_at: 2026-12-16
 ---

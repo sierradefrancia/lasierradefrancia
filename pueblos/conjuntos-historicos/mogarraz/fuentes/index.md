@@ -1,5 +1,5 @@
 ---
-description: "Fuentes documentales y bibliográficas para investigar la historia, el patrimonio y la cultura de Mogarraz."
+description: "Fuentes de Mogarraz: declaración del conjunto histórico, revista La Peña, archivo fotográfico, marfil y bibliografía con estados de comprobación."
 layout: default
 title: "Fuentes e investigación de Mogarraz"
 parent: Mogarraz

@@ -4,7 +4,7 @@ title: "Valle del Jerte"
 parent: Zonas cercanas
 nav_order: 12
 has_children: false
-description: "Valle del Jerte: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Valle del Jerte: cerezales, pueblos y Garganta de los Infiernos. Contraste de la fruticultura y los paisajes estacionales con la Sierra de Francia."
 permalink: /zonas-cercanas/valle-del-jerte/
 last_modified_at: 2026-12-07
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "El Tornadizo"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "El Tornadizo: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "El Tornadizo, en el sector oriental de la Sierra de Francia: primeras referencias territoriales y estudio abierto de los caminos hacia Linares y Quilamas."
 permalink: /pueblos/otros-pueblos/el-tornadizo/
 last_modified_at: 2026-12-07
 ---

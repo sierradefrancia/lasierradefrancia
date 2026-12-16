@@ -3,7 +3,7 @@ layout: default
 title: "Cepeda"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Cepeda: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Cepeda, en el sector oriental serrano: huertas, arbolado y arquitectura popular. Primeras líneas de estudio de la parroquia y los caminos entre pueblos."
 permalink: /pueblos/otros-pueblos/cepeda/
 last_modified_at: 2026-12-07
 ---

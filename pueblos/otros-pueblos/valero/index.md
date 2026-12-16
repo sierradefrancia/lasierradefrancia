@@ -3,7 +3,7 @@ layout: default
 title: "Valero"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Valero: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Valero, en el valle del río Quilamas: ficha inicial sobre las laderas, la apicultura y los vínculos territoriales con los pueblos de las Quilamas."
 permalink: /pueblos/otros-pueblos/valero/
 last_modified_at: 2026-12-07
 ---

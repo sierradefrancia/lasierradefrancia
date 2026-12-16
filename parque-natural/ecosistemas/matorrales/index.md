@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/ecosistemas/matorrales/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Matorrales de la Sierra de Francia: comunidades, suelos, hábitats y aprovechamientos."
+description: "Matorrales del Parque Natural Las Batuecas–Sierra de Francia: piornos de altura, brezales y jarales, transición bioclimática y condiciones del suelo."
 ---
 
 # Matorrales de la Sierra de Francia

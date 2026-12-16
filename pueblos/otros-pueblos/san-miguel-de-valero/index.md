@@ -3,7 +3,7 @@ layout: default
 title: "San Miguel de Valero"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "San Miguel de Valero: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "San Miguel de Valero, en el entorno oriental de las Quilamas: introducción a los caminos de montaña y al estudio de los aprovechamientos forestales y apícolas."
 permalink: /pueblos/otros-pueblos/san-miguel-de-valero/
 last_modified_at: 2026-12-07
 ---

@@ -3,7 +3,7 @@ layout: default
 title: "Madroñal"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Madroñal: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Madroñal, en el sector meridional de la Sierra de Francia. Primer acercamiento a su paisaje de frutales, arquitectura popular y memoria agraria."
 permalink: /pueblos/otros-pueblos/madronal/
 last_modified_at: 2026-12-07
 ---

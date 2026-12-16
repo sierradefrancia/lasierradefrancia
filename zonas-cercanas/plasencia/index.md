@@ -4,7 +4,7 @@ title: "Plasencia y su entorno"
 parent: Zonas cercanas
 nav_order: 14
 has_children: false
-description: "Plasencia y su entorno: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Plasencia: catedrales, murallas y casco histórico junto al Jerte, con una aproximación documental a los vínculos diocesanos con Béjar y Granadilla."
 permalink: /zonas-cercanas/plasencia/
 last_modified_at: 2026-12-07
 ---

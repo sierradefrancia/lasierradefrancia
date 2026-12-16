@@ -8,7 +8,7 @@ has_children: false
 permalink: /parque-natural/ecosistemas/pastizales/
 editorial_status: developed
 last_modified_at: 2026-12-14
-description: "Pastizales de la Sierra de Francia: comunidades, suelos, hábitats y aprovechamientos."
+description: "Pastizales y prados serranos: espacios herbáceos de montaña, suelos someros, humedad estacional, manejo ganadero y biodiversidad de espacios abiertos."
 ---
 
 # Pastizales y prados de la Sierra de Francia

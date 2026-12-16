@@ -3,7 +3,7 @@ layout: default
 title: "Sotoserrano"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Sotoserrano: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Sotoserrano: confluencia de los ríos Francia y Alagón, paisaje agrario y tradición del teatro popular de la Loa de San Ramón Nonato."
 permalink: /pueblos/otros-pueblos/sotoserrano/
 last_modified_at: 2026-12-16
 ---

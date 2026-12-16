@@ -1,5 +1,5 @@
 ---
-description: "Fuentes documentales y bibliográficas para investigar la historia y el patrimonio de Sequeros."
+description: "Fuentes de Sequeros: expedientes de protección, guía provincial, referencias del Robledo y contradicciones cronológicas del teatro y la iglesia."
 layout: default
 title: "Fuentes de Sequeros"
 parent: Sequeros

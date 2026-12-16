@@ -3,7 +3,7 @@ layout: default
 title: "Monforte de la Sierra"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Monforte de la Sierra: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Monforte de la Sierra, próximo a Mogarraz: paisaje de laderas, arquitectura popular y documentación etnográfica de la Loa al Santo Cristo."
 permalink: /pueblos/otros-pueblos/monforte-de-la-sierra/
 last_modified_at: 2026-12-16
 ---

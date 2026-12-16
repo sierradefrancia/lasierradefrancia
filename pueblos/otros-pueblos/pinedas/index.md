@@ -3,7 +3,7 @@ layout: default
 title: "Pinedas"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "Pinedas: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "Pinedas, localidad del sur de la Sierra de Francia. Introducción a los caminos hacia los valles meridionales y al estudio de los usos históricos del monte."
 permalink: /pueblos/otros-pueblos/pinedas/
 last_modified_at: 2026-12-07
 ---

@@ -4,7 +4,7 @@ title: "Valle del Ambroz"
 parent: Zonas cercanas
 nav_order: 6
 has_children: false
-description: "Valle del Ambroz: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Valle del Ambroz, Cáceres: judería de Hervás, castañares, patrimonio termal de Baños de Montemayor y relaciones con Béjar por la vía verde."
 permalink: /zonas-cercanas/valle-del-ambroz/
 last_modified_at: 2026-12-07
 ---

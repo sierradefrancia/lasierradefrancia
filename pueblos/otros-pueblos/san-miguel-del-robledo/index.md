@@ -3,7 +3,7 @@ layout: default
 title: "San Miguel del Robledo"
 parent: Otros pueblos
 grand_parent: Pueblos
-description: "San Miguel del Robledo: introducción territorial, patrimonio, paisaje y líneas de investigación del Atlas."
+description: "San Miguel del Robledo, en el entorno septentrional de la Peña de Francia. Ficha inicial sobre su paisaje forestal y las relaciones con localidades vecinas."
 permalink: /pueblos/otros-pueblos/san-miguel-del-robledo/
 last_modified_at: 2026-12-07
 ---

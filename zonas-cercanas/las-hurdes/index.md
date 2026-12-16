@@ -4,7 +4,7 @@ title: "Las Hurdes"
 parent: Zonas cercanas
 nav_order: 1
 has_children: true
-description: "Las Hurdes: patrimonio, paisaje y excursiones desde la Sierra de Francia."
+description: "Atlas de Las Hurdes: pueblos y alquerías, bancales, arquitectura de piedra y pizarra, historia, naturaleza, Meandro del Melero y excursiones."
 permalink: /zonas-cercanas/las-hurdes/
 last_modified_at: 2026-12-12
 ---
