@@ -78,6 +78,8 @@ El repertorio religioso, las canciones narrativas y las coplas de celebración p
 
 ## Habla popular y conocimiento del entorno
 
+- [Habla y vocabulario tradicional de la Sierra de Francia](/patrimonio/inmaterial/habla/): diversidad lingüística, léxico de los oficios y el paisaje, toponimia y fuentes de estudio.
+
 El patrimonio lingüístico se manifiesta en denominaciones de objetos, labores agrícolas, prendas, herramientas, animales, plantas, accidentes del terreno, relaciones familiares y acciones de la vida diaria. Las palabras conservan distinciones útiles para quienes han trabajado y vivido en un paisaje determinado.
 
 No siempre se encuentra una correspondencia exacta entre la palabra documentada en un tratado y su uso local. Una denominación puede referirse a objetos distintos en dos pueblos próximos. También pueden coexistir varias formas para designar un mismo elemento. Conviene registrar el significado en una frase o situación, la localidad y, cuando sea posible, la época y generación a la que corresponde el testimonio.
