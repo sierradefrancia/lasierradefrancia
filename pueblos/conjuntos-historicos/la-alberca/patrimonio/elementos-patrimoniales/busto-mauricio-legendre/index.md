@@ -4,7 +4,7 @@ title: Busto de Mauricio Legendre
 parent: Elementos patrimoniales
 grand_parent: Patrimonio
 nav_order: 6
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 description: "El monumento a Maurice Legendre en La Alberca, su relación con Unamuno, Peña de Francia y la investigación de Las Hurdes."
 permalink: /pueblos/conjuntos-historicos/la-alberca/patrimonio/elementos-patrimoniales/busto-mauricio-legendre/
 ---
@@ -106,3 +106,8 @@ Ignacio Hoyos, citado como guía, permite investigar la contribución de los hab
 
 
 [Biografía y repertorio de obras de Mauricio Legendre](/personajes/mauricio-legendre/). PARES y la necrológica contemporánea de Ricard coinciden en el fallecimiento el 12 de enero de 1955; la fecha de traslado de restos sigue pendiente de cotejo.
+
+
+## Perspectiva escultórica
+
+La autoría y fecha de inauguración siguen pendientes; la ceremonia de 2015 acredita su uso conmemorativo. [Escultura y espacios de memoria](/patrimonio/arte-contemporaneo/escultura/).
