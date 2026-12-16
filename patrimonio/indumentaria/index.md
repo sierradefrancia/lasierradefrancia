@@ -79,6 +79,8 @@ La indumentaria de trabajo plantea un problema adicional: las prendas de uso int
 
 ## Indumentaria masculina: diversidad más allá de la sobriedad
 
+[Explorar la indumentaria masculina serrana: calzoninos, bombachos, anguarinas, capas, garvines y ropa de trabajo](/patrimonio/indumentaria/indumentaria-masculina/).
+
 La misma investigación de Zurdo Serrano diferencia los conjuntos masculinos de calzoninos y bombachos. El segundo se relaciona con ocasiones ceremoniales y presenta un corte distinto del calzón ajustado. La autora documenta capas de diferentes tipos y la anguarina, relacionada con la protección invernal.
 
 La indumentaria masculina permite estudiar la forma de las prendas, sus sistemas de ajuste y el modo en que se adaptaban a diferentes actividades. El calzado establece una relación directa con el trabajo de los zapateros y con la preparación de materiales capaces de soportar el uso continuado.
