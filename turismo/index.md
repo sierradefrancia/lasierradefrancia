@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-16
 layout: default
 title: Turismo
 nav_order: 10
@@ -304,6 +304,8 @@ No debe interpretarse como una garantía de temperaturas bajas durante todo el v
 ---
 
 ## Qué hacer en cada estación
+
+El [calendario festivo serrano](/patrimonio/fiestas-rituales/calendario/) permite descubrir celebraciones tradicionales por meses y localidades. Para organizar una visita concreta, contrasta sus fechas orientativas con los programas municipales del año.
 
 La Sierra de Francia cambia a lo largo del año.
 
