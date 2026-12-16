@@ -362,6 +362,8 @@ Cuando investiguemos una vía antigua, distinguiremos entre documentación hist�
 
 ## Rutas culturales y patrimoniales
 
+[Explorar las rutas culturales](/rutas/culturales/): conjuntos históricos, patrimonio religioso, arqueología, minería y geología.
+
 Algunos recorridos permiten descubrir especialmente la relación entre los pueblos y su patrimonio.
 
 La arquitectura tradicional, los conjuntos históricos, las ermitas, los molinos, los antiguos espacios de trabajo y los paisajes agrícolas forman parte de una misma historia territorial.
