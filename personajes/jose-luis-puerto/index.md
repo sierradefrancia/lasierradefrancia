@@ -5,7 +5,7 @@ parent: Personajes históricos
 nav_order: 1
 description: "José Luis Puerto: literatura, etnografía, memoria visual y documentación del patrimonio de La Alberca."
 permalink: /personajes/jose-luis-puerto/
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 ---
 
 # José Luis Puerto
@@ -22,11 +22,22 @@ Su conferencia sobre la cofradía del Cristo del Sudor, recogida por Rosa Gómez
 
 | Obra | Año | Estado en el atlas |
 |---|---|---|
+| Cuentos de tradición oral en la Sierra de Francia | 1995 | 259 pp., catálogo Fundación Joaquín Díaz; lectura íntegra pendiente |
+| Romances y cantares narrativos de tradición oral en la Sierra de Francia | 2016 | 428 pp., ISBN 978-84-16419-04-3; corpus identificado |
+| Tradiciones orales en la provincia de Salamanca | 2017 | Boletín de Literatura Oral, volumen extraordinario 1, pp. 489–506 |
 | Memoria visual de La Alberca | 2013–2017 | Serie de cinco volúmenes; fichas individuales pendientes de cotejo |
 | La Alberca. Memoria y patrimonio (1). Lo sagrado | 2022 | Presentación institucional localizada; lectura íntegra pendiente |
 | La Alberca. Memoria y patrimonio (2). Lo profano | 2024 | Referencia bibliográfica inicial; lectura íntegra pendiente |
 
 No constituye una bibliografía completa. Se ampliará mediante catálogos bibliográficos y consulta directa de las obras.
+
+## El romancero serrano
+
+En 2016 la Diputación de Salamanca publicó su recopilación de 160 romances y cantares narrativos procedentes de 34 localidades serranas y aledañas. Las presentaciones de 2016 y 2017 identifican 164 informantes participantes. Los datos no equivalen a un recuento de grabaciones ni de versiones; el autor describe la existencia de múltiples variantes en el apartado 5.2 de su estudio de 2017.
+
+La recopilación representa una referencia prioritaria para identificar los testimonios de cada pueblo y conservar la atribución a sus narradores. No se ha consultado íntegramente el libro. Véanse [Romancero tradicional](/patrimonio/inmaterial/romances/) y [Tradición y memoria oral](/patrimonio/inmaterial/tradicion-oral/).
+
+Fuentes: [catálogo IDES](https://www.institutodelasidentidades.es/book-digital/publicaciones_IDES/), [estudio de 2017](https://revistaselectronicas.ujaen.es/index.php/blo/article/view/3379) y [presentación del libro, 2017](https://salamancartvaldia.es/noticia/2017-10-31-jose-luis-puerto-presenta-su-libro-de-160-romances-y-cantares-de-la-sierra-de-francia-128390).
 
 ## Relaciones con el atlas
 
