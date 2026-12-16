@@ -112,6 +112,8 @@ El humor y la teatralización forman también parte de la memoria oral. Las mane
 
 ## Solidaridad, memoria y rituales comunitarios
 
+[Estudio comarcal de rituales comunitarios](/patrimonio/fiestas-rituales/rituales-comunitarios/): mayordomías, quintos, convites, cooperación vecinal y memoria de los difuntos.
+
 Algunas tradiciones se relacionan con acontecimientos cotidianos que trascienden los grandes días de fiesta: la preocupación por los difuntos, el cumplimiento de promesas, el cuidado compartido o la distribución colectiva de recursos.
 
 El [Marrano de San Antón](/pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/marrano-san-anton/) muestra cómo una celebración puede incorporar una dimensión asistencial. La documentación municipal vincula el ciclo tradicional del animal con la participación vecinal y con formas de entrega destinadas a ayudar a otras personas. La transformación de estas prácticas necesita estudiarse mediante fuentes fechadas, distinguiendo el recuerdo histórico de las modalidades contemporáneas.
