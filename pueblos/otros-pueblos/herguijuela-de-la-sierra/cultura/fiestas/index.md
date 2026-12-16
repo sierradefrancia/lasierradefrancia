@@ -5,7 +5,7 @@ parent: Cultura y tradiciones de Herguijuela
 grand_parent: Herguijuela de la Sierra
 description: "San Blas, Virgen del Carmen, Corpus y costumbres de Nochebuena en Herguijuela: calendario festivo, ofrendas y tradiciones documentadas."
 permalink: /pueblos/otros-pueblos/herguijuela-de-la-sierra/cultura/fiestas/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Fiestas y calendario tradicional
@@ -43,6 +43,10 @@ La historia festiva de Herguijuela alcanza una dimensión particularmente intere
 Puerto recoge una noticia de finales del siglo XVI o comienzos del XVII procedente del manuscrito sobre las poblaciones del obispado de Salamanca editado por Antonio Casaseca y José Ramón Nieto González. El testimonio menciona una cofradía sacramental, aportaciones vecinales de vino y gastos superiores a cuarenta mil maravedíes para organizar comedias con periodicidad bienal.
 
 El dato revela una considerable capacidad de organización colectiva en torno a las representaciones. Puerto lo interpreta en el contexto de las posibles manifestaciones teatrales del Corpus. No conocemos por este testimonio los argumentos de las obras, sus autores, el reparto ni el lugar preciso de representación. Tampoco demuestra que la práctica haya continuado hasta nuestros días.
+
+## San Lorenzo y la memoria del horno
+
+José Luis Puerto recogió en 2023 la antigua prohibición de amasar o encender el horno el día de San Lorenzo, compartida con La Alberca, junto a un relato local sobre las consecuencias extraordinarias atribuidas a su incumplimiento. Es evidencia de una creencia transmitida, no de un suceso sobrenatural comprobado ni de una práctica actual generalizada. Fuente: [Tabúes de tipo religioso en el sur salmantino](https://www.funjdiaz.net/folklore/07ficha.php?ID=50111&NUM=501). Véase [religiosidad popular serrana](/patrimonio/fiestas-rituales/celebraciones-religiosas/).
 
 ## Nochebuena: música, frutos y creencias
 
