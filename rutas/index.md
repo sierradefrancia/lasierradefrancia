@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 layout: default
 title: Rutas y caminos
 nav_order: 3
@@ -55,6 +55,8 @@ Queremos ayudar a comprender lo que encontramos durante el camino.
 ---
 
 ## Caminos de Arte en la Naturaleza
+
+El [estudio de arte contemporáneo y representación](/patrimonio/arte-contemporaneo/) sitúa estas intervenciones en su marco cultural y diferencia el estudio de las obras del conocimiento práctico de sus recorridos. La identificación artística de una pieza no acredita su estado actual ni las condiciones de acceso al sendero.
 
 **Una de las propuestas culturales y paisajísticas más singulares de la Sierra de Francia.**
 
