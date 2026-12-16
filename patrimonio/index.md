@@ -380,6 +380,8 @@ Evitaremos presentar como uniforme una tradición que puede variar entre localid
 
 ## Música, danzas y tradición oral
 
+[Explorar el patrimonio inmaterial serrano: música, danzas, memoria oral, romances, habla y juegos](/patrimonio/inmaterial/).
+
 La música tradicional forma parte del patrimonio cultural de la Sierra de Francia.
 
 Instrumentos como la gaita y el tamboril están vinculados a celebraciones, danzas y otras manifestaciones populares.
