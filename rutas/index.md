@@ -274,6 +274,8 @@ Una visita pausada, con descansos y tiempo para observar, puede ser una experien
 
 ## Rutas desde El Casarito
 
+[Explorar las rutas forestales](/rutas/forestales/): experiencias de bosque, conservación y recorridos documentados.
+
 **El Casarito es nuestro punto de partida para descubrir la Sierra de Francia.**
 
 Situado a las faldas de la Peña de Francia, en el municipio de Nava de Francia, El Casarito ofrece acceso a numerosos caminos y recorridos por el entorno serrano.
