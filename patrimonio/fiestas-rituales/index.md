@@ -18,6 +18,8 @@ No existe un único calendario cultural aplicable a toda la comarca. Junto a fie
 
 ## Un calendario vinculado a la vida de los pueblos
 
+[Consultar el calendario festivo serrano por meses y localidades](/patrimonio/fiestas-rituales/calendario/): fechas tradicionales, fiestas móviles y fuentes municipales.
+
 El ciclo de las fiestas se encuentra relacionado con las estaciones, la religión y las formas históricas de organización comunitaria. En una economía donde la agricultura, la ganadería y los aprovechamientos forestales ocupaban un lugar esencial, los periodos de trabajo y descanso influían en las posibilidades de reunirse. La implantación de los calendarios escolares, laborales y vacacionales ha introducido nuevas formas de organizar el tiempo compartido.
 
 Las celebraciones invernales, por ejemplo, se desarrollan en circunstancias muy distintas a las grandes fiestas estivales. El tamaño de la población residente, la meteorología y las posibilidades de realizar actividades en el exterior cambian considerablemente. En verano, el regreso de descendientes y familiares modifica también la composición de quienes participan.
