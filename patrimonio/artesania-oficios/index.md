@@ -4,7 +4,7 @@ title: Artesanía y oficios tradicionales
 parent: Patrimonio y cultura
 has_children: true
 permalink: /patrimonio/artesania-oficios/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 description: "Historia, materiales, especialistas y transmisión de los oficios artesanales de la Sierra de Francia."
 ---
 
@@ -29,6 +29,8 @@ Comprender este patrimonio exige superar la imagen de una comarca aislada y auto
 [Cantería y trabajo de la piedra](/patrimonio/artesania-oficios/canteria/).
 
 [Oficios forestales](/patrimonio/artesania-oficios/oficios-forestales/).
+
+[Transmisión generacional de los oficios](/patrimonio/artesania-oficios/transmision/): aprendizaje familiar, maestros, talleres y salvaguarda.
 
 ## Una economía de especialistas
 
