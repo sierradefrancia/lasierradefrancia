@@ -100,6 +100,8 @@ Este ámbito de investigación ayuda a evitar una visión limitada del patrimoni
 
 ## Carnaval y humor ritual
 
+[Estudio del Carnaval y las mascaradas tradicionales de la Sierra de Francia](/patrimonio/fiestas-rituales/carnaval/): Patahenos, Maragatas, Osa, Saca y Perrero.
+
 El carnaval introduce formas de representación diferentes de las solemnidades patronales. Las máscaras, los disfraces, las transgresiones humorísticas y los cambios temporales en los papeles de los participantes permiten investigar modos particulares de celebrar el paso de una época del año a otra.
 
 En La Alberca, [los Patahenos](/pueblos/conjuntos-historicos/la-alberca/cultura-tradiciones/patahenos/) constituyen un caso de mascarada taurina descrito por José Luis Puerto en 1987. El investigador daba entonces la práctica por perdida, aunque persistía en el recuerdo vecinal. La posterior aparición de la denominación en el catálogo municipal plantea preguntas sobre la recuperación de la tradición que todavía merecen contrastarse.
