@@ -83,6 +83,8 @@ Para interpretar estas obras es necesario recuperar sus autores, promotores, fec
 
 ## Pintura: una imagen de la Sierra fuera de la Sierra
 
+[Pintura y representación](/patrimonio/arte-contemporaneo/pintura/). Sorolla, indumentaria y memoria pictórica.
+
 La pintura permite comprender qué elementos de la cultura serrana han despertado interés artístico en distintos momentos. La representación de una prenda, de una figura humana o de un paisaje implica selección, composición y una mirada particular. No constituye por sí sola una reproducción exhaustiva de la realidad histórica.
 
 Joaquín Sorolla ofrece una referencia especialmente valiosa. El Museo Sorolla identifica *Novios salamantinos* (1912, inventario 967) en relación con su trabajo en La Alberca y con la indumentaria tradicional que investigó para su proyecto sobre España. El [Traje de Vistas de La Alberca](/patrimonio/indumentaria/traje-de-vistas/) puede estudiarse simultáneamente como conjunto material conservado, como indumentaria vinculada a usos ceremoniales y como referente de una creación pictórica.
