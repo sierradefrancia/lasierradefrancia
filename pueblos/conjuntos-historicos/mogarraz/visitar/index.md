@@ -5,7 +5,7 @@ parent: Mogarraz
 grand_parent: Conjuntos históricos
 nav_order: 8
 has_children: true
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-16
 description: "Visitar Mogarraz: propuestas de visita y conocimiento del pueblo."
 permalink: /pueblos/conjuntos-historicos/mogarraz/visitar/
 ---
@@ -31,7 +31,7 @@ Para comprender el casco, combina la [arquitectura](../arquitectura-tradicional/
 
 ## Tres maneras de descubrir Mogarraz
 
-**Los rostros.** En 1967 Alejandro Martín Criado fotografió a los vecinos para sus documentos de identidad. Décadas después Florencio Maíllo transformó aquel archivo en una intervención artística. Las 388 pinturas documentadas en 2012 no representan necesariamente el total actual. Más que contar cuadros, merece la pena descubrir cómo una fotografía administrativa se convirtió en memoria pública.
+**Los rostros.** En 1967 Alejandro Martín Criado fotografió a los vecinos para sus documentos de identidad. Décadas después Florencio Maíllo transformó aquel archivo en una intervención artística. Las 388 pinturas documentadas en 2012 no representan necesariamente el total actual. Más que contar cuadros, merece la pena descubrir cómo una fotografía administrativa se convirtió en memoria pública. La [monografía de Retrata2-388](/patrimonio/arte-contemporaneo/retratos-mogarraz/) explica las decisiones artísticas y la evolución del proyecto, así como la diferencia entre las obras realizadas y las visibles en cada momento.
 
 **Los oficios.** La Casa de las Artesanías permite acercarse a los trabajos del cuero, el metal y los textiles. Después de conocer el museo, las viviendas y sus espacios de trabajo adquieren otra lectura. Los relatos de [los zapateros](../articulos/los-zapateros/) y [las labranderas](../articulos/las-labranderas/) recuperan la dimensión humana de esos objetos.
 
