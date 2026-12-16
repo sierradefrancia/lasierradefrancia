@@ -393,6 +393,10 @@ También explicaremos el paisaje que atraviesan, sus formaciones geológicas, su
 
 ---
 
+## Valles y ríos
+
+[Explorar los valles y ríos](/rutas/valles/): Las Batuecas, el río Francia y el Alagón.
+
 ## Rutas por el Parque Natural
 
 Una parte importante de los recorridos de la comarca se desarrolla dentro del Parque Natural Las Batuecas–Sierra de Francia.
