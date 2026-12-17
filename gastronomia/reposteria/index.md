@@ -17,6 +17,10 @@ El turrón artesano de La Alberca es quizá su manifestación más reconocible f
 
 Esta sección estudia las elaboraciones, las personas que las transmiten, los utensilios, los lugares de producción y las ocasiones en las que se consumen. El recetario del Atlas se ocupará separadamente de las fórmulas prácticas para elaborarlas.
 
+## Explorar la repostería
+
+- [Dulces tradicionales serranos](/gastronomia/reposteria/dulces/): repertorio y características de las especialidades documentadas.
+
 ## La despensa dulce: una geografía de ingredientes
 
 La repostería permite recorrer la economía serrana desde un ángulo diferente al de sus huertos, viñedos o ganaderías. Una masa puede reunir harina comprada fuera del pueblo, huevos de corral y grasa de cerdo conservada después de la matanza. Una preparación con almendras y miel conecta el cultivo de los frutos secos, el trabajo de los apicultores y los mercados donde se adquieren ingredientes.
