@@ -86,6 +86,8 @@ El expediente [Vendimias y arriería de Mogarraz](/pueblos/conjuntos-historicos/
 
 ## Bodegas, elaboración y evolución técnica
 
+[Bodegas y elaboración: de la lagareta tradicional a la vinificación actual](/gastronomia/vino/bodegas/).
+
 Una bodega tradicional es un espacio de trabajo que ha de responder a unas condiciones de elaboración y conservación. El vino cambia durante la fermentación y el almacenamiento; controlar las condiciones de estos procesos constituye una parte importante del oficio.
 
 La transformación de la uva incluye operaciones diferentes según el tipo de vino y el estilo buscado. En la producción de determinados tintos, el contacto entre el mosto y las pieles de las uvas influye sobre la extracción de color y otros componentes. En muchos blancos, la separación temprana de las partes sólidas responde a otras decisiones de elaboración.
