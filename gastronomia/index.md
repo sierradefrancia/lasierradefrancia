@@ -66,6 +66,8 @@ Los intercambios comerciales, los mercados y las relaciones con comarcas vecinas
 
 ## Platos tradicionales
 
+[Explorar los platos tradicionales de la Sierra de Francia](/gastronomia/platos/): preparaciones emblemáticas, variantes, productos y contextos de consumo.
+
 ### Limón serrano
 
 **Una de las elaboraciones más características de la Sierra de Francia.**
