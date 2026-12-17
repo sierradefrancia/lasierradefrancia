@@ -15,7 +15,7 @@ Una buena excursión comienza al elegir una experiencia adecuada al grupo, al ti
 
 - [Cartografía y orientación](/rutas/planificacion/cartografia/): mapas, trazados, cruces y regreso.
 - [Distancia, desnivel y dificultad](/rutas/planificacion/dificultad/): interpretar el esfuerzo.
-- Señalización y mantenimiento: distinguir marcas, documentación y estado real.
+- [Señalización y mantenimiento](/rutas/planificacion/senalizacion/): distinguir marcas, documentación y estado real.
 - Meteorología y estacionalidad: adaptar la elección al día.
 - Normativa y restricciones: respetar accesos y conservación.
 - Seguridad y preparación: anticipar dificultades y alternativas.
