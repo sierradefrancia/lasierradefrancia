@@ -35,6 +35,10 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 - [Hornazo](/gastronomia/recetario/hornazo/): masa con manteca, lomo, chorizo y jamón; fórmula documentada en la guía gastronómica provincial.
 - [Tostón](/gastronomia/recetario/toston/): asado a dos temperaturas, con manteca y sal, y variante serrana de cuchifrito.
 
+### Dulces de casa y fiesta
+
+- [Perrunillas o perronillas](/gastronomia/recetario/perrunillas/): pasta de manteca y almendra con naranja y anís, según la guía provincial.
+
 ## Elegir qué cocinar
 
 El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras se incorporan las recetas prácticas, las siguientes monografías permiten conocer el contexto de los platos, sus ingredientes y las variantes territoriales:
