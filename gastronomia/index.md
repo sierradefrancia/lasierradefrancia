@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-17
 layout: default
 title: Gastronomía
 nav_order: 6
@@ -29,6 +29,12 @@ Las recetas, ingredientes y formas de preparación pueden variar entre pueblos, 
 Esta sección del atlas pretende conocer esas diferencias, investigar sus orígenes y comprender la relación entre alimentación, cultura y territorio.
 
 ---
+
+## Explorar la gastronomía
+
+- [Cultura alimentaria](/gastronomia/cultura-alimentaria/): las relaciones entre la alimentación, la economía familiar, el paisaje, la memoria y las celebraciones.
+
+La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
 ## Productos y cultura alimentaria en los pueblos
 
@@ -482,7 +488,8 @@ Esta página proporcionará una visión general y enlazará a los contenidos esp
 
 La gastronomía de la Sierra de Francia no pertenece únicamente al pasado.
 
-Las recetas tradicionales conviven con nuevas interpretaciones, productos contemporáneos y 
+Las recetas tradicionales conviven con nuevas interpretaciones, productos contemporáneos y formas de abastecimiento diferentes de las del pasado. La continuidad de la cocina serrana depende de las personas que cultivan, elaboran, enseñan y comparten estos alimentos. Conocer sus prácticas ayuda a valorar tanto la mesa como el territorio que la hace posible.
+
 
 ## Relación entre comarca y localidades
 
