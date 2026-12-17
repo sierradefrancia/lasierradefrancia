@@ -24,6 +24,10 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 - [Limón serrano](/gastronomia/recetario/limon-serrano/): cítricos, chorizo, huevo cocido y frito y aliño con vino; versión publicada en Mogarraz en 2018.
 - [Naranja serrana](/gastronomia/recetario/naranja-serrana/): ensalada de naranja sin limón, con chorizo, huevo cocido y ajo sofrito; adaptación práctica documentada.
 
+### Patatas y aprovechamiento
+
+- [Patatas meneás](/gastronomia/recetario/patatas-meneas/): patata trabajada a mano, pimentón, comino y torreznos; adaptación práctica de referencias serranas y salmantinas.
+
 ## Elegir qué cocinar
 
 El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras se incorporan las recetas prácticas, las siguientes monografías permiten conocer el contexto de los platos, sus ingredientes y las variantes territoriales:
