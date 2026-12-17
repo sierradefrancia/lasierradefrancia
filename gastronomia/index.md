@@ -37,6 +37,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 - [Vino y cultura vitivinícola](/gastronomia/vino/): Rufete, viñedos, bodegas, vendimias, cooperativas y DOP Sierra de Salamanca.
 - [Ganadería y matanza](/gastronomia/ganaderia-matanza/): economía ganadera, matanza tradicional, transformación y conservación de alimentos.
 - [Repostería tradicional](/gastronomia/reposteria/): dulces, obradores, materias primas y calendario festivo.
+- [Aprovechamientos silvestres](/gastronomia/silvestre/): setas, plantas, frutos y cultura de la recolección responsable.
 
 La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
@@ -303,6 +304,8 @@ Investigaremos los métodos tradicionales, las diferencias entre localidades y s
 No confundiremos los productos elaborados en la Sierra de Francia con denominaciones de origen o indicaciones geográficas cuyo ámbito territorial y normativa sean diferentes.
 
 ### Setas y hongos comestibles
+
+[Aprovechamientos silvestres de la Sierra de Francia](/gastronomia/silvestre/) y [Parque Micológico](/parque-micologico/).
 
 Los bosques serranos albergan diferentes especies de hongos, algunas de interés gastronómico.
 
