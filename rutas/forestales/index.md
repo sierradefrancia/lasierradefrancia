@@ -4,7 +4,7 @@ title: Rutas forestales
 parent: Rutas y caminos
 has_children: true
 permalink: /rutas/forestales/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Rutas forestales de la Sierra de Francia
@@ -19,7 +19,7 @@ La [Senda de los Castaños Centenarios](/rutas/forestales/castanos-centenarios/)
 
 El Casarito se encuentra en un entorno donde los caminos forestales tienen también funciones distintas del senderismo. Algunos sirven para acceder a propiedades o realizar labores de gestión. La existencia de una pista no acredita por sí sola el derecho de paso ni su continuidad como itinerario turístico.
 
-El Camino del Peñasco aparece mencionado en la documentación recopilada sobre la senda de los castaños. Antes de incorporarlo como ficha independiente debemos comprobar su trazado, longitud, conexiones y condiciones de acceso. Compartir un tramo con una senda adaptada no convierte en accesible todo el recorrido.
+El Peñasco dispone de ficha propia y comparte parte del trazado de los castaños; la adaptación no se extiende automáticamente al circuito completo.
 
 ## Elegir una experiencia forestal
 
@@ -46,3 +46,8 @@ La recolección de hongos y otros productos forestales puede estar sometida a re
 Los [Caminos de Arte en la Naturaleza](/rutas/arte-naturaleza/) ofrecen otras experiencias en las que el bosque se relaciona con los pueblos y la creación contemporánea. El [Parque Natural](/parque-natural/) aporta el contexto de conservación del territorio.
 
 Este índice incorporará recorridos adicionales conforme se documenten sus características. No se presentan caminos pendientes de comprobación como rutas recomendadas.
+
+## Dos experiencias de descubrimiento en Nava de Francia y El Casarito
+
+- [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
+- [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
