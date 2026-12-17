@@ -14,7 +14,7 @@ Una buena excursión comienza al elegir una experiencia adecuada al grupo, al ti
 ## Preparar el recorrido
 
 - [Cartografía y orientación](/rutas/planificacion/cartografia/): mapas, trazados, cruces y regreso.
-- Distancia, desnivel y dificultad: interpretar el esfuerzo.
+- [Distancia, desnivel y dificultad](/rutas/planificacion/dificultad/): interpretar el esfuerzo.
 - Señalización y mantenimiento: distinguir marcas, documentación y estado real.
 - Meteorología y estacionalidad: adaptar la elección al día.
 - Normativa y restricciones: respetar accesos y conservación.
