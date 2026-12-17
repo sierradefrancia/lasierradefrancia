@@ -16,7 +16,7 @@ Una buena excursión comienza al elegir una experiencia adecuada al grupo, al ti
 - [Cartografía y orientación](/rutas/planificacion/cartografia/): mapas, trazados, cruces y regreso.
 - [Distancia, desnivel y dificultad](/rutas/planificacion/dificultad/): interpretar el esfuerzo.
 - [Señalización y mantenimiento](/rutas/planificacion/senalizacion/): distinguir marcas, documentación y estado real.
-- Meteorología y estacionalidad: adaptar la elección al día.
+- [Meteorología y estacionalidad](/rutas/planificacion/meteorologia/): elegir el paisaje y la experiencia según las condiciones, la luz y la estación.
 - Normativa y restricciones: respetar accesos y conservación.
 - Seguridad y preparación: anticipar dificultades y alternativas.
 
@@ -25,5 +25,7 @@ Una buena excursión comienza al elegir una experiencia adecuada al grupo, al ti
 Consultar la ficha del recorrido, identificar el inicio y el final, comprobar las condiciones actuales y reservar tiempo para regresar. En itinerarios lineales, organizar el transporte antes de comenzar.
 
 La Sierra ofrece alternativas de menor esfuerzo cuando las condiciones no favorecen una excursión larga. Las [sendas adaptadas](/rutas/accesibles-familiares/sendas-adaptadas/), los [paseos cortos](/rutas/accesibles-familiares/paseos-cortos/) y las [rutas culturales](/rutas/culturales/) permiten disfrutar del territorio sin depender de una única actividad.
+
+No todas las estaciones favorecen la misma experiencia: los arroyos después de un periodo húmedo, los colores del castañar en otoño y las panorámicas en días de buena visibilidad requieren decisiones diferentes. La guía de meteorología ayuda a distribuir los recorridos durante una estancia sin convertir el calendario en una garantía de condiciones favorables.
 
 La información documental del Atlas no sustituye los avisos vigentes del gestor ni una valoración personal del terreno.
