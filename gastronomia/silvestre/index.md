@@ -20,6 +20,7 @@ El interés actual de estos aprovechamientos abarca la alimentación, la econom�
 ## Explorar los aprovechamientos silvestres
 
 - [Setas y cocina serrana](/gastronomia/silvestre/setas/): productos, platos documentados, maridajes y procedencia alimentaria.
+- [Plantas silvestres y aromáticas](/gastronomia/silvestre/plantas/): etnobotánica, condimentos, verduras y memoria de las hierbas.
 
 ## La despensa empieza en el paisaje
 
