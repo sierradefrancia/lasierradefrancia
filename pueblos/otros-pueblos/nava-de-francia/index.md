@@ -6,7 +6,7 @@ grand_parent: Pueblos
 has_children: true
 description: "Nava de Francia: El Casarito, entorno forestal de la Peña, romances vinculados al carbón vegetal y estudio etnográfico de San Silvestre y las fiestas de invierno."
 permalink: /pueblos/otros-pueblos/nava-de-francia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nava de Francia
@@ -44,3 +44,8 @@ Base introductoria territorial ampliada con documentación etnográfica contrast
 ## El Perrero de San Silvestre
 
 La [descripción municipal](https://www.navadefrancia.es/fiestas/) sitúa la mascarada el 31 de diciembre y recoge el recorrido del Perrero y sus acompañantes por el pueblo, con elementos sonoros y aportaciones vecinales. El estudio de Puerto (1993) permite contrastar su memoria histórica. Véase [Carnaval y mascaradas tradicionales](/patrimonio/fiestas-rituales/carnaval/): el Perrero pertenece al ciclo de San Silvestre, no al carnaval precuaresmal.
+
+## Dos experiencias de descubrimiento en Nava de Francia y El Casarito
+
+- [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
+- [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
