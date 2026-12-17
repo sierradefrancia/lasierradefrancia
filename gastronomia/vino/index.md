@@ -104,6 +104,8 @@ La [cooperativa de Villanueva del Conde](/pueblos/conjuntos-historicos/villanuev
 
 ## Sierra de Salamanca: historia de la denominación de origen
 
+[Denominación de Origen Protegida Sierra de Salamanca: historia, territorio y condiciones de producción](/gastronomia/vino/dop/).
+
 La denominación Sierra de Salamanca no debe confundirse con una descripción puramente geográfica de todos los vinos que proceden de la Sierra de Francia. Su alcance responde a un reconocimiento jurídico, a un territorio delimitado y a requisitos de producción específicos.
 
 La documentación permite identificar algunos hitos de esa evolución:
