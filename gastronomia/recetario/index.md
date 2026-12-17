@@ -33,6 +33,7 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 
 - [Cabrito cuchifrito](/gastronomia/recetario/cabrito-cuchifrito/): adobo de ajo, vino blanco y laurel y cocción gradual; adaptación de la guía gastronómica provincial.
 - [Hornazo](/gastronomia/recetario/hornazo/): masa con manteca, lomo, chorizo y jamón; fórmula documentada en la guía gastronómica provincial.
+- [Tostón](/gastronomia/recetario/toston/): asado a dos temperaturas, con manteca y sal, y variante serrana de cuchifrito.
 
 ## Elegir qué cocinar
 
