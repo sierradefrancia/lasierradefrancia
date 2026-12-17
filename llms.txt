@@ -38,10 +38,14 @@ El atlas comprende las siguientes áreas:
 - Geografía, geología, hidrología y climatología.
 - Flora, fauna, hábitats y ecosistemas.
 - Parque Natural Las Batuecas–Sierra de Francia.
+- Parque Micológico: hábitats, hongos, aprovechamiento y conservación.
+- Gastronomía, cultura alimentaria y recetario tradicional.
+- Personajes, entidades y organizaciones del territorio.
 - Paisajes y transformaciones ambientales.
 - Caminos históricos, senderos y rutas.
-- Relaciones territoriales y complementariedad turística con catorce ámbitos cercanos, con prioridad para Las Hurdes, Ciudad Rodrigo y Sierra de Béjar.
-- Investigaciones y artículos monográficos.
+- Turismo como actividad económica, social y territorial.
+- Relaciones territoriales con los ámbitos cercanos, con especial atención a Las Hurdes, Ciudad Rodrigo y Sierra de Béjar.
+- Investigaciones documentales y patrimonio de artículos existentes.
 
 La Sierra de Francia constituye el núcleo principal del atlas.
 
@@ -102,7 +106,7 @@ Las afirmaciones del atlas deben permanecer abiertas al contraste y a la revisi�
 
 ## Estado del conocimiento
 
-El atlas se encuentra en desarrollo permanente.
+La primera base documental del Atlas está consolidada y se encuentra en evolución permanente. El Atlas es independiente de intereses comerciales. El futuro portal turístico tendrá una misión práctica diferenciada; Artículos tendrá su propia publicación editorial. Mientras se preparan, las guías y artículos existentes conservan sus ubicaciones en el Atlas. Las futuras sedes no se incluyen como destinos de este índice antes de su disponibilidad comprobada.
 
 La ausencia de un artículo o de información sobre una cuestión no significa que el fenómeno, documento o acontecimiento no exista.
 
@@ -138,8 +142,8 @@ Las imágenes, mapas y recursos visuales se incorporan cuando aportan valor docu
 
 Índice generado automáticamente a partir de las páginas públicas de conocimiento del atlas. Las preferencias de navegación y búsqueda interna no excluyen por sí solas documentos de conocimiento. Se respetan las exclusiones expresas de publicación, sitemap, llms e indexación. Los documentos institucionales y legales se presentan separadamente. Las investigaciones pendientes no constituyen hechos demostrados.
 {% assign atlas_pages = site.pages | sort: "url" %}
-{% assign atlas_groups = "pueblos,lugares,parque-natural,geografia,historia,patrimonio,flora-fauna,gastronomia,rutas,personajes,articulos,investigacion,valor-global,entidades,turismo,zonas-cercanas,otros" | split: "," %}
-{% assign atlas_labels = "Pueblos y localidades,Lugares de interés,Parque Natural,Geografía,Historia,Patrimonio,Flora y fauna,Gastronomía,Rutas,Personajes,Artículos,Investigación,Valor global,Entidades y organizaciones,Turismo,Zonas cercanas,Otros documentos" | split: "," %}
+{% assign atlas_groups = "pueblos,lugares,parque-natural,parque-micologico,geografia,historia,patrimonio,flora-fauna,gastronomia,rutas,personajes,articulos,investigacion,valor-global,entidades,turismo,zonas-cercanas,otros" | split: "," %}
+{% assign atlas_labels = "Pueblos y localidades,Lugares de interés,Parque Natural,Parque Micológico,Geografía,Historia,Patrimonio,Flora y fauna,Gastronomía,Rutas,Personajes,Artículos,Investigación,Valor global,Entidades y organizaciones,Turismo,Zonas cercanas,Otros documentos" | split: "," %}
 {% for atlas_group in atlas_groups %}
 {% assign atlas_label = atlas_labels[forloop.index0] %}
 ### {{ atlas_label }}

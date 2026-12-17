@@ -64,7 +64,7 @@ En julio de 2022, el avance de un gran incendio forestal por el entorno de Monsa
 
 Este episodio vincula la historia reciente de Guadapero con la del conjunto de la Sierra occidental. Las áreas pobladas, los terrenos agrícolas y las masas forestales forman un paisaje conectado. La investigación posterior debe distinguir el perímetro quemado, la severidad de los efectos ecológicos y las consecuencias directas para las personas. No se dispone aquí de una cartografía específica de daños o de una evaluación actual de la regeneración de los montes de Guadapero.
 
-Véanse [Monsagro](/pueblos/otros-pueblos/monsagro/), [incendios y conservación](/parque-natural/amenazas/incendios/) y [Las Batuecas: incendios y regeneración](/lugares/las-batuecas/conservacion/incendios-regeneracion/).
+Véanse [Monsagro](/pueblos/otros-pueblos/monsagro/), [incendios y conservación](/parque-natural/amenazas/incendios/) y [Las Batuecas: incendios y regeneración](/lugares/las-batuecas/incendios-regeneracion/).
 
 ## Fuentes y relaciones
 
