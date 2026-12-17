@@ -53,6 +53,8 @@ La recuperación de esta variedad permite también investigar la diversidad de a
 
 ## Más allá de la Rufete tinta
 
+[Las variedades de vid y la recuperación del Rufete Serrano Blanco](/gastronomia/vino/variedades/).
+
 La diversidad varietal de la Sierra de Salamanca rebasa la figura de su uva más conocida. El pliego de condiciones consultado, revisión 2.3 publicada en el portal de ITACyL, recoge siete variedades autorizadas:
 
 | Uvas tintas | Uvas blancas |
