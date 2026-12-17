@@ -19,6 +19,8 @@ Conocer esta cultura exige salir de la cocina y mirar el paisaje. Una ladera esc
 
 - [Historia de la alimentación serrana](/gastronomia/cultura-alimentaria/historia/): documentos, abastecimiento, cambios históricos y transmisión de saberes.
 
+- [Cocina doméstica](/gastronomia/cultura-alimentaria/cocina-domestica/): espacios, técnicas, tareas y transmisión familiar.
+
 ## Un territorio que no produce lo mismo en todas partes
 
 En la Sierra de Francia conviven paisajes agrícolas muy distintos. Las condiciones de las zonas más elevadas no son idénticas a las de las laderas resguardadas y los valles. La exposición al sol, el agua disponible, la profundidad del suelo y las temperaturas influyen en las posibilidades de cultivo. También cuentan los caminos, la propiedad de las tierras, las preferencias de los agricultores y la posibilidad de vender una cosecha.
