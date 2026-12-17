@@ -22,6 +22,7 @@ Esta sección estudia las elaboraciones, las personas que las transmiten, los ut
 - [Dulces tradicionales serranos](/gastronomia/reposteria/dulces/): repertorio y características de las especialidades documentadas.
 - [Hornos, panaderías y obradores](/gastronomia/reposteria/hornos/): arquitectura, tecnología y continuidad del oficio.
 - [Repostería y calendario festivo](/gastronomia/reposteria/calendario-festivo/): dulces de Carnaval, Pascua, San Juan, fiestas patronales, Navidad y bodas.
+- [Recetas locales y variantes familiares](/gastronomia/reposteria/recetas-locales/): testimonios y fórmulas documentadas, con especial atención a San Esteban de la Sierra.
 
 ## La despensa dulce: una geografía de ingredientes
 
