@@ -20,6 +20,7 @@ La Sierra de Francia ofrece un conjunto singularmente diverso de testimonios. Lo
 ## Explorar el patrimonio agroalimentario
 
 - [Productores serranos](/gastronomia/patrimonio-agroalimentario/productores/): explotaciones familiares, cooperativas y oficios alimentarios vivos.
+- [Mercados tradicionales y de productores](/gastronomia/patrimonio-agroalimentario/mercados/): abastecimiento, ferias y encuentros agroalimentarios.
 
 ## El significado de una cadena alimentaria
 
