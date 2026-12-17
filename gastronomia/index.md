@@ -36,6 +36,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 - [Productos de la tierra](/gastronomia/productos/): castañas, cerezas, aceite, miel, huerta, legumbres y quesos, desde la producción hasta la mesa.
 - [Vino y cultura vitivinícola](/gastronomia/vino/): Rufete, viñedos, bodegas, vendimias, cooperativas y DOP Sierra de Salamanca.
 - [Ganadería y matanza](/gastronomia/ganaderia-matanza/): economía ganadera, matanza tradicional, transformación y conservación de alimentos.
+- [Repostería tradicional](/gastronomia/reposteria/): dulces, obradores, materias primas y calendario festivo.
 
 La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
@@ -318,6 +319,8 @@ Las fichas científicas de las especies se desarrollarán en Flora y fauna.
 ---
 
 ## Repostería y dulces tradicionales
+
+[Repostería tradicional de la Sierra de Francia](/gastronomia/reposteria/).
 
 La repostería constituye una parte importante de la cultura gastronómica serrana.
 
