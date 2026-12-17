@@ -136,3 +136,10 @@ Las familias con necesidades específicas pueden consultar las [sendas adaptadas
 Propuestas educativas originales basadas en los expedientes territoriales y las fichas de Rutas existentes, incluida la guía local de La Alberca con niños recuperada el 17 de diciembre de 2026. Las observaciones estacionales de los caminos artísticos proceden del conocimiento local registrado en el proyecto. No se ha realizado nuevo contraste externo, inspección de campo ni evaluación específica de seguridad infantil. Las actividades son orientaciones interpretativas, no programas organizados ni servicios garantizados.
 
 [Volver a Rutas accesibles y familiares](/rutas/accesibles-familiares/).
+
+## Dos experiencias de descubrimiento en Nava de Francia y El Casarito
+
+- [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
+- [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
+
+En Monsagro, el centro de interpretación destaca por su enfoque interactivo según la valoración local. Conviene reservar tiempo para sus recursos audiovisuales y educativos, sin garantizar su funcionamiento actual.
