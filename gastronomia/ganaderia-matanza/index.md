@@ -107,6 +107,8 @@ El interés del Marrano de San Antón para la gastronomía consiste precisamente
 
 ## La producción actual y las denominaciones de calidad
 
+[Jamón ibérico y tradición jamonera de la Sierra de Francia](/gastronomia/ganaderia-matanza/jamon/).
+
 La transformación cárnica actual incorpora instalaciones especializadas, controles veterinarios, procedimientos higiénicos y sistemas de identificación del producto. La proximidad a áreas de reconocida producción jamonera, como Guijuelo, aporta otra dimensión a la cultura alimentaria serrana.
 
 El ámbito geográfico de una denominación protegida no coincide necesariamente con los límites de la comarca. Un producto elaborado en una localidad incluida en la zona de una DOP no adquiere automáticamente su sello: debe cumplir los requisitos y controles de su pliego vigente. Del mismo modo, un jamón elaborado en la Sierra puede tener una identidad propia fuera de dicha protección.
