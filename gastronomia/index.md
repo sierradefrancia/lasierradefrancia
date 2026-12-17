@@ -38,6 +38,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 - [Ganadería y matanza](/gastronomia/ganaderia-matanza/): economía ganadera, matanza tradicional, transformación y conservación de alimentos.
 - [Repostería tradicional](/gastronomia/reposteria/): dulces, obradores, materias primas y calendario festivo.
 - [Aprovechamientos silvestres](/gastronomia/silvestre/): setas, plantas, frutos y cultura de la recolección responsable.
+- [Patrimonio agroalimentario](/gastronomia/patrimonio-agroalimentario/): paisajes productivos, instalaciones, mercados, oficios y continuidad económica.
 
 La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
@@ -417,6 +418,8 @@ Queremos documentar qué se cocina, dónde se cocina, cómo se prepara y qué re
 ---
 
 ## Productores y patrimonio agroalimentario
+
+[Patrimonio agroalimentario de la Sierra de Francia](/gastronomia/patrimonio-agroalimentario/).
 
 La producción alimentaria actual forma parte de la vida económica del territorio.
 
