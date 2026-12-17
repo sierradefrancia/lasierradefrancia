@@ -66,6 +66,7 @@ La miel conecta alimentación, transformación, venta y paisaje. Su dimensión h
 ## Huerta y legumbres: el complemento cotidiano
 
 - [La huerta serrana](/gastronomia/productos/huerta/).
+- [Legumbres de la Sierra de Francia](/gastronomia/productos/legumbres/).
 
 Las hortalizas tienen una relación especialmente inmediata con la mesa doméstica. Pimientos, tomates, cebollas y otros ingredientes pueden formar parte de ensaladas, guisos, aliños y conservas. Sus calendarios no son idénticos y la disponibilidad en el comercio actual no reproduce necesariamente el ciclo de una huerta tradicional.
 
