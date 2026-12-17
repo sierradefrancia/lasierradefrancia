@@ -25,7 +25,7 @@ Nuestro propósito es conocer tanto los platos que el visitante puede descubrir 
 | [Patatas meneás](/gastronomia/platos/patatas-meneas/) | Patatas trabajadas con aliño, habitualmente ajo y pimentón. | Huerta, despensa y relaciones con otras comarcas. |
 | [Zorongollo](/gastronomia/platos/zorongollo/) | Preparación de pimientos asados y aliñados. | Huertas e intercambios con territorios de influencia extremeña. |
 | [Cabrito cuchifrito](/gastronomia/platos/cabrito/) | Diferentes preparaciones, entre ellas el cuchifrito. | Ganadería caprina y aprovechamientos del territorio. |
-| Hornazo | Masa horneada con relleno, generalmente de productos cárnicos. | Panadería, matanza y calendario festivo. |
+| [Hornazo](/gastronomia/platos/hornazo/) | Masa horneada con relleno, generalmente de productos cárnicos. | Panadería, matanza y calendario festivo. |
 | Tostón | Elaboraciones de cochinillo, entre ellas el asado. | Cultura ganadera y gastronomía salmantina. |
 | Cocina de aprovechamiento | Preparaciones variables según los alimentos disponibles. | Economía familiar, despensa y transmisión de saberes. |
 
