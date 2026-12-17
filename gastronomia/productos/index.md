@@ -33,6 +33,8 @@ En la Sierra, su vocabulario varietal conserva información sobre elecciones agr
 
 ## Cerezas y otros frutales
 
+- [Cerezas de la Sierra de Francia](/gastronomia/productos/cerezas/).
+
 El cerezo ocupa un lugar particularmente visible en la vertiente de los valles. Un boletín turístico de la Junta de Castilla y León de mayo de 2025 destaca, entre otras localidades productoras, Madroñal, Cepeda, Herguijuela de la Sierra, Sotoserrano y Garcibuey. La relación es ilustrativa, no un censo agrícola ni una delimitación de toda la producción.
 
 La floración permite apreciar el paisaje antes de que exista fruto aprovechable. La cosecha pertenece a una fase distinta, condicionada por el desarrollo del árbol, la variedad y las condiciones de la campaña. Una helada durante la floración y unas lluvias cuando el fruto está madurando pueden tener consecuencias muy diferentes. Por ese motivo, la abundancia de flores no garantiza el volumen final de cerezas.
