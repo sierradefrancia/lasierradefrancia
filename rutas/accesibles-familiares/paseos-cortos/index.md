@@ -121,3 +121,8 @@ La experiencia puede organizarse alrededor de una pregunta: cómo vive un árbol
 Síntesis de los expedientes existentes de El Casarito, Las Batuecas, Las Cávenes, Monsagro y La Alberca, junto con las monografías temáticas de Rutas. Los expedientes de La Alberca, Las Cávenes y Monsagro se recuperaron en la preparación de este bloque. No se han vuelto a consultar fuentes originales ni comprobado sobre el terreno las propuestas urbanas, horarios o condiciones de acceso. Las distancias publicadas se distinguen de los paseos flexibles.
 
 [Volver a Rutas accesibles y familiares](/rutas/accesibles-familiares/).
+
+## Dos experiencias de descubrimiento en Nava de Francia y El Casarito
+
+- [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
+- [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
