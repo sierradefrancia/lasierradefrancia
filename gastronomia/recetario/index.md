@@ -39,6 +39,7 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 
 - [Perrunillas o perronillas](/gastronomia/recetario/perrunillas/): pasta de manteca y almendra con naranja y anís, según la guía provincial.
 - [Rosquillas tradicionales](/gastronomia/recetario/rosquillas/): rosquillas de sartén con aguardiente y anís en grano, según la guía provincial.
+- [Sacatrapos](/gastronomia/recetario/sacatrapos/): espirales de masa frita con anís y aguardiente; fórmula provincial y testimonio de San Esteban de la Sierra.
 
 ## Elegir qué cocinar
 
