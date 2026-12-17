@@ -41,6 +41,8 @@ La cuestión se desarrolla desde una perspectiva histórica en [agricultura, gan
 
 ## El cerdo dentro de la economía doméstica
 
+[El cerdo en la economía y la cultura serranas](/gastronomia/ganaderia-matanza/cerdo/).
+
 En numerosas áreas rurales de la península ibérica, la cría familiar de uno o varios cerdos fue una forma de convertir recursos agrícolas y trabajo cotidiano en una reserva alimentaria. La posibilidad de conservar determinadas partes de la canal permitía diferir el consumo, distribuyendo productos a lo largo del calendario doméstico.
 
 La diversidad de los recursos serranos —cereales, legumbres, frutos, huertas y aprovechamientos forestales— ofrece un contexto para estudiar cómo se organizaba esa alimentación. Pero no todas las familias disponían de los mismos terrenos ni empleaban necesariamente idénticas formas de cría. Para conocer las raciones históricas, las razas y la duración del engorde en cada localidad serían necesarios testimonios o documentación específicos.
