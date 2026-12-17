@@ -17,6 +17,10 @@ El patrimonio agroalimentario reúne esos elementos y permite relacionar la gast
 
 La Sierra de Francia ofrece un conjunto singularmente diverso de testimonios. Los bancales de los valles, los lagares excavados en granito, las bodegas domésticas, las alhóndigas y las instalaciones de las cooperativas remiten a formas de trabajo y de organización económica distintas. A ellas se suman los secaderos, los obradores, las queserías, las explotaciones apícolas y los mercados de productores.
 
+## Explorar el patrimonio agroalimentario
+
+- [Productores serranos](/gastronomia/patrimonio-agroalimentario/productores/): explotaciones familiares, cooperativas y oficios alimentarios vivos.
+
 ## El significado de una cadena alimentaria
 
 Para comprender el patrimonio de un alimento conviene seguir su recorrido desde la materia prima hasta su consumo. Así se reconoce qué elementos del territorio intervienen y qué actividades pueden desarrollarse fuera de él.
