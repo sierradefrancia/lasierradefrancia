@@ -24,6 +24,7 @@ La Sierra de Francia ofrece un conjunto singularmente diverso de testimonios. Lo
 - [Comercio agroalimentario serrano](/gastronomia/patrimonio-agroalimentario/comercio/): tiendas rurales, distribución y comercialización de los alimentos.
 - [Utensilios tradicionales y cultura material](/gastronomia/patrimonio-agroalimentario/utensilios/): herramientas, recipientes, medidas y museos etnográficos.
 - [Transmisión del conocimiento gastronómico](/gastronomia/patrimonio-agroalimentario/transmision/): memoria familiar, aprendizaje, variedades tradicionales y continuidad de oficios.
+- [Cocina serrana contemporánea](/gastronomia/patrimonio-agroalimentario/cocina-contemporanea/): evolución culinaria, producto local y restauración.
 
 ## El significado de una cadena alimentaria
 
