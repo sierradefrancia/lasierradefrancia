@@ -23,6 +23,8 @@ Conocer esta cultura exige salir de la cocina y mirar el paisaje. Una ladera esc
 
 - [Estacionalidad alimentaria](/gastronomia/cultura-alimentaria/estacionalidad/): calendario de los productos, cosechas y experiencias gastronómicas.
 
+- [Conservación tradicional de los alimentos](/gastronomia/cultura-alimentaria/conservacion/): secado, salazón, curación, transformación y memoria doméstica.
+
 ## Un territorio que no produce lo mismo en todas partes
 
 En la Sierra de Francia conviven paisajes agrícolas muy distintos. Las condiciones de las zonas más elevadas no son idénticas a las de las laderas resguardadas y los valles. La exposición al sol, el agua disponible, la profundidad del suelo y las temperaturas influyen en las posibilidades de cultivo. También cuentan los caminos, la propiedad de las tierras, las preferencias de los agricultores y la posibilidad de vender una cosecha.
