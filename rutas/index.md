@@ -1,5 +1,5 @@
 ---
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 layout: default
 title: Rutas y caminos
 nav_order: 3
@@ -184,6 +184,8 @@ Cada camino dispondrá de su propia ficha cuando la investigación esté suficie
 ---
 
 ## Senderismo accesible
+
+[Explorar rutas accesibles y familiares](/rutas/accesibles-familiares/): sendas adaptadas y experiencias de esfuerzo flexible.
 
 **La posibilidad de disfrutar de la naturaleza debe contemplar las diferentes capacidades y necesidades de las personas.**
 
