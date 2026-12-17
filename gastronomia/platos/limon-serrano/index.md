@@ -93,7 +93,7 @@ El limón serrano merece probarse por sus características propias y por la conv
 
 Quien se interese por el aspecto festivo puede consultar la programación de San Blas en Mogarraz o las celebraciones de las localidades que visita. Las fechas y modalidades de degustación se confirmarán en cada convocatoria.
 
-El recetario del Atlas desarrollará por separado fórmulas prácticas identificadas por su procedencia. Así será posible preparar el plato sin presentar una receta particular como la única manera legítima de hacerlo.
+El recetario del Atlas ofrece la [receta de limón serrano documentada en Mogarraz](/gastronomia/recetario/limon-serrano/) y una [adaptación práctica de naranja serrana](/gastronomia/recetario/naranja-serrana/), identificadas por su procedencia, sin presentar una receta particular como la única manera legítima de hacerlo.
 
 ## Referencias
 

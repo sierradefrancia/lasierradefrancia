@@ -15,7 +15,7 @@ La diversidad de la repostería de la Sierra de Francia se aprecia especialmente
 
 El interés del patrimonio culinario no consiste en escoger arbitrariamente una de esas versiones y proclamarla la auténtica, sino en conocer las variantes, su ámbito y las circunstancias en que se han transmitido. Ello resulta particularmente importante en una comarca donde conviven elaboraciones familiares con productos de obrador destinados a mercados más amplios.
 
-Los siguientes ejemplos cuentan con referencias identificables. No son un inventario completo ni pretenden proporcionar instrucciones de cocina idénticas a las de cada familia: las fichas prácticas del recetario desarrollarán las fórmulas que puedan documentarse suficientemente.
+Los siguientes ejemplos cuentan con referencias identificables. No son un inventario completo ni pretenden proporcionar instrucciones de cocina idénticas a las de cada familia: las fichas prácticas del recetario desarrollan fórmulas de procedencia identificada.
 
 ## San Esteban de la Sierra: el nuégado navideño
 
@@ -80,7 +80,7 @@ Las libretas de cocina, fotografías, utensilios, recetas anotadas al margen de 
 
 Al trasladar esa experiencia a una ficha práctica es importante distinguir lo que consta en la fuente de las medidas orientativas que se introducen para facilitar una elaboración actual. El origen de la versión, su fecha y las modificaciones deben poder reconocerse. La comparación con la descripción de un obrador o una guía gastronómica amplía el conocimiento, pero no sustituye al testimonio directo ni autoriza a inventarlo.
 
-El futuro recetario del Atlas ofrecerá preparaciones con cantidades y pasos cuando sea posible justificar una adaptación útil. Esta página conserva su contexto y permite que nuevas aportaciones de familias y pueblos se integren sin perder su procedencia. Así se protege el carácter diverso de la repostería de la Sierra de Francia.
+El recetario del Atlas ofrece las fichas de [nuégados de San Esteban](/gastronomia/recetario/nuegados/), [sacatrapos](/gastronomia/recetario/sacatrapos/) y [perrunillas](/gastronomia/recetario/perrunillas/), con cantidades y pasos de procedencia identificada. Esta página conserva su contexto y permite que nuevas aportaciones de familias y pueblos se integren sin perder su procedencia. Así se protege el carácter diverso de la repostería de la Sierra de Francia.
 
 ## Fuentes y lecturas
 

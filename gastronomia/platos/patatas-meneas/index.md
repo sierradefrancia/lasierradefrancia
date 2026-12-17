@@ -87,7 +87,7 @@ Este plato reúne ingredientes que abren diferentes líneas de conocimiento. La 
 
 No todos los ingredientes de una versión serrana tienen que proceder de cultivos de la propia Sierra. Lo que caracteriza una preparación territorial es también su manera de cocinarse, transmitirse y consumirse. La [despensa serrana](/gastronomia/cultura-alimentaria/despensa/) y el estudio del [abastecimiento](/gastronomia/cultura-alimentaria/abastecimiento/) permiten profundizar en estas conexiones.
 
-El futuro recetario distinguirá las fórmulas aportadas por personas o establecimientos serranos de aquellas publicadas en otros territorios y de las adaptaciones contemporáneas. Esta separación permitirá ofrecer una preparación práctica sin borrar la diversidad documentada.
+La [receta de patatas meneás](/gastronomia/recetario/patatas-meneas/) ofrece una adaptación práctica de referencias serranas y salmantinas, distinguida de las fórmulas familiares y de las documentadas en otros territorios.
 
 ## Referencias
 

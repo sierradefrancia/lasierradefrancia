@@ -93,7 +93,7 @@ El hornazo puede encontrarse fuera de las fechas festivas, como señala la infor
 
 La compra en un obrador permite también conocer diferencias de masa, relleno, tamaño y presentación. Una elaboración artesanal puede poseer características particulares sin que sea necesario considerarla la única versión legítima.
 
-El futuro recetario distinguirá las fórmulas domésticas documentadas y las adaptaciones contemporáneas. Para ello será importante precisar la procedencia de la receta y no atribuir a las versiones caseras requisitos o autenticidades que corresponden a otros ámbitos.
+La [receta de hornazo](/gastronomia/recetario/hornazo/) conserva una fórmula provincial documentada con orientaciones domésticas actuales, sin atribuir a la versión casera certificaciones comerciales ni convertirla en receta única de la comarca.
 
 ## Referencias
 

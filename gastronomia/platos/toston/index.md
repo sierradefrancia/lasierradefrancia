@@ -83,7 +83,7 @@ La guía gastronómica provincial propone patatas fritas y ensalada como acompa�
 
 El tamaño de la ración y la forma de presentación pueden favorecer una comida compartida. En una mesa donde se desean probar distintas especialidades, la elección de las preparaciones puede permitir comparar sabores, texturas y técnicas sin confundirlas.
 
-El futuro recetario incorporará una versión práctica del tostón cuchifrito o asado con procedencia identificada. La selección de la materia prima y las condiciones de cocinado deberán adecuarse a la elaboración concreta; el aspecto dorado no constituye una comprobación suficiente de que la carne esté correctamente cocinada.
+La [receta de tostón asado y cuchifrito](/gastronomia/recetario/toston/) presenta las dos técnicas con procedencia identificada. La selección de la materia prima y las condiciones de cocinado deben adecuarse a la elaboración concreta; el aspecto dorado no constituye una comprobación suficiente de que la carne esté correctamente cocinada.
 
 ## Fuentes
 

@@ -62,7 +62,7 @@ El ajo constituye uno de los ingredientes más reconocibles de la elaboración. 
 
 La elección de estos componentes no debe convertirlos a todos en requisitos obligatorios. Un testimonio que menciona ajo y laurel puede pertenecer a una fórmula diferente de otro que utiliza otras hierbas.
 
-Para el futuro recetario será necesario documentar cantidades, procedencia de la versión y condiciones de preparación, diferenciando las técnicas familiares de una adaptación contemporánea. Esta monografía explica la lógica culinaria y cultural del plato, no establece un protocolo de cocción seguro por sí mismo.
+La [receta de cabrito cuchifrito](/gastronomia/recetario/cabrito-cuchifrito/) presenta cantidades, procedencia y condiciones de preparación, diferenciando las técnicas familiares de una adaptación contemporánea. Esta monografía explica la lógica culinaria y cultural del plato, no establece un protocolo de cocción seguro por sí mismo.
 
 ## El cabrito en la mesa festiva
 

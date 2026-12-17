@@ -85,7 +85,7 @@ La disponibilidad actual de pimientos a través del comercio permite preparar es
 
 Quien desea conocer la gastronomía serrana puede disfrutarlo como entrante o acompañamiento y comparar las variantes del aliño, la textura y los ingredientes complementarios. Preguntar por la procedencia de la materia prima y por la costumbre familiar aporta una dimensión cultural a una preparación aparentemente sencilla.
 
-El recetario del Atlas ofrecerá una versión práctica identificada, sin presentar una receta genérica extremeña como testimonio serrano. La investigación de las variantes locales permanece abierta.
+La [receta de zorongollo](/gastronomia/recetario/zorongollo/) ofrece una adaptación práctica de la composición serrana documentada, sin presentar una receta genérica extremeña como testimonio serrano. La investigación de las variantes locales permanece abierta.
 
 ## Fuentes
 

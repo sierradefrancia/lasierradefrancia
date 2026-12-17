@@ -33,7 +33,7 @@ La elaboración descrita reúne almendras y nueces con azúcar y miel, distribui
 
 Su parecido con ciertas elaboraciones de alajú ha motivado interpretaciones sobre una posible herencia de técnicas culinarias históricas. Sin embargo, la coincidencia en frutos secos y miel no permite determinar por sí sola el itinerario seguido por la receta ni su fecha de llegada a la Sierra.
 
-Tampoco debe darse por hecho que los nombres ñuegado, aranjul, nuegado o alajú designan exactamente el mismo producto en todos los lugares donde se utilizan. La comparación de fórmulas, pronunciaciones y testimonios familiares constituye una vía de investigación relevante para delimitar sus variantes. El recetario conservará esa información cuando pueda atribuirse a una fuente concreta.
+Tampoco debe darse por hecho que los nombres ñuegado, aranjul, nuegado o alajú designan exactamente el mismo producto en todos los lugares donde se utilizan. La comparación de fórmulas, pronunciaciones y testimonios familiares constituye una vía de investigación relevante para delimitar sus variantes. La [receta de nuégados de San Esteban](/gastronomia/recetario/nuegados/) conserva una versión familiar identificada.
 
 ## Obleas
 
@@ -94,6 +94,14 @@ Su asociación con las grandes celebraciones proporciona un vínculo entre gastr
 La repostería serrana debe conocerse a partir de productos concretos y del trabajo de quienes los preparan. En los obradores y mercados conviene preguntar por las variedades locales, identificar los ingredientes si existen alergias y diferenciar entre una fórmula tradicional documentada y una reinterpretación actual.
 
 Las especialidades descritas constituyen un repertorio inicial, ampliable a medida que se documenten variantes locales. Su valor no depende de atribuirles orígenes legendarios, sino de recuperar sus nombres, técnicas, testimonios y relaciones con los pueblos.
+
+## Recetas prácticas
+
+- [Perrunillas](/gastronomia/recetario/perrunillas/).
+- [Rosquillas](/gastronomia/recetario/rosquillas/).
+- [Sacatrapos](/gastronomia/recetario/sacatrapos/).
+- [Floretas](/gastronomia/recetario/floretas/).
+- [Nuégados](/gastronomia/recetario/nuegados/).
 
 ## Fuentes y lecturas
 

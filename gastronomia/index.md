@@ -33,6 +33,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 ## Explorar la gastronomía
 
 - [Cultura alimentaria](/gastronomia/cultura-alimentaria/): las relaciones entre la alimentación, la economía familiar, el paisaje, la memoria y las celebraciones.
+- [Platos tradicionales](/gastronomia/platos/): especialidades, historia, variantes y cultura de la mesa.
 - [Productos de la tierra](/gastronomia/productos/): castañas, cerezas, aceite, miel, huerta, legumbres y quesos, desde la producción hasta la mesa.
 - [Vino y cultura vitivinícola](/gastronomia/vino/): Rufete, viñedos, bodegas, vendimias, cooperativas y DOP Sierra de Salamanca.
 - [Ganadería y matanza](/gastronomia/ganaderia-matanza/): economía ganadera, matanza tradicional, transformación y conservación de alimentos.
@@ -90,7 +91,7 @@ No existe necesariamente una única receta válida para toda la comarca.
 
 Las variantes pueden responder a costumbres locales, tradiciones familiares o cambios históricos en la disponibilidad de alimentos.
 
-Su investigación permitirá estudiar:
+La [monografía del limón serrano](/gastronomia/platos/limon-serrano/) estudia:
 
 - Las recetas documentadas en diferentes pueblos.
 - Los ingredientes utilizados tradicionalmente.
@@ -99,7 +100,7 @@ Su investigación permitirá estudiar:
 - Su relación con celebraciones y costumbres locales.
 - Las interpretaciones sobre su origen histórico.
 
-No atribuiremos una antigüedad o un origen concreto al plato sin documentación suficiente.
+No atribuimos una antigüedad o un origen concreto al plato sin documentación suficiente. Para cocinarlo en casa, consulta la [receta de Mogarraz](/gastronomia/recetario/limon-serrano/) y la [naranja serrana](/gastronomia/recetario/naranja-serrana/).
 
 ### Patatas meneás o revolconas
 
@@ -113,7 +114,7 @@ Su presencia en la cocina serrana refleja la importancia de los platos elaborado
 
 Las recetas pueden variar en proporciones, textura, condimentos y acompañamientos.
 
-También estudiaremos las diferencias entre las denominaciones patatas meneás, patatas revolconas y otras formas locales de nombrar preparaciones relacionadas.
+La [monografía de las patatas meneás](/gastronomia/platos/patatas-meneas/) estudia las diferencias entre sus denominaciones locales. La [receta práctica](/gastronomia/recetario/patatas-meneas/) incorpora comino, ajo, pimentón y torreznos.
 
 ### Zorongollo
 
@@ -125,7 +126,7 @@ Su presencia en la Sierra de Francia permite estudiar las relaciones gastronómi
 
 No debe presentarse como una elaboración exclusiva de la comarca.
 
-Su interés reside tanto en sus variantes locales como en las conexiones culturales que representa.
+Su interés reside tanto en sus variantes locales como en las conexiones culturales que representa. Consulta el [estudio del zorongollo](/gastronomia/platos/zorongollo/) y su [receta](/gastronomia/recetario/zorongollo/).
 
 ### Hornazo
 
@@ -135,9 +136,7 @@ Consiste en una masa horneada que contiene diferentes productos cárnicos y, seg
 
 En la Sierra de Francia existen elaboraciones y costumbres locales relacionadas con este alimento.
 
-Su estudio permitirá investigar las diferencias entre hornazos, su vinculación con determinadas celebraciones y las tradiciones de elaboración familiar.
-
-Distinguiremos entre el hornazo salmantino como especialidad regional y las variantes documentadas en los pueblos serranos.
+El [estudio del hornazo](/gastronomia/platos/hornazo/) explora las diferencias entre preparaciones, su vinculación con las celebraciones y las tradiciones familiares. La [receta práctica](/gastronomia/recetario/hornazo/) conserva una fórmula provincial documentada, sin atribuirla a todas las casas serranas.
 
 ### Cabrito cuchifrito
 
@@ -147,7 +146,7 @@ El cabrito cuchifrito es una preparación que utiliza carne troceada, habitualme
 
 Su presencia está relacionada con la importancia histórica de la ganadería caprina en diferentes áreas serranas.
 
-Investigaremos las recetas, las técnicas de preparación y su relación con las actividades ganaderas tradicionales.
+El [estudio del cabrito cuchifrito](/gastronomia/platos/cabrito/) relaciona su preparación con la ganadería caprina y las celebraciones locales. La [receta](/gastronomia/recetario/cabrito-cuchifrito/) desarrolla el adobo y la cocción gradual.
 
 ### Tostón y otras elaboraciones del cerdo
 
@@ -155,19 +154,15 @@ El tostón o cochinillo aparece en diferentes preparaciones tradicionales.
 
 También destacan otros platos elaborados con carne de cerdo y productos de la matanza.
 
-Su estudio permitirá comprender la importancia económica y alimentaria que ha tenido este animal en numerosas comunidades rurales.
+El estudio de estas elaboraciones ayuda a comprender la importancia económica y alimentaria del cerdo en numerosas comunidades rurales.
 
 No todas las preparaciones son exclusivas de la Sierra de Francia.
 
-Diferenciaremos las tradiciones locales de aquellas compartidas con otras comarcas de Castilla y León.
+La [monografía del tostón](/gastronomia/platos/toston/) diferencia las técnicas y tradiciones locales de las compartidas con otras comarcas. El recetario incluye tanto el [asado como el cuchifrito](/gastronomia/recetario/toston/).
 
 ### Otros platos de interés
 
-La investigación gastronómica se ampliará progresivamente a otras preparaciones documentadas en los pueblos serranos.
-
-Entre ellas pueden encontrarse:
-
-- Naranja serrana.
+El recetario incluye la [naranja serrana](/gastronomia/recetario/naranja-serrana/). El Atlas también aborda la [cocina de aprovechamiento](/gastronomia/platos/aprovechamiento/) y permanece abierto a otras preparaciones documentadas en los pueblos serranos, como:
 - Guisos tradicionales de carne.
 - Platos de legumbres.
 - Elaboraciones con productos de la matanza.
@@ -175,7 +170,7 @@ Entre ellas pueden encontrarse:
 - Preparaciones estacionales.
 - Platos vinculados a celebraciones concretas.
 
-Cada receta se incorporará con información suficiente sobre su presencia territorial y sus variantes.
+Las nuevas recetas deberán incorporarse con información suficiente sobre su presencia territorial y sus variantes.
 
 ---
 
@@ -197,7 +192,7 @@ Entre las variedades de uva más representativas destacan Rufete y Rufete Serran
 
 La presencia de viñedos en laderas y bancales permite estudiar la adaptación de la agricultura al relieve.
 
-La investigación sobre los vinos de la Sierra abordará:
+La sección [Vino y cultura vitivinícola](/gastronomia/vino/) aborda:
 
 - Historia de la viticultura.
 - Variedades tradicionales.
@@ -224,7 +219,7 @@ Los olivares permiten estudiar la adaptación de los cultivos a las condiciones 
 
 También representan un patrimonio paisajístico y cultural relacionado con antiguos sistemas de producción.
 
-Investigaremos:
+La monografía del [aceite de oliva](/gastronomia/productos/aceite/) aborda:
 
 - Variedades cultivadas.
 - Distribución histórica de los olivares.
@@ -234,7 +229,7 @@ Investigaremos:
 - Producción actual.
 - Conservación de olivares tradicionales.
 
-No atribuiremos propiedades químicas, nutricionales o sensoriales específicas a un aceite sin documentación o análisis que las respalden.
+No atribuimos propiedades químicas, nutricionales o sensoriales específicas a un aceite sin documentación o análisis que las respalden.
 
 ### Castañas
 
@@ -250,7 +245,7 @@ Su estudio permitirá relacionar gastronomía, botánica, ecología e historia.
 
 El entorno de El Casarito, donde encontramos castaños de gran antigüedad, ofrece un punto de partida cercano para investigar estas relaciones.
 
-La ficha botánica del castaño se desarrollará en Flora y fauna, mientras que esta sección estudiará sus aprovechamientos alimentarios y culturales.
+El [expediente botánico del castaño](/flora-fauna/flora-vascular/arboles/castano/) complementa el estudio de sus [aprovechamientos alimentarios y culturales](/gastronomia/productos/castanas/). La [senda de los castaños centenarios de El Casarito](/flora-fauna/flora-vascular/arboles/castano/senda-casarito/) permite conocer parte de ese patrimonio.
 
 ### Miel
 
@@ -262,9 +257,9 @@ Entre las especies de interés para la actividad apícola se encuentran brezos, 
 
 La composición y las características de una miel dependen de su origen botánico, las condiciones ambientales y los procesos de producción.
 
-Por ello, no identificaremos una miel como monofloral ni atribuiremos características concretas sin evidencias adecuadas.
+Por ello, no identificamos una miel como monofloral ni le atribuimos características concretas sin evidencias adecuadas.
 
-Investigaremos:
+La ficha de [miel y apicultura](/gastronomia/productos/miel/) estudia:
 
 - Historia de la apicultura local.
 - Plantas melíferas.
@@ -292,7 +287,7 @@ La ganadería ha contribuido al desarrollo de diferentes elaboraciones alimentar
 
 Los quesos, especialmente los vinculados a la leche de cabra, forman parte de las producciones artesanales que merece la pena investigar.
 
-Su estudio deberá diferenciar entre tradición histórica documentada, producción contemporánea y productos procedentes de territorios vecinos.
+El estudio de los [quesos](/gastronomia/productos/quesos/) diferencia entre tradición histórica documentada, producción contemporánea y productos procedentes de territorios vecinos.
 
 ### Jamones y embutidos
 
@@ -302,9 +297,7 @@ Chorizos, salchichones, jamones y otras elaboraciones forman parte de diferentes
 
 La matanza doméstica y sus prácticas asociadas poseen además un notable interés etnográfico.
 
-Investigaremos los métodos tradicionales, las diferencias entre localidades y su evolución.
-
-No confundiremos los productos elaborados en la Sierra de Francia con denominaciones de origen o indicaciones geográficas cuyo ámbito territorial y normativa sean diferentes.
+Las monografías de [jamón](/gastronomia/ganaderia-matanza/jamon/) y [embutidos](/gastronomia/ganaderia-matanza/embutidos/) estudian los métodos tradicionales, las condiciones naturales de curación, la experiencia productiva serrana y su evolución. La calidad y el saber hacer locales no dependen de que un productor esté adherido a una denominación concreta; las certificaciones deben identificarse por separado, sin atribuirlas a quien no las ostenta.
 
 ### Setas y hongos comestibles
 
@@ -320,7 +313,7 @@ La recolección requiere conocer la normativa aplicable y realizar una identific
 
 No recomendamos consumir hongos silvestres basándose únicamente en fotografías, descripciones generales o herramientas de identificación automatizada.
 
-Las fichas científicas de las especies se desarrollarán en Flora y fauna.
+La sección de [hongos y líquenes](/flora-fauna/hongos-liquenes/) reúne la documentación científica complementaria.
 
 ---
 
@@ -332,20 +325,21 @@ La repostería constituye una parte importante de la cultura gastronómica serra
 
 Numerosas elaboraciones están vinculadas a celebraciones, acontecimientos familiares y tradiciones locales.
 
-Entre los dulces que merecen investigación se encuentran:
+El recetario incluye cinco dulces tradicionales:
 
-- Perrunillas.
-- Rosquillas fritas.
-- Sacatrapos.
-- Floretas.
-- Ñuegados.
-- Otras elaboraciones documentadas en los pueblos.
+- [Perrunillas](/gastronomia/recetario/perrunillas/).
+- [Rosquillas fritas](/gastronomia/recetario/rosquillas/).
+- [Sacatrapos](/gastronomia/recetario/sacatrapos/).
+- [Floretas](/gastronomia/recetario/floretas/).
+- [Nuégados o ñuégados](/gastronomia/recetario/nuegados/).
+
+El estudio de los [dulces serranos](/gastronomia/reposteria/dulces/) reúne otras elaboraciones documentadas.
 
 No todos estos dulces son exclusivos de la Sierra de Francia.
 
 Su interés reside en las variantes locales, las recetas transmitidas entre generaciones y los contextos culturales en los que se elaboran.
 
-La investigación permitirá documentar ingredientes, técnicas, denominaciones y diferencias entre localidades.
+Las [variantes familiares](/gastronomia/reposteria/recetas-locales/) documentan ingredientes, técnicas, denominaciones y diferencias entre localidades.
 
 ---
 
@@ -427,9 +421,9 @@ La producción alimentaria actual forma parte de la vida económica del territor
 
 Pequeños agricultores, ganaderos, apicultores, bodegas, almazaras, queserías, panaderías y otros establecimientos contribuyen a mantener actividades relacionadas con la alimentación.
 
-Su estudio permitirá comprender tanto la continuidad de determinadas tradiciones como las transformaciones contemporáneas.
+Su estudio ayuda a comprender tanto la continuidad de determinadas tradiciones como las transformaciones contemporáneas.
 
-Cuando documentemos productores concretos, distinguiremos entre:
+El [apartado de productores](/gastronomia/patrimonio-agroalimentario/productores/) distingue entre:
 
 - Historia de la actividad.
 - Productos elaborados.
@@ -454,7 +448,7 @@ Sin embargo, la experiencia gastronómica no debe reducirse a una lista de estab
 
 Los productos y platos poseen un contexto cultural que merece ser explicado.
 
-La sección de Turismo reunirá propuestas prácticas, experiencias y establecimientos cuando dispongamos de información contrastada.
+La sección de [Turismo](/turismo/) orienta al visitante y continuará desarrollando propuestas prácticas, experiencias y establecimientos con información contrastada.
 
 Esta sección de Gastronomía conservará el conocimiento principal sobre recetas, productos y tradiciones.
 
@@ -496,9 +490,7 @@ La gastronomía se relaciona con numerosas áreas del atlas.
 - [Parque Natural](/parque-natural/): ecosistemas y aprovechamientos tradicionales.
 - [Lugares de interés](/lugares/): enclaves relacionados con la producción y el patrimonio alimentario.
 
-Cada materia tendrá su espacio principal de investigación.
-
-Esta página proporcionará una visión general y enlazará a los contenidos especializados cuando estén disponibles.
+Cada materia conserva su espacio principal de investigación. Esta página proporciona una visión general y enlaza a los contenidos especializados del Atlas.
 
 ---
 
