@@ -55,6 +55,8 @@ No debe identificarse aquel cerdo doméstico automáticamente con el cerdo ibér
 
 ## La matanza como trabajo colectivo y como reserva
 
+[La matanza tradicional: trabajo familiar, memoria y peditorios](/gastronomia/ganaderia-matanza/matanza/).
+
 El sacrificio del cerdo para abastecer a un hogar permitía obtener en un periodo breve materias primas con destinos muy distintos. Algunas se consumían frescas, otras se transformaban y otras necesitaban condiciones de conservación durante periodos más prolongados.
 
 La matanza se asocia tradicionalmente al tiempo frío. Antes de que los hogares dispusieran de refrigeración moderna, las temperaturas estacionales influían en las posibilidades de manipular y conservar los alimentos. No obstante, la climatología por sí sola no garantiza condiciones higiénicas adecuadas.
