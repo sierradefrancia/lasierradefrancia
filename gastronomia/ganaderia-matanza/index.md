@@ -87,6 +87,8 @@ El proceso permite reconocer conexiones con otros productos del territorio. Acei
 
 ## El ganado que proporciona otros alimentos
 
+[De los pastos a la mesa: ganadería serrana](/gastronomia/ganaderia-matanza/ganaderia/).
+
 La identificación de la gastronomía serrana exclusivamente con el cerdo dejaría fuera una parte importante de sus relaciones agrarias. Cabras y ovejas proporcionan carne y pueden proporcionar leche para el consumo o la transformación. La existencia de sistemas pastoriles permite también comprender el desplazamiento de animales y personas entre diferentes espacios productivos.
 
 Los [quesos](/gastronomia/productos/quesos/) y los platos de [cabrito](/gastronomia/platos/cabrito/) muestran dos dimensiones de esa cadena alimentaria. La primera se relaciona con el aprovechamiento de la leche; la segunda, con la producción cárnica y sus formas culinarias. Su presencia en una mesa serrana no demuestra necesariamente la procedencia local de todos los ingredientes.
