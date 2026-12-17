@@ -34,6 +34,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 
 - [Cultura alimentaria](/gastronomia/cultura-alimentaria/): las relaciones entre la alimentación, la economía familiar, el paisaje, la memoria y las celebraciones.
 - [Productos de la tierra](/gastronomia/productos/): castañas, cerezas, aceite, miel, huerta, legumbres y quesos, desde la producción hasta la mesa.
+- [Vino y cultura vitivinícola](/gastronomia/vino/): Rufete, viñedos, bodegas, vendimias, cooperativas y DOP Sierra de Salamanca.
 
 La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
