@@ -94,3 +94,7 @@ La información técnica y las referencias documentales de la senda se concentra
 
 - [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
 - [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
+
+## Ascensión desde El Casarito
+
+El conocimiento local identifica esta vertiente entre las alternativas habitualmente frecuentadas para subir a la Peña de Francia. El aparcamiento amplio y una distancia considerada razonable contribuyen a su atractivo; el tránsito habitual ayuda a mantener visible la vereda. No se dispone de estadísticas comparativas, medición contrastada del trazado, desnivel ni comprobación actual de acceso y estacionamiento. Consultar las condiciones antes de salir. La frecuentación no garantiza seguridad ni mantenimiento. Véase [señalización y frecuentación](/rutas/planificacion/senalizacion/) y la [guía de ascensión](/rutas/montana/pena-de-francia/).
