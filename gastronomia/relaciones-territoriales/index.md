@@ -25,6 +25,7 @@ Estudiarlas no significa diluir la identidad de la Sierra en una gastronomía re
 - [Sierra de Béjar y Sierra de Francia](/gastronomia/relaciones-territoriales/sierra-de-bejar/): chacinería, redes comerciales y gastronomía de montaña.
 - [Campo Charro y Sierra de Francia](/gastronomia/relaciones-territoriales/campo-charro/): la dehesa, la ganadería y la transformación de alimentos.
 - [El Alagón y la Sierra de Francia](/gastronomia/relaciones-territoriales/alagon/): bancales, frutales, vegas y transformaciones del regadío.
+- [Intercambios comerciales y circulación de alimentos](/gastronomia/relaciones-territoriales/intercambios/): las mercancías, los arrieros y las relaciones históricas de abastecimiento.
 
 ## Un territorio de contacto
 
