@@ -32,6 +32,7 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 ### Carnes y hornos
 
 - [Cabrito cuchifrito](/gastronomia/recetario/cabrito-cuchifrito/): adobo de ajo, vino blanco y laurel y cocción gradual; adaptación de la guía gastronómica provincial.
+- [Hornazo](/gastronomia/recetario/hornazo/): masa con manteca, lomo, chorizo y jamón; fórmula documentada en la guía gastronómica provincial.
 
 ## Elegir qué cocinar
 
