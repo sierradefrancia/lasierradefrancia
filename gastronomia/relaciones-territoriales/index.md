@@ -24,6 +24,7 @@ Estudiarlas no significa diluir la identidad de la Sierra en una gastronomía re
 - [Las Hurdes y la Sierra de Francia](/gastronomia/relaciones-territoriales/hurdes/): cultivos, comercio y recetas compartidas, con especial atención a Rebollosa.
 - [Sierra de Béjar y Sierra de Francia](/gastronomia/relaciones-territoriales/sierra-de-bejar/): chacinería, redes comerciales y gastronomía de montaña.
 - [Campo Charro y Sierra de Francia](/gastronomia/relaciones-territoriales/campo-charro/): la dehesa, la ganadería y la transformación de alimentos.
+- [El Alagón y la Sierra de Francia](/gastronomia/relaciones-territoriales/alagon/): bancales, frutales, vegas y transformaciones del regadío.
 
 ## Un territorio de contacto
 
