@@ -25,4 +25,8 @@ La construcción de la cooperativa desde 1963 y la primera campaña atribuida a 
 [Jaime Herrera Maíllo, Las vendimias de la Sierra de Francia, 2015](https://mogarraz.es/_mgz_pdf/mogarraz_2015.pdf), extracto consultado el 24-11-2026.
 
 
+## Antecedentes administrativos
+
+El BOE recoge una Bodega Cooperativa Alcoholera San Isidro de Mogarraz en la [Orden de 31 de mayo de 1952](https://www.boe.es/gazeta/dias/1952/06/11/pdfs/BOE-1952-163.pdf#page=7) y una Cooperativa de Campo San Isidro en la [Orden de 16 de junio de 1956](https://www.boe.es/gazeta/dias/1956/07/04/pdfs/BOE-1956-186.pdf#page=13). Son antecedentes anteriores a las obras de 1963 recordadas por Herrera Maíllo. No se ha establecido la continuidad jurídica entre las entidades citadas. Véase [cooperativas vitivinícolas](/gastronomia/vino/cooperativas/).
+
 **Nota documental (17-12-2026):** cotejado el artículo original de Herrera Maíllo en *La Peña de Mogarraz*, n.º 11, pp. 59–60. Confirmados los datos citados como recuerdos del autor, incluida la unidad de carga, con la cautela sobre exactitud que el propio testimonio expresa.

@@ -100,6 +100,8 @@ En el patrimonio serrano interesan tanto los espacios de elaboración doméstica
 
 ## Cooperativas y economía: un cambio de escala
 
+[Cooperativas vitivinícolas: historia, documentación y transformación económica](/gastronomia/vino/cooperativas/).
+
 La creación de cooperativas permitió reunir parte de la cosecha de diferentes explotaciones y organizar recursos colectivos para elaborar, almacenar y vender vino. En una región de majuelos pequeños y dispersos, este cambio podía resultar decisivo para acceder a mercados más amplios.
 
 Los expedientes de Mogarraz y Villanueva del Conde aportan referencias que sitúan iniciativas de construcción de instalaciones cooperativas durante los años sesenta del siglo XX. El testimonio mogarreño atribuye el inicio de su obra a 1963 y la primera campaña a 1964/65; para Villanueva la información municipal sitúa el comienzo de las obras el 18 de junio de 1964.
@@ -145,4 +147,4 @@ El conocimiento de la viticultura no requiere consumir alcohol. Es posible compr
 - [Ruta del Vino Sierra de Francia: vendimia entre bancales](https://rutadelvinosierradefrancia.com/dop-sierra-de-salamanca/vendimia-entre-bancales-en-la-ruta-del-vino-sierra-de-francia/).
 - [Del bancal a la bodega, Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/articulos/bancal-bodega/) y [Vendimias y arriería de Mogarraz](/pueblos/conjuntos-historicos/mogarraz/articulos/vendimias-y-arrieros/).
 
-Se han consultado extractos del pliego, de las disposiciones históricas y de la documentación turística; las referencias locales se recuperan de sus respectivos expedientes. Las monografías de Rufete, otras variedades, denominación de origen, viñedos, bodegas, vendimia y cooperativas profundizarán por separado en esta documentación. No se atribuyen genealogías varietales ni certificaciones actuales sin contraste específico.
+Se han consultado extractos del pliego, de las disposiciones históricas y de la documentación turística; las referencias locales se recuperan de sus respectivos expedientes. Las monografías de Las monografías de Rufete, variedades, denominación de origen, viñedos, bodegas, vendimia y cooperativas profundizan en esta documentación. No se atribuyen genealogías varietales ni certificaciones actuales sin contraste específico.
