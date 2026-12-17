@@ -78,6 +78,12 @@ Las medidas merecen especial atención. La capacidad de un recipiente, las unida
 
 La cestería representa otra dimensión del patrimonio material. El aprovechamiento de la madera de castaño para elaborar cestos posee testimonios destacados en el cercano Montemayor del Río, donde existe un centro dedicado a este árbol. La Diputación de Salamanca relaciona esta artesanía con la cultura del castaño de las sierras salmantinas. Su presencia regional permite estudiar la conexión entre los recursos forestales y la fabricación de recipientes, sin dar por supuesto que todos los cestos conservados en la Sierra de Francia tengan idéntico origen.
 
+## Un testimonio de alfarería serrana
+
+La monografía *Alfares en Salamanca* recoge un caso concreto de fabricación de recipientes domésticos. Pedro Sánchez, conocido como Jerre, aprendió el trabajo del barro en el tejar de su padre en San Martín del Castañar. Se estableció posteriormente en Miranda del Castañar, donde elaboraba pucheros, cazuelas y calbocheros modelados a mano. El estudio sitúa su actividad en La Laguna e identifica la procedencia local del barro y el empleo de leña de roble y castaño para la cocción. Es un testimonio documentado de una producción artesanal concreta, no una descripción general de toda la cerámica serrana. La denominación calbochero merece conservarse diferenciada de otros nombres de utensilios hasta que pueda precisarse su uso mediante documentación adicional.
+
+Véase también la [transmisión del conocimiento gastronómico](/gastronomia/patrimonio-agroalimentario/transmision/).
+
 ## Los calboteros y las celebraciones otoñales
 
 Algunos utensilios están vinculados no solo a una técnica de cocina, sino también a momentos particulares del calendario cultural.
@@ -113,6 +119,8 @@ La observación en museos, el estudio de colecciones familiares y la documentaci
 - Pueblos de las Sierras de Salamanca, [Museo de la Casa Chacinera](https://www.sierrasdesalamanca.es/museo-de-la-casa-chacinera/).
 - Turismo Sierra de Francia, [Centro de Interpretación del Aceite](https://turismosierradefrancia.es/?page_id=8228).
 - Diputación de Salamanca, [Ruta de los lagares rupestres](https://turismo.lasalina.es/es/que-hacer/actividades-en-la-naturaleza/senderismo/ruta-de-los-lagares-rupestres).
+
+- Instituto de las Identidades, [Alfares en Salamanca](https://www.institutodelasidentidades.es/publicaciones/miletnio/01-Alfares-en-Salamanca.pdf), apartado Miranda del Castañar.
 
 ## Seguir explorando
 
