@@ -22,6 +22,7 @@ Estudiarlas no significa diluir la identidad de la Sierra en una gastronomía re
 ## Explorar las relaciones territoriales
 
 - [Las Hurdes y la Sierra de Francia](/gastronomia/relaciones-territoriales/hurdes/): cultivos, comercio y recetas compartidas, con especial atención a Rebollosa.
+- [Sierra de Béjar y Sierra de Francia](/gastronomia/relaciones-territoriales/sierra-de-bejar/): chacinería, redes comerciales y gastronomía de montaña.
 
 ## Un territorio de contacto
 
