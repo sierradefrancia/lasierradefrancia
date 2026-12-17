@@ -88,7 +88,7 @@ Arroyos, vegetación, caminos tradicionales y obras de arte contemporáneo forma
 
 El recorrido ofrece también una oportunidad para estudiar la relación histórica entre las poblaciones, los recursos hídricos y los aprovechamientos tradicionales del territorio.
 
-Su futura investigación abordará:
+La [monografía del Camino del Agua](/rutas/arte-naturaleza/camino-del-agua/) desarrolla estas dimensiones:
 
 - Historia y origen del recorrido.
 - Artistas y obras instaladas.
@@ -234,7 +234,7 @@ La senda está identificada en la información turística y ambiental de Castill
 
 Sin embargo, la accesibilidad real depende de las características del itinerario, su mantenimiento y las necesidades concretas de cada visitante.
 
-En la futura ficha detallada documentaremos:
+La ficha detallada distingue los datos documentados de las comprobaciones pendientes:
 
 - Tipo de firme.
 - Anchura útil del recorrido.
@@ -254,9 +254,9 @@ El Casarito es el lugar desde el que nace este atlas.
 
 Vivimos aquí, a las faldas de la Peña de Francia, y conocemos directamente el entorno de sus caminos y bosques.
 
-La Senda de los Castaños Centenarios será una de nuestras primeras rutas objeto de investigación detallada.
+La [Senda de los Castaños Centenarios](/rutas/forestales/castanos-centenarios/) dispone de una monografía específica que recoge la documentación técnica y las limitaciones de acceso.
 
-Podremos complementar la documentación oficial con observaciones sobre el terreno, fotografías propias y seguimiento de las condiciones del recorrido.
+La documentación oficial se puede complementar con observaciones de campo fechadas, fotografías propias y seguimiento de las condiciones del recorrido.
 
 Estas observaciones se identificarán como conocimiento directo, diferenciándolas de los datos científicos y administrativos procedentes de otras fuentes.
 
@@ -370,7 +370,7 @@ Algunos recorridos permiten descubrir especialmente la relación entre los puebl
 
 La arquitectura tradicional, los conjuntos históricos, las ermitas, los molinos, los antiguos espacios de trabajo y los paisajes agrícolas forman parte de una misma historia territorial.
 
-Esta sección conectará las rutas con las investigaciones de:
+Esta sección conecta las rutas con las investigaciones de:
 
 - Pueblos.
 - Historia.
@@ -464,7 +464,7 @@ No todas las personas buscan la misma experiencia.
 
 Algunas prefieren paseos breves por bosques o caminos accesibles. Otras desean recorridos culturales entre pueblos o itinerarios de montaña más exigentes.
 
-Por ello, desarrollaremos progresivamente formas de consultar las rutas según:
+Las guías temáticas permiten orientar la elección según:
 
 - Lugar de inicio.
 - Distancia y duración.
@@ -495,17 +495,9 @@ Nuestro objetivo será construir progresivamente un conocimiento útil, document
 
 ## Una sección en permanente desarrollo
 
-Comenzaremos dando especial atención a cinco recorridos:
+Los cuatro [Caminos de Arte en la Naturaleza](/rutas/arte-naturaleza/) y la [Senda de los Castaños Centenarios](/rutas/forestales/castanos-centenarios/) cuentan con desarrollo propio y son una puerta de entrada al conjunto. Se han añadido también las experiencias de descubrimiento del [Camino del Peñasco](/rutas/forestales/camino-del-penasco/) y el [Bosque Animado de Nava de Francia](/rutas/forestales/bosque-animado/), junto a guías de montaña, valles, patrimonio, caminos históricos y recorridos familiares.
 
-1. Camino del Agua.
-2. Asentadero–Bosque de los Espejos.
-3. Camino de las Raíces.
-4. Camino de los Prodigios.
-5. Senda de los Castaños Centenarios de El Casarito.
-
-Estos recorridos serán el punto de partida, no el límite de nuestro atlas.
-
-Posteriormente ampliaremos la investigación hacia otros caminos, pueblos, valles, montañas y territorios próximos.
+La [planificación](/rutas/planificacion/) reúne seis guías para preparar las excursiones: orientación, dificultad, señalización, meteorología, normativa y seguridad. Esta cobertura seguirá creciendo conforme se documenten nuevos caminos, variantes y condiciones de acceso.
 
 No publicaremos fichas completas de itinerarios sin disponer de información suficiente sobre sus características.
 

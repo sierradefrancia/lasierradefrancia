@@ -66,13 +66,11 @@ El otoño añade la transformación cromática de los árboles y la fructificaci
 
 En invierno, la pérdida del follaje facilita observar la arquitectura de las copas. Las heladas y la menor duración del día pueden condicionar el paseo. Para una persona con movilidad reducida, una superficie seca y estable puede ser más importante que la estación elegida.
 
-## El Camino del Peñasco y las futuras conexiones
+## El Camino del Peñasco y las conexiones forestales
 
-La documentación recopilada para la senda de los castaños menciona el Camino del Peñasco. Esta referencia justifica su incorporación al inventario de investigación, pero no permite todavía publicar una ficha técnica fiable.
+El [Camino del Peñasco](/rutas/forestales/camino-del-penasco/) dispone de una ficha específica basada en documentación autonómica y comarcal: aproximadamente 2 km, circuito de dificultad baja y 20 m de ascenso publicados. Comparte parte de la senda de los castaños, según documentación municipal, y permite descubrir las figuras de Tomé. Estas características no acreditan la accesibilidad de todo el circuito ni permiten calcular automáticamente una distancia combinada.
 
-Será necesario identificar el recorrido exacto, comprobar si existen variantes, determinar sus puntos de inicio y final y contrastar el desnivel, la longitud y el estado de la señalización. También interesa conocer qué tramos comparte con la senda adaptada.
-
-Hasta entonces no se recomienda como prolongación automática del circuito. Esta distinción permite ampliar el conocimiento del territorio sin convertir una referencia documental incompleta en una indicación de navegación.
+El [Bosque Animado de Nava de Francia](/rutas/forestales/bosque-animado/) constituye otra propuesta de descubrimiento, inaugurada en junio de 2026 y vinculada al relato de Navita. El enlace por el camino tradicional desde El Casarito aparece en información local; consultar su estado y planificar el regreso sin extrapolar los 3,2 km publicados para el Bosque Animado al desplazamiento completo.
 
 ## Organizar la visita
 
