@@ -17,6 +17,10 @@ Su estudio permite descubrir una parte del patrimonio gastronómico que no siemp
 
 El interés actual de estos aprovechamientos abarca la alimentación, la economía rural, la investigación etnobotánica, la restauración y el turismo de naturaleza. Todos ellos tienen un límite fundamental: la presencia de un organismo en el monte no implica que sea comestible, recolectable o apto para el consumo en unas condiciones determinadas.
 
+## Explorar los aprovechamientos silvestres
+
+- [Setas y cocina serrana](/gastronomia/silvestre/setas/): productos, platos documentados, maridajes y procedencia alimentaria.
+
 ## La despensa empieza en el paisaje
 
 Las diferencias de altitud, orientación, humedad y vegetación crean ambientes muy distintos dentro de la comarca. Un rebollar de una ladera fresca ofrece condiciones diferentes de las de un encinar mediterráneo, una vaguada húmeda o un pinar. La diversidad potencial de recursos no equivale, por ello, a una oferta uniforme en todo el territorio.
