@@ -22,6 +22,7 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 ### Ensaladas y platos de entrada
 
 - [Limón serrano](/gastronomia/recetario/limon-serrano/): cítricos, chorizo, huevo cocido y frito y aliño con vino; versión publicada en Mogarraz en 2018.
+- [Naranja serrana](/gastronomia/recetario/naranja-serrana/): ensalada de naranja sin limón, con chorizo, huevo cocido y ajo sofrito; adaptación práctica documentada.
 
 ## Elegir qué cocinar
 
@@ -29,7 +30,7 @@ El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras
 
 | Tipo de elaboración | Preparaciones y lecturas |
 |---|---|
-| Ensaladas y huerta | [Limón serrano](/gastronomia/platos/limon-serrano/), naranja serrana como preparación relacionada y [zorongollo](/gastronomia/platos/zorongollo/). |
+| Ensaladas y huerta | [Limón serrano](/gastronomia/platos/limon-serrano/), [naranja serrana](/gastronomia/recetario/naranja-serrana/) y [zorongollo](/gastronomia/platos/zorongollo/). |
 | Patatas y aprovechamiento | [Patatas meneás](/gastronomia/platos/patatas-meneas/) y [cocina de aprovechamiento](/gastronomia/platos/aprovechamiento/). |
 | Carnes y hornos | [Cabrito](/gastronomia/platos/cabrito/), [tostón](/gastronomia/platos/toston/) y [hornazo](/gastronomia/platos/hornazo/). |
 | Dulces de casa y fiesta | [Perrunillas, rosquillas, floretas y otras elaboraciones](/gastronomia/reposteria/dulces/), [sacatrapos y nuégados](/gastronomia/reposteria/recetas-locales/). |
