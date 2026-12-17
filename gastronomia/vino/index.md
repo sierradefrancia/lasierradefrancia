@@ -41,6 +41,8 @@ El [estudio de los cultivos serranos](/geografia/usos-suelo/cultivos/) desarroll
 
 ## Rufete: la variedad emblemática
 
+[Monografía de la Rufete: identidad, diversidad clonal y patrimonio vitícola](/gastronomia/vino/rufete/).
+
 La Rufete constituye una de las variedades de uva tinta con mayor significado territorial para la viticultura serrana. Su relevancia no procede únicamente de sus cualidades como materia prima, sino también de la continuidad de cepas y conocimientos que permite estudiar.
 
 La elaboración de un vino de Rufete depende de múltiples decisiones. El momento de cosecha, el estado del fruto, las condiciones de fermentación y el tiempo de contacto con las partes sólidas de la uva contribuyen a definir su perfil final. Por ello, identificar una variedad no equivale a determinar un sabor único para todos los vinos producidos con ella.
