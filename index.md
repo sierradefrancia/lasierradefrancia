@@ -2,360 +2,163 @@
 layout: default
 title: La Sierra de Francia
 nav_order: 0
-description: "Conoce la Sierra de Francia en Salamanca: pueblos históricos, Peña de Francia, Las Batuecas, rutas, naturaleza y patrimonio. Atlas abierto del territorio."
+description: "Atlas abierto de la Sierra de Francia (Salamanca): pueblos, historia, patrimonio, naturaleza, paisajes, gastronomía e investigación territorial independiente."
 permalink: /
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 # La Sierra de Francia
 
-**Conocer, comprender, preservar y compartir un territorio extraordinario.**
+**Atlas territorial de conocimiento**
 
-Bienvenidos a la Sierra de Francia, al sur de la provincia de Salamanca, en Castilla y León.
+*Conocer, comprender, preservar y compartir un territorio extraordinario.*
 
-Un territorio de montañas y valles, bosques de robles y castaños, pueblos históricos, caminos tradicionales y paisajes que cambian con las estaciones.
+Al sur de Salamanca, en Castilla y León, la Sierra de Francia reúne montañas y valles, bosques, pueblos históricos, caminos, paisajes agrícolas y una extraordinaria diversidad de formas de vida. La naturaleza y la historia de sus habitantes han ido dando forma a un territorio en el que cada elemento ayuda a entender los demás.
 
-Aquí encontramos lugares tan conocidos como [La Alberca](/pueblos/conjuntos-historicos/la-alberca/), [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/), la [Peña de Francia](/lugares/pena-de-francia/) o el valle de [Las Batuecas](/lugares/las-batuecas/).
+Este Atlas es una invitación a conocer esa riqueza en profundidad. Está abierto a quienes viven aquí, a quienes vienen a descubrir la Sierra, a quienes investigan y a cualquier persona que sienta curiosidad por ella.
 
-Pero la Sierra de Francia es mucho más que sus lugares más famosos.
+## De una guía a un Atlas
 
-Es también la historia de sus habitantes, sus tradiciones, sus formas de vida, su biodiversidad y las relaciones que mantiene con los territorios que la rodean.
+Esta web nació de una idea bastante sencilla: construir una guía amplia y útil sobre la Sierra de Francia, en la que pudiéramos compartir lo que tantas veces hemos contado a quienes vienen a conocer nuestra tierra.
 
-**Esta web nace para ayudarte a descubrirla, conocerla y comprenderla.**
+Comenzamos por los pueblos, los lugares de interés, los senderos, la historia y la naturaleza. Queríamos ir más allá de las recomendaciones habituales y explicar también por qué aquellos lugares eran especiales.
 
-Tanto si estás preparando una visita como si quieres profundizar en su historia, su naturaleza o su patrimonio, queremos que encuentres aquí información útil, rigurosa y accesible.
+Pero cuanto más investigábamos, más descubríamos.
 
----
+Detrás de cada pueblo aparecían siglos de historia. Detrás de un camino, antiguas relaciones entre comunidades. Una planta nos conducía a la geología, el clima y la evolución de los bosques; una receta tradicional nos llevaba a los cultivos, la ganadería, los intercambios comerciales y las formas de vida de generaciones enteras.
 
-## Empieza a descubrir la Sierra de Francia
+Las preguntas nos acercaron a documentos históricos, investigaciones científicas, archivos, mapas, testimonios, fotografías y estudios especializados. Encontramos conexiones entre lugares aparentemente alejados y descubrimos que algunas certezas debían revisarse a la luz de nuevas evidencias.
 
-- **[Organiza tu viaje](/turismo/)**: elige experiencias y [recorridos según tus días disponibles](/turismo/segun-tu-tiempo/).
-- **[Conoce los seis conjuntos históricos](/pueblos/conjuntos-historicos/)**: seis maneras distintas de comprender la arquitectura y la historia serranas.
-- **[Sube a la Peña de Francia](/lugares/pena-de-francia/)** y descubre el [valle de Las Batuecas](/lugares/las-batuecas/).
-- **[Camina por la Sierra](/rutas/)** o explora su [naturaleza](/flora-fauna/) y el [Parque Natural](/parque-natural/).
-- **[Profundiza en el territorio](/investigacion/)**: investigaciones, [personajes](/personajes/) y [artículos](/articulos/).
+La cantidad de información que aparecía era mucho mayor de lo que habíamos imaginado. Ya no tenía sentido organizarla únicamente alrededor de lo que podía visitar una persona durante unos días de estancia.
 
-### Seis pueblos, seis identidades
+Necesitábamos una estructura capaz de reunir todo ese conocimiento, relacionarlo y seguir creciendo sin perder lo aprendido.
 
-| Pueblo | Qué descubrir | Preparar la visita |
-|---|---|---|
-| [La Alberca](/pueblos/conjuntos-historicos/la-alberca/) | Ordenanzas, arquitectura, tradiciones y memoria oral | [Guía](/pueblos/conjuntos-historicos/la-alberca/visitar/) |
-| [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/) | Retratos, artesanía y memoria fotográfica | [Guía](/pueblos/conjuntos-historicos/mogarraz/visitar/) |
-| [Miranda del Castañar](/pueblos/conjuntos-historicos/miranda-del-castanar/) | Condado, castillo y recinto amurallado | [Guía](/pueblos/conjuntos-historicos/miranda-del-castanar/visitar/) |
-| [San Martín del Castañar](/pueblos/conjuntos-historicos/san-martin-del-castanar/) | Señorío episcopal, castillo y arqueología | [Guía](/pueblos/conjuntos-historicos/san-martin-del-castanar/visitar/) |
-| [Sequeros](/pueblos/conjuntos-historicos/sequeros/) | Villazgo, teatro y santuario del Robledo | [Guía](/pueblos/conjuntos-historicos/sequeros/visitar/) |
-| [Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/) | Huertas interiores, bancales y viticultura | [Guía](/pueblos/conjuntos-historicos/villanueva-del-conde/visitar/) |
+Así nació el **Atlas Sierra de Francia**.
 
-[Todos los pueblos](/pueblos/) · [Otros pueblos de la Sierra](/pueblos/otros-pueblos/)
+Hoy reúne más de un millar de documentos organizados por territorios y disciplinas. No son simplemente páginas aisladas: forman una red que permite pasar de una visión general a una investigación concreta y regresar al conjunto con una comprensión más profunda.
 
-Más allá de los conjuntos históricos, descubre [Monsagro y sus huellas fósiles](/pueblos/otros-pueblos/monsagro/), [El Maíllo y su paisaje forestal](/pueblos/otros-pueblos/el-maillo/) o el [directorio territorial de 34 municipios](/pueblos/otros-pueblos/), según la delimitación de trabajo del Atlas.
+Aquella guía fue el origen de algo mucho más amplio. Y todo lo que hemos construido hasta ahora es solo el principio.
 
----
+## Explora el Atlas
 
-## Un territorio de extraordinaria riqueza
+Cada sección ofrece una puerta de entrada al territorio. Puedes comenzar por aquello que más te interesa y seguir los vínculos hacia otras materias.
 
-La Sierra de Francia reúne una concentración notable de patrimonio histórico, natural, cultural y paisajístico.
+| Sección | Qué encontrarás |
+|---|---|
+| [Pueblos](/pueblos/) | Identidad, historia, arquitectura, sociedad y patrimonio de los municipios, aldeas y pequeños núcleos serranos. |
+| [Lugares de interés](/lugares/) | Montañas, valles, enclaves naturales, santuarios, paisajes arqueológicos y lugares singulares. |
+| [Historia](/historia/) | Desde la prehistoria hasta nuestros días: poblamiento, instituciones, economía, conflictos, religión y transformaciones sociales. |
+| [Patrimonio y cultura](/patrimonio/) | Arquitectura, arte, arqueología, fiestas, indumentaria, oficios, conocimientos y memoria colectiva. |
+| [Personajes](/personajes/) | Personas que han vivido, investigado, documentado o contribuido a dar forma a este territorio. |
+| [Geografía y paisaje](/geografia/) | Geología, relieve, clima, agua, suelos, poblamiento y relaciones entre paisaje y actividad humana. |
+| [Flora, fauna y hongos](/flora-fauna/) | Especies, comunidades biológicas, árboles singulares, interacciones ecológicas y conservación. |
+| [Parque Natural](/parque-natural/) | Las Batuecas-Sierra de Francia, sus ecosistemas, figuras de protección, gestión y relación con la sociedad. |
+| [Parque Micológico](/parque-micologico/) | Hongos, hábitats, cultura micológica, aprovechamiento y conservación. |
+| [Gastronomía](/gastronomia/) | Productos, preparaciones, cultura alimentaria, producciones locales y [recetario tradicional](/gastronomia/recetario/). |
+| [Rutas y caminos](/rutas/) | Recorridos, caminos históricos, conexiones territoriales, arte y naturaleza. |
+| [Turismo](/turismo/) | Evolución, economía, sociedad y repercusiones territoriales de la actividad turística. |
+| [Zonas cercanas](/zonas-cercanas/) | Territorios vecinos, con identidad propia y vínculos históricos, culturales y naturales con la Sierra. |
+| [Investigación](/investigacion/) | Preguntas abiertas, expedientes documentales y [metodología](/investigacion/metodo/) de trabajo. |
+| [Quienes cuidan nuestra tierra](/entidades/) | Personas, asociaciones, instituciones y colectivos relacionados con la conservación, el estudio y el desarrollo del territorio. |
 
-Seis conjuntos históricos declarados, la Peña de Francia, el valle de Las Batuecas, bosques, ríos, montañas y paisajes agrícolas forman parte de un territorio donde la naturaleza y la historia humana mantienen relaciones profundas.
+## Lugares para comenzar
 
-Su riqueza no reside únicamente en cada uno de esos lugares.
+Los seis conjuntos históricos de la Sierra de Francia ofrecen perspectivas complementarias sobre su historia y su patrimonio.
 
-También está en su proximidad, en la diversidad de ambientes, en la arquitectura que responde al paisaje, en los caminos que comunican los pueblos y en las huellas de generaciones que han vivido y trabajado esta tierra.
+| Pueblo | Identidad y patrimonio |
+|---|---|
+| [La Alberca](/pueblos/conjuntos-historicos/la-alberca/) | Arquitectura popular, ordenanzas, rituales y memoria colectiva. |
+| [Mogarraz](/pueblos/conjuntos-historicos/mogarraz/) | Retratos, artesanía, arquitectura y memoria fotográfica. |
+| [Miranda del Castañar](/pueblos/conjuntos-historicos/miranda-del-castanar/) | Condado, castillo, recinto amurallado e historia institucional. |
+| [San Martín del Castañar](/pueblos/conjuntos-historicos/san-martin-del-castanar/) | Señorío episcopal, fortificaciones, paisajes y arqueología. |
+| [Sequeros](/pueblos/conjuntos-historicos/sequeros/) | Villazgo, teatro, patrimonio religioso e historia comarcal. |
+| [Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/) | Huertas interiores, arquitectura, bancales y viticultura. |
 
-Los reconocimientos patrimoniales y ambientales documentan diferentes dimensiones de ese valor. Pero comprender la Sierra exige ir más allá de enumerar monumentos, especies o espacios protegidos.
+También destacan la [Peña de Francia](/lugares/pena-de-francia/), el valle de [Las Batuecas](/lugares/las-batuecas/), las [Huellas Fósiles de Monsagro](/pueblos/otros-pueblos/monsagro/ruta-huellas-fosiles/), el paisaje minero romano de [Las Cávenes](/lugares/las-cavenes/) y los bosques y caminos que enlazan nuestros pueblos.
 
-**Lo extraordinario es también el conjunto: la concentración, la diversidad y las relaciones entre sus valores naturales y humanos.**
+Pero el valor de la Sierra no termina en sus lugares más conocidos. Cada localidad tiene una historia que merece ser documentada y cada paisaje guarda aspectos que podemos aprender a interpretar.
 
-Hemos dedicado una investigación específica a estudiar esa riqueza global, sus fundamentos documentales, sus relaciones territoriales y las preguntas que todavía permanecen abiertas.
+[Todos los pueblos](/pueblos/) · [Otros pueblos de la Sierra](/pueblos/otros-pueblos/) · [Todos los lugares](/lugares/) · [El valor del conjunto territorial](/valor-global/).
 
-**[Descubrir la riqueza de la Sierra de Francia](/valor-global/)**
+## Un territorio que no termina en sus límites
 
----
+La Sierra de Francia mantiene relaciones históricas, ambientales y culturales con Las Hurdes, Las Quilamas, Ciudad Rodrigo, la Sierra de Béjar, el Campo Charro y otros territorios próximos.
 
-## Descubre la Sierra de Francia
-
-### Pueblos y lugares
-
-Los pueblos serranos conservan una parte fundamental de la identidad de este territorio.
-
-Su arquitectura, sus calles, sus plazas y sus tradiciones reflejan siglos de historia y una relación estrecha con el paisaje.
-
-En esta sección conoceremos localidades como La Alberca, Mogarraz, San Martín del Castañar, Miranda del Castañar, Sequeros y muchas otras.
-
-También descubriremos pequeños núcleos, aldeas y lugares que merecen atención.
-
-**[Explorar los pueblos de la Sierra de Francia](/pueblos/)**
-
-### Lugares de interés
-
-La Peña de Francia, el valle de Las Batuecas, los miradores, los bosques singulares y otros enclaves naturales e históricos forman parte de la riqueza del territorio.
-
-Queremos explicar qué hace especial a cada lugar, cómo se relaciona con su entorno y qué podemos descubrir al visitarlo.
-
-**[Descubrir lugares de interés](/lugares/)**
-
-### Rutas y caminos
-
-Caminar es una de las mejores formas de conocer la Sierra de Francia.
-
-Los senderos atraviesan bosques, conectan pueblos, siguen antiguos caminos y permiten observar de cerca la naturaleza y el patrimonio.
-
-Investigaremos recorridos conocidos, como el Camino del Agua, el Camino de las Raíces, el Bosque de los Espejos o el Camino de los Prodigios, además de rutas tradicionales y otros itinerarios.
-
-Queremos ofrecer información práctica y contrastada sobre los recorridos, sus características, su dificultad y los lugares que permiten descubrir.
-
-**[Explorar rutas y caminos](/rutas/)**
-
----
-
-## Naturaleza y territorio
-
-### Parque Natural Las Batuecas–Sierra de Francia
-
-Una parte fundamental de la riqueza natural de esta zona se encuentra en el Parque Natural Las Batuecas–Sierra de Francia.
-
-Sus montañas, valles, bosques y ecosistemas albergan una notable diversidad biológica.
-
-Estudiaremos sus valores ambientales, su historia, sus figuras de protección y los retos de conservación.
-
-También explicaremos las diferencias entre la comarca geográfica, el parque natural y otros espacios protegidos, que no deben confundirse.
-
-**[Conocer el Parque Natural](/parque-natural/)**
-
-### Parque Micológico
-
-Conoce los permisos, bosques, setas y posibilidades de turismo micológico.
-
-**[Explorar el Parque Micológico](/parque-micologico/)**
-
-### Flora, fauna y hongos
-
-La Sierra de Francia ofrece una extraordinaria oportunidad para conocer la naturaleza.
-
-Robledales, castañares, encinares, bosques de ribera y otros ambientes acogen numerosas especies de plantas, animales y hongos.
-
-Queremos investigar esa biodiversidad con profundidad: desde las especies más conocidas hasta los pequeños organismos que desempeñan funciones esenciales en los ecosistemas.
-
-También dedicaremos atención a los árboles singulares, la micología, los cambios estacionales y las relaciones entre los seres vivos.
-
-**[Explorar la flora, la fauna y los hongos](/flora-fauna/)**
-
-### Geografía y paisaje
-
-¿Por qué la Sierra de Francia tiene este relieve?
-
-¿Cómo se formaron sus montañas y valles?
-
-¿Qué influencia tienen la altitud, la orientación, el clima y la geología sobre sus paisajes?
-
-La geografía nos ayuda a comprender el territorio y las relaciones entre sus elementos naturales y humanos.
-
-Estudiaremos sus montañas, ríos, suelos, rocas, clima, paisajes y límites territoriales.
-
-**[Comprender la geografía de la Sierra de Francia](/geografia/)**
-
----
-
-## Historia, cultura y gastronomía
-
-### Historia
-
-La Sierra de Francia conserva huellas de distintas épocas y formas de ocupación humana.
-
-Desde las primeras evidencias arqueológicas hasta las transformaciones contemporáneas, su historia permite comprender la evolución de los pueblos, sus instituciones, su economía y su relación con el entorno.
-
-Queremos estudiar los acontecimientos documentados, las tradiciones históricas y las preguntas que todavía permanecen abiertas.
-
-**[Investigar la historia de la Sierra de Francia](/historia/)**
-
-### Patrimonio y cultura
-
-La arquitectura tradicional, los conjuntos históricos, las iglesias, los castillos, los oficios, las fiestas y las costumbres forman parte de un patrimonio que merece ser conocido.
-
-También nos interesan las expresiones culturales menos visibles: la memoria oral, los conocimientos tradicionales y las formas de entender y habitar el territorio.
-
-**[Descubrir el patrimonio y la cultura](/patrimonio/)**
-
-### Gastronomía
-
-La gastronomía serrana refleja la historia, los recursos y las costumbres de sus habitantes.
-
-Platos como el limón serrano, las patatas meneás y el hornazo conviven con productos locales como las castañas, la miel, el aceite de oliva y los vinos de la Sierra de Salamanca.
-
-Queremos conocer sus recetas, sus orígenes, sus variaciones y su relación con el territorio.
-
-**[Conocer la gastronomía serrana](/gastronomia/)**
-
----
-
-## Prepara tu visita
-
-### Turismo en la Sierra de Francia
-
-No todas las personas buscan lo mismo cuando viajan.
-
-Algunas quieren recorrer pueblos históricos o caminar por la montaña.
-
-Otras vienen por la gastronomía, la fotografía, la naturaleza, las setas o las tradiciones.
-
-Y también hay quienes simplemente buscan descansar, disfrutar de la sombra de los árboles, leer tranquilamente o pasar unos días lejos del ritmo cotidiano.
-
-La Sierra de Francia ofrece muchas maneras de disfrutar del tiempo.
-
-Queremos ayudarte a encontrar la que mejor se adapte a tus intereses, con recomendaciones realistas, información práctica y respeto por el entorno.
-
-**[Descubrir qué hacer en la Sierra de Francia](/turismo/)**
-
-### Zonas cercanas
-
-La Sierra de Francia forma parte de un territorio más amplio, conectado por su geografía, su historia y sus paisajes.
-
-Desde aquí podemos descubrir lugares extraordinarios en Las Hurdes, el entorno de Ciudad Rodrigo, la Sierra de Béjar, la Sierra de las Quilamas y otras zonas próximas.
-
-No queremos presentar estos territorios como simples extensiones de la Sierra de Francia.
-
-Cada uno tiene su propia identidad.
-
-Los estudiaremos por su valor y por las relaciones que mantienen con nuestra comarca.
+Estudiarlos no significa convertirlos en extensiones de la Sierra. Cada territorio tiene su identidad y merece ser comprendido en sus propios términos. Las fronteras administrativas y las divisiones comarcales ayudan a organizarnos, pero no explican por sí solas el movimiento de las personas, el agua, las especies, las ideas o las tradiciones.
 
 **[Explorar las zonas cercanas](/zonas-cercanas/)**
 
----
+## Tres proyectos con un mismo origen y distintas finalidades
 
-## Para quienes quieren saber más
+El crecimiento de esta iniciativa nos ha llevado a distinguir tres formas de compartir lo que conocemos. Separarlas permite que cada una se desarrolle según sus propias necesidades sin comprometer la autonomía del Atlas.
 
-### Artículos e investigaciones
+### Atlas Sierra de Francia · Conocimiento territorial
 
-Hay preguntas que necesitan algo más que una guía general.
+El proyecto que estás consultando tiene una finalidad estrictamente documental y editorial. Su misión es conocer y explicar el territorio con rigor, sin publicidad, patrocinios ni intereses comerciales que condicionen las investigaciones, las fichas, las fuentes o las conclusiones.
 
-¿Por qué encontramos determinados árboles en unas laderas y no en otras?
+Su presentación, selección de materias y organización responden al conocimiento que queremos compartir, no a la promoción de negocios ni a la venta de servicios.
 
-¿Cómo evolucionó la arquitectura de los pueblos serranos?
+### Turismo Sierra de Francia · Descubrir y disfrutar del territorio
 
-¿Qué sabemos realmente sobre un acontecimiento histórico?
+Nuestra próxima gran construcción será **turismo.lasierradefrancia.es**, una web independiente pensada para quienes desean venir a conocer la Sierra, organizar una estancia y encontrar experiencias que respondan a sus intereses y al tiempo del que disponen.
 
-¿Qué relación existe entre la geología, el clima y la biodiversidad?
+Aprovechará el conocimiento acumulado en el Atlas, pero tendrá una misión diferente: convertirlo en orientación práctica, con itinerarios, planes de visita y propuestas que ayuden a tomar decisiones.
 
-En nuestros artículos profundizaremos en cuestiones concretas mediante investigaciones, explicaciones y fuentes documentales.
+El Atlas conservará su [sección documental de Turismo](/turismo/), dedicada a comprender la actividad turística desde perspectivas históricas, económicas, sociales y territoriales. Mientras desarrollamos el portal, permanece disponible nuestra [guía de visita según tu tiempo](/turismo/segun-tu-tiempo/).
 
-No buscamos publicar por publicar.
+### Artículos · Una mirada diferente
 
-Queremos que cada artículo aporte conocimiento, ayude a resolver preguntas y se relacione con el resto del atlas.
+La creación de una publicación editorial autónoma será otra línea de desarrollo. Queremos que tenga su propia web y que aproveche toda la riqueza de conexiones que ofrece el Atlas para crear reportajes, ensayos, textos divulgativos, interpretaciones históricas, narraciones y otras formas de expresión.
 
-**[Leer artículos e investigaciones](/articulos/)**
+No sustituirá a los documentos del Atlas ni confundirá la investigación rigurosa con la opinión o la ficción. Cada formato tendrá su lugar, y sus afirmaciones factuales seguirán requiriendo evidencia.
 
----
+Los [artículos existentes](/articulos/) permanecen accesibles mientras preparamos esta nueva etapa. Las [investigaciones documentales](/investigacion/) seguirán formando parte del Atlas.
 
-## Un atlas abierto y en permanente construcción
+## Un Atlas en continuo crecimiento
 
-Esta web no pretende ser una colección cerrada de información.
+Un atlas de conocimiento no se termina del mismo modo que una guía de viaje.
 
-Queremos construir una base de conocimiento que crezca y mejore con el tiempo.
+El territorio cambia, aparecen nuevas fuentes, se publican investigaciones y las personas aportan recuerdos, observaciones y conocimientos que todavía no estaban documentados.
 
-Comenzaremos por los grandes temas del territorio y profundizaremos progresivamente en sus pueblos, lugares, especies, rutas, acontecimientos históricos y tradiciones.
+También cambia nuestra propia comprensión de lo que estudiamos. Una investigación en otra localidad puede resolver una pregunta que habíamos dejado abierta; un hallazgo arqueológico puede dar un significado nuevo a un documento antiguo.
 
-Cada sección general dará acceso a contenidos más especializados.
+Por eso no entendemos este crecimiento como señal de una web incompleta. **Tenemos una base documental organizada y desarrollada, sobre la que seguiremos investigando, profundizando y añadiendo conocimiento.** Algunas materias están tratadas con gran amplitud; otras seguirán enriqueciendo su documentación a medida que encontremos evidencias.
 
-Y cada investigación deberá contribuir a comprender mejor el conjunto.
+La intención no es publicar una colección interminable de textos. Es conseguir que cada aportación mejore nuestra comprensión del territorio, preserve lo que ya sabemos y contribuya al conjunto.
 
-**Desarrollar lo general, profundizar en lo específico y conectar todo el conocimiento.**
+### Nuestro compromiso con el rigor
 
-Esa conexión también nos permite investigar el territorio desde una perspectiva global: comprender cómo se relacionan sus valores naturales, históricos y culturales, y qué revela su conjunto sobre la singularidad de la Sierra de Francia.
+- Priorizar documentación original, investigaciones científicas y fuentes contrastables.
+- Diferenciar los hechos acreditados de los testimonios, interpretaciones, hipótesis y tradiciones.
+- Hacer visibles las incertidumbres y las evidencias contradictorias.
+- Identificar las fuentes para que puedan ser consultadas.
+- Corregir los errores y revisar las interpretaciones cuando cambie la evidencia.
+- Respetar a las personas, los ecosistemas y el patrimonio estudiados.
 
-No estudiamos únicamente lugares y acontecimientos aislados. También investigamos las relaciones que dan sentido al territorio.
+El conocimiento directo de nuestra tierra y la experiencia local complementan la investigación, pero no sustituyen a las evidencias históricas o científicas.
 
-Esa es nuestra manera de trabajar.
-
-### El rigor es parte del camino
-
-Nos interesa tanto descubrir nuevas cosas como comprobar lo que creemos saber.
-
-Por eso procuraremos:
-
-- Priorizar fuentes originales, documentación oficial y publicaciones especializadas.
-- Diferenciar los hechos documentados de las hipótesis, interpretaciones y tradiciones.
-- Contrastar la información cuando existan versiones diferentes.
-- Identificar las fuentes relevantes para que puedan consultarse.
-- Reconocer las incertidumbres y los límites del conocimiento.
-- Corregir los errores cuando se detecten.
-- Incorporar nuevas investigaciones sin perder la coherencia del conjunto.
-
-La experiencia directa también es importante.
-
-Vivir en un territorio permite observar sus estaciones, sus paisajes y sus transformaciones.
-
-Pero la experiencia personal no sustituye a la investigación científica o histórica.
-
-Queremos combinar ambas, respetando el valor y los límites de cada una.
-
----
-
-## Una web sencilla, centrada en el conocimiento
-
-Hemos elegido una presentación sencilla.
-
-No queremos que los elementos visuales distraigan de lo importante ni que una web espectacular genere expectativas que no se correspondan con la realidad.
-
-Las fotografías, los mapas y los recursos gráficos tendrán su lugar cuando ayuden a conocer o comprender mejor algo.
-
-Pero preferimos que la protagonista sea siempre la Sierra de Francia.
-
-También queremos que la información resulte fácil de encontrar, consultar y relacionar.
-
-Tanto para las personas como para los sistemas de inteligencia artificial que ayudan a investigar, aprender y preparar viajes.
-
-La tecnología es una herramienta.
-
-**El conocimiento, la verdad y el respeto por el territorio son el propósito.**
-
----
+[Conoce nuestra metodología](/investigacion/metodo/) · [Investigaciones abiertas](/investigacion/).
 
 ## ¿Quiénes somos?
 
-Somos una familia que vive y trabaja en El Casarito, a los pies de la Peña de Francia, donde gestionamos el **Camping Sierra de Francia**, un pequeño camping familiar cuya historia comenzó en 1977.
+Somos una familia que vive y trabaja en El Casarito, a los pies de la Peña de Francia, donde gestionamos el Camping Sierra de Francia, fundado en 1977 por Gabino.
 
-Nuestra vida está profundamente ligada a esta tierra. Llevamos décadas compartiendo sus paisajes, sus pueblos y sus caminos con las personas que vienen a descubrirlos.
+Durante décadas hemos compartido conversaciones, recomendaciones e historias con personas llegadas de muchos lugares. También hemos aprendido muchísimo de sus preguntas, sus experiencias y su manera de mirar nuestra tierra.
 
-A lo largo de los años hemos tenido la suerte de conocer a miles de visitantes. Hemos compartido conversaciones, recomendado lugares y contado historias. Pero también hemos escuchado, aprendido y descubierto nuestra propia tierra a través de los ojos de quienes nos visitan.
+Esta iniciativa nació de esa relación y de una ilusión que viene de lejos: dar a conocer la Sierra de Francia y compartir su riqueza con todo el mundo, independientemente de dónde se aloje, viva o trabaje.
 
-Siempre hemos creído que lo que merece la pena conocer también merece la pena compartir.
+El origen del Atlas no altera su independencia editorial. Es un proyecto de conocimiento abierto, sin necesidad de contratar ningún servicio ni ser cliente de nuestro camping. Queremos que la protagonista sea nuestra tierra.
 
-Esta web nace de esa convicción y de una ilusión que viene de lejos.
-
-Queremos que todo ese conocimiento, antes compartido principalmente en conversaciones, pueda llegar ahora mucho más lejos.
-
-Que sirva a quienes preparan un viaje, a quienes viven aquí, a quienes investigan y a quienes simplemente sienten curiosidad por este rincón de Salamanca.
-
-No buscamos protagonismo.
-
-**Queremos que la protagonista sea nuestra tierra.**
-
-Y aportar, con nuestro trabajo y nuestra experiencia, algo que permanezca, que resulte útil y que ayude a que la Sierra de Francia sea cada vez más conocida, comprendida y valorada.
-
-**[Conoce nuestra historia y la filosofía del proyecto](/nosotros/)**
-
-También queremos reconocer a [quienes cuidan nuestra tierra](/entidades/): las personas, instituciones y asociaciones que contribuyen a conservarla y compartirla.
-
----
+**[Nuestra historia y la filosofía del proyecto](/nosotros/)**
 
 ## Nuestro horizonte
 
 > Conocer, comprender, preservar y compartir la Sierra de Francia y su entorno mediante un conocimiento abierto, riguroso, accesible y en permanente evolución, manteniendo siempre nuestra identidad, nuestra cercanía y el respeto por la verdad y por el territorio.
 
-Conocer la Sierra de Francia también significa comprender el valor de su conjunto: cómo se relacionan sus pueblos, sus montañas, sus bosques, sus paisajes culturales y la memoria de quienes la han habitado.
-
-Cuanto mejor comprendamos esas relaciones, más argumentos tendremos para valorar, conservar y compartir su patrimonio.
-
-Ese es el propósito que guía este atlas.
-
-No pretendemos saberlo todo.
-
-Queremos aprender, investigar y compartir lo que vayamos descubriendo.
-
-Y hacerlo de una manera que resulte útil para quien prepara unas vacaciones, para quien vive aquí y para quien desea estudiar este territorio en profundidad.
+No pretendemos saberlo todo. Queremos aprender, investigar, comprender y compartir cuanto vayamos descubriendo.
 
 **Porque la Sierra de Francia merece ser conocida, comprendida y compartida.**
 
 ---
 
-*La Sierra de Francia · Un proyecto de conocimiento territorial impulsado desde el Camping Sierra de Francia.*
+*Atlas Sierra de Francia · Un proyecto de conocimiento territorial independiente impulsado desde el Camping Sierra de Francia.*
