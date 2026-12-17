@@ -5,6 +5,7 @@ parent: Rutas de montaña
 grand_parent: Rutas y caminos
 permalink: /rutas/montana/pena-de-francia/
 last_modified_at: 2026-12-17
+description: "La Peña de Francia a pie: cómo elegir entre aproximaciones documentadas al santuario, comparar la exigencia y preparar el ascenso según las condiciones."
 ---
 
 # La Peña de Francia a pie

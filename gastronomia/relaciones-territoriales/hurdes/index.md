@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Las Hurdes y la Sierra de Francia
+title: "Gastronomía de Las Hurdes y la Sierra de Francia"
 parent: Relaciones territoriales
 grand_parent: Gastronomía
 nav_order: 1

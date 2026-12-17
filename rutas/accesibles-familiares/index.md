@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/accesibles-familiares/
 last_modified_at: 2026-12-17
+description: "Sendas adaptadas, paseos cortos y rutas familiares en la Sierra de Francia: elegir experiencias según movilidad, edad, tiempo y condiciones del grupo."
 ---
 
 # Rutas accesibles y familiares

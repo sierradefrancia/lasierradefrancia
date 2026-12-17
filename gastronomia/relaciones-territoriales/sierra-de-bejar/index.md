@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Sierra de Béjar y Sierra de Francia
+title: "Gastronomía de las sierras de Béjar y Francia"
 parent: Relaciones territoriales
 grand_parent: Gastronomía
 nav_order: 2

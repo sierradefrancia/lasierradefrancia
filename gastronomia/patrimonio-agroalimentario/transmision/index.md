@@ -124,3 +124,4 @@ Las recetas, los cultivos, la experiencia profesional y los recuerdos familiares
 - [Tradición oral](/patrimonio/inmaterial/tradicion-oral/)
 - [Memoria y transmisión del patrimonio](/patrimonio/proteccion-transmision/memoria/)
 - [Cocina doméstica](/gastronomia/cultura-alimentaria/cocina-domestica/)
+- [Cocina contemporánea y transmisión de la tradición](/gastronomia/patrimonio-agroalimentario/cocina-contemporanea/)

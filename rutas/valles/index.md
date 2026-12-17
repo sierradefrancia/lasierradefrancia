@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/valles/
 last_modified_at: 2026-12-16
+description: "Rutas y experiencias junto al agua en la Sierra de Francia: Las Batuecas, el río Francia y el Alagón, con sus paisajes y cambios estacionales."
 ---
 
 # Valles y ríos de la Sierra de Francia

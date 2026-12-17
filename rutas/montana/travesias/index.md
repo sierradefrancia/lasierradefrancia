@@ -5,6 +5,7 @@ parent: Rutas de montaña
 grand_parent: Rutas y caminos
 permalink: /rutas/montana/travesias/
 last_modified_at: 2026-12-16
+description: "Travesías de montaña por la Sierra de Francia: conexiones entre pueblos y paisajes, recorridos documentados, transporte y planificación de etapas."
 ---
 
 # Travesías de montaña en la Sierra de Francia

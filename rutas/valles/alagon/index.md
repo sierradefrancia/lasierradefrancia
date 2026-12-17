@@ -5,6 +5,7 @@ parent: Valles y ríos
 grand_parent: Rutas y caminos
 permalink: /rutas/valles/alagon/
 last_modified_at: 2026-12-16
+description: "Descubre los paisajes del Alagón desde Sotoserrano y otros entornos de la Sierra de Francia: confluencias, miradores y experiencias de visita."
 ---
 
 # El Alagón y sus paisajes fluviales

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Caminos ganaderos y vías pecuarias
-parent: Caminos históricos
+parent: "Rutas por caminos históricos"
 grand_parent: Rutas y caminos
 permalink: /rutas/historicas/ganaderos/
 last_modified_at: 2026-12-16

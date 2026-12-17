@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/culturales/
 last_modified_at: 2026-12-17
+description: "Rutas culturales por la Sierra de Francia: conjuntos históricos, patrimonio religioso, arqueología, paisajes de trabajo y experiencias interpretativas."
 ---
 
 # Rutas culturales y patrimoniales

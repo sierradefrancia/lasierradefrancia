@@ -1,10 +1,11 @@
 ---
 layout: default
-title: Caminos históricos
+title: "Rutas por caminos históricos"
 parent: Rutas y caminos
 has_children: true
 permalink: /rutas/historicas/
 last_modified_at: 2026-12-16
+description: "Conoce los caminos históricos serranos: peregrinaciones, arriería, vías ganaderas y antiguas comunicaciones entre pueblos, con criterios de visita."
 ---
 
 # Caminos históricos de la Sierra de Francia

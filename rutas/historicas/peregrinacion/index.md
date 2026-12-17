@@ -1,10 +1,11 @@
 ---
 layout: default
 title: Caminos de peregrinación
-parent: Caminos históricos
+parent: "Rutas por caminos históricos"
 grand_parent: Rutas y caminos
 permalink: /rutas/historicas/peregrinacion/
 last_modified_at: 2026-12-16
+description: "Caminos de peregrinación hacia la Peña de Francia: santuario, aproximaciones documentadas y claves para preparar una marcha por etapas."
 ---
 
 # Caminos de peregrinación hacia la Peña de Francia
@@ -59,4 +60,6 @@ La peregrinación puede realizarse en visitas sucesivas. Conocer los pueblos, es
 
 No se ha efectuado nuevo contraste externo. Quedan pendientes la historia documental de la peregrinación, la cartografía, la señalización y la organización de etapas actuales. Esta guía no certifica transitabilidad.
 
-[Volver a Caminos históricos](/rutas/historicas/).
+La [guía de rutas de patrimonio religioso](/rutas/culturales/religioso/) propone otras maneras de acercarse a los espacios de culto serranos.
+
+[Volver a Rutas por caminos históricos](/rutas/historicas/).

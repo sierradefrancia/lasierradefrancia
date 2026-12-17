@@ -5,6 +5,7 @@ parent: Valles y ríos
 grand_parent: Rutas y caminos
 permalink: /rutas/valles/batuecas/
 last_modified_at: 2026-12-16
+description: "Senderismo en Las Batuecas: compara paseos y recorridos documentados por el valle, su bosque y patrimonio, según tiempo, interés y exigencia."
 ---
 
 # Senderismo en Las Batuecas

@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/montana/
 last_modified_at: 2026-12-16
+description: "Guía de rutas de montaña en la Sierra de Francia: ascensiones a la Peña, GR 10, cordales y travesías, con criterios para elegir y preparar la visita."
 ---
 
 # Rutas de montaña de la Sierra de Francia

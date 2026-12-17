@@ -94,4 +94,6 @@ El paisaje vitícola puede leerse junto con los [cultivos y usos del suelo](/geo
 - UNESCO. [Arte de la construcción en piedra seca, conocimientos y técnicas](https://ich.unesco.org/es/RL/arte-de-la-construccion-en-piedra-seca-conocimientos-y-tecnicas-02106).
 - UNESCO. [Decisión 19.COM 7.b.57, ampliación de la inscripción de 2024](https://ich.unesco.org/en/Decisions/19.COM/7.b.57).
 
+Para profundizar en el ciclo de trabajo de la viña, consulta [la vendimia serrana](/gastronomia/vino/vendimia/).
+
 [Volver a Vino y cultura vitivinícola](/gastronomia/vino/).

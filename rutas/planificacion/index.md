@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/planificacion/
 last_modified_at: 2026-12-17
+description: "Cómo preparar una ruta por la Sierra de Francia: cartografía, distancia y desnivel, señalización, accesos, seguridad y elección del recorrido."
 ---
 
 # Planificar una ruta por la Sierra de Francia

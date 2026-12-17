@@ -5,6 +5,7 @@ parent: Rutas de montaña
 grand_parent: Rutas y caminos
 permalink: /rutas/montana/cordales/
 last_modified_at: 2026-12-16
+description: "Cordales y cumbres de la Sierra de Francia: La Hastiala, la Peña, el Paso de los Lobos y travesías documentadas para interpretar el relieve."
 ---
 
 # Cordales y cumbres de la Sierra de Francia
@@ -62,7 +63,7 @@ La guía de ASIDER recoge una etapa del GR 10 Norte entre La Alberca y Monsagro 
 
 La ficha autonómica Peña–Monsagro recoge 12,5 km. Los extremos son diferentes y no debe interpretarse la discrepancia como un error sin cotejar las geometrías. La travesía universitaria por la Hastiala constituye una tercera propuesta, distinta del GR 10.
 
-Para planificar una marcha por senderos documentados, consultar la [guía del GR 10](/rutas/montana/gr10/) y la [Peña de Francia a pie](/rutas/montana/pena-de-francia/). Para una experiencia forestal menos expuesta, valorar las [rutas forestales](/rutas/forestales/).
+Para planificar una marcha por senderos documentados, consultar la [guía del GR 10](/rutas/montana/gr10/) y la [Peña de Francia a pie](/rutas/montana/pena-de-francia/). Para organizar jornadas entre localidades, consulta las [travesías de montaña](/rutas/montana/travesias/). Para una experiencia forestal menos expuesta, valorar las [rutas forestales](/rutas/forestales/).
 
 ## Cuándo y cómo disfrutar de los cordales
 

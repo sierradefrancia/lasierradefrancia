@@ -5,6 +5,7 @@ parent: Rutas y caminos
 has_children: true
 permalink: /rutas/forestales/
 last_modified_at: 2026-12-17
+description: "Caminos forestales de la Sierra de Francia: El Casarito, castaños centenarios, robledales y experiencias de bosque según la estación y el recorrido."
 ---
 
 # Rutas forestales de la Sierra de Francia

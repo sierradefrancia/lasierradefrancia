@@ -88,5 +88,6 @@ El objetivo no es convertir cada paseo en un inventario científico, sino aprend
 - [Normativa y restricciones](/parque-micologico/permisos/normativa-y-restricciones/).
 - [Dónde se puede recolectar](/parque-micologico/permisos/donde-se-puede-recolectar/).
 - [Hongos y líquenes](/flora-fauna/hongos-liquenes/).
+- [Recolección responsable de recursos silvestres](/gastronomia/silvestre/recoleccion-responsable/), perspectiva complementaria desde la cultura alimentaria.
 
 Actualización editorial: 14 de diciembre de 2026. Las recomendaciones ecológicas y de seguridad complementan las condiciones oficiales, que deben consultarse antes de cada salida.

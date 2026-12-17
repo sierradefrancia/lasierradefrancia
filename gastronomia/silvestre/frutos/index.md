@@ -95,4 +95,6 @@ Esta monografía describe evidencias etnobotánicas y relaciones gastronómicas,
 - Inventario Español de los Conocimientos Tradicionales relativos a la Biodiversidad Agrícola (2018). [Cerezo, Prunus avium, pp. 241–255](https://www.mapa.gob.es/dam/mapa/contenido/agricultura/temas/medios-de-produccion/semillas-y-plantas-de-vivero/recursos-fitogeneticos-para-la-agricultura-y-la-alimentacion/docs/iectba_1_capitulos/capitulo_3_fichas_especies/tardio_etal2018_iectbavol1_241-255_prunusaviuml.pdf) y [Cereza Corazón Serrano, pp. 344–346](https://www.mapa.gob.es/dam/mapa/contenido/agricultura/temas/medios-de-produccion/semillas-y-plantas-de-vivero/recursos-fitogeneticos-para-la-agricultura-y-la-alimentacion/docs/iectba_1_capitulos/capitulo-3_fichas_variedades/tardio_etal2018_iectbavol1_344-346_prunusaviuml.pdf).
 - AESAN. [Conservas caseras: cómo aprovechar los alimentos de forma segura](https://aesan.gob.es/actualidad/actualidad-noticias/conservas_caseras).
 
+Lecturas relacionadas: [plantas silvestres y usos alimentarios documentados](/gastronomia/silvestre/plantas/) y [recolección responsable](/gastronomia/silvestre/recoleccion-responsable/).
+
 [Volver a Aprovechamientos silvestres](/gastronomia/silvestre/).

@@ -5,6 +5,7 @@ parent: Valles y ríos
 grand_parent: Rutas y caminos
 permalink: /rutas/valles/rio-francia/
 last_modified_at: 2026-12-16
+description: "El río Francia y sus caminos: paisajes agrícolas, pueblos, Camino del Agua y criterios para organizar visitas al valle según la estación."
 ---
 
 # El río Francia y sus caminos
@@ -74,5 +75,7 @@ No retirar frutos de propiedades privadas, alterar muros ni recoger elementos de
 ## Fuentes y cuestiones pendientes
 
 Se ha reutilizado la ficha del Camino del Agua del Atlas, con sus referencias al proyecto provincial de señalización y al folleto original de la Diputación, y el conocimiento local sobre estacionalidad. No se han vuelto a consultar los documentos originales. Falta contrastar la cartografía hidrográfica del Francia, sus afluentes, los inventarios municipales de molinos y puentes y los senderos específicos de ribera. No se ha realizado inspección de campo.
+
+Continúa la lectura territorial aguas abajo con [el Alagón y sus paisajes fluviales](/rutas/valles/alagon/).
 
 [Volver a Valles y ríos](/rutas/valles/).
