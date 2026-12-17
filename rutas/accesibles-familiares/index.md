@@ -15,7 +15,7 @@ Disfrutar de la Sierra no exige completar una larga excursión. Un bosque, un pa
 
 - [Sendas adaptadas](/rutas/accesibles-familiares/sendas-adaptadas/): características documentadas y barreras pendientes de comprobar.
 - [Paseos cortos](/rutas/accesibles-familiares/paseos-cortos/): experiencias de duración flexible y regreso sencillo.
-- Rutas familiares: propuestas según edades, intereses y condiciones ambientales.
+- [Rutas familiares](/rutas/accesibles-familiares/familias/): propuestas según edades, intereses y condiciones ambientales.
 
 Una distancia reducida no garantiza un firme regular. Una ruta fácil para un adulto habituado a caminar puede resultar exigente para un niño. Una senda adaptada tampoco garantiza autonomía para todas las personas.
 
