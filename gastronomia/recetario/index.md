@@ -23,6 +23,7 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 
 - [Limón serrano](/gastronomia/recetario/limon-serrano/): cítricos, chorizo, huevo cocido y frito y aliño con vino; versión publicada en Mogarraz en 2018.
 - [Naranja serrana](/gastronomia/recetario/naranja-serrana/): ensalada de naranja sin limón, con chorizo, huevo cocido y ajo sofrito; adaptación práctica documentada.
+- [Zorongollo](/gastronomia/recetario/zorongollo/): pimientos asados con ajo, aceite y vinagre; versión básica serrana con cantidades orientativas.
 
 ### Patatas y aprovechamiento
 
