@@ -74,6 +74,8 @@ La relación genética entre variedades que comparten palabras en su nombre requ
 
 ## De los majuelos a las bodegas
 
+[La vendimia: calendario, trabajo, arriería y memoria serrana](/gastronomia/vino/vendimia/).
+
 La vendimia convierte en fruto aprovechable el trabajo realizado durante el ciclo anterior de la vid. Su momento de realización depende de la maduración, las características de cada variedad y las decisiones de quienes elaborarán el vino.
 
 En parcelas dispersas o de acceso difícil, recoger la uva y transportarla rápidamente puede representar una parte considerable del trabajo. Las pendientes, la distancia hasta las instalaciones de elaboración y la posibilidad de emplear maquinaria influyen sobre la organización de la cosecha.

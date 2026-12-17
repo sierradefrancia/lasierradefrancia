@@ -4,7 +4,7 @@ title: Bodegas y patrimonio vitivinícola
 parent: Patrimonio agrario e hidráulico
 grand_parent: Patrimonio y cultura
 permalink: /patrimonio/agrario-hidraulico/bodegas/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 description: "Viñedos, lagares, bodegas domésticas, vendimias y cooperativas en el paisaje productivo de la Sierra de Francia."
 ---
 
@@ -36,7 +36,7 @@ El [expediente de vendimias y arriería de Mogarraz](/pueblos/conjuntos-historic
 
 ## Del majuelo a la bodega
 
-Herrera Maíllo recuerda el transporte de la uva mediante caballerías y cestos de castaño. Menciona cargas de entre 130 y 170 kilogramos, cuya unidad concreta debe aclararse antes de interpretar su significado.
+Herrera Maíllo recuerda el transporte de la uva mediante caballerías y cestos de castaño. El cotejo del artículo original (17-12-2026) precisa que cada carga, de entre 130 y 170 kilogramos según el recuerdo del autor, se distribuía en dos banastas sobre el aparejo de una caballería. No constituye una recomendación de carga.
 
 El dato relaciona la viticultura con los aprovechamientos forestales y la fabricación de recipientes. Los cestos no eran elementos accesorios: formaban parte de la infraestructura material necesaria para trasladar una cosecha desde parcelas que podían resultar difíciles de alcanzar.
 

@@ -5,7 +5,7 @@ title: "Cuando la vendimia reunía a dos comarcas"
 parent: Artículos de Mogarraz
 grand_parent: Mogarraz
 nav_order: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-17
 permalink: /pueblos/conjuntos-historicos/mogarraz/articulos/vendimias-y-arrieros/
 ---
 
@@ -17,7 +17,7 @@ Jaime Herrera Maíllo recuerda en La Peña de Mogarraz de 2015 la llegada de tra
 
 El testimonio de Jaime Herrera Maíllo permite reconocer una dimensión de la vendimia que no se aprecia únicamente observando los viñedos: la llegada de trabajadores de Las Hurdes. No conocemos todavía su número, procedencia concreta ni condiciones de contratación. La participación de distintas generaciones en los majuelos cercanos pertenece al recuerdo del autor y no debe generalizarse a todas las explotaciones.
 
-Las cargas de 130–170 kg mencionadas en el relato permiten investigar el transporte mediante caballerías y cestos de castaño. La cifra requiere aclarar si se refiere a la carga total de cada animal o a otra unidad de transporte.
+El cotejo directo del texto de Herrera Maíllo confirma que los 130–170 kg corresponden a la carga conjunta de dos banastas de castaño transportadas sobre el aparejo de una caballería. Se trata de una cifra retrospectiva, no de una recomendación de carga.
 
 La construcción de la cooperativa desde 1963 y la primera campaña atribuida a 1964/65 ofrecen una comparación con la [cooperativa de Villanueva del Conde](/pueblos/conjuntos-historicos/villanueva-del-conde/sociedad-economia/cooperativa/), cuya construcción se sitúa en 1964 según la fuente municipal registrada. La proximidad cronológica invita a estudiar la transformación vitivinícola comarcal, sin presuponer una iniciativa común.
 
@@ -25,4 +25,4 @@ La construcción de la cooperativa desde 1963 y la primera campaña atribuida a 
 [Jaime Herrera Maíllo, Las vendimias de la Sierra de Francia, 2015](https://mogarraz.es/_mgz_pdf/mogarraz_2015.pdf), extracto consultado el 24-11-2026.
 
 
-**Nota documental:** ampliación basada en el corpus previo; las declaraciones anteriores de consulta quedan pendientes de cotejo reproducible.
+**Nota documental (17-12-2026):** cotejado el artículo original de Herrera Maíllo en *La Peña de Mogarraz*, n.º 11, pp. 59–60. Confirmados los datos citados como recuerdos del autor, incluida la unidad de carga, con la cautela sobre exactitud que el propio testimonio expresa.
