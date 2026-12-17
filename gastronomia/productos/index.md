@@ -55,6 +55,8 @@ En la cocina, el aceite cumple funciones diversas: transporta aromas, forma part
 
 ## Miel: una cosecha vinculada a la floración
 
+- [Miel de la Sierra de Francia](/gastronomia/productos/miel/).
+
 El apicultor trabaja con un recurso que no se limita a su parcela. Las abejas exploran el entorno de la colmena, por lo que la vegetación y las circunstancias meteorológicas de cada campaña influyen sobre la cosecha. El castaño, los brezos y otras plantas del mosaico serrano ofrecen oportunidades de aprovechamiento apícola.
 
 No debe identificarse una miel exclusivamente por el paraje donde se sitúan las colmenas. Una denominación floral depende de las características del producto y de los criterios utilizados para reconocerlo. El color u olor puede orientar la apreciación del consumidor, pero no reemplaza una caracterización especializada.
