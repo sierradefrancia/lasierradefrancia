@@ -39,6 +39,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 - [Repostería tradicional](/gastronomia/reposteria/): dulces, obradores, materias primas y calendario festivo.
 - [Aprovechamientos silvestres](/gastronomia/silvestre/): setas, plantas, frutos y cultura de la recolección responsable.
 - [Patrimonio agroalimentario](/gastronomia/patrimonio-agroalimentario/): paisajes productivos, instalaciones, mercados, oficios y continuidad económica.
+- [Relaciones territoriales](/gastronomia/relaciones-territoriales/): intercambios, productos y variantes gastronómicas con las comarcas vecinas.
 
 La sección se organiza en nueve campos de conocimiento: cultura alimentaria, platos, productos, vino, ganadería y matanza, repostería, aprovechamientos silvestres, patrimonio agroalimentario y relaciones territoriales. El recetario constituirá un décimo espacio dedicado a preparar en casa recetas serranas, con ingredientes, cantidades, técnicas, variantes y fuentes. Los enlaces a cada campo se incorporan conforme se desarrolla su documentación, sin confundir el repertorio de recetas con las monografías históricas.
 
