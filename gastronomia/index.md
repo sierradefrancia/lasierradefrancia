@@ -42,7 +42,7 @@ Esta sección del atlas pretende conocer esas diferencias, investigar sus oríge
 - [Relaciones territoriales](/gastronomia/relaciones-territoriales/): intercambios, productos y variantes gastronómicas con las comarcas vecinas.
 - [Recetario tradicional](/gastronomia/recetario/): elaboraciones prácticas con cantidades, pasos y fuentes.
 
-La sección se organiza en diez ámbitos complementarios. El recetario tradicional permite preparar en casa las recetas serranas y se desarrolla de manera progresiva, sin confundir las fichas prácticas con las monografías históricas.
+La sección se organiza en diez ámbitos complementarios. El recetario tradicional reúne doce recetas prácticas documentadas, con cantidades, elaboración, variantes y fuentes, sin confundir las fichas de cocina con las monografías históricas.
 
 ## Productos y cultura alimentaria en los pueblos
 

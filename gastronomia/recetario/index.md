@@ -41,10 +41,11 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 - [Rosquillas tradicionales](/gastronomia/recetario/rosquillas/): rosquillas de sartén con aguardiente y anís en grano, según la guía provincial.
 - [Sacatrapos](/gastronomia/recetario/sacatrapos/): espirales de masa frita con anís y aguardiente; fórmula provincial y testimonio de San Esteban de la Sierra.
 - [Floretas serranas](/gastronomia/recetario/floretas/): flores de masa frita con molde de hierro; fórmula serrana documentada en 1993.
+- [Nuégados de San Esteban de la Sierra](/gastronomia/recetario/nuegados/): dulce navideño de miel, nueces y obleas; receta familiar publicada en 2010.
 
 ## Elegir qué cocinar
 
-El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras se incorporan las recetas prácticas, las siguientes monografías permiten conocer el contexto de los platos, sus ingredientes y las variantes territoriales:
+Las doce recetas iniciales reúnen platos de entrada, patatas, carnes, hornos y repostería. Estas lecturas complementarias permiten conocer su contexto cultural, los ingredientes, las técnicas y las variantes territoriales:
 
 | Tipo de elaboración | Preparaciones y lecturas |
 |---|---|
@@ -53,7 +54,7 @@ El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras
 | Carnes y hornos | [Cabrito](/gastronomia/platos/cabrito/), [tostón](/gastronomia/platos/toston/) y [hornazo](/gastronomia/platos/hornazo/). |
 | Dulces de casa y fiesta | [Perrunillas, rosquillas, floretas y otras elaboraciones](/gastronomia/reposteria/dulces/), [sacatrapos y nuégados](/gastronomia/reposteria/recetas-locales/). |
 
-No todos los enlaces de esta tabla corresponden todavía a recetas con cantidades. Conducen a los estudios gastronómicos que sirven de base para su incorporación progresiva al recetario.
+Las fichas prácticas están enlazadas en el índice anterior. El recetario permanece abierto a futuras aportaciones familiares y locales contrastadas, sin necesidad de duplicar las monografías de los platos.
 
 ## Cocinar siguiendo una fuente
 
