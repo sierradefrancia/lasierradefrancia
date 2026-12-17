@@ -1,0 +1,29 @@
+---
+layout: default
+title: Planificación de recorridos
+parent: Rutas y caminos
+has_children: true
+permalink: /rutas/planificacion/
+last_modified_at: 2026-12-17
+---
+
+# Planificar una ruta por la Sierra de Francia
+
+Una buena excursión comienza al elegir una experiencia adecuada al grupo, al tiempo disponible y a las condiciones del territorio. No todas las rutas requieren la misma preparación: un paseo urbano y una travesía de montaña plantean necesidades diferentes.
+
+## Preparar el recorrido
+
+- [Cartografía y orientación](/rutas/planificacion/cartografia/): mapas, trazados, cruces y regreso.
+- Distancia, desnivel y dificultad: interpretar el esfuerzo.
+- Señalización y mantenimiento: distinguir marcas, documentación y estado real.
+- Meteorología y estacionalidad: adaptar la elección al día.
+- Normativa y restricciones: respetar accesos y conservación.
+- Seguridad y preparación: anticipar dificultades y alternativas.
+
+## Elegir antes de salir
+
+Consultar la ficha del recorrido, identificar el inicio y el final, comprobar las condiciones actuales y reservar tiempo para regresar. En itinerarios lineales, organizar el transporte antes de comenzar.
+
+La Sierra ofrece alternativas de menor esfuerzo cuando las condiciones no favorecen una excursión larga. Las [sendas adaptadas](/rutas/accesibles-familiares/sendas-adaptadas/), los [paseos cortos](/rutas/accesibles-familiares/paseos-cortos/) y las [rutas culturales](/rutas/culturales/) permiten disfrutar del territorio sin depender de una única actividad.
+
+La información documental del Atlas no sustituye los avisos vigentes del gestor ni una valoración personal del terreno.
