@@ -26,6 +26,7 @@ Estudiarlas no significa diluir la identidad de la Sierra en una gastronomía re
 - [Campo Charro y Sierra de Francia](/gastronomia/relaciones-territoriales/campo-charro/): la dehesa, la ganadería y la transformación de alimentos.
 - [El Alagón y la Sierra de Francia](/gastronomia/relaciones-territoriales/alagon/): bancales, frutales, vegas y transformaciones del regadío.
 - [Intercambios comerciales y circulación de alimentos](/gastronomia/relaciones-territoriales/intercambios/): las mercancías, los arrieros y las relaciones históricas de abastecimiento.
+- [Variantes culinarias compartidas](/gastronomia/relaciones-territoriales/variantes-compartidas/): familias de recetas, denominaciones, ingredientes y tradiciones locales.
 
 ## Un territorio de contacto
 
