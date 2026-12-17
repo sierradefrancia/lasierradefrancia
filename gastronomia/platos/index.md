@@ -27,7 +27,7 @@ Nuestro propósito es conocer tanto los platos que el visitante puede descubrir 
 | [Cabrito cuchifrito](/gastronomia/platos/cabrito/) | Diferentes preparaciones, entre ellas el cuchifrito. | Ganadería caprina y aprovechamientos del territorio. |
 | [Hornazo](/gastronomia/platos/hornazo/) | Masa horneada con relleno, generalmente de productos cárnicos. | Panadería, matanza y calendario festivo. |
 | [Tostón](/gastronomia/platos/toston/) | Elaboraciones de cochinillo, entre ellas el asado. | Cultura ganadera y gastronomía salmantina. |
-| Cocina de aprovechamiento | Preparaciones variables según los alimentos disponibles. | Economía familiar, despensa y transmisión de saberes. |
+| [Cocina de aprovechamiento](/gastronomia/platos/aprovechamiento/) | Preparaciones variables según los alimentos disponibles. | Economía familiar, despensa y transmisión de saberes. |
 
 Este repertorio constituye un punto de partida, no un catálogo completo ni una afirmación de que todos los platos se originaran dentro de la Sierra.
 
