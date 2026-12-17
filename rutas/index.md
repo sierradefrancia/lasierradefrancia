@@ -444,6 +444,8 @@ La información práctica podrá cambiar con el tiempo y deberá revisarse peri�
 
 ## Cartografía y documentación
 
+[Planificación de recorridos](/rutas/planificacion/): preparación, cartografía y orientación para elegir y realizar una excursión.
+
 Los mapas tendrán una función fundamental.
 
 Siempre que sea posible, utilizaremos cartografía oficial, información geográfica verificable y documentación de los organismos responsables de los itinerarios.
