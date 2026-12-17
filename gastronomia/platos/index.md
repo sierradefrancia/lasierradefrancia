@@ -22,7 +22,7 @@ Nuestro propósito es conocer tanto los platos que el visitante puede descubrir 
 | Plato | Rasgo que lo distingue | Conexión territorial |
 |---|---|---|
 | [Limón serrano](/gastronomia/platos/limon-serrano/) | Combinación de cítricos, huevo y productos cárnicos, con variantes. | Celebraciones, economía doméstica y cocina compartida. |
-| Patatas meneás | Patatas trabajadas con aliño, habitualmente ajo y pimentón. | Huerta, despensa y relaciones con otras comarcas. |
+| [Patatas meneás](/gastronomia/platos/patatas-meneas/) | Patatas trabajadas con aliño, habitualmente ajo y pimentón. | Huerta, despensa y relaciones con otras comarcas. |
 | Zorongollo | Preparación de pimientos asados y aliñados. | Huertas e intercambios con territorios de influencia extremeña. |
 | Cabrito | Diferentes preparaciones, entre ellas el cuchifrito. | Ganadería caprina y aprovechamientos del territorio. |
 | Hornazo | Masa horneada con relleno, generalmente de productos cárnicos. | Panadería, matanza y calendario festivo. |
