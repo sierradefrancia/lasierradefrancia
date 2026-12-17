@@ -43,6 +43,8 @@ Los bancales, la recogida y la selección cuidadosa dan contexto a un producto e
 
 ## El olivar y el aceite
 
+- [Aceite de oliva de la Sierra de Francia](/gastronomia/productos/aceite/).
+
 La presencia de olivares en las vertientes de clima más templado conecta la Sierra de Francia con otros territorios mediterráneos del interior peninsular. El aceite permite apreciar una relación entre agricultura y oficio: no basta con disponer de aceitunas; la transformación del fruto determina gran parte de las características del producto final.
 
 La Ruta del Vino Sierra de Francia incluye el aceite de la variedad Ocal entre las especialidades gastronómicas que presenta. Esta referencia es un indicio de identidad productiva, pero no significa que todo olivar serrano pertenezca a esa variedad ni que todo aceite vendido en la comarca proceda de ella.
