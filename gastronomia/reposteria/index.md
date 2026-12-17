@@ -20,6 +20,7 @@ Esta sección estudia las elaboraciones, las personas que las transmiten, los ut
 ## Explorar la repostería
 
 - [Dulces tradicionales serranos](/gastronomia/reposteria/dulces/): repertorio y características de las especialidades documentadas.
+- [Hornos, panaderías y obradores](/gastronomia/reposteria/hornos/): arquitectura, tecnología y continuidad del oficio.
 
 ## La despensa dulce: una geografía de ingredientes
 
