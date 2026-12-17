@@ -4,7 +4,7 @@ title: El Casarito y sus caminos forestales
 parent: Rutas forestales
 grand_parent: Rutas y caminos
 permalink: /rutas/forestales/el-casarito/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 description: "Cómo descubrir el entorno forestal de El Casarito, elegir un paseo y comprender su paisaje."
 ---
 
@@ -20,7 +20,7 @@ Esta guía territorial complementa la [Senda de los Castaños Centenarios](/ruta
 | --- | --- | --- |
 | Senda de los Castaños Centenarios | Árboles veteranos, robledal y paisaje de montaña | Recorrido adaptado documentado; estado actual pendiente de inspección |
 | Área recreativa | Contemplación y descanso sin completar el circuito | Instalaciones descritas en la ficha de la senda; disponibilidad actual por confirmar |
-| Camino del Peñasco | Otra perspectiva del entorno forestal | Mencionado en documentación previa; trazado y condiciones pendientes de contraste |
+| Camino del Peñasco | Otra perspectiva del entorno forestal | PRCSA-17, 2 km publicados; estado actual pendiente |
 
 No se ofrece una red de conexiones practicables entre estos lugares sin disponer de cartografía contrastada. Los caminos visibles sobre el terreno pueden servir a explotaciones, propiedades o labores forestales. Su existencia no garantiza el paso público ni la posibilidad de completar un circuito.
 
@@ -89,3 +89,8 @@ Respetar los caminos, las propiedades y las indicaciones del gestor. No trepar s
 La información técnica y las referencias documentales de la senda se concentran en su [ficha principal](/rutas/forestales/castanos-centenarios/). Esta guía añade interpretación territorial y criterios de elección. No se han consultado nuevas fuentes externas ni realizado inspecciones de campo para esta ampliación.
 
 [Volver a Rutas forestales](/rutas/forestales/) · [Conocer el Parque Natural](/parque-natural/).
+
+## Dos experiencias de descubrimiento en Nava de Francia y El Casarito
+
+- [Camino del Peñasco](/rutas/forestales/camino-del-penasco/): figuras de Tomé y conexión parcial con los castaños.
+- [Bosque Animado](/rutas/forestales/bosque-animado/): cuento de Navita y descubrimiento de figuras.
