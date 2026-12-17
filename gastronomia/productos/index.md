@@ -78,6 +78,8 @@ El [zorongollo](/gastronomia/platos/zorongollo/) y las [patatas meneás](/gastro
 
 ## Quesos y ganadería
 
+- [Quesos de la Sierra de Francia](/gastronomia/productos/quesos/).
+
 La transformación de leche en queso modifica su textura, concentración y capacidad de conservación. Entre un queso fresco y otro madurado existen diferencias que responden a la técnica utilizada, al tipo de leche y al tiempo de elaboración.
 
 Los quesos de cabra figuran entre los productos difundidos en la promoción turística comarcal. Esta presencia no permite concluir que todos se elaboren con leche de rebaños propios o que las técnicas actuales reproduzcan una receta antigua. Para documentar un queso específico interesa conocer la explotación de origen, el elaborador y las prácticas acreditadas.
