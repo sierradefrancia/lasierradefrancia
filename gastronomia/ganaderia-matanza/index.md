@@ -69,6 +69,8 @@ Tampoco debe idealizarse el trabajo de matanza: constituía una actividad exigen
 
 ## Del animal a la despensa
 
+[Embutidos y chacinas: diversidad, oficio e historia productiva](/gastronomia/ganaderia-matanza/embutidos/).
+
 La transformación de una canal genera productos con características diferentes. Su valor gastronómico depende tanto de las partes utilizadas como de las técnicas aplicadas.
 
 | Producto o grupo | Relación con la alimentación tradicional |
