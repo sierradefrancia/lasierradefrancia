@@ -17,7 +17,7 @@ Una buena excursión comienza al elegir una experiencia adecuada al grupo, al ti
 - [Distancia, desnivel y dificultad](/rutas/planificacion/dificultad/): interpretar el esfuerzo.
 - [Señalización y mantenimiento](/rutas/planificacion/senalizacion/): distinguir marcas, documentación y estado real.
 - [Meteorología y estacionalidad](/rutas/planificacion/meteorologia/): elegir el paisaje y la experiencia según las condiciones, la luz y la estación.
-- Normativa y restricciones: respetar accesos y conservación.
+- [Normativa y restricciones](/rutas/planificacion/normativa/): comprobar permisos, accesos, cierres y compatibilidad con los usos rurales y la conservación.
 - Seguridad y preparación: anticipar dificultades y alternativas.
 
 ## Elegir antes de salir

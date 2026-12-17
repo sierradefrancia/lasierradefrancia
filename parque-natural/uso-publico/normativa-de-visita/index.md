@@ -7,7 +7,7 @@ nav_order: 4
 has_children: false
 permalink: /parque-natural/uso-publico/normativa-de-visita/
 editorial_status: developed
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 description: "Marco normativo de visita a Las Batuecas–Sierra de Francia: acceso, circulación, acampada, actividades y autorizaciones."
 ---
 
@@ -24,6 +24,8 @@ La declaración del parque mediante la Ley 8/2000 y su ampliación mediante la L
 La Ley 4/2015 del Patrimonio Natural de Castilla y León proporciona el marco autonómico posterior. Los instrumentos de ordenación concretan la compatibilidad de los usos con los objetivos de conservación. También intervienen normas forestales, hidráulicas, cinegéticas, turísticas, aeronáuticas y patrimoniales, según la actividad.
 
 La Orden MAV/853/2024 inició la revisión conjunta de los tres planes de ordenación. Su exposición de motivos recuerda que el artículo 29 de la Ley 4/2015 prevé la prórroga de los planes cuyo plazo ha terminado hasta la aprobación de su revisión. El vencimiento del plazo no equivale por tanto a la desaparición automática de la ordenación.
+
+El [procedimiento de participación pública](https://participacyl.es/legislation/processes/2963/proposals), localizado el 17 de diciembre de 2026, identifica la elaboración del PORN unificado y del PRUG; su existencia no acredita aprobación definitiva.
 
 La búsqueda documental realizada no ha permitido confirmar la aprobación definitiva del nuevo plan ni identificar un PRUG vigente con todas sus disposiciones. Una resolución ambiental publicada en abril de 2026 todavía invoca el Decreto 141/1998 para una actuación concreta. Es evidencia de aplicación administrativa en ese expediente, no certificación general del régimen de todas las actividades.
 
@@ -100,6 +102,8 @@ La posibilidad física de acceder a una poza no acredita que el baño esté auto
 Las pinturas rupestres de Las Batuecas requieren protección específica. No deben tocarse, humedecerse ni alterarse sus soportes. La extracción de materiales arqueológicos no constituye una actividad recreativa ordinaria. Ante un hallazgo casual debe evitarse su manipulación y comunicarse a la autoridad competente.
 
 ## Consultar antes de realizar una actividad
+
+Para aplicar estas cuestiones a caminos concretos, portillas, accesos y cambios de recorrido, véase [Normativa y restricciones de las rutas](/rutas/planificacion/normativa/).
 
 | Actividad | Comprobación prioritaria |
 |---|---|
