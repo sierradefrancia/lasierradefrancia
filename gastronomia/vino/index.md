@@ -29,6 +29,8 @@ La diversidad vitícola tampoco depende exclusivamente de la naturaleza. El mant
 
 ## Los bancales y la viticultura de montaña
 
+[Viñedos, bancales y viticultura de montaña](/gastronomia/vino/vinedos/).
+
 Los bancales permiten cultivar terrenos inclinados mediante la creación de superficies escalonadas. Su valor reside en que transforman el espacio disponible, modifican la circulación de agua y hacen posible sostener determinados cultivos en laderas que resultarían difíciles de aprovechar de otro modo.
 
 La construcción y conservación de estas terrazas exige trabajo. Un muro necesita resistir los empujes del suelo y responder a las condiciones de humedad y drenaje. Si las construcciones se abandonan, su deterioro puede cambiar las características del paisaje y dificultar el acceso a las parcelas.
