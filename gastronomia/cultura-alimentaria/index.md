@@ -3,7 +3,7 @@ layout: default
 title: Cultura alimentaria
 parent: Gastronomía
 nav_order: 1
-has_children: false
+has_children: true
 last_modified_at: 2026-12-17
 permalink: /gastronomia/cultura-alimentaria/
 description: "La cultura alimentaria de la Sierra de Francia: alimentación doméstica, paisaje agrario, mercados, estaciones, celebraciones y memoria."
@@ -14,6 +14,10 @@ description: "La cultura alimentaria de la Sierra de Francia: alimentación dom�
 Una comida serrana puede contar muchas historias al mismo tiempo. Los ingredientes hablan de un lugar donde se cultiva o se cría un animal, de los trabajos necesarios para obtenerlos y de las personas que los transforman. La manera de preparar y compartir el alimento habla de las costumbres de una casa, de las relaciones entre familias y de las celebraciones de un pueblo. También permite reconocer influencias de otros territorios.
 
 Conocer esta cultura exige salir de la cocina y mirar el paisaje. Una ladera escalonada, una pequeña huerta, un castañar antiguo o una bodega bajo una vivienda son parte de la historia alimentaria. No todos sus elementos tienen la misma antigüedad ni se mantienen en uso, pero ayudan a entender cómo se han organizado las comunidades.
+
+## Profundizar en la cultura alimentaria
+
+- [Historia de la alimentación serrana](/gastronomia/cultura-alimentaria/historia/): documentos, abastecimiento, cambios históricos y transmisión de saberes.
 
 ## Un territorio que no produce lo mismo en todas partes
 
