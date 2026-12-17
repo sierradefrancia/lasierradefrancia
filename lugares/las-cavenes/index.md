@@ -4,7 +4,7 @@ title: Las Cávenes
 parent: Lugares de interés
 description: "Las Cávenes de El Cabaco: minería aurífera romana, paisaje arqueológico, geología y visita interpretativa."
 permalink: /lugares/las-cavenes/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-17
 ---
 
 # Las Cávenes de El Cabaco
@@ -13,7 +13,7 @@ En el piedemonte de la Peña de Francia se conserva un paisaje modelado por la e
 
 ## Historia y arqueología
 
-La resolución de incoación de 9 de abril de 2002 incluye las labores mineras y el asentamiento de Fuente de la Mora, datado entre la primera mitad del siglo I y finales del II d. C. La guía Geolodía 2018 recoge una cronología arqueológica que alcanza posiblemente comienzos del III. No son necesariamente fechas idénticas para cada labor y asentamiento. La Diputación sitúa la catalogación BIC en 2002; queda pendiente localizar la declaración definitiva, distinta de la incoación.
+La resolución de incoación de 9 de abril de 2002 incluye las labores mineras y el asentamiento de Fuente de la Mora, datado entre la primera mitad del siglo I y finales del II d. C. La guía Geolodía 2018 recoge una cronología arqueológica que alcanza posiblemente comienzos del III. No son necesariamente fechas idénticas para cada labor y asentamiento. La declaración definitiva como Bien de Interés Cultural, categoría Zona Arqueológica, fue acordada por la Junta de Castilla y León el 23 de marzo de 2006, y publicada mediante resolución de 29 de marzo de 2006 ([BOE-A-2006-7314](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-7314)). Así queda diferenciada de la incoación de 2002.
 
 Ruiz del Árbol y Sánchez-Palencia (1999) relacionan la minería con la reorganización territorial de Lusitania septentrional y el aprovechamiento agrario, incluyendo el contexto de Salmantica, Bletisama y Mirobriga. Se ha consultado el resumen académico, no el artículo completo.
 
@@ -39,10 +39,11 @@ El Ayuntamiento describe dos itinerarios desde el centro interpretativo: 1,9 y 2
 ## Fuentes consultadas y continuidad
 
 - [BOE-A-2002-13663, incoación](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2002-13663).
+- [BOE-A-2006-7314, declaración definitiva](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2006-7314).
 - [Ruiz del Árbol y Sánchez-Palencia, 1999, resumen](https://aespa.revistas.csic.es/index.php/aespa/article/view/299), DOI 10.3989/aespa.1999.v72.299.
 - [IGME, DUs079](https://info.igme.es/ielig/LIGInfo.aspx?Codigo=DUs079).
 - [Geolodía 2018, Salamanca](https://sge.usal.es/archivos_pdf/geolodia18/guias_geolodia18/gdia18gui_salamanca.pdf#page=17) y [guía 2012](https://sge.usal.es/archivos_pdf/g12triptico_salamanca.pdf#page=10).
 - [Ayuntamiento, centro y senderos](https://el-cabaco.com/cavenes/).
 - [Diputación, ficha turística](https://turismo.lasalina.es/es/que-hacer/arqueologia/las-cavenes) y [proyecto 2026](https://www.lasalina.es/lasalina/presidencia/informacion/participacionpublica/documentos-exposicion/historicos/cultura/26CentroInterpretacionCavenesOroCabaco/index.html).
 
-Pendientes: artículo completo, declaración BIC definitiva, inventario de labores y red hidráulica, estudio de Fuente de la Mora, cartografía histórica y comprobación de visita. No publicar coordenadas de restos sensibles.
+Pendientes: artículo completo, inventario de labores y red hidráulica, estudio de Fuente de la Mora, cartografía histórica y comprobación de visita. No publicar coordenadas de restos sensibles.
