@@ -29,6 +29,10 @@ Los platos no tienen por qué ser exclusivos de la Sierra para formar parte de s
 
 - [Patatas meneás](/gastronomia/recetario/patatas-meneas/): patata trabajada a mano, pimentón, comino y torreznos; adaptación práctica de referencias serranas y salmantinas.
 
+### Carnes y hornos
+
+- [Cabrito cuchifrito](/gastronomia/recetario/cabrito-cuchifrito/): adobo de ajo, vino blanco y laurel y cocción gradual; adaptación de la guía gastronómica provincial.
+
 ## Elegir qué cocinar
 
 El recetario se amplía con fichas que cuentan con fuentes suficientes. Mientras se incorporan las recetas prácticas, las siguientes monografías permiten conocer el contexto de los platos, sus ingredientes y las variantes territoriales:
