@@ -4,7 +4,7 @@ title: La Peña de Francia a pie
 parent: Rutas de montaña
 grand_parent: Rutas y caminos
 permalink: /rutas/montana/pena-de-francia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # La Peña de Francia a pie
@@ -131,3 +131,7 @@ La visita cultural puede ser una alternativa cuando la marcha no resulta aconsej
 Esta página reúne criterios de elección e interpretación. Se han contrastado extractos de fuentes institucionales y federativas, sin verificar las geometrías completas ni realizar inspección de campo. Las fichas de ascensión deberán contrastarse con cartografía oficial, documentación de senderos y restricciones vigentes. La altitud indicada es una referencia geográfica aproximada.
 
 [Volver a Rutas de montaña](/rutas/montana/) · [Rutas y caminos](/rutas/).
+
+## Ascensión desde El Casarito
+
+El conocimiento local identifica esta vertiente entre las alternativas habitualmente frecuentadas para subir a la Peña de Francia. El aparcamiento amplio y una distancia considerada razonable contribuyen a su atractivo; el tránsito habitual ayuda a mantener visible la vereda. No se dispone de estadísticas comparativas, medición contrastada del trazado, desnivel ni comprobación actual de acceso y estacionamiento. Consultar las condiciones antes de salir. La frecuentación no garantiza seguridad ni mantenimiento. Véase [señalización y frecuentación](/rutas/planificacion/senalizacion/) y la [guía de ascensión](/rutas/montana/pena-de-francia/).
