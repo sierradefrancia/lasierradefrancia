@@ -19,6 +19,10 @@ Algunas de ellas se encuentran acreditadas mediante documentos históricos. Otra
 
 Estudiarlas no significa diluir la identidad de la Sierra en una gastronomía regional indiferenciada. Al contrario: al comparar las costumbres y los sistemas productivos de territorios próximos, podemos reconocer qué elementos son compartidos, cuáles tienen una expresión especialmente característica en la comarca y qué evidencias existen para explicar sus conexiones.
 
+## Explorar las relaciones territoriales
+
+- [Las Hurdes y la Sierra de Francia](/gastronomia/relaciones-territoriales/hurdes/): cultivos, comercio y recetas compartidas, con especial atención a Rebollosa.
+
 ## Un territorio de contacto
 
 La Sierra de Francia forma parte del sector occidental del Sistema Central, en el contacto de la Meseta con las montañas y los valles que descienden hacia Extremadura. La altitud, la orientación de las laderas, el relieve y la circulación del agua contribuyen a crear paisajes agrícolas y ganaderos diversos incluso entre localidades relativamente próximas.
